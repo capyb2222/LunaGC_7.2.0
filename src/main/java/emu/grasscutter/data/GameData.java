@@ -18,6 +18,7 @@ import emu.grasscutter.data.excels.codex.*;
 import emu.grasscutter.data.excels.dungeon.*;
 import emu.grasscutter.data.excels.giving.GivingData;
 import emu.grasscutter.data.excels.giving.GivingGroupData;
+import emu.grasscutter.data.excels.leyline.*;
 import emu.grasscutter.data.excels.monster.MonsterCurveData;
 import emu.grasscutter.data.excels.monster.MonsterData;
 import emu.grasscutter.data.excels.monster.MonsterDescribeData;
@@ -360,6 +361,20 @@ public final class GameData {
     @Getter
     private static final Int2ObjectMap<BattlePassScheduleData> battlePassScheduleDataMap =
             new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<LeyLineChallengeScheduleData> leyLineChallengeScheduleDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<LeyLineDifficultyData> leyLineDifficultyDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<LeyLineDungeonData> leyLineDungeonDataMap = new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<LeyLineLevelData> leyLineLevelDataMap = new Int2ObjectOpenHashMap<>();
 
     @Getter
     private static final Int2ObjectMap<LimitRegionData> limitRegionDataMap =

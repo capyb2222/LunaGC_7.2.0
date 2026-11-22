@@ -2362,17 +2362,17 @@ public final class ActivityInfoOuterClass {
     boolean getDPOHIMPNKIH();
 
     /**
-     * <code>repeated uint32 meet_cond_list = 20002;</code>
+     * <code>repeated uint32 meet_cond_list = 3;</code>
      * @return A list containing the meetCondList.
      */
     java.util.List<java.lang.Integer> getMeetCondListList();
     /**
-     * <code>repeated uint32 meet_cond_list = 20002;</code>
+     * <code>repeated uint32 meet_cond_list = 3;</code>
      * @return The count of meetCondList.
      */
     int getMeetCondListCount();
     /**
-     * <code>repeated uint32 meet_cond_list = 20002;</code>
+     * <code>repeated uint32 meet_cond_list = 3;</code>
      * @param index The index of the element to return.
      * @return The meetCondList at the given index.
      */
@@ -2760,6 +2760,27 @@ public final class ActivityInfoOuterClass {
             case 16: {
 
               scheduleId_ = input.readUInt32();
+              break;
+            }
+            case 24: {
+              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
+                meetCondList_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              meetCondList_.addInt(input.readUInt32());
+              break;
+            }
+            case 26: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
+                meetCondList_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              while (input.getBytesUntilLimit() > 0) {
+                meetCondList_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
               break;
             }
             case 32: {
@@ -5110,27 +5131,6 @@ public final class ActivityInfoOuterClass {
               detailCase_ = 2032;
               break;
             }
-            case 160016: {
-              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
-                meetCondList_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              meetCondList_.addInt(input.readUInt32());
-              break;
-            }
-            case 160018: {
-              int length = input.readRawVarint32();
-              int limit = input.pushLimit(length);
-              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
-                meetCondList_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              while (input.getBytesUntilLimit() > 0) {
-                meetCondList_.addInt(input.readUInt32());
-              }
-              input.popLimit(limit);
-              break;
-            }
             case 160040: {
 
               oPPDJKGIKBJ_ = input.readUInt64();
@@ -5215,6 +5215,9 @@ public final class ActivityInfoOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
+        if (((mutable_bitField0_ & 0x00000001) != 0)) {
+          meetCondList_.makeImmutable(); // C
+        }
         if (((mutable_bitField0_ & 0x00000002) != 0)) {
           watcherInfoList_ = java.util.Collections.unmodifiableList(watcherInfoList_);
         }
@@ -5229,9 +5232,6 @@ public final class ActivityInfoOuterClass {
         }
         if (((mutable_bitField0_ & 0x00000008) != 0)) {
           activityPushTipsDataList_ = java.util.Collections.unmodifiableList(activityPushTipsDataList_);
-        }
-        if (((mutable_bitField0_ & 0x00000001) != 0)) {
-          meetCondList_.makeImmutable(); // C
         }
         if (((mutable_bitField0_ & 0x00000004) != 0)) {
           bFIDMPPFHHC_.makeImmutable(); // C
@@ -10452,10 +10452,10 @@ public final class ActivityInfoOuterClass {
       return dPOHIMPNKIH_;
     }
 
-    public static final int MEET_COND_LIST_FIELD_NUMBER = 20002;
+    public static final int MEET_COND_LIST_FIELD_NUMBER = 3;
     private com.google.protobuf.Internal.IntList meetCondList_;
     /**
-     * <code>repeated uint32 meet_cond_list = 20002;</code>
+     * <code>repeated uint32 meet_cond_list = 3;</code>
      * @return A list containing the meetCondList.
      */
     @java.lang.Override
@@ -10464,14 +10464,14 @@ public final class ActivityInfoOuterClass {
       return meetCondList_;
     }
     /**
-     * <code>repeated uint32 meet_cond_list = 20002;</code>
+     * <code>repeated uint32 meet_cond_list = 3;</code>
      * @return The count of meetCondList.
      */
     public int getMeetCondListCount() {
       return meetCondList_.size();
     }
     /**
-     * <code>repeated uint32 meet_cond_list = 20002;</code>
+     * <code>repeated uint32 meet_cond_list = 3;</code>
      * @param index The index of the element to return.
      * @return The meetCondList at the given index.
      */
@@ -11098,6 +11098,13 @@ public final class ActivityInfoOuterClass {
       if (scheduleId_ != 0) {
         output.writeUInt32(2, scheduleId_);
       }
+      if (getMeetCondListList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(meetCondListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < meetCondList_.size(); i++) {
+        output.writeUInt32NoTag(meetCondList_.getInt(i));
+      }
       if (isFinished_ != false) {
         output.writeBool(4, isFinished_);
       }
@@ -11635,13 +11642,6 @@ public final class ActivityInfoOuterClass {
       if (detailCase_ == 2032) {
         output.writeMessage(2032, (emu.grasscutter.net.proto.ActivityMultiCharacterDetailInfoOuterClass.ActivityMultiCharacterDetailInfo) detail_);
       }
-      if (getMeetCondListList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(meetCondListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < meetCondList_.size(); i++) {
-        output.writeUInt32NoTag(meetCondList_.getInt(i));
-      }
       if (oPPDJKGIKBJ_ != 0L) {
         output.writeUInt64(20005, oPPDJKGIKBJ_);
       }
@@ -11689,6 +11689,20 @@ public final class ActivityInfoOuterClass {
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, scheduleId_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < meetCondList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(meetCondList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getMeetCondListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        meetCondListMemoizedSerializedSize = dataSize;
       }
       if (isFinished_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -12423,20 +12437,6 @@ public final class ActivityInfoOuterClass {
       if (detailCase_ == 2032) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2032, (emu.grasscutter.net.proto.ActivityMultiCharacterDetailInfoOuterClass.ActivityMultiCharacterDetailInfo) detail_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < meetCondList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(meetCondList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getMeetCondListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        meetCondListMemoizedSerializedSize = dataSize;
       }
       if (oPPDJKGIKBJ_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -38197,7 +38197,7 @@ public final class ActivityInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 meet_cond_list = 20002;</code>
+       * <code>repeated uint32 meet_cond_list = 3;</code>
        * @return A list containing the meetCondList.
        */
       public java.util.List<java.lang.Integer>
@@ -38206,14 +38206,14 @@ public final class ActivityInfoOuterClass {
                  java.util.Collections.unmodifiableList(meetCondList_) : meetCondList_;
       }
       /**
-       * <code>repeated uint32 meet_cond_list = 20002;</code>
+       * <code>repeated uint32 meet_cond_list = 3;</code>
        * @return The count of meetCondList.
        */
       public int getMeetCondListCount() {
         return meetCondList_.size();
       }
       /**
-       * <code>repeated uint32 meet_cond_list = 20002;</code>
+       * <code>repeated uint32 meet_cond_list = 3;</code>
        * @param index The index of the element to return.
        * @return The meetCondList at the given index.
        */
@@ -38221,7 +38221,7 @@ public final class ActivityInfoOuterClass {
         return meetCondList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 meet_cond_list = 20002;</code>
+       * <code>repeated uint32 meet_cond_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The meetCondList to set.
        * @return This builder for chaining.
@@ -38234,7 +38234,7 @@ public final class ActivityInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 meet_cond_list = 20002;</code>
+       * <code>repeated uint32 meet_cond_list = 3;</code>
        * @param value The meetCondList to add.
        * @return This builder for chaining.
        */
@@ -38245,7 +38245,7 @@ public final class ActivityInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 meet_cond_list = 20002;</code>
+       * <code>repeated uint32 meet_cond_list = 3;</code>
        * @param values The meetCondList to add.
        * @return This builder for chaining.
        */
@@ -38258,7 +38258,7 @@ public final class ActivityInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 meet_cond_list = 20002;</code>
+       * <code>repeated uint32 meet_cond_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMeetCondList() {
@@ -40345,7 +40345,7 @@ public final class ActivityInfoOuterClass {
       "imDetailInfo.proto\032\035_TowerDefenseDetailI" +
       "nfo.proto\032\033_TpsDefenseDetailInfo.proto\032\032" +
       "_TradeShowDetailInfo.proto\032\033_WeekActiveD" +
-      "etailInfo.proto\"\322P\n\014ActivityInfo\0223\n\rsam_" +
+      "etailInfo.proto\"\320P\n\014ActivityInfo\0223\n\rsam_" +
       "lamp_info\030\005 \001(\0132\032.SeaLampActivityDetailI" +
       "nfoH\000\0224\n\rcrucible_info\030\007 \001(\0132\033.CrucibleA" +
       "ctivityDetailInfoH\000\022;\n\021trial_avatar_info" +
@@ -40578,34 +40578,33 @@ public final class ActivityInfoOuterClass {
       "ityDetailInfoH\000\022=\n\031mikawa_flower_detail_" +
       "info\030\376\007 \001(\0132\027.MikawaFlowerDetailInfoH\000\022\025" +
       "\n\ractivity_type\030\010 \001(\r\022\023\n\013activity_id\030\001 \001" +
-      "(\r\022\025\n\013DPOHIMPNKIH\030\321\206\003 \001(\010\022\030\n\016meet_cond_l" +
-      "ist\030\242\234\001 \003(\r\022\025\n\013BNIOBCBCGMC\030\323\206\003 \001(\010\022/\n\021wa" +
-      "tcher_info_list\030\t \003(\0132\024.ActivityWatcherI" +
-      "nfo\022\023\n\013is_finished\030\004 \001(\010\022\020\n\010end_time\030\017 \001" +
-      "(\r\022\025\n\013BFIDMPPFHHC\030\324\206\003 \003(\r\022\023\n\013schedule_id" +
-      "\030\002 \001(\r\022\022\n\nbegin_time\030\006 \001(\r\022\026\n\ris_quick_o" +
-      "pen\030\353\r \001(\010\022\024\n\013score_limit\030\305\n \001(\r\022<\n\034acti" +
-      "vity_push_tips_data_list\030\226\016 \003(\0132\025.Activi" +
-      "tyPushTipsData\022,\n\021_client_play_data\030\235\005 \001" +
-      "(\0132\020._ClientPlayData\022=\n\021wish_gift_num_ma" +
-      "p\030\244\010 \003(\0132!.ActivityInfo.WishGiftNumMapEn" +
-      "try\022\025\n\013CMJNAFAKOCH\030\327\206\003 \001(\010\022\035\n\024first_day_" +
-      "start_time\030\371\001 \001(\r\022\"\n\031quick_open_pre_ques" +
-      "t_list\030\245\006 \003(\r\022\025\n\013DIEFHMGFNIJ\030\246\234\001 \001(\r\022\032\n\021" +
-      "taken_reward_list\030\325\002 \003(\r\022\022\n\tcur_score\030\254\005" +
-      " \001(\r\022\025\n\013BDOFMAKFCGO\030\332\206\003 \001(\r\022>\n\021activity_" +
-      "coin_map\030\270\t \003(\0132\".ActivityInfo.ActivityC" +
-      "oinMapEntry\022\022\n\tis_hidden\030\211\010 \001(\010\022>\n\033_clie" +
-      "nt_play_cur_level_info\030\224\017 \001(\0132\030._ClientP" +
-      "layCurLevelInfo\022\024\n\013OPCOMCJHGAJ\030\336\006 \003(\004\022\025\n" +
-      "\013OPPDJKGIKBJ\030\245\234\001 \001(\004\0226\n\026bubble_drama_pla" +
-      "y_info\030\334\206\003 \001(\0132\024.BubbleDramaPlayInfo\022\025\n\013" +
-      "FANKAEHKLBM\030\335\206\003 \001(\010\0325\n\023WishGiftNumMapEnt" +
-      "ry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0326\n\024Ac" +
-      "tivityCoinMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value" +
-      "\030\002 \001(\r:\0028\001B\010\n\006detailB3\n\031emu.grasscutter." +
-      "net.protoB\026ActivityInfoOuterClassb\006proto" +
-      "3"
+      "(\r\022\025\n\013DPOHIMPNKIH\030\321\206\003 \001(\010\022\026\n\016meet_cond_l" +
+      "ist\030\003 \003(\r\022\025\n\013BNIOBCBCGMC\030\323\206\003 \001(\010\022/\n\021watc" +
+      "her_info_list\030\t \003(\0132\024.ActivityWatcherInf" +
+      "o\022\023\n\013is_finished\030\004 \001(\010\022\020\n\010end_time\030\017 \001(\r" +
+      "\022\025\n\013BFIDMPPFHHC\030\324\206\003 \003(\r\022\023\n\013schedule_id\030\002" +
+      " \001(\r\022\022\n\nbegin_time\030\006 \001(\r\022\026\n\ris_quick_ope" +
+      "n\030\353\r \001(\010\022\024\n\013score_limit\030\305\n \001(\r\022<\n\034activi" +
+      "ty_push_tips_data_list\030\226\016 \003(\0132\025.Activity" +
+      "PushTipsData\022,\n\021_client_play_data\030\235\005 \001(\013" +
+      "2\020._ClientPlayData\022=\n\021wish_gift_num_map\030" +
+      "\244\010 \003(\0132!.ActivityInfo.WishGiftNumMapEntr" +
+      "y\022\025\n\013CMJNAFAKOCH\030\327\206\003 \001(\010\022\035\n\024first_day_st" +
+      "art_time\030\371\001 \001(\r\022\"\n\031quick_open_pre_quest_" +
+      "list\030\245\006 \003(\r\022\025\n\013DIEFHMGFNIJ\030\246\234\001 \001(\r\022\032\n\021ta" +
+      "ken_reward_list\030\325\002 \003(\r\022\022\n\tcur_score\030\254\005 \001" +
+      "(\r\022\025\n\013BDOFMAKFCGO\030\332\206\003 \001(\r\022>\n\021activity_co" +
+      "in_map\030\270\t \003(\0132\".ActivityInfo.ActivityCoi" +
+      "nMapEntry\022\022\n\tis_hidden\030\211\010 \001(\010\022>\n\033_client" +
+      "_play_cur_level_info\030\224\017 \001(\0132\030._ClientPla" +
+      "yCurLevelInfo\022\024\n\013OPCOMCJHGAJ\030\336\006 \003(\004\022\025\n\013O" +
+      "PPDJKGIKBJ\030\245\234\001 \001(\004\0226\n\026bubble_drama_play_" +
+      "info\030\334\206\003 \001(\0132\024.BubbleDramaPlayInfo\022\025\n\013FA" +
+      "NKAEHKLBM\030\335\206\003 \001(\010\0325\n\023WishGiftNumMapEntry" +
+      "\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0326\n\024Acti" +
+      "vityCoinMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002" +
+      " \001(\r:\0028\001B\010\n\006detailB3\n\031emu.grasscutter.ne" +
+      "t.protoB\026ActivityInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -428,6 +428,8 @@ public final class PacketOpcodes {
     public static final int GroupSuiteNotify = 22857;
     public static final int DungeonEntryInfoReq = 23010;
     public static final int DungeonEntryInfoRsp = 25586;
+    public static final int LeyLineChallengeStartReq = 20391;
+    public static final int LeyLineChallengeStartRsp = 29973;
     public static final int PlayerEnterDungeonReq = 28317;
     public static final int PlayerEnterDungeonRsp = 20811;
     public static final int PlayerQuitDungeonReq = 6698;
@@ -3160,7 +3162,7 @@ public final class PacketOpcodes {
     public static final int ONEOMKFJLAE = -2106;
     public static final int MMPNPPBDOOH = -2107;
     public static final int _AvatarExtraLevelNotify = 28743;
-    public static final int _AvatarExtraLevelUpgradeReq = -2108;
+    public static final int _AvatarExtraLevelUpgradeReq = 6735;
     public static final int BattlePassMissionDelNotify = 20285;
     public static final int DungeonCandidateTeamInviteRsp = 9119;
     public static final int DungeonRestartResultNotify = 7794;
@@ -3818,7 +3820,6 @@ public final class PacketOpcodes {
     public static final int KPGCGKGFDLP = 24383;
     public static final int KPJMNEGNMJH = 2520;
     public static final int KPKBNJOHCFI = 6709;
-    public static final int LAAFDMNHJMN = 20391;
     public static final int LADBECGGKBC = 5657;
     public static final int LANIFBBOKFM = 25596;
     public static final int LAPIKMGBHCI = 23671;
@@ -4075,7 +4076,6 @@ public final class PacketOpcodes {
     public static final int POEAEFKKPGL = 6494;
     public static final int POGOPLKECJO = 4846;
     public static final int PONHDEEBIFA = 27735;
-    public static final int PPGFHHOCAML = 6735;
     public static final int PPMAKFAIFKH = 5760;
     public static final int PPODAJLBIPH = 1665;
     public static final int PPOEAFNPODA = 22063;

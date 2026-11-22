@@ -31,13 +31,13 @@ public final class WeaponPromoteRspOuterClass {
     long getTargetWeaponGuid();
 
     /**
-     * <code>uint32 old_promote_level = 20000;</code>
+     * <code>uint32 old_promote_level = 2;</code>
      * @return The oldPromoteLevel.
      */
     int getOldPromoteLevel();
 
     /**
-     * <code>uint32 cur_promote_level = 20001;</code>
+     * <code>uint32 cur_promote_level = 5;</code>
      * @return The curPromoteLevel.
      */
     int getCurPromoteLevel();
@@ -87,24 +87,24 @@ public final class WeaponPromoteRspOuterClass {
             case 0:
               done = true;
               break;
+            case 16: {
+
+              oldPromoteLevel_ = input.readUInt32();
+              break;
+            }
             case 24: {
 
               retcode_ = input.readInt32();
               break;
             }
+            case 40: {
+
+              curPromoteLevel_ = input.readUInt32();
+              break;
+            }
             case 64: {
 
               targetWeaponGuid_ = input.readUInt64();
-              break;
-            }
-            case 160000: {
-
-              oldPromoteLevel_ = input.readUInt32();
-              break;
-            }
-            case 160008: {
-
-              curPromoteLevel_ = input.readUInt32();
               break;
             }
             default: {
@@ -161,10 +161,10 @@ public final class WeaponPromoteRspOuterClass {
       return targetWeaponGuid_;
     }
 
-    public static final int OLD_PROMOTE_LEVEL_FIELD_NUMBER = 20000;
+    public static final int OLD_PROMOTE_LEVEL_FIELD_NUMBER = 2;
     private int oldPromoteLevel_;
     /**
-     * <code>uint32 old_promote_level = 20000;</code>
+     * <code>uint32 old_promote_level = 2;</code>
      * @return The oldPromoteLevel.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class WeaponPromoteRspOuterClass {
       return oldPromoteLevel_;
     }
 
-    public static final int CUR_PROMOTE_LEVEL_FIELD_NUMBER = 20001;
+    public static final int CUR_PROMOTE_LEVEL_FIELD_NUMBER = 5;
     private int curPromoteLevel_;
     /**
-     * <code>uint32 cur_promote_level = 20001;</code>
+     * <code>uint32 cur_promote_level = 5;</code>
      * @return The curPromoteLevel.
      */
     @java.lang.Override
@@ -197,17 +197,17 @@ public final class WeaponPromoteRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (oldPromoteLevel_ != 0) {
+        output.writeUInt32(2, oldPromoteLevel_);
+      }
       if (retcode_ != 0) {
         output.writeInt32(3, retcode_);
       }
+      if (curPromoteLevel_ != 0) {
+        output.writeUInt32(5, curPromoteLevel_);
+      }
       if (targetWeaponGuid_ != 0L) {
         output.writeUInt64(8, targetWeaponGuid_);
-      }
-      if (oldPromoteLevel_ != 0) {
-        output.writeUInt32(20000, oldPromoteLevel_);
-      }
-      if (curPromoteLevel_ != 0) {
-        output.writeUInt32(20001, curPromoteLevel_);
       }
       unknownFields.writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class WeaponPromoteRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (oldPromoteLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, oldPromoteLevel_);
+      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(3, retcode_);
       }
+      if (curPromoteLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, curPromoteLevel_);
+      }
       if (targetWeaponGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(8, targetWeaponGuid_);
-      }
-      if (oldPromoteLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oldPromoteLevel_);
-      }
-      if (curPromoteLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, curPromoteLevel_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -601,7 +601,7 @@ public final class WeaponPromoteRspOuterClass {
 
       private int oldPromoteLevel_ ;
       /**
-       * <code>uint32 old_promote_level = 20000;</code>
+       * <code>uint32 old_promote_level = 2;</code>
        * @return The oldPromoteLevel.
        */
       @java.lang.Override
@@ -609,7 +609,7 @@ public final class WeaponPromoteRspOuterClass {
         return oldPromoteLevel_;
       }
       /**
-       * <code>uint32 old_promote_level = 20000;</code>
+       * <code>uint32 old_promote_level = 2;</code>
        * @param value The oldPromoteLevel to set.
        * @return This builder for chaining.
        */
@@ -620,7 +620,7 @@ public final class WeaponPromoteRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 old_promote_level = 20000;</code>
+       * <code>uint32 old_promote_level = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldPromoteLevel() {
@@ -632,7 +632,7 @@ public final class WeaponPromoteRspOuterClass {
 
       private int curPromoteLevel_ ;
       /**
-       * <code>uint32 cur_promote_level = 20001;</code>
+       * <code>uint32 cur_promote_level = 5;</code>
        * @return The curPromoteLevel.
        */
       @java.lang.Override
@@ -640,7 +640,7 @@ public final class WeaponPromoteRspOuterClass {
         return curPromoteLevel_;
       }
       /**
-       * <code>uint32 cur_promote_level = 20001;</code>
+       * <code>uint32 cur_promote_level = 5;</code>
        * @param value The curPromoteLevel to set.
        * @return This builder for chaining.
        */
@@ -651,7 +651,7 @@ public final class WeaponPromoteRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 cur_promote_level = 20001;</code>
+       * <code>uint32 cur_promote_level = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurPromoteLevel() {
@@ -727,12 +727,12 @@ public final class WeaponPromoteRspOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026WeaponPromoteRsp.proto\"y\n\020WeaponPromot" +
+      "\n\026WeaponPromoteRsp.proto\"u\n\020WeaponPromot" +
       "eRsp\022\017\n\007retcode\030\003 \001(\005\022\032\n\022target_weapon_g" +
-      "uid\030\010 \001(\004\022\033\n\021old_promote_level\030\240\234\001 \001(\r\022\033" +
-      "\n\021cur_promote_level\030\241\234\001 \001(\rB7\n\031emu.grass" +
-      "cutter.net.protoB\032WeaponPromoteRspOuterC" +
-      "lassb\006proto3"
+      "uid\030\010 \001(\004\022\031\n\021old_promote_level\030\002 \001(\r\022\031\n\021" +
+      "cur_promote_level\030\005 \001(\rB7\n\031emu.grasscutt" +
+      "er.net.protoB\032WeaponPromoteRspOuterClass" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

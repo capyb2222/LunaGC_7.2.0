@@ -221,6 +221,8 @@ public class ConfigContainer {
 
         public boolean forceFinishMainQuestsOnLogin = false;
 
+        public String scheduleTimeZone = "";
+
         public static class ArtifactShopOptions {
             public boolean enabled = true;
 

@@ -8,6 +8,7 @@ import emu.grasscutter.data.excels.dungeon.DungeonData;
 import emu.grasscutter.data.excels.tower.TowerScheduleData;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.helpers.DateHelper;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.time.DateTimeException;
@@ -44,6 +45,7 @@ public class TowerSystem extends BaseGameSystem {
             Grasscutter.getLogger().error("Unable to load tower schedule config.", e);
         }
 
+        zone = DateHelper.getScheduleZone();
         var zoneName = GAME_OPTIONS.tower.timeZone;
         if (zoneName == null || zoneName.isBlank()) return;
         try {
