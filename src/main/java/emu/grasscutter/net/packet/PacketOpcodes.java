@@ -283,7 +283,7 @@ public final class PacketOpcodes {
     public static final int EntityAnimatorPairValueInfoNotify = -109;
     public static final int WeaponAwakenReq = 21900;
     public static final int WeaponAwakenRsp = 6841;
-    public static final int AvatarPromoteReq = 6528;
+    public static final int AvatarPromoteReq = 28063;
     public static final int AvatarPromoteRsp = 6321;
     public static final int AvatarPromotionLevelReq = -113;
     public static final int AvatarPromotionLevelRsp = -114;
@@ -3162,7 +3162,7 @@ public final class PacketOpcodes {
     public static final int ONEOMKFJLAE = -2106;
     public static final int MMPNPPBDOOH = -2107;
     public static final int _AvatarExtraLevelNotify = 28743;
-    public static final int _AvatarExtraLevelUpgradeReq = 6735;
+    public static final int _AvatarExtraLevelUpgradeReq = 3595;
     public static final int BattlePassMissionDelNotify = 20285;
     public static final int DungeonCandidateTeamInviteRsp = 9119;
     public static final int DungeonRestartResultNotify = 7794;
