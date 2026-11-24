@@ -43,7 +43,7 @@ Contribute if you want/can...
 - Clone the repository (install [Git](https://git-scm.com) first )
 
   ```
-  git clone --recurse-submodules https://github.com/capybr2222/LunaGC_7.1.0.git
+  git clone --recurse-submodules https://github.com/capybr2222/LunaGC_7.2.0.git
   ```
 
 - Now you can continue with the steps below.
