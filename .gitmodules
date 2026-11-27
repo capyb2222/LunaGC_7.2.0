@@ -6,5 +6,5 @@
 	url = https://github.com/genshitters/gm-handbook-assets.git
 [submodule "patch"]
 	path = patch
-	url = https://codeberg.org/CapyTeam/animegamepatch
+	url = https://github.com/capyb2222/animegamepatch
 	branch = master
