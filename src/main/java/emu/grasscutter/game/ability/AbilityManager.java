@@ -388,7 +388,6 @@ public final class AbilityManager extends BasePlayerManager {
 
             default -> {
                 int typeVal = invoke.getArgumentTypeValue();
-                if (UNHANDLED_INVOKE_SEEN.add(typeVal)) Grasscutter.getLogger().info("[special-energy] unhandled invoke type {} ({}) size={}", invoke.getArgumentType(), typeVal, invoke.getAbilityData().size());
                 if (typeVal > 100) {
                     Grasscutter.getLogger().trace("UnknownAbilityInvoke: type={} entityId={} dataSize={}",
                         typeVal, invoke.getEntityId(), invoke.getAbilityData().size());
@@ -436,8 +435,6 @@ public final class AbilityManager extends BasePlayerManager {
         entity.onAbilityValueUpdate();
     }
 
-    private static final java.util.Set<Integer> UNHANDLED_INVOKE_SEEN = java.util.concurrent.ConcurrentHashMap.newKeySet();
-
     private void handleAddSpecialEnergy(AbilityInvokeEntry invoke) throws InvalidProtocolBufferException {
         var head = invoke.getHead();
         AbilityMetaSpecialEnergyOuterClass.AbilityMetaSpecialEnergy abilityMetaSpecialEnergy = AbilityMetaSpecialEnergyOuterClass.AbilityMetaSpecialEnergy.parseFrom(invoke.getAbilityData());
@@ -448,9 +445,7 @@ public final class AbilityManager extends BasePlayerManager {
         }
         var target = this.player.getScene().getEntityById(head.getTargetId());
         if (target == null) target = entity;
-        float specialEnergyAdd = abilityMetaSpecialEnergy.getValue();
-        Grasscutter.getLogger().info("[special-energy] invoke entity={} target={} add={} cur={} max={}", invoke.getEntityId(), head.getTargetId(), specialEnergyAdd, target.getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY), target.getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY));
-        target.addSpecialEnergy(specialEnergyAdd);
+        target.addSpecialEnergy(abilityMetaSpecialEnergy.getValue());
     }
 
     public void handleServerInvoke(AbilityInvokeEntry invoke) {
