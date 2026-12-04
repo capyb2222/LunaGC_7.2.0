@@ -220,6 +220,7 @@ public class AbilityModifier implements Serializable {
             ReviveAvatar,
             ReviveDeadAvatar,
             ReviveElemEnergy,
+            ReviveSpecialEnergy,
             ReviveStamina,
             SectorCityManeuver,
             SendEffectTrigger,
