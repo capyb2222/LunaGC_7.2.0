@@ -352,10 +352,7 @@ public class Avatar {
     public void addSpecialEnergy(float energy){
        float curSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
        float maxSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY);
-       curSpecialEnergy+=energy;
-        if (curSpecialEnergy >= maxSpecialEnergy){
-            curSpecialEnergy = maxSpecialEnergy;
-        }
+       curSpecialEnergy = Math.max(0, Math.min(maxSpecialEnergy, curSpecialEnergy + energy));
        setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, curSpecialEnergy);
        getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
     }
