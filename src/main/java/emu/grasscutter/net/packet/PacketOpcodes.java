@@ -1475,6 +1475,7 @@ public final class PacketOpcodes {
     public static final int TowerGetFloorStarRewardReq = 22750;
     public static final int TowerGetFloorStarRewardRsp = 6516;
     public static final int TowerLevelEndNotify = 9862;
+    public static final int TowerRecordHandbookReq = 25739;
     public static final int TowerRecordHandbookRsp = 23737;
     public static final int TowerSurrenderReq = 5339;
     public static final int TowerSurrenderRsp = 2048;

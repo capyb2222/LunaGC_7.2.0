@@ -290,6 +290,7 @@ public class TowerManager extends BasePlayerManager {
                             .filter(floorId -> entranceFloors == null || !entranceFloors.contains(floorId))
                             .toList();
             data.lastBrief = briefOf(data.scheduleId, recordMap, spireFloors);
+            data.briefHistory.add(data.lastBrief);
             spireFloors.forEach(recordMap::remove);
         }
         data.scheduleId = scheduleId;
@@ -331,6 +332,16 @@ public class TowerManager extends BasePlayerManager {
 
     public TowerBrief getLastBrief() {
         return getTowerData().lastBrief;
+    }
+
+    public List<TowerBrief> getRecordHandbook() {
+        var data = getTowerData();
+        var briefs = new ArrayList<>(data.briefHistory);
+        if (briefs.isEmpty() && data.lastBrief != null) {
+            briefs.add(data.lastBrief);
+        }
+        briefs.add(getCurrentBrief());
+        return briefs;
     }
 
     private void grantEntranceFloors(Map<Integer, TowerLevelRecord> recordMap) {
