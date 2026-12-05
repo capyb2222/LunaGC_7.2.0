@@ -18,6 +18,8 @@ public class TowerData {
 
     TowerBrief lastBrief;
 
+    List<TowerBrief> briefHistory = new ArrayList<>();
+
     @Transient int entryScene;
 
     @Transient List<Integer> currentBuffOfferings = new ArrayList<>();
