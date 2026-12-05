@@ -29,9 +29,10 @@ public class TowerManager extends BasePlayerManager {
 
     private static final Set<Integer> TOWER_START_KEY_GADGET_IDS = Set.of(70360010, 70360367, 70350023);
 
-    private static final int LEVELS_PER_FLOOR = 3;
-    private static final int STARS_PER_LEVEL = 3;
-    private static final int STARS_PER_FLOOR = LEVELS_PER_FLOOR * STARS_PER_LEVEL;
+    public static final int LEVELS_PER_FLOOR = 3;
+    public static final int STARS_PER_LEVEL = 3;
+    public static final int STARS_PER_FLOOR = LEVELS_PER_FLOOR * STARS_PER_LEVEL;
+    private static final int MIN_STARS_ON_CLEAR = 1;
 
     private static final int ABYSS_ENTRANCE_SCENE = 3;
 
@@ -48,7 +49,7 @@ public class TowerManager extends BasePlayerManager {
     private final Set<Integer> alertedMonsterIds = new HashSet<>();
     @Getter private boolean inProgress;
 
-    private boolean upperHalf = true;
+    @Getter private boolean upperHalf = true;
 
     public TowerManager(Player player) {
         super(player);
@@ -86,11 +87,11 @@ public class TowerManager extends BasePlayerManager {
         trackGuardHp();
 
         int stars = getCurLevelStars();
-        while (stars < currentPossibleStars) {
+        while (stars < currentPossibleStars && currentPossibleStars > MIN_STARS_ON_CLEAR) {
             player
                     .getSession()
                     .send(
-                            new PacketTowerLevelStarCondNotify(
+                            PacketTowerLevelStarCondNotify.starLost(
                                     getTowerData().currentFloorId,
                                     getCurrentLevel(),
                                     currentPossibleStars));
@@ -104,6 +105,12 @@ public class TowerManager extends BasePlayerManager {
         if (scene != null) loadWholeChamber(scene);
 
         notifyCurLevelRecordChange();
+
+        player
+                .getSession()
+                .send(
+                        PacketTowerLevelStarCondNotify.allIntact(
+                                getTowerData().currentFloorId, getCurrentLevel()));
 
         hideStartKeyOptions();
 
@@ -577,6 +584,10 @@ public class TowerManager extends BasePlayerManager {
                                 getTowerData().selectedTowerBuffId));
     }
 
+    public int getClearedLevelStars() {
+        return Math.max(MIN_STARS_ON_CLEAR, getCurLevelStars());
+    }
+
     public int getCurLevelStars() {
         var scene = player.getScene();
         var challenge = scene != null ? scene.getChallenge() : null;
@@ -661,6 +672,14 @@ public class TowerManager extends BasePlayerManager {
         }
 
         player.save();
+    }
+
+    public boolean hasActiveRun() {
+        return getTowerData().currentFloorId != 0;
+    }
+
+    public int getSelectedTowerBuffId() {
+        return getTowerData().selectedTowerBuffId;
     }
 
     public boolean hasNextLevel() {
@@ -753,9 +772,9 @@ public class TowerManager extends BasePlayerManager {
         if (tier > STARS_PER_FLOOR || record.getStarCount() < tier) return false;
 
         int rewardId =
-                switch (tier) {
-                    case 3 -> floorData.getRewardIdThreeStars();
-                    case 6 -> floorData.getRewardIdSixStars();
+                switch (tier / STARS_PER_LEVEL) {
+                    case 1 -> floorData.getRewardIdThreeStars();
+                    case 2 -> floorData.getRewardIdSixStars();
                     default -> floorData.getRewardIdNineStars();
                 };
 

@@ -5,7 +5,6 @@ import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.TowerGetFloorStarRewardReqOuterClass.TowerGetFloorStarRewardReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketTowerAllDataRsp;
-import emu.grasscutter.server.packet.send.PacketTowerCurLevelRecordChangeNotify;
 import emu.grasscutter.server.packet.send.PacketTowerGetFloorStarRewardRsp;
 
 @Opcodes(PacketOpcodes.TowerGetFloorStarRewardReq)
@@ -16,8 +15,6 @@ public class HandlerTowerGetFloorStarRewardReq extends PacketHandler {
         var req = TowerGetFloorStarRewardReq.parseFrom(payload == null ? new byte[0] : payload);
         var player = session.getPlayer();
         var tower = player.getTowerManager();
-
-        session.send(PacketTowerCurLevelRecordChangeNotify.empty());
 
         boolean claimed = tower.claimFloorStarReward(req.getFloorId());
         session.send(

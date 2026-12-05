@@ -3,7 +3,6 @@ package emu.grasscutter.game.dungeons;
 import emu.grasscutter.game.dungeons.dungeon_results.BaseDungeonResult;
 import emu.grasscutter.game.dungeons.dungeon_results.BaseDungeonResult.DungeonEndReason;
 import emu.grasscutter.game.dungeons.dungeon_results.TowerResult;
-import emu.grasscutter.game.tower.TowerLevelRecord;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.server.packet.send.*;
 
@@ -24,18 +23,13 @@ public class TowerDungeonSettleListener implements DungeonSettleListener {
             return;
         }
         var towerManager = players.get(0).getTowerManager();
-        var stars = towerManager.getCurLevelStars();
+        var completed = endReason == DungeonEndReason.COMPLETED;
+        var stars =
+                completed ? towerManager.getClearedLevelStars() : towerManager.getCurLevelStars();
 
-        if (endReason == DungeonEndReason.COMPLETED) {
+        if (completed) {
             towerManager.notifyCurLevelRecordChangeWhenDone(stars);
-            var floorRecord =
-                    towerManager
-                            .getRecordMap()
-                            .computeIfAbsent(
-                                    towerManager.getCurrentFloorId(), TowerLevelRecord::new);
-            scene.broadcastPacket(
-                    new PacketTowerFloorRecordChangeNotify(
-                            floorRecord, towerManager.canEnterScheduleFloor()));
+            towerManager.sendFloorRecordUpdate(towerManager.getCurrentFloorId());
         }
 
         var challenge = scene.getChallenge();

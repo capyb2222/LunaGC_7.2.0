@@ -6,16 +6,10 @@ import emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelReco
 
 public class PacketTowerCurLevelRecordChangeNotify extends BasePacket {
 
-    private PacketTowerCurLevelRecordChangeNotify() {
+    private PacketTowerCurLevelRecordChangeNotify(TowerCurLevelRecord record) {
         super(PacketOpcodes.TowerCurLevelRecordChangeNotify);
-    }
 
-    public static PacketTowerCurLevelRecordChangeNotify empty() {
-        var record = TowerCurLevelRecord.newBuilder().setIsEmpty(true).build();
-        var packet = new PacketTowerCurLevelRecordChangeNotify();
-        packet.setData(
-                TowerCurLevelRecordChangeNotify.newBuilder().setCurLevelRecord(record).build());
-        return packet;
+        this.setData(TowerCurLevelRecordChangeNotify.newBuilder().setCurLevelRecord(record).build());
     }
 
     public PacketTowerCurLevelRecordChangeNotify(int curFloorId, int curLevelIndex) {
@@ -24,8 +18,19 @@ public class PacketTowerCurLevelRecordChangeNotify extends BasePacket {
 
     public PacketTowerCurLevelRecordChangeNotify(
             int curFloorId, int curLevelIndex, boolean isUpperPart, int towerBuffId) {
-        super(PacketOpcodes.TowerCurLevelRecordChangeNotify);
+        this(toProto(curFloorId, curLevelIndex, isUpperPart, towerBuffId));
+    }
 
+    public static PacketTowerCurLevelRecordChangeNotify empty() {
+        return new PacketTowerCurLevelRecordChangeNotify(emptyProto());
+    }
+
+    public static TowerCurLevelRecord emptyProto() {
+        return TowerCurLevelRecord.newBuilder().setIsEmpty(true).build();
+    }
+
+    public static TowerCurLevelRecord toProto(
+            int curFloorId, int curLevelIndex, boolean isUpperPart, int towerBuffId) {
         var record =
                 TowerCurLevelRecord.newBuilder()
                         .setCurFloorId(curFloorId)
@@ -36,9 +41,6 @@ public class PacketTowerCurLevelRecordChangeNotify extends BasePacket {
             record.addBuffIdList(towerBuffId);
         }
 
-        var proto =
-                TowerCurLevelRecordChangeNotify.newBuilder().setCurLevelRecord(record.build()).build();
-
-        this.setData(proto);
+        return record.build();
     }
 }

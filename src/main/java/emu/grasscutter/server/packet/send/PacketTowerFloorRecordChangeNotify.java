@@ -1,6 +1,7 @@
 package emu.grasscutter.server.packet.send;
 
 import emu.grasscutter.game.tower.TowerLevelRecord;
+import emu.grasscutter.game.tower.TowerManager;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.TowerFloorRecordChangeNotifyOuterClass.TowerFloorRecordChangeNotify;
 import emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord;
@@ -26,8 +27,8 @@ public class PacketTowerFloorRecordChangeNotify extends BasePacket {
     public static TowerFloorRecord toProto(TowerLevelRecord record) {
         int floorId = record != null ? record.getFloorId() : 0;
         int progress = record != null ? record.getFloorStarRewardProgress() : 0;
-        progress = Math.max(0, Math.min(9, progress));
-        progress = (progress / 3) * 3;
+        progress = Math.max(0, Math.min(TowerManager.STARS_PER_FLOOR, progress));
+        progress = (progress / TowerManager.STARS_PER_LEVEL) * TowerManager.STARS_PER_LEVEL;
 
         var floor = TowerFloorRecord.newBuilder().setFloorId(floorId).setFloorStarRewardProgress(progress);
 
@@ -40,7 +41,7 @@ public class PacketTowerFloorRecordChangeNotify extends BasePacket {
             if (entry.getKey() == null || entry.getValue() == null || entry.getValue() <= 0) {
                 continue;
             }
-            int stars = Math.min(3, entry.getValue());
+            int stars = Math.min(TowerManager.STARS_PER_LEVEL, entry.getValue());
             floor.putPassedLevelMap(entry.getKey(), stars);
             floor.addPassedLevelRecordList(
                     TowerLevelRecordOuterClass.TowerLevelRecord.newBuilder()

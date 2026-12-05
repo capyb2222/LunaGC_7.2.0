@@ -3,7 +3,6 @@ package emu.grasscutter.server.packet.send;
 import emu.grasscutter.game.tower.*;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.TowerAllDataRspOuterClass.TowerAllDataRsp;
-import emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord;
 import emu.grasscutter.utils.helpers.DateHelper;
 import java.util.*;
 import java.util.stream.*;
@@ -35,11 +34,20 @@ public class PacketTowerAllDataRsp extends BasePacket {
                                                         .anyMatch(stars -> stars > 0))
                                 .count();
 
+        var curLevelRecord =
+                towerManager.hasActiveRun() && towerManager.hasNextLevel()
+                        ? PacketTowerCurLevelRecordChangeNotify.toProto(
+                                towerManager.getCurrentFloorId(),
+                                towerManager.getCurrentLevel(),
+                                towerManager.isUpperHalf(),
+                                towerManager.getSelectedTowerBuffId())
+                        : PacketTowerCurLevelRecordChangeNotify.emptyProto();
+
         var builder =
                 TowerAllDataRsp.newBuilder()
                         .setTowerScheduleId(schedule != null ? schedule.getScheduleId() : 0)
                         .addAllTowerFloorRecordList(recordList)
-                        .setCurLevelRecord(TowerCurLevelRecord.newBuilder().setIsEmpty(true))
+                        .setCurLevelRecord(curLevelRecord)
                         .setScheduleStartTime(scheduleStart)
                         .setNextScheduleChangeTime(
                                 DateHelper.getUnixTime(towerScheduleManager.getNextScheduleChangeTime()))
