@@ -25,10 +25,10 @@ public final class TowerAllDataRspOuterClass {
     int getTowerScheduleId();
 
     /**
-     * <code>uint32 EFABCDDNIFA = 20001;</code>
-     * @return The eFABCDDNIFA.
+     * <code>uint32 OMNJCLGONGM = 4;</code>
+     * @return The oMNJCLGONGM.
      */
-    int getEFABCDDNIFA();
+    int getOMNJCLGONGM();
 
     /**
      * <code>uint32 next_schedule_change_time = 5;</code>
@@ -180,10 +180,10 @@ public final class TowerAllDataRspOuterClass {
         int index);
 
     /**
-     * <code>uint32 GKIFECKDHKD = 20004;</code>
-     * @return The gKIFECKDHKD.
+     * <code>uint32 BGMCMCOOEBK = 13;</code>
+     * @return The bGMCMCOOEBK.
      */
-    int getGKIFECKDHKD();
+    int getBGMCMCOOEBK();
 
     /**
      * <code>.TowerMonthlyBrief monthly_brief = 11;</code>
@@ -311,6 +311,11 @@ public final class TowerAllDataRspOuterClass {
                   skipFloorGrantedRewardItemMap__.getKey(), skipFloorGrantedRewardItemMap__.getValue());
               break;
             }
+            case 32: {
+
+              oMNJCLGONGM_ = input.readUInt32();
+              break;
+            }
             case 40: {
 
               nextScheduleChangeTime_ = input.readUInt32();
@@ -367,6 +372,11 @@ public final class TowerAllDataRspOuterClass {
               validTowerRecordNum_ = input.readUInt32();
               break;
             }
+            case 104: {
+
+              bGMCMCOOEBK_ = input.readUInt32();
+              break;
+            }
             case 114: {
               if (!((mutable_bitField0_ & 0x00000004) != 0)) {
                 towerFloorRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord>();
@@ -403,16 +413,6 @@ public final class TowerAllDataRspOuterClass {
                 lastScheduleMonthlyBrief_ = subBuilder.buildPartial();
               }
 
-              break;
-            }
-            case 160008: {
-
-              eFABCDDNIFA_ = input.readUInt32();
-              break;
-            }
-            case 160032: {
-
-              gKIFECKDHKD_ = input.readUInt32();
               break;
             }
             default: {
@@ -601,15 +601,15 @@ public final class TowerAllDataRspOuterClass {
       return towerScheduleId_;
     }
 
-    public static final int EFABCDDNIFA_FIELD_NUMBER = 20001;
-    private int eFABCDDNIFA_;
+    public static final int OMNJCLGONGM_FIELD_NUMBER = 4;
+    private int oMNJCLGONGM_;
     /**
-     * <code>uint32 EFABCDDNIFA = 20001;</code>
-     * @return The eFABCDDNIFA.
+     * <code>uint32 OMNJCLGONGM = 4;</code>
+     * @return The oMNJCLGONGM.
      */
     @java.lang.Override
-    public int getEFABCDDNIFA() {
-      return eFABCDDNIFA_;
+    public int getOMNJCLGONGM() {
+      return oMNJCLGONGM_;
     }
 
     public static final int NEXT_SCHEDULE_CHANGE_TIME_FIELD_NUMBER = 5;
@@ -917,15 +917,15 @@ public final class TowerAllDataRspOuterClass {
       return towerFloorRecordList_.get(index);
     }
 
-    public static final int GKIFECKDHKD_FIELD_NUMBER = 20004;
-    private int gKIFECKDHKD_;
+    public static final int BGMCMCOOEBK_FIELD_NUMBER = 13;
+    private int bGMCMCOOEBK_;
     /**
-     * <code>uint32 GKIFECKDHKD = 20004;</code>
-     * @return The gKIFECKDHKD.
+     * <code>uint32 BGMCMCOOEBK = 13;</code>
+     * @return The bGMCMCOOEBK.
      */
     @java.lang.Override
-    public int getGKIFECKDHKD() {
-      return gKIFECKDHKD_;
+    public int getBGMCMCOOEBK() {
+      return bGMCMCOOEBK_;
     }
 
     public static final int MONTHLY_BRIEF_FIELD_NUMBER = 11;
@@ -1039,6 +1039,9 @@ public final class TowerAllDataRspOuterClass {
           internalGetSkipFloorGrantedRewardItemMap(),
           SkipFloorGrantedRewardItemMapDefaultEntryHolder.defaultEntry,
           3);
+      if (oMNJCLGONGM_ != 0) {
+        output.writeUInt32(4, oMNJCLGONGM_);
+      }
       if (nextScheduleChangeTime_ != 0) {
         output.writeUInt32(5, nextScheduleChangeTime_);
       }
@@ -1063,6 +1066,9 @@ public final class TowerAllDataRspOuterClass {
       if (validTowerRecordNum_ != 0) {
         output.writeUInt32(12, validTowerRecordNum_);
       }
+      if (bGMCMCOOEBK_ != 0) {
+        output.writeUInt32(13, bGMCMCOOEBK_);
+      }
       for (int i = 0; i < towerFloorRecordList_.size(); i++) {
         output.writeMessage(14, towerFloorRecordList_.get(i));
       }
@@ -1077,12 +1083,6 @@ public final class TowerAllDataRspOuterClass {
       }
       if (lastScheduleMonthlyBrief_ != null) {
         output.writeMessage(1725, getLastScheduleMonthlyBrief());
-      }
-      if (eFABCDDNIFA_ != 0) {
-        output.writeUInt32(20001, eFABCDDNIFA_);
-      }
-      if (gKIFECKDHKD_ != 0) {
-        output.writeUInt32(20004, gKIFECKDHKD_);
       }
       unknownFields.writeTo(output);
     }
@@ -1117,6 +1117,10 @@ public final class TowerAllDataRspOuterClass {
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(3, skipFloorGrantedRewardItemMap__);
       }
+      if (oMNJCLGONGM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, oMNJCLGONGM_);
+      }
       if (nextScheduleChangeTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, nextScheduleChangeTime_);
@@ -1149,6 +1153,10 @@ public final class TowerAllDataRspOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, validTowerRecordNum_);
       }
+      if (bGMCMCOOEBK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, bGMCMCOOEBK_);
+      }
       for (int i = 0; i < towerFloorRecordList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(14, towerFloorRecordList_.get(i));
@@ -1169,14 +1177,6 @@ public final class TowerAllDataRspOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1725, getLastScheduleMonthlyBrief());
       }
-      if (eFABCDDNIFA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, eFABCDDNIFA_);
-      }
-      if (gKIFECKDHKD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, gKIFECKDHKD_);
-      }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1194,8 +1194,8 @@ public final class TowerAllDataRspOuterClass {
 
       if (getTowerScheduleId()
           != other.getTowerScheduleId()) return false;
-      if (getEFABCDDNIFA()
-          != other.getEFABCDDNIFA()) return false;
+      if (getOMNJCLGONGM()
+          != other.getOMNJCLGONGM()) return false;
       if (getNextScheduleChangeTime()
           != other.getNextScheduleChangeTime()) return false;
       if (getRetcode()
@@ -1221,8 +1221,8 @@ public final class TowerAllDataRspOuterClass {
           != other.getSkipToFloorIndex()) return false;
       if (!getTowerFloorRecordListList()
           .equals(other.getTowerFloorRecordListList())) return false;
-      if (getGKIFECKDHKD()
-          != other.getGKIFECKDHKD()) return false;
+      if (getBGMCMCOOEBK()
+          != other.getBGMCMCOOEBK()) return false;
       if (hasMonthlyBrief() != other.hasMonthlyBrief()) return false;
       if (hasMonthlyBrief()) {
         if (!getMonthlyBrief()
@@ -1249,8 +1249,8 @@ public final class TowerAllDataRspOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + TOWER_SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getTowerScheduleId();
-      hash = (37 * hash) + EFABCDDNIFA_FIELD_NUMBER;
-      hash = (53 * hash) + getEFABCDDNIFA();
+      hash = (37 * hash) + OMNJCLGONGM_FIELD_NUMBER;
+      hash = (53 * hash) + getOMNJCLGONGM();
       hash = (37 * hash) + NEXT_SCHEDULE_CHANGE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getNextScheduleChangeTime();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
@@ -1283,8 +1283,8 @@ public final class TowerAllDataRspOuterClass {
         hash = (37 * hash) + TOWER_FLOOR_RECORD_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTowerFloorRecordListList().hashCode();
       }
-      hash = (37 * hash) + GKIFECKDHKD_FIELD_NUMBER;
-      hash = (53 * hash) + getGKIFECKDHKD();
+      hash = (37 * hash) + BGMCMCOOEBK_FIELD_NUMBER;
+      hash = (53 * hash) + getBGMCMCOOEBK();
       if (hasMonthlyBrief()) {
         hash = (37 * hash) + MONTHLY_BRIEF_FIELD_NUMBER;
         hash = (53 * hash) + getMonthlyBrief().hashCode();
@@ -1459,7 +1459,7 @@ public final class TowerAllDataRspOuterClass {
         super.clear();
         towerScheduleId_ = 0;
 
-        eFABCDDNIFA_ = 0;
+        oMNJCLGONGM_ = 0;
 
         nextScheduleChangeTime_ = 0;
 
@@ -1489,7 +1489,7 @@ public final class TowerAllDataRspOuterClass {
         } else {
           towerFloorRecordListBuilder_.clear();
         }
-        gKIFECKDHKD_ = 0;
+        bGMCMCOOEBK_ = 0;
 
         if (monthlyBriefBuilder_ == null) {
           monthlyBrief_ = null;
@@ -1535,7 +1535,7 @@ public final class TowerAllDataRspOuterClass {
         emu.grasscutter.net.proto.TowerAllDataRspOuterClass.TowerAllDataRsp result = new emu.grasscutter.net.proto.TowerAllDataRspOuterClass.TowerAllDataRsp(this);
         int from_bitField0_ = bitField0_;
         result.towerScheduleId_ = towerScheduleId_;
-        result.eFABCDDNIFA_ = eFABCDDNIFA_;
+        result.oMNJCLGONGM_ = oMNJCLGONGM_;
         result.nextScheduleChangeTime_ = nextScheduleChangeTime_;
         result.retcode_ = retcode_;
         if (curLevelRecordBuilder_ == null) {
@@ -1561,7 +1561,7 @@ public final class TowerAllDataRspOuterClass {
         } else {
           result.towerFloorRecordList_ = towerFloorRecordListBuilder_.build();
         }
-        result.gKIFECKDHKD_ = gKIFECKDHKD_;
+        result.bGMCMCOOEBK_ = bGMCMCOOEBK_;
         if (monthlyBriefBuilder_ == null) {
           result.monthlyBrief_ = monthlyBrief_;
         } else {
@@ -1625,8 +1625,8 @@ public final class TowerAllDataRspOuterClass {
         if (other.getTowerScheduleId() != 0) {
           setTowerScheduleId(other.getTowerScheduleId());
         }
-        if (other.getEFABCDDNIFA() != 0) {
-          setEFABCDDNIFA(other.getEFABCDDNIFA());
+        if (other.getOMNJCLGONGM() != 0) {
+          setOMNJCLGONGM(other.getOMNJCLGONGM());
         }
         if (other.getNextScheduleChangeTime() != 0) {
           setNextScheduleChangeTime(other.getNextScheduleChangeTime());
@@ -1682,8 +1682,8 @@ public final class TowerAllDataRspOuterClass {
             }
           }
         }
-        if (other.getGKIFECKDHKD() != 0) {
-          setGKIFECKDHKD(other.getGKIFECKDHKD());
+        if (other.getBGMCMCOOEBK() != 0) {
+          setBGMCMCOOEBK(other.getBGMCMCOOEBK());
         }
         if (other.hasMonthlyBrief()) {
           mergeMonthlyBrief(other.getMonthlyBrief());
@@ -1758,33 +1758,33 @@ public final class TowerAllDataRspOuterClass {
         return this;
       }
 
-      private int eFABCDDNIFA_ ;
+      private int oMNJCLGONGM_ ;
       /**
-       * <code>uint32 EFABCDDNIFA = 20001;</code>
-       * @return The eFABCDDNIFA.
+       * <code>uint32 OMNJCLGONGM = 4;</code>
+       * @return The oMNJCLGONGM.
        */
       @java.lang.Override
-      public int getEFABCDDNIFA() {
-        return eFABCDDNIFA_;
+      public int getOMNJCLGONGM() {
+        return oMNJCLGONGM_;
       }
       /**
-       * <code>uint32 EFABCDDNIFA = 20001;</code>
-       * @param value The eFABCDDNIFA to set.
+       * <code>uint32 OMNJCLGONGM = 4;</code>
+       * @param value The oMNJCLGONGM to set.
        * @return This builder for chaining.
        */
-      public Builder setEFABCDDNIFA(int value) {
+      public Builder setOMNJCLGONGM(int value) {
         
-        eFABCDDNIFA_ = value;
+        oMNJCLGONGM_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EFABCDDNIFA = 20001;</code>
+       * <code>uint32 OMNJCLGONGM = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEFABCDDNIFA() {
+      public Builder clearOMNJCLGONGM() {
         
-        eFABCDDNIFA_ = 0;
+        oMNJCLGONGM_ = 0;
         onChanged();
         return this;
       }
@@ -2621,33 +2621,33 @@ public final class TowerAllDataRspOuterClass {
         return towerFloorRecordListBuilder_;
       }
 
-      private int gKIFECKDHKD_ ;
+      private int bGMCMCOOEBK_ ;
       /**
-       * <code>uint32 GKIFECKDHKD = 20004;</code>
-       * @return The gKIFECKDHKD.
+       * <code>uint32 BGMCMCOOEBK = 13;</code>
+       * @return The bGMCMCOOEBK.
        */
       @java.lang.Override
-      public int getGKIFECKDHKD() {
-        return gKIFECKDHKD_;
+      public int getBGMCMCOOEBK() {
+        return bGMCMCOOEBK_;
       }
       /**
-       * <code>uint32 GKIFECKDHKD = 20004;</code>
-       * @param value The gKIFECKDHKD to set.
+       * <code>uint32 BGMCMCOOEBK = 13;</code>
+       * @param value The bGMCMCOOEBK to set.
        * @return This builder for chaining.
        */
-      public Builder setGKIFECKDHKD(int value) {
+      public Builder setBGMCMCOOEBK(int value) {
         
-        gKIFECKDHKD_ = value;
+        bGMCMCOOEBK_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GKIFECKDHKD = 20004;</code>
+       * <code>uint32 BGMCMCOOEBK = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGKIFECKDHKD() {
+      public Builder clearBGMCMCOOEBK() {
         
-        gKIFECKDHKD_ = 0;
+        bGMCMCOOEBK_ = 0;
         onChanged();
         return this;
       }
@@ -3053,36 +3053,35 @@ public final class TowerAllDataRspOuterClass {
     java.lang.String[] descriptorData = {
       "\n\025TowerAllDataRsp.proto\032\031TowerCurLevelRe" +
       "cord.proto\032\026TowerFloorRecord.proto\032\027Towe" +
-      "rMonthlyBrief.proto\"\263\010\n\017TowerAllDataRsp\022" +
-      "\031\n\021tower_schedule_id\030\006 \001(\r\022\025\n\013EFABCDDNIF" +
-      "A\030\241\234\001 \001(\r\022!\n\031next_schedule_change_time\030\005" +
-      " \001(\r\022\017\n\007retcode\030\t \001(\005\022.\n\020cur_level_recor" +
-      "d\030\010 \001(\0132\024.TowerCurLevelRecord\022\037\n\027commemo" +
-      "rative_reward_id\030\017 \001(\r\022_\n\"skip_floor_gra" +
-      "nted_reward_item_map\030\003 \003(\01323.TowerAllDat" +
-      "aRsp.SkipFloorGrantedRewardItemMapEntry\022" +
-      "\"\n\032is_finished_entrance_floor\030\007 \001(\010\022C\n\023f" +
-      "loor_open_time_map\030\002 \003(\0132&.TowerAllDataR" +
-      "sp.FloorOpenTimeMapEntry\022\031\n\021is_first_int" +
-      "eract\030\n \001(\010\022\036\n\026valid_tower_record_num\030\014 " +
-      "\001(\r\022\033\n\023skip_to_floor_index\030\001 \001(\r\0222\n\027towe" +
-      "r_floor_record_list\030\016 \003(\0132\021.TowerFloorRe" +
-      "cord\022\025\n\013GKIFECKDHKD\030\244\234\001 \001(\r\022)\n\rmonthly_b" +
-      "rief\030\013 \001(\0132\022.TowerMonthlyBrief\022G\n\027_tower" +
-      "_skip_floor_state\030\226\005 \001(\0162%.TowerAllDataR" +
-      "sp._TowerSkipFloorState\022\034\n\023schedule_star" +
-      "t_time\030\201\002 \001(\r\0228\n\033last_schedule_monthly_b" +
-      "rief\030\275\r \001(\0132\022.TowerMonthlyBrief\032D\n\"SkipF" +
-      "loorGrantedRewardItemMapEntry\022\013\n\003key\030\001 \001" +
-      "(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0327\n\025FloorOpenTimeMa" +
-      "pEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\"\260" +
-      "\001\n\024_TowerSkipFloorState\022\037\n\033TOWER_SKIP_FL" +
-      "OOR_STATE_NONE\020\000\022\'\n#TOWER_SKIP_FLOOR_STA" +
-      "TE_CAN_NOT_SKIP\020\001\022%\n!TOWER_SKIP_FLOOR_ST" +
-      "ATE_HAS_REWARD\020\002\022\'\n#TOWER_SKIP_FLOOR_STA" +
-      "TE_TAKEN_REWARD\020\003B6\n\031emu.grasscutter.net" +
-      ".protoB\031TowerAllDataRspOuterClassb\006proto" +
-      "3"
+      "rMonthlyBrief.proto\"\257\010\n\017TowerAllDataRsp\022" +
+      "\031\n\021tower_schedule_id\030\006 \001(\r\022\023\n\013OMNJCLGONG" +
+      "M\030\004 \001(\r\022!\n\031next_schedule_change_time\030\005 \001" +
+      "(\r\022\017\n\007retcode\030\t \001(\005\022.\n\020cur_level_record\030" +
+      "\010 \001(\0132\024.TowerCurLevelRecord\022\037\n\027commemora" +
+      "tive_reward_id\030\017 \001(\r\022_\n\"skip_floor_grant" +
+      "ed_reward_item_map\030\003 \003(\01323.TowerAllDataR" +
+      "sp.SkipFloorGrantedRewardItemMapEntry\022\"\n" +
+      "\032is_finished_entrance_floor\030\007 \001(\010\022C\n\023flo" +
+      "or_open_time_map\030\002 \003(\0132&.TowerAllDataRsp" +
+      ".FloorOpenTimeMapEntry\022\031\n\021is_first_inter" +
+      "act\030\n \001(\010\022\036\n\026valid_tower_record_num\030\014 \001(" +
+      "\r\022\033\n\023skip_to_floor_index\030\001 \001(\r\0222\n\027tower_" +
+      "floor_record_list\030\016 \003(\0132\021.TowerFloorReco" +
+      "rd\022\023\n\013BGMCMCOOEBK\030\r \001(\r\022)\n\rmonthly_brief" +
+      "\030\013 \001(\0132\022.TowerMonthlyBrief\022G\n\027_tower_ski" +
+      "p_floor_state\030\226\005 \001(\0162%.TowerAllDataRsp._" +
+      "TowerSkipFloorState\022\034\n\023schedule_start_ti" +
+      "me\030\201\002 \001(\r\0228\n\033last_schedule_monthly_brief" +
+      "\030\275\r \001(\0132\022.TowerMonthlyBrief\032D\n\"SkipFloor" +
+      "GrantedRewardItemMapEntry\022\013\n\003key\030\001 \001(\r\022\r" +
+      "\n\005value\030\002 \001(\r:\0028\001\0327\n\025FloorOpenTimeMapEnt" +
+      "ry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\"\260\001\n\024_" +
+      "TowerSkipFloorState\022\037\n\033TOWER_SKIP_FLOOR_" +
+      "STATE_NONE\020\000\022\'\n#TOWER_SKIP_FLOOR_STATE_C" +
+      "AN_NOT_SKIP\020\001\022%\n!TOWER_SKIP_FLOOR_STATE_" +
+      "HAS_REWARD\020\002\022\'\n#TOWER_SKIP_FLOOR_STATE_T" +
+      "AKEN_REWARD\020\003B6\n\031emu.grasscutter.net.pro" +
+      "toB\031TowerAllDataRspOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3096,7 +3095,7 @@ public final class TowerAllDataRspOuterClass {
     internal_static_TowerAllDataRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_TowerAllDataRsp_descriptor,
-        new java.lang.String[] { "TowerScheduleId", "EFABCDDNIFA", "NextScheduleChangeTime", "Retcode", "CurLevelRecord", "CommemorativeRewardId", "SkipFloorGrantedRewardItemMap", "IsFinishedEntranceFloor", "FloorOpenTimeMap", "IsFirstInteract", "ValidTowerRecordNum", "SkipToFloorIndex", "TowerFloorRecordList", "GKIFECKDHKD", "MonthlyBrief", "TowerSkipFloorState", "ScheduleStartTime", "LastScheduleMonthlyBrief", });
+        new java.lang.String[] { "TowerScheduleId", "OMNJCLGONGM", "NextScheduleChangeTime", "Retcode", "CurLevelRecord", "CommemorativeRewardId", "SkipFloorGrantedRewardItemMap", "IsFinishedEntranceFloor", "FloorOpenTimeMap", "IsFirstInteract", "ValidTowerRecordNum", "SkipToFloorIndex", "TowerFloorRecordList", "BGMCMCOOEBK", "MonthlyBrief", "TowerSkipFloorState", "ScheduleStartTime", "LastScheduleMonthlyBrief", });
     internal_static_TowerAllDataRsp_SkipFloorGrantedRewardItemMapEntry_descriptor =
       internal_static_TowerAllDataRsp_descriptor.getNestedTypes().get(0);
     internal_static_TowerAllDataRsp_SkipFloorGrantedRewardItemMapEntry_fieldAccessorTable = new
