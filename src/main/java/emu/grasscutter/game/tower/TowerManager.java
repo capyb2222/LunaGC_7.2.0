@@ -76,6 +76,12 @@ public class TowerManager extends BasePlayerManager {
         return this.getTowerData().currentLevel + 1;
     }
 
+    public void onPlayerLogin() {
+        player
+                .getSession()
+                .send(new PacketTowerBriefDataNotify(player.getServer().getTowerSystem(), this));
+    }
+
     public void onTick() {
         if (!inProgress) return;
 
@@ -803,6 +809,9 @@ public class TowerManager extends BasePlayerManager {
         player
                 .getSession()
                 .send(new PacketTowerFloorRecordChangeNotify(record, canEnterScheduleFloor()));
+        player
+                .getSession()
+                .send(new PacketTowerBriefDataNotify(player.getServer().getTowerSystem(), this));
     }
 
     public void mirrorTeamSetUp(int teamId) {

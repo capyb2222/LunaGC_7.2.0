@@ -1509,6 +1509,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.cookingManager.sendCookDataNotify();
         this.cookingCompoundManager.onPlayerLogin();
         this.teamManager.onPlayerLogin();
+        this.towerManager.onPlayerLogin();
 
         getTodayMoonCard();
 
