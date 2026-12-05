@@ -747,14 +747,12 @@ public class TowerManager extends BasePlayerManager {
     }
 
     public boolean canEnterScheduleFloor() {
-        Map<Integer, TowerLevelRecord> recordMap = this.getRecordMap();
-        if (!recordMap.containsKey(this.player.getServer().getTowerSystem().getLastEntranceFloor())) {
-            return false;
-        }
-        return recordMap
-                        .get(this.player.getServer().getTowerSystem().getLastEntranceFloor())
-                        .getStarCount()
-                >= 6;
+        int lastEntranceFloor = player.getServer().getTowerSystem().getLastEntranceFloor();
+        var record = getRecordMap().get(lastEntranceFloor);
+        var floorData = GameData.getTowerFloorDataMap().get(lastEntranceFloor);
+        if (record == null || floorData == null) return false;
+
+        return record.getStarCount() >= floorData.getUnlockStarCount();
     }
 
     public boolean claimFloorStarReward(int floorId) {
