@@ -110,8 +110,8 @@ public class GameSession implements GameSessionManager.KcpChannel {
         if (MUTED_LOG_OPCODES.contains(opcode)) return;
         Grasscutter.getLogger()
                 .info(sendOrRecv + ": " + PacketOpcodesUtils.getOpcodeName(opcode) + " (" + opcode + ")"
-                        + " " + (payload == null ? 0 : payload.length) + "b");
-        if (GAME_INFO.isShowPacketPayload) System.out.println(Utils.bytesToHex(payload));
+                        + " " + (payload == null ? 0 : payload.length) + "b"
+                        + (GAME_INFO.isShowPacketPayload ? " " + Utils.bytesToHex(payload) : ""));
     }
 
     public void send(BasePacket packet) {
