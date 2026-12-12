@@ -32,6 +32,8 @@ public abstract class ActivityHandler {
 
     public void updateSchedule(Date now) {}
 
+    public void onPlayerLogin(Player player) {}
+
     public void initWatchers(Map<WatcherTriggerType, ConstructorAccess<?>> activityWatcherTypeMap) {
         activityData = GameData.getActivityDataMap().get(activityConfigItem.getActivityId());
 

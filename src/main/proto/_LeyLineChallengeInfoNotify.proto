@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LeyLineChallengeInfoNotifyOuterClass";
+
+import "SceneGalleryInfo.proto";
+import "_LeyLineChallengeStage.proto";
+
+message _LeyLineChallengeInfoNotify {
+	string transaction = 1;
+	fixed64 stage_begin_time = 2;
+	_LeyLineChallengeStage stage = 4;
+	bool MFPLEGBELKA = 5;
+	repeated uint32 MNNFELLPAHF = 7;
+	SceneGalleryInfo gallery_info = 9;
+	uint32 difficulty = 12;
+	uint32 owner_uid = 13;
+	uint32 _cur_round_num = 14;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GalleryStopNotifyOuterClass";
+
+import "GalleryStopReason.proto";
+
+message GalleryStopNotify {
+	uint32 gallery_id = 9;
+	GalleryStopReason reason = 14;
+}

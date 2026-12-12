@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CustomGalleryScoreBoardTypeOuterClass";
+
+enum CustomGalleryScoreBoardType {
+	CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL = 0;
+	CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_COUNTDOWN = 1;
+	CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_TIMER = 2;
+}

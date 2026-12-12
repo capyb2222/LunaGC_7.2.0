@@ -6,6 +6,7 @@ import emu.grasscutter.data.excels.reliquary.*;
 import emu.grasscutter.game.inventory.EquipType;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.props.FightProperty;
+import emu.grasscutter.game.leyline.LeyLineChallengeConfig;
 import emu.grasscutter.game.managers.blossom.BlossomConfig;
 import emu.grasscutter.game.world.SpawnDataEntry;
 import emu.grasscutter.utils.objects.WeightedList;
@@ -33,6 +34,7 @@ public class GameDepot {
             new HashMap<>();
 
     @Getter @Setter private static BlossomConfig blossomConfig;
+    @Getter @Setter private static LeyLineChallengeConfig leyLineChallengeConfig;
 
     @Getter
     public static final class ArtifactRollOdds {

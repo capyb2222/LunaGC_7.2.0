@@ -19,10 +19,57 @@ public final class LeyLineChallengeStartReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+     * @return A list containing the nKMEBMGFMLO.
+     */
+    java.util.List<java.lang.Integer> getNKMEBMGFMLOList();
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+     * @return The count of nKMEBMGFMLO.
+     */
+    int getNKMEBMGFMLOCount();
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+     * @param index The index of the element to return.
+     * @return The nKMEBMGFMLO at the given index.
+     */
+    int getNKMEBMGFMLO(int index);
+
+    /**
      * <code>uint32 difficulty = 4;</code>
      * @return The difficulty.
      */
     int getDifficulty();
+
+    /**
+     * <code>bool EEEEIMKFKCL = 5;</code>
+     * @return The eEEEIMKFKCL.
+     */
+    boolean getEEEEIMKFKCL();
+
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> 
+        getTeamListList();
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam getTeamList(int index);
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    int getTeamListCount();
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> 
+        getTeamListOrBuilderList();
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder getTeamListOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code LeyLineChallengeStartReq}
@@ -37,6 +84,8 @@ public final class LeyLineChallengeStartReqOuterClass {
       super(builder);
     }
     private LeyLineChallengeStartReq() {
+      nKMEBMGFMLO_ = emptyIntList();
+      teamList_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -59,6 +108,7 @@ public final class LeyLineChallengeStartReqOuterClass {
       if (extensionRegistry == null) {
         throw new java.lang.NullPointerException();
       }
+      int mutable_bitField0_ = 0;
       com.google.protobuf.UnknownFieldSet.Builder unknownFields =
           com.google.protobuf.UnknownFieldSet.newBuilder();
       try {
@@ -69,9 +119,44 @@ public final class LeyLineChallengeStartReqOuterClass {
             case 0:
               done = true;
               break;
+            case 16: {
+              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
+                nKMEBMGFMLO_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              nKMEBMGFMLO_.addInt(input.readUInt32());
+              break;
+            }
+            case 18: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
+                nKMEBMGFMLO_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              while (input.getBytesUntilLimit() > 0) {
+                nKMEBMGFMLO_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
+              break;
+            }
             case 32: {
 
               difficulty_ = input.readUInt32();
+              break;
+            }
+            case 40: {
+
+              eEEEIMKFKCL_ = input.readBool();
+              break;
+            }
+            case 106: {
+              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
+                teamList_ = new java.util.ArrayList<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam>();
+                mutable_bitField0_ |= 0x00000002;
+              }
+              teamList_.add(
+                  input.readMessage(emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.parser(), extensionRegistry));
               break;
             }
             default: {
@@ -89,6 +174,12 @@ public final class LeyLineChallengeStartReqOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
+        if (((mutable_bitField0_ & 0x00000001) != 0)) {
+          nKMEBMGFMLO_.makeImmutable(); // C
+        }
+        if (((mutable_bitField0_ & 0x00000002) != 0)) {
+          teamList_ = java.util.Collections.unmodifiableList(teamList_);
+        }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
       }
@@ -106,6 +197,34 @@ public final class LeyLineChallengeStartReqOuterClass {
               emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq.class, emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq.Builder.class);
     }
 
+    public static final int NKMEBMGFMLO_FIELD_NUMBER = 2;
+    private com.google.protobuf.Internal.IntList nKMEBMGFMLO_;
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+     * @return A list containing the nKMEBMGFMLO.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getNKMEBMGFMLOList() {
+      return nKMEBMGFMLO_;
+    }
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+     * @return The count of nKMEBMGFMLO.
+     */
+    public int getNKMEBMGFMLOCount() {
+      return nKMEBMGFMLO_.size();
+    }
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+     * @param index The index of the element to return.
+     * @return The nKMEBMGFMLO at the given index.
+     */
+    public int getNKMEBMGFMLO(int index) {
+      return nKMEBMGFMLO_.getInt(index);
+    }
+    private int nKMEBMGFMLOMemoizedSerializedSize = -1;
+
     public static final int DIFFICULTY_FIELD_NUMBER = 4;
     private int difficulty_;
     /**
@@ -115,6 +234,57 @@ public final class LeyLineChallengeStartReqOuterClass {
     @java.lang.Override
     public int getDifficulty() {
       return difficulty_;
+    }
+
+    public static final int EEEEIMKFKCL_FIELD_NUMBER = 5;
+    private boolean eEEEIMKFKCL_;
+    /**
+     * <code>bool EEEEIMKFKCL = 5;</code>
+     * @return The eEEEIMKFKCL.
+     */
+    @java.lang.Override
+    public boolean getEEEEIMKFKCL() {
+      return eEEEIMKFKCL_;
+    }
+
+    public static final int TEAM_LIST_FIELD_NUMBER = 13;
+    private java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> teamList_;
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> getTeamListList() {
+      return teamList_;
+    }
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> 
+        getTeamListOrBuilderList() {
+      return teamList_;
+    }
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    @java.lang.Override
+    public int getTeamListCount() {
+      return teamList_.size();
+    }
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam getTeamList(int index) {
+      return teamList_.get(index);
+    }
+    /**
+     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder getTeamListOrBuilder(
+        int index) {
+      return teamList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -131,8 +301,22 @@ public final class LeyLineChallengeStartReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
+      if (getNKMEBMGFMLOList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(nKMEBMGFMLOMemoizedSerializedSize);
+      }
+      for (int i = 0; i < nKMEBMGFMLO_.size(); i++) {
+        output.writeUInt32NoTag(nKMEBMGFMLO_.getInt(i));
+      }
       if (difficulty_ != 0) {
         output.writeUInt32(4, difficulty_);
+      }
+      if (eEEEIMKFKCL_ != false) {
+        output.writeBool(5, eEEEIMKFKCL_);
+      }
+      for (int i = 0; i < teamList_.size(); i++) {
+        output.writeMessage(13, teamList_.get(i));
       }
       unknownFields.writeTo(output);
     }
@@ -143,9 +327,31 @@ public final class LeyLineChallengeStartReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < nKMEBMGFMLO_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(nKMEBMGFMLO_.getInt(i));
+        }
+        size += dataSize;
+        if (!getNKMEBMGFMLOList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        nKMEBMGFMLOMemoizedSerializedSize = dataSize;
+      }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, difficulty_);
+      }
+      if (eEEEIMKFKCL_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, eEEEIMKFKCL_);
+      }
+      for (int i = 0; i < teamList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, teamList_.get(i));
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -162,8 +368,14 @@ public final class LeyLineChallengeStartReqOuterClass {
       }
       emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq other = (emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq) obj;
 
+      if (!getNKMEBMGFMLOList()
+          .equals(other.getNKMEBMGFMLOList())) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (getEEEEIMKFKCL()
+          != other.getEEEEIMKFKCL()) return false;
+      if (!getTeamListList()
+          .equals(other.getTeamListList())) return false;
       if (!unknownFields.equals(other.unknownFields)) return false;
       return true;
     }
@@ -175,8 +387,19 @@ public final class LeyLineChallengeStartReqOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getNKMEBMGFMLOCount() > 0) {
+        hash = (37 * hash) + NKMEBMGFMLO_FIELD_NUMBER;
+        hash = (53 * hash) + getNKMEBMGFMLOList().hashCode();
+      }
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + EEEEIMKFKCL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getEEEEIMKFKCL());
+      if (getTeamListCount() > 0) {
+        hash = (37 * hash) + TEAM_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTeamListList().hashCode();
+      }
       hash = (29 * hash) + unknownFields.hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -305,13 +528,24 @@ public final class LeyLineChallengeStartReqOuterClass {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessageV3
                 .alwaysUseFieldBuilders) {
+          getTeamListFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
+        nKMEBMGFMLO_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
         difficulty_ = 0;
 
+        eEEEIMKFKCL_ = false;
+
+        if (teamListBuilder_ == null) {
+          teamList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+        } else {
+          teamListBuilder_.clear();
+        }
         return this;
       }
 
@@ -338,7 +572,23 @@ public final class LeyLineChallengeStartReqOuterClass {
       @java.lang.Override
       public emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq buildPartial() {
         emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq result = new emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq(this);
+        int from_bitField0_ = bitField0_;
+        if (((bitField0_ & 0x00000001) != 0)) {
+          nKMEBMGFMLO_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.nKMEBMGFMLO_ = nKMEBMGFMLO_;
         result.difficulty_ = difficulty_;
+        result.eEEEIMKFKCL_ = eEEEIMKFKCL_;
+        if (teamListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            teamList_ = java.util.Collections.unmodifiableList(teamList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.teamList_ = teamList_;
+        } else {
+          result.teamList_ = teamListBuilder_.build();
+        }
         onBuilt();
         return result;
       }
@@ -387,8 +637,47 @@ public final class LeyLineChallengeStartReqOuterClass {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq other) {
         if (other == emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq.getDefaultInstance()) return this;
+        if (!other.nKMEBMGFMLO_.isEmpty()) {
+          if (nKMEBMGFMLO_.isEmpty()) {
+            nKMEBMGFMLO_ = other.nKMEBMGFMLO_;
+            bitField0_ = (bitField0_ & ~0x00000001);
+          } else {
+            ensureNKMEBMGFMLOIsMutable();
+            nKMEBMGFMLO_.addAll(other.nKMEBMGFMLO_);
+          }
+          onChanged();
+        }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
+        }
+        if (other.getEEEEIMKFKCL() != false) {
+          setEEEEIMKFKCL(other.getEEEEIMKFKCL());
+        }
+        if (teamListBuilder_ == null) {
+          if (!other.teamList_.isEmpty()) {
+            if (teamList_.isEmpty()) {
+              teamList_ = other.teamList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureTeamListIsMutable();
+              teamList_.addAll(other.teamList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.teamList_.isEmpty()) {
+            if (teamListBuilder_.isEmpty()) {
+              teamListBuilder_.dispose();
+              teamListBuilder_ = null;
+              teamList_ = other.teamList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              teamListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getTeamListFieldBuilder() : null;
+            } else {
+              teamListBuilder_.addAllMessages(other.teamList_);
+            }
+          }
         }
         this.mergeUnknownFields(other.unknownFields);
         onChanged();
@@ -416,6 +705,86 @@ public final class LeyLineChallengeStartReqOuterClass {
             mergeFrom(parsedMessage);
           }
         }
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.Internal.IntList nKMEBMGFMLO_ = emptyIntList();
+      private void ensureNKMEBMGFMLOIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          nKMEBMGFMLO_ = mutableCopy(nKMEBMGFMLO_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+       * @return A list containing the nKMEBMGFMLO.
+       */
+      public java.util.List<java.lang.Integer>
+          getNKMEBMGFMLOList() {
+        return ((bitField0_ & 0x00000001) != 0) ?
+                 java.util.Collections.unmodifiableList(nKMEBMGFMLO_) : nKMEBMGFMLO_;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+       * @return The count of nKMEBMGFMLO.
+       */
+      public int getNKMEBMGFMLOCount() {
+        return nKMEBMGFMLO_.size();
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+       * @param index The index of the element to return.
+       * @return The nKMEBMGFMLO at the given index.
+       */
+      public int getNKMEBMGFMLO(int index) {
+        return nKMEBMGFMLO_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The nKMEBMGFMLO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNKMEBMGFMLO(
+          int index, int value) {
+        ensureNKMEBMGFMLOIsMutable();
+        nKMEBMGFMLO_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+       * @param value The nKMEBMGFMLO to add.
+       * @return This builder for chaining.
+       */
+      public Builder addNKMEBMGFMLO(int value) {
+        ensureNKMEBMGFMLOIsMutable();
+        nKMEBMGFMLO_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+       * @param values The nKMEBMGFMLO to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllNKMEBMGFMLO(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureNKMEBMGFMLOIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, nKMEBMGFMLO_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNKMEBMGFMLO() {
+        nKMEBMGFMLO_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
         return this;
       }
 
@@ -448,6 +817,277 @@ public final class LeyLineChallengeStartReqOuterClass {
         difficulty_ = 0;
         onChanged();
         return this;
+      }
+
+      private boolean eEEEIMKFKCL_ ;
+      /**
+       * <code>bool EEEEIMKFKCL = 5;</code>
+       * @return The eEEEIMKFKCL.
+       */
+      @java.lang.Override
+      public boolean getEEEEIMKFKCL() {
+        return eEEEIMKFKCL_;
+      }
+      /**
+       * <code>bool EEEEIMKFKCL = 5;</code>
+       * @param value The eEEEIMKFKCL to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEEEEIMKFKCL(boolean value) {
+        
+        eEEEIMKFKCL_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool EEEEIMKFKCL = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEEEEIMKFKCL() {
+        
+        eEEEIMKFKCL_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> teamList_ =
+        java.util.Collections.emptyList();
+      private void ensureTeamListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          teamList_ = new java.util.ArrayList<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam>(teamList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> teamListBuilder_;
+
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> getTeamListList() {
+        if (teamListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(teamList_);
+        } else {
+          return teamListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public int getTeamListCount() {
+        if (teamListBuilder_ == null) {
+          return teamList_.size();
+        } else {
+          return teamListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam getTeamList(int index) {
+        if (teamListBuilder_ == null) {
+          return teamList_.get(index);
+        } else {
+          return teamListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder setTeamList(
+          int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam value) {
+        if (teamListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTeamListIsMutable();
+          teamList_.set(index, value);
+          onChanged();
+        } else {
+          teamListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder setTeamList(
+          int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder builderForValue) {
+        if (teamListBuilder_ == null) {
+          ensureTeamListIsMutable();
+          teamList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          teamListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder addTeamList(emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam value) {
+        if (teamListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTeamListIsMutable();
+          teamList_.add(value);
+          onChanged();
+        } else {
+          teamListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder addTeamList(
+          int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam value) {
+        if (teamListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTeamListIsMutable();
+          teamList_.add(index, value);
+          onChanged();
+        } else {
+          teamListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder addTeamList(
+          emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder builderForValue) {
+        if (teamListBuilder_ == null) {
+          ensureTeamListIsMutable();
+          teamList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          teamListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder addTeamList(
+          int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder builderForValue) {
+        if (teamListBuilder_ == null) {
+          ensureTeamListIsMutable();
+          teamList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          teamListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder addAllTeamList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> values) {
+        if (teamListBuilder_ == null) {
+          ensureTeamListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, teamList_);
+          onChanged();
+        } else {
+          teamListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder clearTeamList() {
+        if (teamListBuilder_ == null) {
+          teamList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          teamListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public Builder removeTeamList(int index) {
+        if (teamListBuilder_ == null) {
+          ensureTeamListIsMutable();
+          teamList_.remove(index);
+          onChanged();
+        } else {
+          teamListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder getTeamListBuilder(
+          int index) {
+        return getTeamListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder getTeamListOrBuilder(
+          int index) {
+        if (teamListBuilder_ == null) {
+          return teamList_.get(index);  } else {
+          return teamListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> 
+           getTeamListOrBuilderList() {
+        if (teamListBuilder_ != null) {
+          return teamListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(teamList_);
+        }
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder addTeamListBuilder() {
+        return getTeamListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder addTeamListBuilder(
+          int index) {
+        return getTeamListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder> 
+           getTeamListBuilderList() {
+        return getTeamListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> 
+          getTeamListFieldBuilder() {
+        if (teamListBuilder_ == null) {
+          teamListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder>(
+                  teamList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          teamList_ = null;
+        }
+        return teamListBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -516,21 +1156,26 @@ public final class LeyLineChallengeStartReqOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036LeyLineChallengeStartReq.proto\".\n\030LeyL" +
-      "ineChallengeStartReq\022\022\n\ndifficulty\030\004 \001(\r" +
-      "B?\n\031emu.grasscutter.net.protoB\"LeyLineCh" +
-      "allengeStartReqOuterClassb\006proto3"
+      "\n\036LeyLineChallengeStartReq.proto\032\033_LeyLi" +
+      "neChallengeTeam.proto\"\203\001\n\030LeyLineChallen" +
+      "geStartReq\022\023\n\013NKMEBMGFMLO\030\002 \003(\r\022\022\n\ndiffi" +
+      "culty\030\004 \001(\r\022\023\n\013EEEEIMKFKCL\030\005 \001(\010\022)\n\tteam" +
+      "_list\030\r \003(\0132\026._LeyLineChallengeTeamB?\n\031e" +
+      "mu.grasscutter.net.protoB\"LeyLineChallen" +
+      "geStartReqOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass.getDescriptor(),
         });
     internal_static_LeyLineChallengeStartReq_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_LeyLineChallengeStartReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_LeyLineChallengeStartReq_descriptor,
-        new java.lang.String[] { "Difficulty", });
+        new java.lang.String[] { "NKMEBMGFMLO", "Difficulty", "EEEEIMKFKCL", "TeamList", });
+    emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -626,6 +626,9 @@ public class Scene {
             if (host != null && host.getDailyTaskManager() != null) {
                 host.getDailyTaskManager().onMonsterDeath(this, monster.getGroupId());
             }
+            if (host != null && host.getStygianOnslaughtManager() != null) {
+                host.getStygianOnslaughtManager().onMonsterDeath(monster);
+            }
         }
 
         this.triggerDungeonEvent(
@@ -677,6 +680,14 @@ public class Scene {
                     var host = this.players.isEmpty() ? null : this.players.get(0);
                     var towerManager = host != null ? host.getTowerManager() : null;
                     if (towerManager != null && towerManager.isInProgress()) towerManager.onTick();
+                });
+
+        stage(
+                "the stygian onslaught",
+                () -> {
+                    var host = this.players.isEmpty() ? null : this.players.get(0);
+                    var stygian = host != null ? host.getStygianOnslaughtManager() : null;
+                    if (stygian != null) stygian.onTick();
                 });
 
         stage("the npc groups", this::checkNpcGroup);

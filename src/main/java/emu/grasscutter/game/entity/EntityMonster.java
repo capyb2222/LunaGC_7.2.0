@@ -58,6 +58,7 @@ public class EntityMonster extends GameEntity {
 
     @Getter private List<Player> playerOnBattle;
     @Nullable @Getter @Setter private SceneMonster metaMonster;
+    @Getter @Setter private boolean forceElite;
     private boolean liveEventSent;
 
     public EntityMonster(
@@ -386,6 +387,9 @@ public class EntityMonster extends GameEntity {
     }
 
     private boolean isElite() {
+        if (this.forceElite) {
+            return true;
+        }
         if (this.metaMonster != null && this.metaMonster.isElite) {
             return true;
         }

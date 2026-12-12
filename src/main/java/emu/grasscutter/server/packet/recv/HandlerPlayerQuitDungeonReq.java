@@ -8,7 +8,11 @@ public class HandlerPlayerQuitDungeonReq extends PacketHandler {
 
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
-        session.getPlayer().getServer().getDungeonSystem().exitDungeon(session.getPlayer());
-        session.getPlayer().sendPacket(new BasePacket(PacketOpcodes.PlayerQuitDungeonRsp));
+        var player = session.getPlayer();
+        if (player.getStygianOnslaughtManager() != null) {
+            player.getStygianOnslaughtManager().onExit();
+        }
+        player.getServer().getDungeonSystem().exitDungeon(player);
+        player.sendPacket(new BasePacket(PacketOpcodes.PlayerQuitDungeonRsp));
     }
 }

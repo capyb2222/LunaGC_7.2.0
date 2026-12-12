@@ -117,6 +117,7 @@ public class ActivityManager extends BasePlayerManager {
                             data.setPlayer(player);
                             data.setActivityHandler(item.getActivityHandler());
                             playerActivityDataMap.put(item.getActivityId(), data);
+                            item.getActivityHandler().onPlayerLogin(player);
                         });
 
         player.sendPacket(new PacketActivityScheduleInfoNotify(activityConfigItemMap.values()));

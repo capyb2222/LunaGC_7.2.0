@@ -1,0 +1,223 @@
+{
+    "groupId": 230003001,
+    "defaultTimeLimit": 600,
+    "defaultRoundCount": 3,
+    "startBannerId": 50701001,
+    "rotation": {
+        "x": 0,
+        "y": 267.019,
+        "z": 0
+    },
+    "bossPos": {
+        "x": 500.044,
+        "y": 249.873,
+        "z": 499.898
+    },
+    "bossRot": {
+        "x": 0,
+        "y": 92.217,
+        "z": 0
+    },
+    "props": [
+        {
+            "gadgetId": 70330994,
+            "configId": 1013,
+            "pos": {
+                "x": 499.994,
+                "y": 249.873,
+                "z": 500.002
+            }
+        },
+        {
+            "gadgetId": 70310042,
+            "configId": 1014,
+            "pos": {
+                "x": 500.186,
+                "y": 294.873,
+                "z": 500.061
+            }
+        }
+    ],
+    "prepareProp": {
+        "gadgetId": 73051002,
+        "configId": 1001,
+        "pos": {
+            "x": 512.11,
+            "y": 249.784,
+            "z": 500.204
+        },
+        "options": [
+            7
+        ]
+    },
+    "battleProp": {
+        "gadgetId": 70310054,
+        "configId": 1007,
+        "pos": {
+            "x": 512.11,
+            "y": 249.784,
+            "z": 500.204
+        }
+    },
+    "prepareBoards": [
+        {
+            "name": "prepare_customgallery_no_record1",
+            "progressId": 50702010,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL"
+        },
+        {
+            "name": "prepare_customgallery_no_record2",
+            "progressId": 50702011,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL"
+        },
+        {
+            "name": "prepare_customgallery_no_record3",
+            "progressId": 50702012,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL"
+        },
+        {
+            "name": "prepare_customgallery.main",
+            "progressId": 50702001,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL"
+        },
+        {
+            "name": "prepare_customgallery_no_record.total",
+            "progressId": 50702009,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL"
+        }
+    ],
+    "battleBoards": [
+        {
+            "name": "battle_customgallery.main",
+            "progressId": 50702007,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_TIMER"
+        },
+        {
+            "name": "battle_customgallery.countdown",
+            "progressId": 1002,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_COUNTDOWN"
+        },
+        {
+            "name": "battle_customgallery.noscore",
+            "progressId": 50702013,
+            "type": "CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL"
+        }
+    ],
+    "prepareContext": [
+        {
+            "title": "BlossomInfo",
+            "values": {
+                "id": "0",
+                "fade_time": "25"
+            }
+        },
+        {
+            "title": "GlobalData",
+            "values": {
+                "hideLozengeIds": "50702002,50702003,50702004,50702005,50702008,50702009,50702010,50702011,50702012,50702013,50702014,50702015,50702016",
+                "isAllReady": "false"
+            }
+        }
+    ],
+    "battleContext": [
+        {
+            "title": "GlobalData",
+            "values": {
+                "isAllReady": "true"
+            }
+        }
+    ],
+    "activityId": 5269,
+    "prepareGalleryId": 83303,
+    "battleGalleryId": 83304,
+    "defaultReviseLevel": 39,
+    "defaultBossId": 26310505,
+    "rules": {
+        "coopMaxDifficulty": 0,
+        "uniqueAvatarMinDifficulty": 0,
+        "unlockChainMinDifficulty": 0
+    },
+    "monsterVariants": {
+        "modeToken": "LeyLineChallenge",
+        "highLevelToken": "HighLevelMark",
+        "lowLevelToken": "LevelLow",
+        "highDifficultyMinimum": 5
+    },
+    "difficulties": [
+        {
+            "difficulty": 1,
+            "dungeonId": 20001,
+            "reviseLevel": 39,
+            "timeLimit": 600,
+            "roundCount": 3
+        },
+        {
+            "difficulty": 2,
+            "dungeonId": 20002,
+            "reviseLevel": 44,
+            "timeLimit": 600,
+            "roundCount": 3
+        },
+        {
+            "difficulty": 3,
+            "dungeonId": 20003,
+            "reviseLevel": 49,
+            "timeLimit": 600,
+            "roundCount": 3
+        },
+        {
+            "difficulty": 4,
+            "dungeonId": 20004,
+            "reviseLevel": 54,
+            "timeLimit": 600,
+            "roundCount": 3
+        },
+        {
+            "difficulty": 5,
+            "dungeonId": 20005,
+            "reviseLevel": 59,
+            "timeLimit": 600,
+            "roundCount": 3
+        },
+        {
+            "difficulty": 6,
+            "dungeonId": 20000,
+            "reviseLevel": 64,
+            "timeLimit": 180,
+            "roundCount": 3
+        }
+    ],
+    "prepareReadyContext": [
+        {
+            "title": "BlossomInfo",
+            "values": {
+                "id": "0",
+                "fade_time": "31"
+            }
+        },
+        {
+            "title": "GlobalData",
+            "values": {
+                "hideLozengeIds": "50702002,50702003,50702004,50702005,50702008,50702009,50702010,50702011,50702012,50702013,50702014,50702015,50702016",
+                "isAllReady": "true"
+            }
+        }
+    ],
+    "prepareGalleryTime": 6,
+    "playerPos": {
+        "x": 500.0,
+        "y": 251.0,
+        "z": 500.0
+    },
+    "playerRot": {
+        "x": 0,
+        "y": 90.0,
+        "z": 0
+    },
+    "battlefieldBosses": [
+        {
+            "battlefield": 1,
+            "monsterId": 20051204
+        }
+    ]
+}

@@ -377,6 +377,14 @@ public final class GameData {
     private static final Int2ObjectMap<LeyLineLevelData> leyLineLevelDataMap = new Int2ObjectOpenHashMap<>();
 
     @Getter
+    private static final Int2ObjectMap<LeyLineLevelConfigData> leyLineLevelConfigDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<LeyLineChallengeConstData> leyLineChallengeConstDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
     private static final Int2ObjectMap<LimitRegionData> limitRegionDataMap =
             new Int2ObjectOpenHashMap<>();
 

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CustomGalleryScoreBoardUpdateNotifyOuterClass";
+
+import "CustomGalleryScoreBoardInfo.proto";
+
+message CustomGalleryScoreBoardUpdateNotify {
+	uint32 gallery_id = 8;
+	CustomGalleryScoreBoardInfo score_board = 12;
+}

@@ -23,6 +23,23 @@ public final class LeyLineChallengeStartRspOuterClass {
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+     * @return A list containing the nKMEBMGFMLO.
+     */
+    java.util.List<java.lang.Integer> getNKMEBMGFMLOList();
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+     * @return The count of nKMEBMGFMLO.
+     */
+    int getNKMEBMGFMLOCount();
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+     * @param index The index of the element to return.
+     * @return The nKMEBMGFMLO at the given index.
+     */
+    int getNKMEBMGFMLO(int index);
   }
   /**
    * Protobuf type {@code LeyLineChallengeStartRsp}
@@ -37,6 +54,7 @@ public final class LeyLineChallengeStartRspOuterClass {
       super(builder);
     }
     private LeyLineChallengeStartRsp() {
+      nKMEBMGFMLO_ = emptyIntList();
     }
 
     @java.lang.Override
@@ -59,6 +77,7 @@ public final class LeyLineChallengeStartRspOuterClass {
       if (extensionRegistry == null) {
         throw new java.lang.NullPointerException();
       }
+      int mutable_bitField0_ = 0;
       com.google.protobuf.UnknownFieldSet.Builder unknownFields =
           com.google.protobuf.UnknownFieldSet.newBuilder();
       try {
@@ -72,6 +91,27 @@ public final class LeyLineChallengeStartRspOuterClass {
             case 32: {
 
               retcode_ = input.readInt32();
+              break;
+            }
+            case 80: {
+              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
+                nKMEBMGFMLO_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              nKMEBMGFMLO_.addInt(input.readUInt32());
+              break;
+            }
+            case 82: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
+                nKMEBMGFMLO_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              while (input.getBytesUntilLimit() > 0) {
+                nKMEBMGFMLO_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
               break;
             }
             default: {
@@ -89,6 +129,9 @@ public final class LeyLineChallengeStartRspOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
+        if (((mutable_bitField0_ & 0x00000001) != 0)) {
+          nKMEBMGFMLO_.makeImmutable(); // C
+        }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
       }
@@ -117,6 +160,34 @@ public final class LeyLineChallengeStartRspOuterClass {
       return retcode_;
     }
 
+    public static final int NKMEBMGFMLO_FIELD_NUMBER = 10;
+    private com.google.protobuf.Internal.IntList nKMEBMGFMLO_;
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+     * @return A list containing the nKMEBMGFMLO.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getNKMEBMGFMLOList() {
+      return nKMEBMGFMLO_;
+    }
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+     * @return The count of nKMEBMGFMLO.
+     */
+    public int getNKMEBMGFMLOCount() {
+      return nKMEBMGFMLO_.size();
+    }
+    /**
+     * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+     * @param index The index of the element to return.
+     * @return The nKMEBMGFMLO at the given index.
+     */
+    public int getNKMEBMGFMLO(int index) {
+      return nKMEBMGFMLO_.getInt(index);
+    }
+    private int nKMEBMGFMLOMemoizedSerializedSize = -1;
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -131,8 +202,16 @@ public final class LeyLineChallengeStartRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
       if (retcode_ != 0) {
         output.writeInt32(4, retcode_);
+      }
+      if (getNKMEBMGFMLOList().size() > 0) {
+        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(nKMEBMGFMLOMemoizedSerializedSize);
+      }
+      for (int i = 0; i < nKMEBMGFMLO_.size(); i++) {
+        output.writeUInt32NoTag(nKMEBMGFMLO_.getInt(i));
       }
       unknownFields.writeTo(output);
     }
@@ -146,6 +225,20 @@ public final class LeyLineChallengeStartRspOuterClass {
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, retcode_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < nKMEBMGFMLO_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(nKMEBMGFMLO_.getInt(i));
+        }
+        size += dataSize;
+        if (!getNKMEBMGFMLOList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        nKMEBMGFMLOMemoizedSerializedSize = dataSize;
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -164,6 +257,8 @@ public final class LeyLineChallengeStartRspOuterClass {
 
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getNKMEBMGFMLOList()
+          .equals(other.getNKMEBMGFMLOList())) return false;
       if (!unknownFields.equals(other.unknownFields)) return false;
       return true;
     }
@@ -177,6 +272,10 @@ public final class LeyLineChallengeStartRspOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      if (getNKMEBMGFMLOCount() > 0) {
+        hash = (37 * hash) + NKMEBMGFMLO_FIELD_NUMBER;
+        hash = (53 * hash) + getNKMEBMGFMLOList().hashCode();
+      }
       hash = (29 * hash) + unknownFields.hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,6 +411,8 @@ public final class LeyLineChallengeStartRspOuterClass {
         super.clear();
         retcode_ = 0;
 
+        nKMEBMGFMLO_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
         return this;
       }
 
@@ -338,7 +439,13 @@ public final class LeyLineChallengeStartRspOuterClass {
       @java.lang.Override
       public emu.grasscutter.net.proto.LeyLineChallengeStartRspOuterClass.LeyLineChallengeStartRsp buildPartial() {
         emu.grasscutter.net.proto.LeyLineChallengeStartRspOuterClass.LeyLineChallengeStartRsp result = new emu.grasscutter.net.proto.LeyLineChallengeStartRspOuterClass.LeyLineChallengeStartRsp(this);
+        int from_bitField0_ = bitField0_;
         result.retcode_ = retcode_;
+        if (((bitField0_ & 0x00000001) != 0)) {
+          nKMEBMGFMLO_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.nKMEBMGFMLO_ = nKMEBMGFMLO_;
         onBuilt();
         return result;
       }
@@ -390,6 +497,16 @@ public final class LeyLineChallengeStartRspOuterClass {
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
+        if (!other.nKMEBMGFMLO_.isEmpty()) {
+          if (nKMEBMGFMLO_.isEmpty()) {
+            nKMEBMGFMLO_ = other.nKMEBMGFMLO_;
+            bitField0_ = (bitField0_ & ~0x00000001);
+          } else {
+            ensureNKMEBMGFMLOIsMutable();
+            nKMEBMGFMLO_.addAll(other.nKMEBMGFMLO_);
+          }
+          onChanged();
+        }
         this.mergeUnknownFields(other.unknownFields);
         onChanged();
         return this;
@@ -418,6 +535,7 @@ public final class LeyLineChallengeStartRspOuterClass {
         }
         return this;
       }
+      private int bitField0_;
 
       private int retcode_ ;
       /**
@@ -446,6 +564,85 @@ public final class LeyLineChallengeStartRspOuterClass {
       public Builder clearRetcode() {
         
         retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList nKMEBMGFMLO_ = emptyIntList();
+      private void ensureNKMEBMGFMLOIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          nKMEBMGFMLO_ = mutableCopy(nKMEBMGFMLO_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+       * @return A list containing the nKMEBMGFMLO.
+       */
+      public java.util.List<java.lang.Integer>
+          getNKMEBMGFMLOList() {
+        return ((bitField0_ & 0x00000001) != 0) ?
+                 java.util.Collections.unmodifiableList(nKMEBMGFMLO_) : nKMEBMGFMLO_;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+       * @return The count of nKMEBMGFMLO.
+       */
+      public int getNKMEBMGFMLOCount() {
+        return nKMEBMGFMLO_.size();
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+       * @param index The index of the element to return.
+       * @return The nKMEBMGFMLO at the given index.
+       */
+      public int getNKMEBMGFMLO(int index) {
+        return nKMEBMGFMLO_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+       * @param index The index to set the value at.
+       * @param value The nKMEBMGFMLO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNKMEBMGFMLO(
+          int index, int value) {
+        ensureNKMEBMGFMLOIsMutable();
+        nKMEBMGFMLO_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+       * @param value The nKMEBMGFMLO to add.
+       * @return This builder for chaining.
+       */
+      public Builder addNKMEBMGFMLO(int value) {
+        ensureNKMEBMGFMLOIsMutable();
+        nKMEBMGFMLO_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+       * @param values The nKMEBMGFMLO to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllNKMEBMGFMLO(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureNKMEBMGFMLOIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, nKMEBMGFMLO_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NKMEBMGFMLO = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNKMEBMGFMLO() {
+        nKMEBMGFMLO_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -516,10 +713,11 @@ public final class LeyLineChallengeStartRspOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036LeyLineChallengeStartRsp.proto\"+\n\030LeyL" +
-      "ineChallengeStartRsp\022\017\n\007retcode\030\004 \001(\005B?\n" +
-      "\031emu.grasscutter.net.protoB\"LeyLineChall" +
-      "engeStartRspOuterClassb\006proto3"
+      "\n\036LeyLineChallengeStartRsp.proto\"@\n\030LeyL" +
+      "ineChallengeStartRsp\022\017\n\007retcode\030\004 \001(\005\022\023\n" +
+      "\013NKMEBMGFMLO\030\n \003(\rB?\n\031emu.grasscutter.ne" +
+      "t.protoB\"LeyLineChallengeStartRspOuterCl" +
+      "assb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -530,7 +728,7 @@ public final class LeyLineChallengeStartRspOuterClass {
     internal_static_LeyLineChallengeStartRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_LeyLineChallengeStartRsp_descriptor,
-        new java.lang.String[] { "Retcode", });
+        new java.lang.String[] { "Retcode", "NKMEBMGFMLO", });
   }
 
   // @@protoc_insertion_point(outer_class_scope)

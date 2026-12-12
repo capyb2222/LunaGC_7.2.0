@@ -42,6 +42,11 @@ public class HandlerSelectWorktopOptionReq extends PacketHandler {
 
             MissingDomainFallbackManager.handleSelectWorktopOption(
                     session.getPlayer().getScene(), entity, req.getOptionId());
+
+            var stygian = session.getPlayer().getStygianOnslaughtManager();
+            if (stygian != null) {
+                stygian.onSelectWorktopOption((EntityGadget) entity, req.getOptionId());
+            }
         } finally {
             session.send(new PacketSelectWorktopOptionRsp(req.getGadgetEntityId(), req.getOptionId()));
         }

@@ -5,4 +5,5 @@ option java_outer_classname = "LeyLineChallengeStartRspOuterClass";
 
 message LeyLineChallengeStartRsp {
 	int32 retcode = 4;
+	repeated uint32 NKMEBMGFMLO = 10;
 }

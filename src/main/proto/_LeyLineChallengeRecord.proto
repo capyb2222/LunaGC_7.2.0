@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LeyLineChallengeRecordOuterClass";
+
+message _LeyLineChallengeRecord {
+	fixed64 timestamp = 6;
+	uint32 schedule_id = 11;
+	bool IELFCKJIONP = 14;
+	uint32 difficulty = 15;
+}

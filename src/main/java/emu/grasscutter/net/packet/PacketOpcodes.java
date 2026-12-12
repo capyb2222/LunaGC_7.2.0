@@ -3305,7 +3305,7 @@ public final class PacketOpcodes {
     public static final int BCIMFPDEBNC = 1116;
     public static final int BCOFOJOGLHH = 3785;
     public static final int BCPFLFHJJJF = 20825;
-    public static final int BEPGHPBCBPN = 26544;
+    public static final int _LeyLineChallengeSettleNotify = 26544;
     public static final int BFAEGBIBDFH = 27962;
     public static final int BFAIBFBELMI = 8300;
     public static final int BGCKCMENFEM = 21727;
@@ -3447,7 +3447,7 @@ public final class PacketOpcodes {
     public static final int ECOOEBOGEGA = 330;
     public static final int ECPGEINIIMI = 3904;
     public static final int EDDNIMKIBEN = 24738;
-    public static final int EDOKCAJDBBI = 21181;
+    public static final int _LeyLineChallengeStartBattleReq = 21181;
     public static final int EEBEBEAFEOP = 29250;
     public static final int EEDJPFIODOI = 29358;
     public static final int EEFEEBLOIIC = 26085;
@@ -3686,7 +3686,7 @@ public final class PacketOpcodes {
     public static final int IFHHGGFKCGF = 21819;
     public static final int IFKEABKBMJD = 6962;
     public static final int IGJNGHIBPGI = 7304;
-    public static final int IHCAHEHNKCO = 21710;
+    public static final int _LeyLineChallengeInfoNotify = 21710;
     public static final int IHENLEPJMCJ = 23839;
     public static final int IHLCEMJHJMD = 1917;
     public static final int IHNPOAKEIHN = 6947;
@@ -3839,7 +3839,7 @@ public final class PacketOpcodes {
     public static final int LDMJHNBHNNG = 29447;
     public static final int LDNHAMNMKOD = 23344;
     public static final int LEEHFFAGEOD = 7142;
-    public static final int LEJKAIPANKA = 27097;
+    public static final int _LeyLineChallengeSetTeamReq = 27097;
     public static final int LEKHLAGPHAD = 4790;
     public static final int LELPAMDIDOP = 25730;
     public static final int LFEOMLCOKPC = 31753;

@@ -15,6 +15,7 @@ import emu.grasscutter.data.custom.*;
 import emu.grasscutter.data.excels.trial.TrialAvatarActivityDataData;
 import emu.grasscutter.data.server.*;
 import emu.grasscutter.game.activity.ActivityManager;
+import emu.grasscutter.game.leyline.LeyLineChallengeConfig;
 import emu.grasscutter.game.managers.blossom.BlossomConfig;
 import emu.grasscutter.game.quest.*;
 import emu.grasscutter.game.world.*;
@@ -105,6 +106,7 @@ public final class ResourceLoader {
         loadNpcBornData();
         loadRoutes();
         loadBlossomResources();
+        loadLeyLineChallengeResources();
         cacheTalentLevelSets();
 
         ActivityManager.loadActivityConfigData();
@@ -776,6 +778,28 @@ public final class ResourceLoader {
             Grasscutter.getLogger().debug("Loaded BlossomConfig.");
         } catch (IOException e) {
             Grasscutter.getLogger().warn("Failed to load BlossomConfig.");
+        }
+    }
+
+    private static void loadLeyLineChallengeResources() {
+        try {
+            var leyLine =
+                    DataLoader.loadClass(
+                            "LeyLineChallengeConfig.json", LeyLineChallengeConfig.class);
+            GameDepot.setLeyLineChallengeConfig(leyLine);
+            Stream.of(leyLine.getPrepareBoards(), leyLine.getBattleBoards())
+                    .filter(Objects::nonNull)
+                    .flatMap(List::stream)
+                    .filter(board -> board.getType() == null)
+                    .forEach(
+                            board ->
+                                    Grasscutter.getLogger()
+                                            .warn(
+                                                    "LeyLineChallengeConfig board {} has an unrecognised type.",
+                                                    board.getName()));
+            Grasscutter.getLogger().debug("Loaded LeyLineChallengeConfig.");
+        } catch (IOException e) {
+            Grasscutter.getLogger().warn("Failed to load LeyLineChallengeConfig.");
         }
     }
 

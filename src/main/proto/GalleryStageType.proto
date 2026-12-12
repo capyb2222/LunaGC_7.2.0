@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GalleryStageTypeOuterClass";
+
+enum GalleryStageType {
+	GalleryStageType_GALLERY_NONE = 0;
+	GalleryStageType_GALLERY_PRESTART = 1;
+	GalleryStageType_GALLERY_START = 2;
+	GalleryStageType_GALLERY_INIT = 3;
+}

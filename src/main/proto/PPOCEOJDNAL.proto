@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PPOCEOJDNALOuterClass";
+
+import "_GalleryContextEntry.proto";
+
+message PPOCEOJDNAL {
+	string title = 1;
+	repeated _GalleryContextEntry BDKFOMLHGAJ = 7;
+}

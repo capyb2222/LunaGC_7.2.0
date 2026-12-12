@@ -30,6 +30,9 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
             case SCENE_DUNGEON -> {
                 var dungeonManager = scene.getDungeonManager();
                 if (dungeonManager != null) dungeonManager.startDungeon();
+                if (player.getStygianOnslaughtManager() != null) {
+                    player.getStygianOnslaughtManager().onArenaLoaded();
+                }
             }
         }
         questManager.queueEvent(QuestContent.QUEST_CONTENT_LEAVE_SCENE, scene.getPrevScene());

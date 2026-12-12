@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CustomGalleryProgressUpdateNotifyOuterClass";
+
+import "CustomGalleryProgressInfo.proto";
+
+message CustomGalleryProgressUpdateNotify {
+	CustomGalleryProgressInfo progress = 4;
+	uint32 gallery_id = 15;
+}

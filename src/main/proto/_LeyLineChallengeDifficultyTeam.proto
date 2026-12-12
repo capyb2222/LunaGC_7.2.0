@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LeyLineChallengeDifficultyTeamOuterClass";
+
+import "_LeyLineChallengeTeam.proto";
+
+message _LeyLineChallengeDifficultyTeam {
+	bool EGOOJKHCHPB = 1;
+	uint32 difficulty_id = 2;
+	bool JDACJEILAEN = 4;
+	repeated _LeyLineChallengeTeam team_list = 7;
+	uint32 FOOJAIKBPIM = 11;
+}

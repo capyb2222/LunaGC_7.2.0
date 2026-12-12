@@ -6,6 +6,7 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.LeyLineChallengeStartReqOuterClass.LeyLineChallengeStartReq;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.net.proto._ActivityAvatarInfoOuterClass._ActivityAvatarInfo;
 import emu.grasscutter.server.packet.send.PacketLeyLineChallengeStartRsp;
 
 @Opcodes(PacketOpcodes.LeyLineChallengeStartReq)
@@ -15,12 +16,21 @@ public class HandlerLeyLineChallengeStartReq extends PacketHandler {
         var req = LeyLineChallengeStartReq.parseFrom(payload);
         var player = session.getPlayer();
 
+        var teams =
+                req.getTeamListList().stream()
+                        .map(
+                                team ->
+                                        team.getAvatarListList().stream()
+                                                .map(_ActivityAvatarInfo::getAvatarId)
+                                                .toList())
+                        .toList();
+
         player
                 .getActivityManager()
                 .getActivityHandlerAs(
                         ActivityType.NEW_ACTIVITY_LEY_LINE_CHALLENGE, LeyLineChallengeActivityHandler.class)
                 .ifPresentOrElse(
-                        handler -> handler.startChallenge(player, req.getDifficulty()),
+                        handler -> handler.startChallenge(player, req.getDifficulty(), teams),
                         () -> session.send(new PacketLeyLineChallengeStartRsp(Retcode.RET_FAIL_VALUE)));
     }
 }

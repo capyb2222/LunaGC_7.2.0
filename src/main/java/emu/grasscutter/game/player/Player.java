@@ -19,6 +19,7 @@ import emu.grasscutter.game.friends.*;
 import emu.grasscutter.game.gacha.PlayerGachaInfo;
 import emu.grasscutter.game.home.*;
 import emu.grasscutter.game.inventory.*;
+import emu.grasscutter.game.leyline.StygianOnslaughtManager;
 import emu.grasscutter.game.mail.*;
 import emu.grasscutter.game.managers.*;
 import emu.grasscutter.game.managers.cooking.*;
@@ -34,6 +35,7 @@ import emu.grasscutter.game.shop.ShopLimit;
 import emu.grasscutter.game.talk.TalkManager;
 import emu.grasscutter.game.tps.TpsAvatarSystem;
 import emu.grasscutter.game.tps.TpsWeaponSystem;
+import emu.grasscutter.game.leyline.LeyLineChallengeData;
 import emu.grasscutter.game.tower.*;
 import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.BasePacket;
@@ -159,6 +161,7 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter private transient AbilityManager abilityManager;
     @Getter private transient QuestManager questManager;
     @Getter private transient TowerManager towerManager;
+    @Getter private transient StygianOnslaughtManager stygianOnslaughtManager;
     @Getter private transient SotSManager sotsManager;
     @Getter private transient MapMarksManager mapMarksManager;
     @Getter private transient StaminaManager staminaManager;
@@ -183,6 +186,7 @@ public class Player implements PlayerHook, FieldFetch {
     private PlayerProfile playerProfile;
     @Getter private TeamManager teamManager;
     private TowerData towerData;
+    private LeyLineChallengeData leyLineChallengeData;
     @Getter private PlayerGachaInfo gachaInfo;
     private PlayerCollectionRecords collectionRecordStore;
     @Getter private ArrayList<ShopLimit> shopLimit;
@@ -236,6 +240,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.friendsList = new FriendsList(this);
         this.mailHandler = new MailHandler(this);
         this.towerManager = new TowerManager(this);
+        this.stygianOnslaughtManager = new StygianOnslaughtManager(this);
         this.abilityManager = new AbilityManager(this);
         this.deforestationManager = new DeforestationManager(this);
         this.questManager = new QuestManager(this);
@@ -261,6 +266,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.costumeList = new HashSet<>();
         this.personalLineList = new HashSet<>();
         this.towerData = new TowerData();
+        this.leyLineChallengeData = new LeyLineChallengeData();
         this.collectionRecordStore = new PlayerCollectionRecords();
         this.unlockedForgingBlueprints = new HashSet<>();
         this.unlockedCombines = new HashSet<>();
@@ -752,6 +758,13 @@ public class Player implements PlayerHook, FieldFetch {
 
     public boolean isFirstLoginEnterScene() {
         return !this.hasSentLoginPackets;
+    }
+
+    public LeyLineChallengeData getLeyLineChallengeData() {
+        if (this.leyLineChallengeData == null) {
+            this.leyLineChallengeData = new LeyLineChallengeData();
+        }
+        return this.leyLineChallengeData;
     }
 
     public TowerData getTowerData() {
@@ -1463,6 +1476,23 @@ public class Player implements PlayerHook, FieldFetch {
             this.setPrevScene(3);
             this.position.set(TowerManager.abyssEntrancePosition());
             this.rotation.set(TowerManager.abyssEntranceRotation());
+        }
+
+        var loginScene = GameData.getSceneDataMap().get(this.getSceneId());
+        if (loginScene != null && loginScene.getSceneType() == SceneType.SCENE_DUNGEON) {
+            var stygian = this.getStygianOnslaughtManager();
+            if (stygian != null) {
+                stygian.onExit();
+            }
+            this.setSceneId(this.prevScene <= 0 ? 3 : this.prevScene);
+            this.setPrevScene(this.getSceneId());
+            var meta = ScriptLoader.getSceneMeta(this.getSceneId());
+            if (meta != null && meta.config != null && meta.config.born_pos != null) {
+                this.position.set(meta.config.born_pos);
+                if (meta.config.born_rot != null) {
+                    this.rotation.set(meta.config.born_rot);
+                }
+            }
         }
 
         World world = new World(this);

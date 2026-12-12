@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LeyLineChallengeStageOuterClass";
+
+enum _LeyLineChallengeStage {
+	_LeyLineChallengeStage_NONE = 0;
+	_LeyLineChallengeStage_PREPARE = 1;
+	_LeyLineChallengeStage_BATTLE = 2;
+}

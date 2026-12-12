@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SceneGalleryInfoOuterClass";
+
+import "GalleryStageType.proto";
+import "CustomGalleryInfo.proto";
+import "SceneGalleryProgressInfo.proto";
+import "EPNFKBKGIAL.proto";
+
+message SceneGalleryInfo {
+	uint32 gallery_id = 1;
+	uint32 pre_start_end_time = 7;
+	GalleryStageType stage = 8;
+	uint32 end_time = 9;
+	repeated SceneGalleryProgressInfo progress_info_list = 11;
+	uint32 owner_uid = 12;
+	uint32 player_count = 13;
+	uint32 start_time = 14;
+	CustomGalleryInfo custom_gallery_info = 15;
+	EPNFKBKGIAL CFDNBBDBCHO = 1810;
+}
