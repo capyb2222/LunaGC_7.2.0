@@ -104,6 +104,7 @@ public class ArtifactShop {
 
         pieces.sort(
                 Comparator.comparingInt(ItemData::getSetId)
+                        .reversed()
                         .thenComparingInt(data -> SLOT_ORDER.indexOf(data.getEquipType())));
         for (ItemData piece : pieces) {
             long key = ((long) piece.getSetId() << 8) | piece.getEquipType().getValue();
