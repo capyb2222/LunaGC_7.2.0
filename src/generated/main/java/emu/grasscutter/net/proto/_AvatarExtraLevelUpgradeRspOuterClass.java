@@ -19,28 +19,28 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 1;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
-     * <code>uint32 cur_level = 13;</code>
-     * @return The curLevel.
-     */
-    int getCurLevel();
-
-    /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 old_level = 8;</code>
+     * <code>uint64 avatar_guid = 12;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
+
+    /**
+     * <code>uint32 old_level = 13;</code>
      * @return The oldLevel.
      */
     int getOldLevel();
+
+    /**
+     * <code>uint32 cur_level = 14;</code>
+     * @return The curLevel.
+     */
+    int getCurLevel();
   }
   /**
    * Protobuf type {@code _AvatarExtraLevelUpgradeRsp}
@@ -87,22 +87,22 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              avatarGuid_ = input.readUInt64();
-              break;
-            }
-            case 16: {
+            case 56: {
 
               retcode_ = input.readInt32();
               break;
             }
-            case 64: {
+            case 96: {
+
+              avatarGuid_ = input.readUInt64();
+              break;
+            }
+            case 104: {
 
               oldLevel_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 112: {
 
               curLevel_ = input.readUInt32();
               break;
@@ -139,32 +139,10 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
               emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp.class, emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 1;
-    private long avatarGuid_;
-    /**
-     * <code>uint64 avatar_guid = 1;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int CUR_LEVEL_FIELD_NUMBER = 13;
-    private int curLevel_;
-    /**
-     * <code>uint32 cur_level = 13;</code>
-     * @return The curLevel.
-     */
-    @java.lang.Override
-    public int getCurLevel() {
-      return curLevel_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -172,15 +150,37 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
       return retcode_;
     }
 
-    public static final int OLD_LEVEL_FIELD_NUMBER = 8;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 12;
+    private long avatarGuid_;
+    /**
+     * <code>uint64 avatar_guid = 12;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
+
+    public static final int OLD_LEVEL_FIELD_NUMBER = 13;
     private int oldLevel_;
     /**
-     * <code>uint32 old_level = 8;</code>
+     * <code>uint32 old_level = 13;</code>
      * @return The oldLevel.
      */
     @java.lang.Override
     public int getOldLevel() {
       return oldLevel_;
+    }
+
+    public static final int CUR_LEVEL_FIELD_NUMBER = 14;
+    private int curLevel_;
+    /**
+     * <code>uint32 cur_level = 14;</code>
+     * @return The curLevel.
+     */
+    @java.lang.Override
+    public int getCurLevel() {
+      return curLevel_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -197,17 +197,17 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(1, avatarGuid_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
+        output.writeInt32(7, retcode_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(12, avatarGuid_);
       }
       if (oldLevel_ != 0) {
-        output.writeUInt32(8, oldLevel_);
+        output.writeUInt32(13, oldLevel_);
       }
       if (curLevel_ != 0) {
-        output.writeUInt32(13, curLevel_);
+        output.writeUInt32(14, curLevel_);
       }
       unknownFields.writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, avatarGuid_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
+          .computeInt32Size(7, retcode_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(12, avatarGuid_);
       }
       if (oldLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, oldLevel_);
+          .computeUInt32Size(13, oldLevel_);
       }
       if (curLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, curLevel_);
+          .computeUInt32Size(14, curLevel_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -249,14 +249,14 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
       }
       emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp other = (emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp) obj;
 
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
-      if (getCurLevel()
-          != other.getCurLevel()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (getOldLevel()
           != other.getOldLevel()) return false;
+      if (getCurLevel()
+          != other.getCurLevel()) return false;
       if (!unknownFields.equals(other.unknownFields)) return false;
       return true;
     }
@@ -268,15 +268,15 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
-      hash = (37 * hash) + CUR_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getCurLevel();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + OLD_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getOldLevel();
+      hash = (37 * hash) + CUR_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getCurLevel();
       hash = (29 * hash) + unknownFields.hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -410,13 +410,13 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
       @java.lang.Override
       public Builder clear() {
         super.clear();
-        avatarGuid_ = 0L;
-
-        curLevel_ = 0;
-
         retcode_ = 0;
 
+        avatarGuid_ = 0L;
+
         oldLevel_ = 0;
+
+        curLevel_ = 0;
 
         return this;
       }
@@ -444,10 +444,10 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
       @java.lang.Override
       public emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp buildPartial() {
         emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp result = new emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp(this);
-        result.avatarGuid_ = avatarGuid_;
-        result.curLevel_ = curLevel_;
         result.retcode_ = retcode_;
+        result.avatarGuid_ = avatarGuid_;
         result.oldLevel_ = oldLevel_;
+        result.curLevel_ = curLevel_;
         onBuilt();
         return result;
       }
@@ -496,17 +496,17 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
 
       public Builder mergeFrom(emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp other) {
         if (other == emu.grasscutter.net.proto._AvatarExtraLevelUpgradeRspOuterClass._AvatarExtraLevelUpgradeRsp.getDefaultInstance()) return this;
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
-        if (other.getCurLevel() != 0) {
-          setCurLevel(other.getCurLevel());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
+        }
         if (other.getOldLevel() != 0) {
           setOldLevel(other.getOldLevel());
+        }
+        if (other.getCurLevel() != 0) {
+          setCurLevel(other.getCurLevel());
         }
         this.mergeUnknownFields(other.unknownFields);
         onChanged();
@@ -537,71 +537,9 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
         return this;
       }
 
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 1;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 1;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-        
-        avatarGuid_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_guid = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuid() {
-        
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int curLevel_ ;
-      /**
-       * <code>uint32 cur_level = 13;</code>
-       * @return The curLevel.
-       */
-      @java.lang.Override
-      public int getCurLevel() {
-        return curLevel_;
-      }
-      /**
-       * <code>uint32 cur_level = 13;</code>
-       * @param value The curLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurLevel(int value) {
-        
-        curLevel_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cur_level = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurLevel() {
-        
-        curLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -609,7 +547,7 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -620,7 +558,7 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -630,9 +568,40 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
         return this;
       }
 
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 12;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 12;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+        
+        avatarGuid_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 avatar_guid = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarGuid() {
+        
+        avatarGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private int oldLevel_ ;
       /**
-       * <code>uint32 old_level = 8;</code>
+       * <code>uint32 old_level = 13;</code>
        * @return The oldLevel.
        */
       @java.lang.Override
@@ -640,7 +609,7 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
         return oldLevel_;
       }
       /**
-       * <code>uint32 old_level = 8;</code>
+       * <code>uint32 old_level = 13;</code>
        * @param value The oldLevel to set.
        * @return This builder for chaining.
        */
@@ -651,12 +620,43 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 old_level = 8;</code>
+       * <code>uint32 old_level = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldLevel() {
         
         oldLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int curLevel_ ;
+      /**
+       * <code>uint32 cur_level = 14;</code>
+       * @return The curLevel.
+       */
+      @java.lang.Override
+      public int getCurLevel() {
+        return curLevel_;
+      }
+      /**
+       * <code>uint32 cur_level = 14;</code>
+       * @param value The curLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurLevel(int value) {
+        
+        curLevel_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_level = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurLevel() {
+        
+        curLevel_ = 0;
         onChanged();
         return this;
       }
@@ -728,9 +728,9 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n!_AvatarExtraLevelUpgradeRsp.proto\"i\n\033_" +
-      "AvatarExtraLevelUpgradeRsp\022\023\n\013avatar_gui" +
-      "d\030\001 \001(\004\022\021\n\tcur_level\030\r \001(\r\022\017\n\007retcode\030\002 " +
-      "\001(\005\022\021\n\told_level\030\010 \001(\rBB\n\031emu.grasscutte" +
+      "AvatarExtraLevelUpgradeRsp\022\017\n\007retcode\030\007 " +
+      "\001(\005\022\023\n\013avatar_guid\030\014 \001(\004\022\021\n\told_level\030\r " +
+      "\001(\r\022\021\n\tcur_level\030\016 \001(\rBB\n\031emu.grasscutte" +
       "r.net.protoB%_AvatarExtraLevelUpgradeRsp" +
       "OuterClassb\006proto3"
     };
@@ -743,7 +743,7 @@ public final class _AvatarExtraLevelUpgradeRspOuterClass {
     internal_static__AvatarExtraLevelUpgradeRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static__AvatarExtraLevelUpgradeRsp_descriptor,
-        new java.lang.String[] { "AvatarGuid", "CurLevel", "Retcode", "OldLevel", });
+        new java.lang.String[] { "Retcode", "AvatarGuid", "OldLevel", "CurLevel", });
   }
 
   // @@protoc_insertion_point(outer_class_scope)

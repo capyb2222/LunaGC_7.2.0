@@ -19,16 +19,16 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 NEHEPKIDOJF = 7;</code>
-     * @return The nEHEPKIDOJF.
-     */
-    int getNEHEPKIDOJF();
-
-    /**
-     * <code>uint64 avatar_guid = 12;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
+
+    /**
+     * <code>uint32 target_level = 14;</code>
+     * @return The targetLevel.
+     */
+    int getTargetLevel();
   }
   /**
    * Protobuf type {@code _AvatarExtraLevelUpgradeReq}
@@ -75,14 +75,14 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
             case 0:
               done = true;
               break;
-            case 56: {
-
-              nEHEPKIDOJF_ = input.readUInt32();
-              break;
-            }
-            case 96: {
+            case 80: {
 
               avatarGuid_ = input.readUInt64();
+              break;
+            }
+            case 112: {
+
+              targetLevel_ = input.readUInt32();
               break;
             }
             default: {
@@ -117,26 +117,26 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
               emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq.class, emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq.Builder.class);
     }
 
-    public static final int NEHEPKIDOJF_FIELD_NUMBER = 7;
-    private int nEHEPKIDOJF_;
-    /**
-     * <code>uint32 NEHEPKIDOJF = 7;</code>
-     * @return The nEHEPKIDOJF.
-     */
-    @java.lang.Override
-    public int getNEHEPKIDOJF() {
-      return nEHEPKIDOJF_;
-    }
-
-    public static final int AVATAR_GUID_FIELD_NUMBER = 12;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
     private long avatarGuid_;
     /**
-     * <code>uint64 avatar_guid = 12;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
     public long getAvatarGuid() {
       return avatarGuid_;
+    }
+
+    public static final int TARGET_LEVEL_FIELD_NUMBER = 14;
+    private int targetLevel_;
+    /**
+     * <code>uint32 target_level = 14;</code>
+     * @return The targetLevel.
+     */
+    @java.lang.Override
+    public int getTargetLevel() {
+      return targetLevel_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -153,11 +153,11 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nEHEPKIDOJF_ != 0) {
-        output.writeUInt32(7, nEHEPKIDOJF_);
-      }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(12, avatarGuid_);
+        output.writeUInt64(10, avatarGuid_);
+      }
+      if (targetLevel_ != 0) {
+        output.writeUInt32(14, targetLevel_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (nEHEPKIDOJF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, nEHEPKIDOJF_);
-      }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(12, avatarGuid_);
+          .computeUInt64Size(10, avatarGuid_);
+      }
+      if (targetLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, targetLevel_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -191,10 +191,10 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
       }
       emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq other = (emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq) obj;
 
-      if (getNEHEPKIDOJF()
-          != other.getNEHEPKIDOJF()) return false;
       if (getAvatarGuid()
           != other.getAvatarGuid()) return false;
+      if (getTargetLevel()
+          != other.getTargetLevel()) return false;
       if (!unknownFields.equals(other.unknownFields)) return false;
       return true;
     }
@@ -206,11 +206,11 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NEHEPKIDOJF_FIELD_NUMBER;
-      hash = (53 * hash) + getNEHEPKIDOJF();
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
+      hash = (37 * hash) + TARGET_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetLevel();
       hash = (29 * hash) + unknownFields.hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -344,9 +344,9 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
       @java.lang.Override
       public Builder clear() {
         super.clear();
-        nEHEPKIDOJF_ = 0;
-
         avatarGuid_ = 0L;
+
+        targetLevel_ = 0;
 
         return this;
       }
@@ -374,8 +374,8 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
       @java.lang.Override
       public emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq buildPartial() {
         emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq result = new emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq(this);
-        result.nEHEPKIDOJF_ = nEHEPKIDOJF_;
         result.avatarGuid_ = avatarGuid_;
+        result.targetLevel_ = targetLevel_;
         onBuilt();
         return result;
       }
@@ -424,11 +424,11 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
 
       public Builder mergeFrom(emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq other) {
         if (other == emu.grasscutter.net.proto._AvatarExtraLevelUpgradeReqOuterClass._AvatarExtraLevelUpgradeReq.getDefaultInstance()) return this;
-        if (other.getNEHEPKIDOJF() != 0) {
-          setNEHEPKIDOJF(other.getNEHEPKIDOJF());
-        }
         if (other.getAvatarGuid() != 0L) {
           setAvatarGuid(other.getAvatarGuid());
+        }
+        if (other.getTargetLevel() != 0) {
+          setTargetLevel(other.getTargetLevel());
         }
         this.mergeUnknownFields(other.unknownFields);
         onChanged();
@@ -459,40 +459,9 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
         return this;
       }
 
-      private int nEHEPKIDOJF_ ;
-      /**
-       * <code>uint32 NEHEPKIDOJF = 7;</code>
-       * @return The nEHEPKIDOJF.
-       */
-      @java.lang.Override
-      public int getNEHEPKIDOJF() {
-        return nEHEPKIDOJF_;
-      }
-      /**
-       * <code>uint32 NEHEPKIDOJF = 7;</code>
-       * @param value The nEHEPKIDOJF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNEHEPKIDOJF(int value) {
-        
-        nEHEPKIDOJF_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NEHEPKIDOJF = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNEHEPKIDOJF() {
-        
-        nEHEPKIDOJF_ = 0;
-        onChanged();
-        return this;
-      }
-
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -500,7 +469,7 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -511,12 +480,43 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
         
         avatarGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int targetLevel_ ;
+      /**
+       * <code>uint32 target_level = 14;</code>
+       * @return The targetLevel.
+       */
+      @java.lang.Override
+      public int getTargetLevel() {
+        return targetLevel_;
+      }
+      /**
+       * <code>uint32 target_level = 14;</code>
+       * @param value The targetLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetLevel(int value) {
+        
+        targetLevel_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_level = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetLevel() {
+        
+        targetLevel_ = 0;
         onChanged();
         return this;
       }
@@ -587,11 +587,11 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_AvatarExtraLevelUpgradeReq.proto\"G\n\033_" +
-      "AvatarExtraLevelUpgradeReq\022\023\n\013NEHEPKIDOJ" +
-      "F\030\007 \001(\r\022\023\n\013avatar_guid\030\014 \001(\004BB\n\031emu.gras" +
-      "scutter.net.protoB%_AvatarExtraLevelUpgr" +
-      "adeReqOuterClassb\006proto3"
+      "\n!_AvatarExtraLevelUpgradeReq.proto\"H\n\033_" +
+      "AvatarExtraLevelUpgradeReq\022\023\n\013avatar_gui" +
+      "d\030\n \001(\004\022\024\n\014target_level\030\016 \001(\rBB\n\031emu.gra" +
+      "sscutter.net.protoB%_AvatarExtraLevelUpg" +
+      "radeReqOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -602,7 +602,7 @@ public final class _AvatarExtraLevelUpgradeReqOuterClass {
     internal_static__AvatarExtraLevelUpgradeReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static__AvatarExtraLevelUpgradeReq_descriptor,
-        new java.lang.String[] { "NEHEPKIDOJF", "AvatarGuid", });
+        new java.lang.String[] { "AvatarGuid", "TargetLevel", });
   }
 
   // @@protoc_insertion_point(outer_class_scope)
