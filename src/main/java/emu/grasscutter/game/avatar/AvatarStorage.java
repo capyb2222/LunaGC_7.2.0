@@ -1,5 +1,6 @@
 package emu.grasscutter.game.avatar;
 
+import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.avatar.AvatarData;
 import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData;
@@ -72,11 +73,20 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
 
         GameItem weapon = new GameItem(avatar.getAvatarData().getInitialWeapon());
 
-        if (weapon.getItemData() != null) {
-            this.getPlayer().getInventory().addItem(weapon);
-
-            avatar.equipItem(weapon, true);
+        if (weapon.getItemData() == null) {
+            return;
         }
+
+        if (!this.getPlayer().getInventory().addItem(weapon)) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "Avatar {} got no starting weapon {}: the weapon inventory is full.",
+                            avatar.getAvatarId(),
+                            weapon.getItemId());
+            return;
+        }
+
+        avatar.equipItem(weapon, true);
     }
 
     public boolean wearFlycloak(long avatarGuid, int flycloakId) {
