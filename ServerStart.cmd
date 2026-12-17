@@ -1,1 +1,1 @@
-java -jar LunaGC-7.2.0.jar
+java -jar LunaGC-7.3.0.jar
