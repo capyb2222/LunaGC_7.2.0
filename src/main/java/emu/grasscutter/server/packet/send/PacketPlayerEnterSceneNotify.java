@@ -10,8 +10,12 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
 import emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify;
 import emu.grasscutter.utils.Utils;
+import java.util.Set;
 
 public class PacketPlayerEnterSceneNotify extends BasePacket {
+
+    private static final int ENTER_REASON_KEY = 43962;
+    private static final int ENTER_REASON_BIAS = 40350;
 
     public PacketPlayerEnterSceneNotify(Player player) {
         super(PacketOpcodes.PlayerEnterSceneNotify);
@@ -31,14 +35,17 @@ public class PacketPlayerEnterSceneNotify extends BasePacket {
                         .setTargetUid((player.getUid() - 30259) ^ 4145)
                         .setEnterSceneToken((player.getEnterSceneToken() ^ 57361) - 22665)
                         .setWorldLevel((player.getWorldLevel() ^ 31579) + 19873)
-
+                        .setEnterReason(maskedEnterReason(EnterReason.Login))
                         .setSceneTransaction(
-                                "3-"
+                                player.getSceneId()
+                                        + "-"
                                         + player.getUid()
                                         + "-"
                                         + (int) (System.currentTimeMillis() / 1000)
                                         + "-"
                                         + 18402);
+
+        addSceneTags(proto, player, player.getSceneId());
 
         this.setData(proto);
     }
@@ -140,5 +147,18 @@ public class PacketPlayerEnterSceneNotify extends BasePacket {
                                         + 105092);
 
         this.setData(proto);
+    }
+
+    private static void addSceneTags(
+            PlayerEnterSceneNotify.Builder proto, Player owner, int clientSceneId) {
+        var world = owner.getWorld();
+        var host = world != null ? world.getHost() : null;
+        var tagOwner = host != null ? host : owner;
+
+        proto.addAllSceneTagIdList(tagOwner.getSceneTags().getOrDefault(clientSceneId, Set.of()));
+    }
+
+    private static int maskedEnterReason(EnterReason reason) {
+        return (reason.getValue() ^ ENTER_REASON_KEY) + ENTER_REASON_BIAS;
     }
 }
