@@ -4,12 +4,12 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "_EffigyChallengeV5SettleInfoOuterClass";
 
 message _EffigyChallengeV5SettleInfo {
-	uint32 difficulty_id = 6;
-	uint32 cost_time = 9;
-	bool is_new_record = 15;
+	uint32 difficulty_id = 9;
+	uint32 cost_time = 1;
+	bool is_new_record = 7;
 	repeated uint32 KEDLFHEGILH = 20000;
-	repeated uint32 player_uid_list = 2;
-	bool EFNJOLKMIPC = 12;
+	repeated uint32 player_uid_list = 14;
+	bool EFNJOLKMIPC = 4;
 	repeated uint32 IFHEFIJGEOA = 20001;
-	uint32 EKFJIIBDCEK = 5;
+	uint32 EKFJIIBDCEK = 12;
 }

@@ -6,6 +6,6 @@ option java_outer_classname = "DungeonDieOptionReqOuterClass";
 import "PlayerDieOption.proto";
 
 message DungeonDieOptionReq {
-	PlayerDieOption die_option = 12;
-	bool is_quit_immediately = 3;
+	PlayerDieOption die_option = 13;
+	bool is_quit_immediately = 10;
 }

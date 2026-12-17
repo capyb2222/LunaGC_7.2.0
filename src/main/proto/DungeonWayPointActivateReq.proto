@@ -4,5 +4,5 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "DungeonWayPointActivateReqOuterClass";
 
 message DungeonWayPointActivateReq {
-	uint32 way_point_id = 14;
+	uint32 way_point_id = 10;
 }

@@ -19,7 +19,7 @@ public final class TakeFurnitureMakeRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 make_id = 11;</code>
+     * <code>uint32 make_id = 13;</code>
      * @return The makeId.
      */
     int getMakeId();
@@ -49,7 +49,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         int index);
 
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -79,17 +79,17 @@ public final class TakeFurnitureMakeRspOuterClass {
         int index);
 
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
      * @return Whether the furnitureMakeSlot field is set.
      */
     boolean hasFurnitureMakeSlot();
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
      * @return The furnitureMakeSlot.
      */
     emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot getFurnitureMakeSlot();
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder getFurnitureMakeSlotOrBuilder();
   }
@@ -141,7 +141,17 @@ public final class TakeFurnitureMakeRspOuterClass {
             case 0:
               done = true;
               break;
-            case 50: {
+            case 8: {
+
+              retcode_ = input.readInt32();
+              break;
+            }
+            case 104: {
+
+              makeId_ = input.readUInt32();
+              break;
+            }
+            case 114: {
               emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder subBuilder = null;
               if (furnitureMakeSlot_ != null) {
                 subBuilder = furnitureMakeSlot_.toBuilder();
@@ -152,16 +162,6 @@ public final class TakeFurnitureMakeRspOuterClass {
                 furnitureMakeSlot_ = subBuilder.buildPartial();
               }
 
-              break;
-            }
-            case 72: {
-
-              retcode_ = input.readInt32();
-              break;
-            }
-            case 88: {
-
-              makeId_ = input.readUInt32();
               break;
             }
             case 400002: {
@@ -220,10 +220,10 @@ public final class TakeFurnitureMakeRspOuterClass {
               emu.grasscutter.net.proto.TakeFurnitureMakeRspOuterClass.TakeFurnitureMakeRsp.class, emu.grasscutter.net.proto.TakeFurnitureMakeRspOuterClass.TakeFurnitureMakeRsp.Builder.class);
     }
 
-    public static final int MAKE_ID_FIELD_NUMBER = 11;
+    public static final int MAKE_ID_FIELD_NUMBER = 13;
     private int makeId_;
     /**
-     * <code>uint32 make_id = 11;</code>
+     * <code>uint32 make_id = 13;</code>
      * @return The makeId.
      */
     @java.lang.Override
@@ -271,10 +271,10 @@ public final class TakeFurnitureMakeRspOuterClass {
       return jHDDMEHLKII_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_;
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -322,10 +322,10 @@ public final class TakeFurnitureMakeRspOuterClass {
       return nOIOACEJCBF_.get(index);
     }
 
-    public static final int FURNITURE_MAKE_SLOT_FIELD_NUMBER = 6;
+    public static final int FURNITURE_MAKE_SLOT_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot furnitureMakeSlot_;
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
      * @return Whether the furnitureMakeSlot field is set.
      */
     @java.lang.Override
@@ -333,7 +333,7 @@ public final class TakeFurnitureMakeRspOuterClass {
       return furnitureMakeSlot_ != null;
     }
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
      * @return The furnitureMakeSlot.
      */
     @java.lang.Override
@@ -341,7 +341,7 @@ public final class TakeFurnitureMakeRspOuterClass {
       return furnitureMakeSlot_ == null ? emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.getDefaultInstance() : furnitureMakeSlot_;
     }
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder getFurnitureMakeSlotOrBuilder() {
@@ -362,14 +362,14 @@ public final class TakeFurnitureMakeRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (furnitureMakeSlot_ != null) {
-        output.writeMessage(6, getFurnitureMakeSlot());
-      }
       if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
+        output.writeInt32(1, retcode_);
       }
       if (makeId_ != 0) {
-        output.writeUInt32(11, makeId_);
+        output.writeUInt32(13, makeId_);
+      }
+      if (furnitureMakeSlot_ != null) {
+        output.writeMessage(14, getFurnitureMakeSlot());
       }
       for (int i = 0; i < jHDDMEHLKII_.size(); i++) {
         output.writeMessage(50000, jHDDMEHLKII_.get(i));
@@ -386,17 +386,17 @@ public final class TakeFurnitureMakeRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (furnitureMakeSlot_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getFurnitureMakeSlot());
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
+          .computeInt32Size(1, retcode_);
       }
       if (makeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, makeId_);
+          .computeUInt32Size(13, makeId_);
+      }
+      if (furnitureMakeSlot_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, getFurnitureMakeSlot());
       }
       for (int i = 0; i < jHDDMEHLKII_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -811,7 +811,7 @@ public final class TakeFurnitureMakeRspOuterClass {
 
       private int makeId_ ;
       /**
-       * <code>uint32 make_id = 11;</code>
+       * <code>uint32 make_id = 13;</code>
        * @return The makeId.
        */
       @java.lang.Override
@@ -819,7 +819,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return makeId_;
       }
       /**
-       * <code>uint32 make_id = 11;</code>
+       * <code>uint32 make_id = 13;</code>
        * @param value The makeId to set.
        * @return This builder for chaining.
        */
@@ -830,7 +830,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 make_id = 11;</code>
+       * <code>uint32 make_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMakeId() {
@@ -1082,7 +1082,7 @@ public final class TakeFurnitureMakeRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1090,7 +1090,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1101,7 +1101,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1355,14 +1355,14 @@ public final class TakeFurnitureMakeRspOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder> furnitureMakeSlotBuilder_;
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        * @return Whether the furnitureMakeSlot field is set.
        */
       public boolean hasFurnitureMakeSlot() {
         return furnitureMakeSlotBuilder_ != null || furnitureMakeSlot_ != null;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        * @return The furnitureMakeSlot.
        */
       public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot getFurnitureMakeSlot() {
@@ -1373,7 +1373,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         }
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        */
       public Builder setFurnitureMakeSlot(emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot value) {
         if (furnitureMakeSlotBuilder_ == null) {
@@ -1389,7 +1389,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        */
       public Builder setFurnitureMakeSlot(
           emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder builderForValue) {
@@ -1403,7 +1403,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        */
       public Builder mergeFurnitureMakeSlot(emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot value) {
         if (furnitureMakeSlotBuilder_ == null) {
@@ -1421,7 +1421,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        */
       public Builder clearFurnitureMakeSlot() {
         if (furnitureMakeSlotBuilder_ == null) {
@@ -1435,7 +1435,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder getFurnitureMakeSlotBuilder() {
         
@@ -1443,7 +1443,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         return getFurnitureMakeSlotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder getFurnitureMakeSlotOrBuilder() {
         if (furnitureMakeSlotBuilder_ != null) {
@@ -1454,7 +1454,7 @@ public final class TakeFurnitureMakeRspOuterClass {
         }
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 6;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder> 
@@ -1538,10 +1538,10 @@ public final class TakeFurnitureMakeRspOuterClass {
     java.lang.String[] descriptorData = {
       "\n\032TakeFurnitureMakeRsp.proto\032\027FurnitureM" +
       "akeSlot.proto\032\017ItemParam.proto\"\257\001\n\024TakeF" +
-      "urnitureMakeRsp\022\017\n\007make_id\030\013 \001(\r\022!\n\013JHDD" +
-      "MEHLKII\030\320\206\003 \003(\0132\n.ItemParam\022\017\n\007retcode\030\t" +
+      "urnitureMakeRsp\022\017\n\007make_id\030\r \001(\r\022!\n\013JHDD" +
+      "MEHLKII\030\320\206\003 \003(\0132\n.ItemParam\022\017\n\007retcode\030\001" +
       " \001(\005\022!\n\013NOIOACEJCBF\030\321\206\003 \003(\0132\n.ItemParam\022" +
-      "/\n\023furniture_make_slot\030\006 \001(\0132\022.Furniture" +
+      "/\n\023furniture_make_slot\030\016 \001(\0132\022.Furniture" +
       "MakeSlotB;\n\031emu.grasscutter.net.protoB\036T" +
       "akeFurnitureMakeRspOuterClassb\006proto3"
     };

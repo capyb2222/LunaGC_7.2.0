@@ -10,7 +10,7 @@ import "_PenumbraAdventureFlightGearInfo.proto";
 import "_PenumbraAdventureTargetShootingInfo.proto";
 
 message PenumbraAdventureDetailInfo {
-	_PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;
+	_PenumbraAdventureFlightGearInfo _flight_gear_info = 5;
 	APGNMMCFCPD CLJOHONMNEH = 50001;
 	HFLCFLBGIKI lkjafjofkjf = 50002;
 	_PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;

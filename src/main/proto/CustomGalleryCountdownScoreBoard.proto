@@ -4,7 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "CustomGalleryCountdownScoreBoardOuterClass";
 
 message CustomGalleryCountdownScoreBoard {
-	uint32 start_time = 6;
-	bool is_paused = 11;
-	int32 passed_time = 14;
+	uint32 start_time = 15;
+	bool is_paused = 1;
+	int32 passed_time = 6;
 }

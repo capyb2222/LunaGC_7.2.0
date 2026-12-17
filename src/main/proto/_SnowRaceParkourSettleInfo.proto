@@ -6,11 +6,11 @@ option java_outer_classname = "_SnowRaceParkourSettleInfoOuterClass";
 import "GalleryStopReason.proto";
 
 message _SnowRaceParkourSettleInfo {
-	uint32 level_id = 4;
-	GalleryStopReason reason = 2;
-	bool is_new_record = 5;
-	uint32 _max_collect_num = 7;
-	uint32 use_time = 8;
-	uint32 score = 9;
-	uint32 collect_num = 12;
+	uint32 level_id = 13;
+	GalleryStopReason reason = 7;
+	bool is_new_record = 4;
+	uint32 _max_collect_num = 12;
+	uint32 use_time = 11;
+	uint32 score = 15;
+	uint32 collect_num = 3;
 }

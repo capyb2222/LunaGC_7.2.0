@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "SetPlayerSignatureRspOuterClass";
 
 message SetPlayerSignatureRsp {
-	int32 retcode = 11;
-	string signature = 12;
+	int32 retcode = 6;
+	string signature = 5;
 }

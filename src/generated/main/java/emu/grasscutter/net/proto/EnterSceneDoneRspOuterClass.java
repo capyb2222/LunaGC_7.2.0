@@ -34,13 +34,13 @@ public final class EnterSceneDoneRspOuterClass {
     emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJAOrBuilder getPPKIKFGEINKOrBuilder();
 
     /**
-     * <code>uint32 enter_scene_token = 4;</code>
+     * <code>uint32 enter_scene_token = 7;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -90,12 +90,12 @@ public final class EnterSceneDoneRspOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
+            case 56: {
 
               enterSceneToken_ = input.readUInt32();
               break;
             }
-            case 48: {
+            case 64: {
 
               retcode_ = input.readInt32();
               break;
@@ -171,10 +171,10 @@ public final class EnterSceneDoneRspOuterClass {
       return getPPKIKFGEINK();
     }
 
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 4;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 7;
     private int enterSceneToken_;
     /**
-     * <code>uint32 enter_scene_token = 4;</code>
+     * <code>uint32 enter_scene_token = 7;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
@@ -182,10 +182,10 @@ public final class EnterSceneDoneRspOuterClass {
       return enterSceneToken_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -208,10 +208,10 @@ public final class EnterSceneDoneRspOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(4, enterSceneToken_);
+        output.writeUInt32(7, enterSceneToken_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
+        output.writeInt32(8, retcode_);
       }
       if (pPKIKFGEINK_ != null) {
         output.writeMessage(20000, getPPKIKFGEINK());
@@ -227,11 +227,11 @@ public final class EnterSceneDoneRspOuterClass {
       size = 0;
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, enterSceneToken_);
+          .computeUInt32Size(7, enterSceneToken_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
+          .computeInt32Size(8, retcode_);
       }
       if (pPKIKFGEINK_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -663,7 +663,7 @@ public final class EnterSceneDoneRspOuterClass {
 
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 4;</code>
+       * <code>uint32 enter_scene_token = 7;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -671,7 +671,7 @@ public final class EnterSceneDoneRspOuterClass {
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 4;</code>
+       * <code>uint32 enter_scene_token = 7;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
@@ -682,7 +682,7 @@ public final class EnterSceneDoneRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 4;</code>
+       * <code>uint32 enter_scene_token = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterSceneToken() {
@@ -694,7 +694,7 @@ public final class EnterSceneDoneRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -702,7 +702,7 @@ public final class EnterSceneDoneRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -713,7 +713,7 @@ public final class EnterSceneDoneRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -792,7 +792,7 @@ public final class EnterSceneDoneRspOuterClass {
       "\n\027EnterSceneDoneRsp.proto\032\021GFFKODENHJA.p" +
       "roto\"d\n\021EnterSceneDoneRsp\022#\n\013PPKIKFGEINK" +
       "\030\240\234\001 \001(\0132\014.GFFKODENHJA\022\031\n\021enter_scene_to" +
-      "ken\030\004 \001(\r\022\017\n\007retcode\030\006 \001(\005B8\n\031emu.grassc" +
+      "ken\030\007 \001(\r\022\017\n\007retcode\030\010 \001(\005B8\n\031emu.grassc" +
       "utter.net.protoB\033EnterSceneDoneRspOuterC" +
       "lassb\006proto3"
     };

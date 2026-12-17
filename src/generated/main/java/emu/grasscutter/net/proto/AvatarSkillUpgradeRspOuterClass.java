@@ -19,31 +19,31 @@ public final class AvatarSkillUpgradeRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 11;</code>
+     * <code>uint64 avatar_guid = 15;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 old_level = 3;</code>
+     * <code>uint32 old_level = 10;</code>
      * @return The oldLevel.
      */
     int getOldLevel();
 
     /**
-     * <code>uint32 cur_level = 5;</code>
+     * <code>uint32 cur_level = 14;</code>
      * @return The curLevel.
      */
     int getCurLevel();
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 avatar_skill_id = 13;</code>
+     * <code>uint32 avatar_skill_id = 6;</code>
      * @return The avatarSkillId.
      */
     int getAvatarSkillId();
@@ -93,29 +93,29 @@ public final class AvatarSkillUpgradeRspOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 48: {
 
-              oldLevel_ = input.readUInt32();
-              break;
-            }
-            case 40: {
-
-              curLevel_ = input.readUInt32();
+              avatarSkillId_ = input.readUInt32();
               break;
             }
             case 80: {
 
-              retcode_ = input.readInt32();
+              oldLevel_ = input.readUInt32();
               break;
             }
             case 88: {
 
-              avatarGuid_ = input.readUInt64();
+              retcode_ = input.readInt32();
               break;
             }
-            case 104: {
+            case 112: {
 
-              avatarSkillId_ = input.readUInt32();
+              curLevel_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              avatarGuid_ = input.readUInt64();
               break;
             }
             default: {
@@ -150,10 +150,10 @@ public final class AvatarSkillUpgradeRspOuterClass {
               emu.grasscutter.net.proto.AvatarSkillUpgradeRspOuterClass.AvatarSkillUpgradeRsp.class, emu.grasscutter.net.proto.AvatarSkillUpgradeRspOuterClass.AvatarSkillUpgradeRsp.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 11;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 15;
     private long avatarGuid_;
     /**
-     * <code>uint64 avatar_guid = 11;</code>
+     * <code>uint64 avatar_guid = 15;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class AvatarSkillUpgradeRspOuterClass {
       return avatarGuid_;
     }
 
-    public static final int OLD_LEVEL_FIELD_NUMBER = 3;
+    public static final int OLD_LEVEL_FIELD_NUMBER = 10;
     private int oldLevel_;
     /**
-     * <code>uint32 old_level = 3;</code>
+     * <code>uint32 old_level = 10;</code>
      * @return The oldLevel.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class AvatarSkillUpgradeRspOuterClass {
       return oldLevel_;
     }
 
-    public static final int CUR_LEVEL_FIELD_NUMBER = 5;
+    public static final int CUR_LEVEL_FIELD_NUMBER = 14;
     private int curLevel_;
     /**
-     * <code>uint32 cur_level = 5;</code>
+     * <code>uint32 cur_level = 14;</code>
      * @return The curLevel.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class AvatarSkillUpgradeRspOuterClass {
       return curLevel_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class AvatarSkillUpgradeRspOuterClass {
       return retcode_;
     }
 
-    public static final int AVATAR_SKILL_ID_FIELD_NUMBER = 13;
+    public static final int AVATAR_SKILL_ID_FIELD_NUMBER = 6;
     private int avatarSkillId_;
     /**
-     * <code>uint32 avatar_skill_id = 13;</code>
+     * <code>uint32 avatar_skill_id = 6;</code>
      * @return The avatarSkillId.
      */
     @java.lang.Override
@@ -219,20 +219,20 @@ public final class AvatarSkillUpgradeRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (oldLevel_ != 0) {
-        output.writeUInt32(3, oldLevel_);
+      if (avatarSkillId_ != 0) {
+        output.writeUInt32(6, avatarSkillId_);
       }
-      if (curLevel_ != 0) {
-        output.writeUInt32(5, curLevel_);
+      if (oldLevel_ != 0) {
+        output.writeUInt32(10, oldLevel_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+        output.writeInt32(11, retcode_);
+      }
+      if (curLevel_ != 0) {
+        output.writeUInt32(14, curLevel_);
       }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(11, avatarGuid_);
-      }
-      if (avatarSkillId_ != 0) {
-        output.writeUInt32(13, avatarSkillId_);
+        output.writeUInt64(15, avatarGuid_);
       }
       unknownFields.writeTo(output);
     }
@@ -243,25 +243,25 @@ public final class AvatarSkillUpgradeRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (avatarSkillId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, avatarSkillId_);
+      }
       if (oldLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, oldLevel_);
-      }
-      if (curLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, curLevel_);
+          .computeUInt32Size(10, oldLevel_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
+          .computeInt32Size(11, retcode_);
+      }
+      if (curLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, curLevel_);
       }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(11, avatarGuid_);
-      }
-      if (avatarSkillId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, avatarSkillId_);
+          .computeUInt64Size(15, avatarGuid_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -578,7 +578,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 15;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 15;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -597,7 +597,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -609,7 +609,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
 
       private int oldLevel_ ;
       /**
-       * <code>uint32 old_level = 3;</code>
+       * <code>uint32 old_level = 10;</code>
        * @return The oldLevel.
        */
       @java.lang.Override
@@ -617,7 +617,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return oldLevel_;
       }
       /**
-       * <code>uint32 old_level = 3;</code>
+       * <code>uint32 old_level = 10;</code>
        * @param value The oldLevel to set.
        * @return This builder for chaining.
        */
@@ -628,7 +628,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 old_level = 3;</code>
+       * <code>uint32 old_level = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldLevel() {
@@ -640,7 +640,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
 
       private int curLevel_ ;
       /**
-       * <code>uint32 cur_level = 5;</code>
+       * <code>uint32 cur_level = 14;</code>
        * @return The curLevel.
        */
       @java.lang.Override
@@ -648,7 +648,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return curLevel_;
       }
       /**
-       * <code>uint32 cur_level = 5;</code>
+       * <code>uint32 cur_level = 14;</code>
        * @param value The curLevel to set.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 cur_level = 5;</code>
+       * <code>uint32 cur_level = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurLevel() {
@@ -671,7 +671,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -679,7 +679,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -702,7 +702,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
 
       private int avatarSkillId_ ;
       /**
-       * <code>uint32 avatar_skill_id = 13;</code>
+       * <code>uint32 avatar_skill_id = 6;</code>
        * @return The avatarSkillId.
        */
       @java.lang.Override
@@ -710,7 +710,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return avatarSkillId_;
       }
       /**
-       * <code>uint32 avatar_skill_id = 13;</code>
+       * <code>uint32 avatar_skill_id = 6;</code>
        * @param value The avatarSkillId to set.
        * @return This builder for chaining.
        */
@@ -721,7 +721,7 @@ public final class AvatarSkillUpgradeRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 avatar_skill_id = 13;</code>
+       * <code>uint32 avatar_skill_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarSkillId() {
@@ -798,9 +798,9 @@ public final class AvatarSkillUpgradeRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\033AvatarSkillUpgradeRsp.proto\"|\n\025AvatarS" +
-      "killUpgradeRsp\022\023\n\013avatar_guid\030\013 \001(\004\022\021\n\to" +
-      "ld_level\030\003 \001(\r\022\021\n\tcur_level\030\005 \001(\r\022\017\n\007ret" +
-      "code\030\n \001(\005\022\027\n\017avatar_skill_id\030\r \001(\rB<\n\031e" +
+      "killUpgradeRsp\022\023\n\013avatar_guid\030\017 \001(\004\022\021\n\to" +
+      "ld_level\030\n \001(\r\022\021\n\tcur_level\030\016 \001(\r\022\017\n\007ret" +
+      "code\030\013 \001(\005\022\027\n\017avatar_skill_id\030\006 \001(\rB<\n\031e" +
       "mu.grasscutter.net.protoB\037AvatarSkillUpg" +
       "radeRspOuterClassb\006proto3"
     };

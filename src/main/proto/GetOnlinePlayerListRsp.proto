@@ -6,7 +6,7 @@ option java_outer_classname = "GetOnlinePlayerListRspOuterClass";
 import "OnlinePlayerInfo.proto";
 
 message GetOnlinePlayerListRsp {
-	repeated OnlinePlayerInfo player_info_list = 15;
-	uint32 param = 8;
-	int32 retcode = 1;
+	repeated OnlinePlayerInfo player_info_list = 7;
+	uint32 param = 12;
+	int32 retcode = 10;
 }

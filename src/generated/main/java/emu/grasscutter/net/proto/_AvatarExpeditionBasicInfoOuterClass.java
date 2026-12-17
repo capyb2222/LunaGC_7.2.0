@@ -19,7 +19,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float shorten_ratio = 1;</code>
+     * <code>float shorten_ratio = 5;</code>
      * @return The shortenRatio.
      */
     float getShortenRatio();
@@ -31,13 +31,13 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
     int getHourTime();
 
     /**
-     * <code>uint32 exp_id = 5;</code>
+     * <code>uint32 exp_id = 6;</code>
      * @return The expId.
      */
     int getExpId();
 
     /**
-     * <code>uint64 avatar_guid = 13;</code>
+     * <code>uint64 avatar_guid = 3;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
@@ -87,12 +87,17 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 13: {
+            case 24: {
+
+              avatarGuid_ = input.readUInt64();
+              break;
+            }
+            case 45: {
 
               shortenRatio_ = input.readFloat();
               break;
             }
-            case 40: {
+            case 48: {
 
               expId_ = input.readUInt32();
               break;
@@ -100,11 +105,6 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
             case 96: {
 
               hourTime_ = input.readUInt32();
-              break;
-            }
-            case 104: {
-
-              avatarGuid_ = input.readUInt64();
               break;
             }
             default: {
@@ -139,10 +139,10 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
               emu.grasscutter.net.proto._AvatarExpeditionBasicInfoOuterClass._AvatarExpeditionBasicInfo.class, emu.grasscutter.net.proto._AvatarExpeditionBasicInfoOuterClass._AvatarExpeditionBasicInfo.Builder.class);
     }
 
-    public static final int SHORTEN_RATIO_FIELD_NUMBER = 1;
+    public static final int SHORTEN_RATIO_FIELD_NUMBER = 5;
     private float shortenRatio_;
     /**
-     * <code>float shorten_ratio = 1;</code>
+     * <code>float shorten_ratio = 5;</code>
      * @return The shortenRatio.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
       return hourTime_;
     }
 
-    public static final int EXP_ID_FIELD_NUMBER = 5;
+    public static final int EXP_ID_FIELD_NUMBER = 6;
     private int expId_;
     /**
-     * <code>uint32 exp_id = 5;</code>
+     * <code>uint32 exp_id = 6;</code>
      * @return The expId.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
       return expId_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 3;
     private long avatarGuid_;
     /**
-     * <code>uint64 avatar_guid = 13;</code>
+     * <code>uint64 avatar_guid = 3;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -197,17 +197,17 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(3, avatarGuid_);
+      }
       if (shortenRatio_ != 0F) {
-        output.writeFloat(1, shortenRatio_);
+        output.writeFloat(5, shortenRatio_);
       }
       if (expId_ != 0) {
-        output.writeUInt32(5, expId_);
+        output.writeUInt32(6, expId_);
       }
       if (hourTime_ != 0) {
         output.writeUInt32(12, hourTime_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(13, avatarGuid_);
       }
       unknownFields.writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(3, avatarGuid_);
+      }
       if (shortenRatio_ != 0F) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, shortenRatio_);
+          .computeFloatSize(5, shortenRatio_);
       }
       if (expId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, expId_);
+          .computeUInt32Size(6, expId_);
       }
       if (hourTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, hourTime_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, avatarGuid_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -541,7 +541,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
 
       private float shortenRatio_ ;
       /**
-       * <code>float shorten_ratio = 1;</code>
+       * <code>float shorten_ratio = 5;</code>
        * @return The shortenRatio.
        */
       @java.lang.Override
@@ -549,7 +549,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
         return shortenRatio_;
       }
       /**
-       * <code>float shorten_ratio = 1;</code>
+       * <code>float shorten_ratio = 5;</code>
        * @param value The shortenRatio to set.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
         return this;
       }
       /**
-       * <code>float shorten_ratio = 1;</code>
+       * <code>float shorten_ratio = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearShortenRatio() {
@@ -603,7 +603,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
 
       private int expId_ ;
       /**
-       * <code>uint32 exp_id = 5;</code>
+       * <code>uint32 exp_id = 6;</code>
        * @return The expId.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
         return expId_;
       }
       /**
-       * <code>uint32 exp_id = 5;</code>
+       * <code>uint32 exp_id = 6;</code>
        * @param value The expId to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 exp_id = 5;</code>
+       * <code>uint32 exp_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpId() {
@@ -634,7 +634,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -642,7 +642,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -653,7 +653,7 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -731,8 +731,8 @@ public final class _AvatarExpeditionBasicInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n _AvatarExpeditionBasicInfo.proto\"k\n\032_A" +
       "vatarExpeditionBasicInfo\022\025\n\rshorten_rati" +
-      "o\030\001 \001(\002\022\021\n\thour_time\030\014 \001(\r\022\016\n\006exp_id\030\005 \001" +
-      "(\r\022\023\n\013avatar_guid\030\r \001(\004BA\n\031emu.grasscutt" +
+      "o\030\005 \001(\002\022\021\n\thour_time\030\014 \001(\r\022\016\n\006exp_id\030\006 \001" +
+      "(\r\022\023\n\013avatar_guid\030\003 \001(\004BA\n\031emu.grasscutt" +
       "er.net.protoB$_AvatarExpeditionBasicInfo" +
       "OuterClassb\006proto3"
     };

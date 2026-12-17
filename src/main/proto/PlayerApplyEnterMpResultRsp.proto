@@ -4,8 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "PlayerApplyEnterMpResultRspOuterClass";
 
 message PlayerApplyEnterMpResultRsp {
-	uint32 param = 1;
+	uint32 param = 8;
 	bool is_agreed = 6;
-	uint32 apply_uid = 11;
-	int32 retcode = 15;
+	uint32 apply_uid = 4;
+	int32 retcode = 13;
 }

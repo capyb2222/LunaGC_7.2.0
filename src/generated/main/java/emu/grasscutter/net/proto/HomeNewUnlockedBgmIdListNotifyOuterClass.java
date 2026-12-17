@@ -19,17 +19,17 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return A list containing the newUnlockedBgmIdList.
      */
     java.util.List<java.lang.Integer> getNewUnlockedBgmIdListList();
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return The count of newUnlockedBgmIdList.
      */
     int getNewUnlockedBgmIdListCount();
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The newUnlockedBgmIdList at the given index.
      */
@@ -82,7 +82,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
+            case 72: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 newUnlockedBgmIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -90,7 +90,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
               newUnlockedBgmIdList_.addInt(input.readUInt32());
               break;
             }
-            case 34: {
+            case 74: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -138,10 +138,10 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
               emu.grasscutter.net.proto.HomeNewUnlockedBgmIdListNotifyOuterClass.HomeNewUnlockedBgmIdListNotify.class, emu.grasscutter.net.proto.HomeNewUnlockedBgmIdListNotifyOuterClass.HomeNewUnlockedBgmIdListNotify.Builder.class);
     }
 
-    public static final int NEW_UNLOCKED_BGM_ID_LIST_FIELD_NUMBER = 4;
+    public static final int NEW_UNLOCKED_BGM_ID_LIST_FIELD_NUMBER = 9;
     private com.google.protobuf.Internal.IntList newUnlockedBgmIdList_;
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return A list containing the newUnlockedBgmIdList.
      */
     @java.lang.Override
@@ -150,14 +150,14 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
       return newUnlockedBgmIdList_;
     }
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return The count of newUnlockedBgmIdList.
      */
     public int getNewUnlockedBgmIdListCount() {
       return newUnlockedBgmIdList_.size();
     }
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The newUnlockedBgmIdList at the given index.
      */
@@ -182,7 +182,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (getNewUnlockedBgmIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(newUnlockedBgmIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < newUnlockedBgmIdList_.size(); i++) {
@@ -506,7 +506,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @return A list containing the newUnlockedBgmIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -515,14 +515,14 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
                  java.util.Collections.unmodifiableList(newUnlockedBgmIdList_) : newUnlockedBgmIdList_;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @return The count of newUnlockedBgmIdList.
        */
       public int getNewUnlockedBgmIdListCount() {
         return newUnlockedBgmIdList_.size();
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param index The index of the element to return.
        * @return The newUnlockedBgmIdList at the given index.
        */
@@ -530,7 +530,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
         return newUnlockedBgmIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The newUnlockedBgmIdList to set.
        * @return This builder for chaining.
@@ -543,7 +543,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param value The newUnlockedBgmIdList to add.
        * @return This builder for chaining.
        */
@@ -554,7 +554,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param values The newUnlockedBgmIdList to add.
        * @return This builder for chaining.
        */
@@ -567,7 +567,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearNewUnlockedBgmIdList() {
@@ -645,7 +645,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n$HomeNewUnlockedBgmIdListNotify.proto\"B" +
       "\n\036HomeNewUnlockedBgmIdListNotify\022 \n\030new_" +
-      "unlocked_bgm_id_list\030\004 \003(\rBE\n\031emu.grassc" +
+      "unlocked_bgm_id_list\030\t \003(\rBE\n\031emu.grassc" +
       "utter.net.protoB(HomeNewUnlockedBgmIdLis" +
       "tNotifyOuterClassb\006proto3"
     };

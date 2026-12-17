@@ -25,25 +25,25 @@ public final class NatlanArenaDetailInfoOuterClass {
     int getIcmhjlaaeoi();
 
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ> 
         getLevelInfoListList();
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ getLevelInfoList(int index);
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -95,18 +95,18 @@ public final class NatlanArenaDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 18: {
+            case 56: {
+
+              icmhjlaaeoi_ = input.readUInt32();
+              break;
+            }
+            case 122: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ>();
                 mutable_bitField0_ |= 0x00000001;
               }
               levelInfoList_.add(
                   input.readMessage(emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.parser(), extensionRegistry));
-              break;
-            }
-            case 56: {
-
-              icmhjlaaeoi_ = input.readUInt32();
               break;
             }
             default: {
@@ -155,17 +155,17 @@ public final class NatlanArenaDetailInfoOuterClass {
       return icmhjlaaeoi_;
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 2;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 15;
     private java.util.List<emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ> levelInfoList_;
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJOrBuilder> 
@@ -173,21 +173,21 @@ public final class NatlanArenaDetailInfoOuterClass {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+     * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJOrBuilder getLevelInfoListOrBuilder(
@@ -209,11 +209,11 @@ public final class NatlanArenaDetailInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(2, levelInfoList_.get(i));
-      }
       if (icmhjlaaeoi_ != 0) {
         output.writeUInt32(7, icmhjlaaeoi_);
+      }
+      for (int i = 0; i < levelInfoList_.size(); i++) {
+        output.writeMessage(15, levelInfoList_.get(i));
       }
       unknownFields.writeTo(output);
     }
@@ -224,13 +224,13 @@ public final class NatlanArenaDetailInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < levelInfoList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, levelInfoList_.get(i));
-      }
       if (icmhjlaaeoi_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, icmhjlaaeoi_);
+      }
+      for (int i = 0; i < levelInfoList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, levelInfoList_.get(i));
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -598,7 +598,7 @@ public final class NatlanArenaDetailInfoOuterClass {
           emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ, emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder, emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -608,7 +608,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -628,7 +628,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ value) {
@@ -645,7 +645,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder builderForValue) {
@@ -659,7 +659,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ value) {
         if (levelInfoListBuilder_ == null) {
@@ -675,7 +675,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ value) {
@@ -692,7 +692,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder builderForValue) {
@@ -706,7 +706,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder builderForValue) {
@@ -720,7 +720,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ> values) {
@@ -735,7 +735,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -748,7 +748,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -761,14 +761,14 @@ public final class NatlanArenaDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder getLevelInfoListBuilder(
           int index) {
         return getLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -778,7 +778,7 @@ public final class NatlanArenaDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -789,14 +789,14 @@ public final class NatlanArenaDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder addLevelInfoListBuilder() {
         return getLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder addLevelInfoListBuilder(
           int index) {
@@ -804,7 +804,7 @@ public final class NatlanArenaDetailInfoOuterClass {
             index, emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .DHPCNLIFCNJ level_info_list = 2;</code>
+       * <code>repeated .DHPCNLIFCNJ level_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DHPCNLIFCNJOuterClass.DHPCNLIFCNJ.Builder> 
            getLevelInfoListBuilderList() {
@@ -893,7 +893,7 @@ public final class NatlanArenaDetailInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\033NatlanArenaDetailInfo.proto\032\021DHPCNLIFC" +
       "NJ.proto\"S\n\025NatlanArenaDetailInfo\022\023\n\013icm" +
-      "hjlaaeoi\030\007 \001(\r\022%\n\017level_info_list\030\002 \003(\0132" +
+      "hjlaaeoi\030\007 \001(\r\022%\n\017level_info_list\030\017 \003(\0132" +
       "\014.DHPCNLIFCNJB<\n\031emu.grasscutter.net.pro" +
       "toB\037NatlanArenaDetailInfoOuterClassb\006pro" +
       "to3"

@@ -19,7 +19,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool pdkdbgnjpdl = 8;</code>
+     * <code>bool pdkdbgnjpdl = 7;</code>
      * @return The pdkdbgnjpdl.
      */
     boolean getPdkdbgnjpdl();
@@ -135,7 +135,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
               killEliteMonsterNum_ = input.readUInt32();
               break;
             }
-            case 64: {
+            case 56: {
 
               pdkdbgnjpdl_ = input.readBool();
               break;
@@ -172,10 +172,10 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
               emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo.class, emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo.Builder.class);
     }
 
-    public static final int PDKDBGNJPDL_FIELD_NUMBER = 8;
+    public static final int PDKDBGNJPDL_FIELD_NUMBER = 7;
     private boolean pdkdbgnjpdl_;
     /**
-     * <code>bool pdkdbgnjpdl = 8;</code>
+     * <code>bool pdkdbgnjpdl = 7;</code>
      * @return The pdkdbgnjpdl.
      */
     @java.lang.Override
@@ -282,7 +282,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
         output.writeUInt32(6, killEliteMonsterNum_);
       }
       if (pdkdbgnjpdl_ != false) {
-        output.writeBool(8, pdkdbgnjpdl_);
+        output.writeBool(7, pdkdbgnjpdl_);
       }
       unknownFields.writeTo(output);
     }
@@ -319,7 +319,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
       }
       if (pdkdbgnjpdl_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, pdkdbgnjpdl_);
+          .computeBoolSize(7, pdkdbgnjpdl_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -657,7 +657,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
 
       private boolean pdkdbgnjpdl_ ;
       /**
-       * <code>bool pdkdbgnjpdl = 8;</code>
+       * <code>bool pdkdbgnjpdl = 7;</code>
        * @return The pdkdbgnjpdl.
        */
       @java.lang.Override
@@ -665,7 +665,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
         return pdkdbgnjpdl_;
       }
       /**
-       * <code>bool pdkdbgnjpdl = 8;</code>
+       * <code>bool pdkdbgnjpdl = 7;</code>
        * @param value The pdkdbgnjpdl to set.
        * @return This builder for chaining.
        */
@@ -676,7 +676,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool pdkdbgnjpdl = 8;</code>
+       * <code>bool pdkdbgnjpdl = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPdkdbgnjpdl() {
@@ -940,7 +940,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\"CrystalLinkDungeonSettleInfo.proto\"\311\001\n" +
       "\034CrystalLinkDungeonSettleInfo\022\023\n\013pdkdbgn" +
-      "jpdl\030\010 \001(\010\022\025\n\rdifficulty_id\030\002 \001(\r\022\036\n\026kil" +
+      "jpdl\030\007 \001(\010\022\025\n\rdifficulty_id\030\002 \001(\r\022\036\n\026kil" +
       "l_elite_monster_num\030\006 \001(\r\022\037\n\027kill_normal" +
       "_mosnter_num\030\005 \001(\r\022\025\n\ris_new_record\030\004 \001(" +
       "\010\022\020\n\010level_id\030\001 \001(\r\022\023\n\013final_score\030\003 \001(\r" +

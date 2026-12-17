@@ -7,6 +7,6 @@ import "Uint32Pair.proto";
 
 message _UpgradeToBonusFacilityRevenueBuffInfo {
 	uint32 MPPNKBJHBOK = 7;
-	bool NHLOILJDDIP = 9;
-	repeated Uint32Pair ICLJFFNOEHF = 20000;
+	bool NHLOILJDDIP = 4;
+	repeated Uint32Pair ICLJFFNOEHF = 6;
 }

@@ -37,7 +37,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
     int getJOELLBHNGDL();
 
     /**
-     * <code>uint32 qte_count = 9;</code>
+     * <code>uint32 qte_count = 11;</code>
      * @return The qteCount.
      */
     int getQteCount();
@@ -109,13 +109,13 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
         int index);
 
     /**
-     * <code>uint32 score = 1;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 12;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -168,19 +168,19 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 24: {
 
               score_ = input.readUInt32();
               break;
             }
-            case 64: {
-
-              isNewRecord_ = input.readBool();
-              break;
-            }
-            case 72: {
+            case 88: {
 
               qteCount_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              isNewRecord_ = input.readBool();
               break;
             }
             case 104: {
@@ -302,10 +302,10 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
       return jOELLBHNGDL_;
     }
 
-    public static final int QTE_COUNT_FIELD_NUMBER = 9;
+    public static final int QTE_COUNT_FIELD_NUMBER = 11;
     private int qteCount_;
     /**
-     * <code>uint32 qte_count = 9;</code>
+     * <code>uint32 qte_count = 11;</code>
      * @return The qteCount.
      */
     @java.lang.Override
@@ -426,10 +426,10 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
       return kHEMPDGCLGG_.get(index);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 1;
+    public static final int SCORE_FIELD_NUMBER = 3;
     private int score_;
     /**
-     * <code>uint32 score = 1;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -437,10 +437,10 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
       return score_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 12;
     private boolean isNewRecord_;
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 12;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -463,13 +463,13 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (score_ != 0) {
-        output.writeUInt32(1, score_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(8, isNewRecord_);
+        output.writeUInt32(3, score_);
       }
       if (qteCount_ != 0) {
-        output.writeUInt32(9, qteCount_);
+        output.writeUInt32(11, qteCount_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(12, isNewRecord_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(13, levelId_);
@@ -506,15 +506,15 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
       size = 0;
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, score_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isNewRecord_);
+          .computeUInt32Size(3, score_);
       }
       if (qteCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, qteCount_);
+          .computeUInt32Size(11, qteCount_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isNewRecord_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1094,7 +1094,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
 
       private int qteCount_ ;
       /**
-       * <code>uint32 qte_count = 9;</code>
+       * <code>uint32 qte_count = 11;</code>
        * @return The qteCount.
        */
       @java.lang.Override
@@ -1102,7 +1102,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
         return qteCount_;
       }
       /**
-       * <code>uint32 qte_count = 9;</code>
+       * <code>uint32 qte_count = 11;</code>
        * @param value The qteCount to set.
        * @return This builder for chaining.
        */
@@ -1113,7 +1113,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 qte_count = 9;</code>
+       * <code>uint32 qte_count = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearQteCount() {
@@ -1698,7 +1698,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 1;</code>
+       * <code>uint32 score = 3;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -1706,7 +1706,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
         return score_;
       }
       /**
-       * <code>uint32 score = 1;</code>
+       * <code>uint32 score = 3;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -1717,7 +1717,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 score = 1;</code>
+       * <code>uint32 score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -1729,7 +1729,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 12;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -1737,7 +1737,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 12;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -1748,7 +1748,7 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -1828,11 +1828,11 @@ public final class _LoliGolfDungeonSettleInfoOuterClass {
       "32Pair.proto\"\242\002\n\032_LoliGolfDungeonSettleI" +
       "nfo\022\025\n\013BMMIKCIJLHN\030\244\234\001 \001(\r\022\025\n\013FHKOLIDKNB" +
       "A\030\242\234\001 \001(\r\022\025\n\013JOELLBHNGDL\030\243\234\001 \001(\r\022\021\n\tqte_" +
-      "count\030\t \001(\r\022\020\n\010level_id\030\r \001(\r\022\025\n\013IDJGDOG" +
+      "count\030\013 \001(\r\022\020\n\010level_id\030\r \001(\r\022\025\n\013IDJGDOG" +
       "IJFE\030\247\234\001 \001(\r\022\"\n\013NKOOPGKMHEK\030\240\234\001 \003(\0132\013.Ui" +
       "nt32Pair\022\025\n\013AFOELHPKJOP\030\245\234\001 \001(\r\022\"\n\013KHEMP" +
-      "DGCLGG\030\241\234\001 \003(\0132\013.Uint32Pair\022\r\n\005score\030\001 \001" +
-      "(\r\022\025\n\ris_new_record\030\010 \001(\010BA\n\031emu.grasscu" +
+      "DGCLGG\030\241\234\001 \003(\0132\013.Uint32Pair\022\r\n\005score\030\003 \001" +
+      "(\r\022\025\n\ris_new_record\030\014 \001(\010BA\n\031emu.grasscu" +
       "tter.net.protoB$_LoliGolfDungeonSettleIn" +
       "foOuterClassb\006proto3"
     };

@@ -19,13 +19,13 @@ public final class FurnitureMakeStartReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 make_id = 5;</code>
+     * <code>uint32 make_id = 11;</code>
      * @return The makeId.
      */
     int getMakeId();
 
     /**
-     * <code>uint32 avatar_id = 3;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -75,12 +75,12 @@ public final class FurnitureMakeStartReqOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 8: {
 
               avatarId_ = input.readUInt32();
               break;
             }
-            case 40: {
+            case 88: {
 
               makeId_ = input.readUInt32();
               break;
@@ -117,10 +117,10 @@ public final class FurnitureMakeStartReqOuterClass {
               emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq.class, emu.grasscutter.net.proto.FurnitureMakeStartReqOuterClass.FurnitureMakeStartReq.Builder.class);
     }
 
-    public static final int MAKE_ID_FIELD_NUMBER = 5;
+    public static final int MAKE_ID_FIELD_NUMBER = 11;
     private int makeId_;
     /**
-     * <code>uint32 make_id = 5;</code>
+     * <code>uint32 make_id = 11;</code>
      * @return The makeId.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class FurnitureMakeStartReqOuterClass {
       return makeId_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 3;
+    public static final int AVATAR_ID_FIELD_NUMBER = 1;
     private int avatarId_;
     /**
-     * <code>uint32 avatar_id = 3;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class FurnitureMakeStartReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarId_ != 0) {
-        output.writeUInt32(3, avatarId_);
+        output.writeUInt32(1, avatarId_);
       }
       if (makeId_ != 0) {
-        output.writeUInt32(5, makeId_);
+        output.writeUInt32(11, makeId_);
       }
       unknownFields.writeTo(output);
     }
@@ -170,11 +170,11 @@ public final class FurnitureMakeStartReqOuterClass {
       size = 0;
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, avatarId_);
+          .computeUInt32Size(1, avatarId_);
       }
       if (makeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, makeId_);
+          .computeUInt32Size(11, makeId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class FurnitureMakeStartReqOuterClass {
 
       private int makeId_ ;
       /**
-       * <code>uint32 make_id = 5;</code>
+       * <code>uint32 make_id = 11;</code>
        * @return The makeId.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class FurnitureMakeStartReqOuterClass {
         return makeId_;
       }
       /**
-       * <code>uint32 make_id = 5;</code>
+       * <code>uint32 make_id = 11;</code>
        * @param value The makeId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class FurnitureMakeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 make_id = 5;</code>
+       * <code>uint32 make_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearMakeId() {
@@ -491,7 +491,7 @@ public final class FurnitureMakeStartReqOuterClass {
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class FurnitureMakeStartReqOuterClass {
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class FurnitureMakeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -587,8 +587,8 @@ public final class FurnitureMakeStartReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\033FurnitureMakeStartReq.proto\";\n\025Furnitu" +
-      "reMakeStartReq\022\017\n\007make_id\030\005 \001(\r\022\021\n\tavata" +
-      "r_id\030\003 \001(\rB<\n\031emu.grasscutter.net.protoB" +
+      "reMakeStartReq\022\017\n\007make_id\030\013 \001(\r\022\021\n\tavata" +
+      "r_id\030\001 \001(\rB<\n\031emu.grasscutter.net.protoB" +
       "\037FurnitureMakeStartReqOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

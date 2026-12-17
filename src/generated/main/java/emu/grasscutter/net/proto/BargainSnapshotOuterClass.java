@@ -31,13 +31,13 @@ public final class BargainSnapshotOuterClass {
     int getBalopachcdb();
 
     /**
-     * <code>uint32 bargain_id = 8;</code>
+     * <code>uint32 bargain_id = 13;</code>
      * @return The bargainId.
      */
     int getBargainId();
 
     /**
-     * <code>int32 cur_mood = 11;</code>
+     * <code>int32 cur_mood = 10;</code>
      * @return The curMood.
      */
     int getCurMood();
@@ -87,14 +87,14 @@ public final class BargainSnapshotOuterClass {
             case 0:
               done = true;
               break;
-            case 64: {
-
-              bargainId_ = input.readUInt32();
-              break;
-            }
-            case 88: {
+            case 80: {
 
               curMood_ = input.readInt32();
+              break;
+            }
+            case 104: {
+
+              bargainId_ = input.readUInt32();
               break;
             }
             case 400000: {
@@ -161,10 +161,10 @@ public final class BargainSnapshotOuterClass {
       return balopachcdb_;
     }
 
-    public static final int BARGAIN_ID_FIELD_NUMBER = 8;
+    public static final int BARGAIN_ID_FIELD_NUMBER = 13;
     private int bargainId_;
     /**
-     * <code>uint32 bargain_id = 8;</code>
+     * <code>uint32 bargain_id = 13;</code>
      * @return The bargainId.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class BargainSnapshotOuterClass {
       return bargainId_;
     }
 
-    public static final int CUR_MOOD_FIELD_NUMBER = 11;
+    public static final int CUR_MOOD_FIELD_NUMBER = 10;
     private int curMood_;
     /**
-     * <code>int32 cur_mood = 11;</code>
+     * <code>int32 cur_mood = 10;</code>
      * @return The curMood.
      */
     @java.lang.Override
@@ -197,11 +197,11 @@ public final class BargainSnapshotOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bargainId_ != 0) {
-        output.writeUInt32(8, bargainId_);
-      }
       if (curMood_ != 0) {
-        output.writeInt32(11, curMood_);
+        output.writeInt32(10, curMood_);
+      }
+      if (bargainId_ != 0) {
+        output.writeUInt32(13, bargainId_);
       }
       if (iocnpjjnhld_ != 0) {
         output.writeUInt32(50000, iocnpjjnhld_);
@@ -218,13 +218,13 @@ public final class BargainSnapshotOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (bargainId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, bargainId_);
-      }
       if (curMood_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, curMood_);
+          .computeInt32Size(10, curMood_);
+      }
+      if (bargainId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, bargainId_);
       }
       if (iocnpjjnhld_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -600,7 +600,7 @@ public final class BargainSnapshotOuterClass {
 
       private int bargainId_ ;
       /**
-       * <code>uint32 bargain_id = 8;</code>
+       * <code>uint32 bargain_id = 13;</code>
        * @return The bargainId.
        */
       @java.lang.Override
@@ -608,7 +608,7 @@ public final class BargainSnapshotOuterClass {
         return bargainId_;
       }
       /**
-       * <code>uint32 bargain_id = 8;</code>
+       * <code>uint32 bargain_id = 13;</code>
        * @param value The bargainId to set.
        * @return This builder for chaining.
        */
@@ -619,7 +619,7 @@ public final class BargainSnapshotOuterClass {
         return this;
       }
       /**
-       * <code>uint32 bargain_id = 8;</code>
+       * <code>uint32 bargain_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearBargainId() {
@@ -631,7 +631,7 @@ public final class BargainSnapshotOuterClass {
 
       private int curMood_ ;
       /**
-       * <code>int32 cur_mood = 11;</code>
+       * <code>int32 cur_mood = 10;</code>
        * @return The curMood.
        */
       @java.lang.Override
@@ -639,7 +639,7 @@ public final class BargainSnapshotOuterClass {
         return curMood_;
       }
       /**
-       * <code>int32 cur_mood = 11;</code>
+       * <code>int32 cur_mood = 10;</code>
        * @param value The curMood to set.
        * @return This builder for chaining.
        */
@@ -650,7 +650,7 @@ public final class BargainSnapshotOuterClass {
         return this;
       }
       /**
-       * <code>int32 cur_mood = 11;</code>
+       * <code>int32 cur_mood = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurMood() {
@@ -728,8 +728,8 @@ public final class BargainSnapshotOuterClass {
     java.lang.String[] descriptorData = {
       "\n\025BargainSnapshot.proto\"e\n\017BargainSnapsh" +
       "ot\022\025\n\013iocnpjjnhld\030\320\206\003 \001(\r\022\025\n\013balopachcdb" +
-      "\030\321\206\003 \001(\r\022\022\n\nbargain_id\030\010 \001(\r\022\020\n\010cur_mood" +
-      "\030\013 \001(\005B6\n\031emu.grasscutter.net.protoB\031Bar" +
+      "\030\321\206\003 \001(\r\022\022\n\nbargain_id\030\r \001(\r\022\020\n\010cur_mood" +
+      "\030\n \001(\005B6\n\031emu.grasscutter.net.protoB\031Bar" +
       "gainSnapshotOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -6,12 +6,12 @@ option java_outer_classname = "VehicleLocationInfoOuterClass";
 import "Vector.proto";
 
 message VehicleLocationInfo {
-	uint32 gadget_id = 13;
-	repeated uint32 uid_list = 11;
-	float max_hp = 9;
-	uint32 entity_id = 6;
-	Vector rot = 15;
-	uint32 owner_uid = 1;
-	Vector pos = 8;
-	float cur_hp = 5;
+	uint32 gadget_id = 4;
+	repeated uint32 uid_list = 8;
+	float max_hp = 7;
+	uint32 entity_id = 11;
+	Vector rot = 6;
+	uint32 owner_uid = 15;
+	Vector pos = 10;
+	float cur_hp = 2;
 }

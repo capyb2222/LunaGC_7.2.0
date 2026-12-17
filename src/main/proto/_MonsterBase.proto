@@ -8,6 +8,6 @@ import "DJNNMCLAEBL.proto";
 message _MonsterBase {
 	uint32 GNHNOINLCFC = 20002;
 	uint32 NLACIAJDIGD = 20001;
-	float NDAPJMNKOGL = 20003;
+	float NDAPJMNKOGL = 3;
 	repeated DJNNMCLAEBL EPPLNKCAPHJ = 20000;
 }

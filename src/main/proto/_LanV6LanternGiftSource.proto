@@ -8,9 +8,9 @@ import "FIEHCAPFKFI.proto";
 
 message _LanV6LanternGiftSource {
 	oneof detail {
-		FIEHCAPFKFI npc = 173;
-		EDLMACJNHGP player = 550;
+		FIEHCAPFKFI npc = 1271;
+		EDLMACJNHGP player = 1741;
 	}
-	fixed32 timestamp = 9;
-	fixed32 BNBMJMEHPLJ = 7;
+	fixed32 timestamp = 15;
+	fixed32 BNBMJMEHPLJ = 14;
 }

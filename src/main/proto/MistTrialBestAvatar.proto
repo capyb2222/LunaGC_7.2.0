@@ -6,7 +6,7 @@ option java_outer_classname = "MistTrialBestAvatarOuterClass";
 import "AvatarType.proto";
 
 message MistTrialBestAvatar {
-	uint32 avatar_id = 3;
-	uint32 costume_id = 11;
-	AvatarType avatar_type = 5;
+	uint32 avatar_id = 10;
+	uint32 costume_id = 6;
+	AvatarType avatar_type = 7;
 }

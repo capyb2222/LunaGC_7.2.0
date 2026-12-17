@@ -7,5 +7,5 @@ import "StoreType.proto";
 
 message StoreItemDelNotify {
 	StoreType store_type = 14;
-	repeated uint64 guid_list = 15;
+	repeated uint64 guid_list = 13;
 }

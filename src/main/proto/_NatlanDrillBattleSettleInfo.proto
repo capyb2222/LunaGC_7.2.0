@@ -4,10 +4,10 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "_NatlanDrillBattleSettleInfoOuterClass";
 
 message _NatlanDrillBattleSettleInfo {
-	bool is_new_record = 13;
-	uint32 level_id = 8;
-	uint32 difficulty = 3;
-	uint32 cost_time = 12;
-	repeated uint32 DLDAJAHOKNI = 20000;
-	uint32 CJNILLPKODC = 20001;
+	bool is_new_record = 7;
+	uint32 level_id = 13;
+	uint32 difficulty = 14;
+	uint32 cost_time = 2;
+	repeated uint32 DLDAJAHOKNI = 3;
+	uint32 CJNILLPKODC = 9;
 }

@@ -4,7 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "PlayerGetForceQuitBanInfoRspOuterClass";
 
 message PlayerGetForceQuitBanInfoRsp {
-	uint32 expire_time = 11;
-	uint32 match_id = 7;
-	int32 retcode = 6;
+	uint32 expire_time = 6;
+	uint32 match_id = 9;
+	int32 retcode = 11;
 }

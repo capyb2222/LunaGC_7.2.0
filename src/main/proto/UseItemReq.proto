@@ -4,10 +4,10 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "UseItemReqOuterClass";
 
 message UseItemReq {
-	uint32 option_idx = 4;
-	uint32 count = 9;
-	uint64 target_guid = 15;
-	uint64 guid = 6;
-	bool is_enter_mp_dungeon_team = 2;
-	repeated uint32 _option_idx_list = 1;
+	uint32 option_idx = 13;
+	uint32 count = 12;
+	uint64 target_guid = 6;
+	uint64 guid = 4;
+	bool is_enter_mp_dungeon_team = 14;
+	repeated uint32 _option_idx_list = 3;
 }

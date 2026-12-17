@@ -6,6 +6,6 @@ option java_outer_classname = "GetAllActivatedBargainDataRspOuterClass";
 import "BargainSnapshot.proto";
 
 message GetAllActivatedBargainDataRsp {
-	int32 retcode = 14;
-	repeated BargainSnapshot snapshot_list = 3;
+	int32 retcode = 15;
+	repeated BargainSnapshot snapshot_list = 1;
 }

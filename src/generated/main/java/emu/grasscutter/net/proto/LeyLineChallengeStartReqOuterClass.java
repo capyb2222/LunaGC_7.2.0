@@ -42,31 +42,31 @@ public final class LeyLineChallengeStartReqOuterClass {
     int getDifficulty();
 
     /**
-     * <code>bool EEEEIMKFKCL = 5;</code>
+     * <code>bool EEEEIMKFKCL = 14;</code>
      * @return The eEEEIMKFKCL.
      */
     boolean getEEEEIMKFKCL();
 
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> 
         getTeamListList();
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam getTeamList(int index);
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     int getTeamListCount();
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> 
         getTeamListOrBuilderList();
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder getTeamListOrBuilder(
         int index);
@@ -145,12 +145,12 @@ public final class LeyLineChallengeStartReqOuterClass {
               difficulty_ = input.readUInt32();
               break;
             }
-            case 40: {
+            case 112: {
 
               eEEEIMKFKCL_ = input.readBool();
               break;
             }
-            case 106: {
+            case 122: {
               if (!((mutable_bitField0_ & 0x00000002) != 0)) {
                 teamList_ = new java.util.ArrayList<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam>();
                 mutable_bitField0_ |= 0x00000002;
@@ -236,10 +236,10 @@ public final class LeyLineChallengeStartReqOuterClass {
       return difficulty_;
     }
 
-    public static final int EEEEIMKFKCL_FIELD_NUMBER = 5;
+    public static final int EEEEIMKFKCL_FIELD_NUMBER = 14;
     private boolean eEEEIMKFKCL_;
     /**
-     * <code>bool EEEEIMKFKCL = 5;</code>
+     * <code>bool EEEEIMKFKCL = 14;</code>
      * @return The eEEEIMKFKCL.
      */
     @java.lang.Override
@@ -247,17 +247,17 @@ public final class LeyLineChallengeStartReqOuterClass {
       return eEEEIMKFKCL_;
     }
 
-    public static final int TEAM_LIST_FIELD_NUMBER = 13;
+    public static final int TEAM_LIST_FIELD_NUMBER = 15;
     private java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> teamList_;
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> getTeamListList() {
       return teamList_;
     }
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> 
@@ -265,21 +265,21 @@ public final class LeyLineChallengeStartReqOuterClass {
       return teamList_;
     }
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     @java.lang.Override
     public int getTeamListCount() {
       return teamList_.size();
     }
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam getTeamList(int index) {
       return teamList_.get(index);
     }
     /**
-     * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+     * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder getTeamListOrBuilder(
@@ -313,10 +313,10 @@ public final class LeyLineChallengeStartReqOuterClass {
         output.writeUInt32(4, difficulty_);
       }
       if (eEEEIMKFKCL_ != false) {
-        output.writeBool(5, eEEEIMKFKCL_);
+        output.writeBool(14, eEEEIMKFKCL_);
       }
       for (int i = 0; i < teamList_.size(); i++) {
-        output.writeMessage(13, teamList_.get(i));
+        output.writeMessage(15, teamList_.get(i));
       }
       unknownFields.writeTo(output);
     }
@@ -347,11 +347,11 @@ public final class LeyLineChallengeStartReqOuterClass {
       }
       if (eEEEIMKFKCL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, eEEEIMKFKCL_);
+          .computeBoolSize(14, eEEEIMKFKCL_);
       }
       for (int i = 0; i < teamList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, teamList_.get(i));
+          .computeMessageSize(15, teamList_.get(i));
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -821,7 +821,7 @@ public final class LeyLineChallengeStartReqOuterClass {
 
       private boolean eEEEIMKFKCL_ ;
       /**
-       * <code>bool EEEEIMKFKCL = 5;</code>
+       * <code>bool EEEEIMKFKCL = 14;</code>
        * @return The eEEEIMKFKCL.
        */
       @java.lang.Override
@@ -829,7 +829,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return eEEEIMKFKCL_;
       }
       /**
-       * <code>bool EEEEIMKFKCL = 5;</code>
+       * <code>bool EEEEIMKFKCL = 14;</code>
        * @param value The eEEEIMKFKCL to set.
        * @return This builder for chaining.
        */
@@ -840,7 +840,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>bool EEEEIMKFKCL = 5;</code>
+       * <code>bool EEEEIMKFKCL = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearEEEEIMKFKCL() {
@@ -863,7 +863,7 @@ public final class LeyLineChallengeStartReqOuterClass {
           emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> teamListBuilder_;
 
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> getTeamListList() {
         if (teamListBuilder_ == null) {
@@ -873,7 +873,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         }
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public int getTeamListCount() {
         if (teamListBuilder_ == null) {
@@ -883,7 +883,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         }
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam getTeamList(int index) {
         if (teamListBuilder_ == null) {
@@ -893,7 +893,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         }
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder setTeamList(
           int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam value) {
@@ -910,7 +910,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder setTeamList(
           int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder builderForValue) {
@@ -924,7 +924,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder addTeamList(emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam value) {
         if (teamListBuilder_ == null) {
@@ -940,7 +940,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder addTeamList(
           int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam value) {
@@ -957,7 +957,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder addTeamList(
           emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder builderForValue) {
@@ -971,7 +971,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder addTeamList(
           int index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder builderForValue) {
@@ -985,7 +985,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder addAllTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam> values) {
@@ -1000,7 +1000,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder clearTeamList() {
         if (teamListBuilder_ == null) {
@@ -1013,7 +1013,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public Builder removeTeamList(int index) {
         if (teamListBuilder_ == null) {
@@ -1026,14 +1026,14 @@ public final class LeyLineChallengeStartReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder getTeamListBuilder(
           int index) {
         return getTeamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder getTeamListOrBuilder(
           int index) {
@@ -1043,7 +1043,7 @@ public final class LeyLineChallengeStartReqOuterClass {
         }
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeamOrBuilder> 
            getTeamListOrBuilderList() {
@@ -1054,14 +1054,14 @@ public final class LeyLineChallengeStartReqOuterClass {
         }
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder addTeamListBuilder() {
         return getTeamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.getDefaultInstance());
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder addTeamListBuilder(
           int index) {
@@ -1069,7 +1069,7 @@ public final class LeyLineChallengeStartReqOuterClass {
             index, emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.getDefaultInstance());
       }
       /**
-       * <code>repeated ._LeyLineChallengeTeam team_list = 13;</code>
+       * <code>repeated ._LeyLineChallengeTeam team_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._LeyLineChallengeTeamOuterClass._LeyLineChallengeTeam.Builder> 
            getTeamListBuilderList() {
@@ -1159,8 +1159,8 @@ public final class LeyLineChallengeStartReqOuterClass {
       "\n\036LeyLineChallengeStartReq.proto\032\033_LeyLi" +
       "neChallengeTeam.proto\"\203\001\n\030LeyLineChallen" +
       "geStartReq\022\023\n\013NKMEBMGFMLO\030\002 \003(\r\022\022\n\ndiffi" +
-      "culty\030\004 \001(\r\022\023\n\013EEEEIMKFKCL\030\005 \001(\010\022)\n\tteam" +
-      "_list\030\r \003(\0132\026._LeyLineChallengeTeamB?\n\031e" +
+      "culty\030\004 \001(\r\022\023\n\013EEEEIMKFKCL\030\016 \001(\010\022)\n\tteam" +
+      "_list\030\017 \003(\0132\026._LeyLineChallengeTeamB?\n\031e" +
       "mu.grasscutter.net.protoB\"LeyLineChallen" +
       "geStartReqOuterClassb\006proto3"
     };

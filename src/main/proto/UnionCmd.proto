@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "UnionCmdOuterClass";
 
 message UnionCmd {
-	bytes body = 14;
-	uint32 message_id = 2;
+	bytes body = 1;
+	uint32 message_id = 10;
 }

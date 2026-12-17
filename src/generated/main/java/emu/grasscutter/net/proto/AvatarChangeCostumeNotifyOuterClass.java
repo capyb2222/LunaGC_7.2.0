@@ -30,17 +30,17 @@ public final class AvatarChangeCostumeNotifyOuterClass {
     emu.grasscutter.net.proto._AvatarChangeCostumeReasonOuterClass._AvatarChangeCostumeReason getCostumeChangeReason();
 
     /**
-     * <code>.SceneEntityInfo entity_info = 10;</code>
+     * <code>.SceneEntityInfo entity_info = 7;</code>
      * @return Whether the entityInfo field is set.
      */
     boolean hasEntityInfo();
     /**
-     * <code>.SceneEntityInfo entity_info = 10;</code>
+     * <code>.SceneEntityInfo entity_info = 7;</code>
      * @return The entityInfo.
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getEntityInfo();
     /**
-     * <code>.SceneEntityInfo entity_info = 10;</code>
+     * <code>.SceneEntityInfo entity_info = 7;</code>
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityInfoOrBuilder();
   }
@@ -90,7 +90,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 82: {
+            case 58: {
               emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder subBuilder = null;
               if (entityInfo_ != null) {
                 subBuilder = entityInfo_.toBuilder();
@@ -160,10 +160,10 @@ public final class AvatarChangeCostumeNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto._AvatarChangeCostumeReasonOuterClass._AvatarChangeCostumeReason.UNRECOGNIZED : result;
     }
 
-    public static final int ENTITY_INFO_FIELD_NUMBER = 10;
+    public static final int ENTITY_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo entityInfo_;
     /**
-     * <code>.SceneEntityInfo entity_info = 10;</code>
+     * <code>.SceneEntityInfo entity_info = 7;</code>
      * @return Whether the entityInfo field is set.
      */
     @java.lang.Override
@@ -171,7 +171,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
       return entityInfo_ != null;
     }
     /**
-     * <code>.SceneEntityInfo entity_info = 10;</code>
+     * <code>.SceneEntityInfo entity_info = 7;</code>
      * @return The entityInfo.
      */
     @java.lang.Override
@@ -179,7 +179,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
       return entityInfo_ == null ? emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.getDefaultInstance() : entityInfo_;
     }
     /**
-     * <code>.SceneEntityInfo entity_info = 10;</code>
+     * <code>.SceneEntityInfo entity_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityInfoOrBuilder() {
@@ -201,7 +201,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityInfo_ != null) {
-        output.writeMessage(10, getEntityInfo());
+        output.writeMessage(7, getEntityInfo());
       }
       if (CostumeChangeReason_ != emu.grasscutter.net.proto._AvatarChangeCostumeReasonOuterClass._AvatarChangeCostumeReason._AvatarChangeCostumeReason_NONE.getNumber()) {
         output.writeEnum(15, CostumeChangeReason_);
@@ -217,7 +217,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
       size = 0;
       if (entityInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getEntityInfo());
+          .computeMessageSize(7, getEntityInfo());
       }
       if (CostumeChangeReason_ != emu.grasscutter.net.proto._AvatarChangeCostumeReasonOuterClass._AvatarChangeCostumeReason._AvatarChangeCostumeReason_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
@@ -575,14 +575,14 @@ public final class AvatarChangeCostumeNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> entityInfoBuilder_;
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        * @return Whether the entityInfo field is set.
        */
       public boolean hasEntityInfo() {
         return entityInfoBuilder_ != null || entityInfo_ != null;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        * @return The entityInfo.
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getEntityInfo() {
@@ -593,7 +593,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
         }
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        */
       public Builder setEntityInfo(emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
         if (entityInfoBuilder_ == null) {
@@ -609,7 +609,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        */
       public Builder setEntityInfo(
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder builderForValue) {
@@ -623,7 +623,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        */
       public Builder mergeEntityInfo(emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
         if (entityInfoBuilder_ == null) {
@@ -641,7 +641,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        */
       public Builder clearEntityInfo() {
         if (entityInfoBuilder_ == null) {
@@ -655,7 +655,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder getEntityInfoBuilder() {
         
@@ -663,7 +663,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
         return getEntityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityInfoOrBuilder() {
         if (entityInfoBuilder_ != null) {
@@ -674,7 +674,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
         }
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 10;</code>
+       * <code>.SceneEntityInfo entity_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> 
@@ -760,7 +760,7 @@ public final class AvatarChangeCostumeNotifyOuterClass {
       "EntityInfo.proto\032 _AvatarChangeCostumeRe" +
       "ason.proto\"\177\n\031AvatarChangeCostumeNotify\022" +
       ";\n\026_costume_change_reason\030\017 \001(\0162\033._Avata" +
-      "rChangeCostumeReason\022%\n\013entity_info\030\n \001(" +
+      "rChangeCostumeReason\022%\n\013entity_info\030\007 \001(" +
       "\0132\020.SceneEntityInfoB@\n\031emu.grasscutter.n" +
       "et.protoB#AvatarChangeCostumeNotifyOuter" +
       "Classb\006proto3"

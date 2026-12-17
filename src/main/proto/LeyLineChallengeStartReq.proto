@@ -8,6 +8,6 @@ import "_LeyLineChallengeTeam.proto";
 message LeyLineChallengeStartReq {
 	repeated uint32 NKMEBMGFMLO = 2;
 	uint32 difficulty = 4;
-	bool EEEEIMKFKCL = 5;
-	repeated _LeyLineChallengeTeam team_list = 13;
+	bool EEEEIMKFKCL = 14;
+	repeated _LeyLineChallengeTeam team_list = 15;
 }

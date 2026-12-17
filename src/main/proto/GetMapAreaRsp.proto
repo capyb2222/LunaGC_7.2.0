@@ -6,6 +6,6 @@ option java_outer_classname = "GetMapAreaRspOuterClass";
 import "MapAreaInfo.proto";
 
 message GetMapAreaRsp {
-	int32 retcode = 7;
-	repeated MapAreaInfo map_area_info_list = 6;
+	int32 retcode = 15;
+	repeated MapAreaInfo map_area_info_list = 9;
 }

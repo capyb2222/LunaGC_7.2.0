@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "ChooseCurAvatarTeamRspOuterClass";
 
 message ChooseCurAvatarTeamRsp {
-	uint32 cur_team_id = 2;
-	int32 retcode = 14;
+	uint32 cur_team_id = 15;
+	int32 retcode = 4;
 }

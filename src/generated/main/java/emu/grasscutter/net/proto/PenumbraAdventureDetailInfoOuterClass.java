@@ -19,17 +19,17 @@ public final class PenumbraAdventureDetailInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
      * @return Whether the flightGearInfo field is set.
      */
     boolean hasFlightGearInfo();
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
      * @return The flightGearInfo.
      */
     emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo getFlightGearInfo();
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
      */
     emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder();
 
@@ -151,7 +151,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
 
               break;
             }
-            case 400002: {
+            case 42: {
               emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo.Builder subBuilder = null;
               if (FlightGearInfo_ != null) {
                 subBuilder = FlightGearInfo_.toBuilder();
@@ -235,10 +235,10 @@ public final class PenumbraAdventureDetailInfoOuterClass {
               emu.grasscutter.net.proto.PenumbraAdventureDetailInfoOuterClass.PenumbraAdventureDetailInfo.class, emu.grasscutter.net.proto.PenumbraAdventureDetailInfoOuterClass.PenumbraAdventureDetailInfo.Builder.class);
     }
 
-    public static final int _FLIGHT_GEAR_INFO_FIELD_NUMBER = 50000;
+    public static final int _FLIGHT_GEAR_INFO_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo FlightGearInfo_;
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
      * @return Whether the flightGearInfo field is set.
      */
     @java.lang.Override
@@ -246,7 +246,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
       return FlightGearInfo_ != null;
     }
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
      * @return The flightGearInfo.
      */
     @java.lang.Override
@@ -254,7 +254,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
       return FlightGearInfo_ == null ? emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
     }
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
@@ -383,7 +383,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         output.writeMessage(1, getTargetShootingInfo());
       }
       if (FlightGearInfo_ != null) {
-        output.writeMessage(50000, getFlightGearInfo());
+        output.writeMessage(5, getFlightGearInfo());
       }
       if (cLJOHONMNEH_ != null) {
         output.writeMessage(50001, getCLJOHONMNEH());
@@ -409,7 +409,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
       }
       if (FlightGearInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(50000, getFlightGearInfo());
+          .computeMessageSize(5, getFlightGearInfo());
       }
       if (cLJOHONMNEH_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -804,14 +804,14 @@ public final class PenumbraAdventureDetailInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfoOrBuilder> FlightGearInfoBuilder_;
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        * @return Whether the flightGearInfo field is set.
        */
       public boolean hasFlightGearInfo() {
         return FlightGearInfoBuilder_ != null || FlightGearInfo_ != null;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        * @return The flightGearInfo.
        */
       public emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo getFlightGearInfo() {
@@ -822,7 +822,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         }
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        */
       public Builder setFlightGearInfo(emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo value) {
         if (FlightGearInfoBuilder_ == null) {
@@ -838,7 +838,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        */
       public Builder setFlightGearInfo(
           emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo.Builder builderForValue) {
@@ -852,7 +852,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        */
       public Builder mergeFlightGearInfo(emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo value) {
         if (FlightGearInfoBuilder_ == null) {
@@ -870,7 +870,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        */
       public Builder clearFlightGearInfo() {
         if (FlightGearInfoBuilder_ == null) {
@@ -884,7 +884,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        */
       public emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo.Builder getFlightGearInfoBuilder() {
         
@@ -892,7 +892,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         return getFlightGearInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        */
       public emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
         if (FlightGearInfoBuilder_ != null) {
@@ -903,7 +903,7 @@ public final class PenumbraAdventureDetailInfoOuterClass {
         }
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 50000;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto._PenumbraAdventureFlightGearInfoOuterClass._PenumbraAdventureFlightGearInfoOrBuilder> 
@@ -1465,16 +1465,16 @@ public final class PenumbraAdventureDetailInfoOuterClass {
       "NMMCFCPD.proto\032\021GBAOLFCECGM.proto\032\021HFLCF" +
       "LBGIKI.proto\032&_PenumbraAdventureFlightGe" +
       "arInfo.proto\032*_PenumbraAdventureTargetSh" +
-      "ootingInfo.proto\"\222\002\n\033PenumbraAdventureDe" +
-      "tailInfo\022>\n\021_flight_gear_info\030\320\206\003 \001(\0132!." +
-      "_PenumbraAdventureFlightGearInfo\022#\n\013CLJO" +
-      "HONMNEH\030\321\206\003 \001(\0132\014.APGNMMCFCPD\022#\n\013lkjafjo" +
-      "fkjf\030\322\206\003 \001(\0132\014.HFLCFLBGIKI\022D\n\025_target_sh" +
-      "ooting_info\030\001 \001(\0132%._PenumbraAdventureTa" +
-      "rgetShootingInfo\022#\n\013LLHAEBMBODJ\030\323\206\003 \001(\0132" +
-      "\014.GBAOLFCECGMBB\n\031emu.grasscutter.net.pro" +
-      "toB%PenumbraAdventureDetailInfoOuterClas" +
-      "sb\006proto3"
+      "ootingInfo.proto\"\220\002\n\033PenumbraAdventureDe" +
+      "tailInfo\022<\n\021_flight_gear_info\030\005 \001(\0132!._P" +
+      "enumbraAdventureFlightGearInfo\022#\n\013CLJOHO" +
+      "NMNEH\030\321\206\003 \001(\0132\014.APGNMMCFCPD\022#\n\013lkjafjofk" +
+      "jf\030\322\206\003 \001(\0132\014.HFLCFLBGIKI\022D\n\025_target_shoo" +
+      "ting_info\030\001 \001(\0132%._PenumbraAdventureTarg" +
+      "etShootingInfo\022#\n\013LLHAEBMBODJ\030\323\206\003 \001(\0132\014." +
+      "GBAOLFCECGMBB\n\031emu.grasscutter.net.proto" +
+      "B%PenumbraAdventureDetailInfoOuterClassb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

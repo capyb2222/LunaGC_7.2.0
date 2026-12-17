@@ -19,13 +19,13 @@ public final class AbilityIdentifierOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 local_id = 8;</code>
+     * <code>int32 local_id = 15;</code>
      * @return The localId.
      */
     int getLocalId();
 
     /**
-     * <code>uint32 instanced_modifier_id = 11;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     int getInstancedModifierId();
@@ -54,7 +54,7 @@ public final class AbilityIdentifierOuterClass {
     int getDLLKGHINFBJ();
 
     /**
-     * <code>uint32 instanced_ability_id = 7;</code>
+     * <code>uint32 instanced_ability_id = 9;</code>
      * @return The instancedAbilityId.
      */
     int getInstancedAbilityId();
@@ -111,19 +111,19 @@ public final class AbilityIdentifierOuterClass {
               fPDAONBEBHK_ = rawValue;
               break;
             }
-            case 56: {
+            case 72: {
 
               instancedAbilityId_ = input.readUInt32();
               break;
             }
-            case 64: {
-
-              localId_ = input.readInt32();
-              break;
-            }
-            case 88: {
+            case 96: {
 
               instancedModifierId_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              localId_ = input.readInt32();
               break;
             }
             case 160008: {
@@ -168,10 +168,10 @@ public final class AbilityIdentifierOuterClass {
               emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.class, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder.class);
     }
 
-    public static final int LOCAL_ID_FIELD_NUMBER = 8;
+    public static final int LOCAL_ID_FIELD_NUMBER = 15;
     private int localId_;
     /**
-     * <code>int32 local_id = 8;</code>
+     * <code>int32 local_id = 15;</code>
      * @return The localId.
      */
     @java.lang.Override
@@ -179,10 +179,10 @@ public final class AbilityIdentifierOuterClass {
       return localId_;
     }
 
-    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 11;
+    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 12;
     private int instancedModifierId_;
     /**
-     * <code>uint32 instanced_modifier_id = 11;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     @java.lang.Override
@@ -231,10 +231,10 @@ public final class AbilityIdentifierOuterClass {
       return dLLKGHINFBJ_;
     }
 
-    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 7;
+    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 9;
     private int instancedAbilityId_;
     /**
-     * <code>uint32 instanced_ability_id = 7;</code>
+     * <code>uint32 instanced_ability_id = 9;</code>
      * @return The instancedAbilityId.
      */
     @java.lang.Override
@@ -260,13 +260,13 @@ public final class AbilityIdentifierOuterClass {
         output.writeEnum(1, fPDAONBEBHK_);
       }
       if (instancedAbilityId_ != 0) {
-        output.writeUInt32(7, instancedAbilityId_);
-      }
-      if (localId_ != 0) {
-        output.writeInt32(8, localId_);
+        output.writeUInt32(9, instancedAbilityId_);
       }
       if (instancedModifierId_ != 0) {
-        output.writeUInt32(11, instancedModifierId_);
+        output.writeUInt32(12, instancedModifierId_);
+      }
+      if (localId_ != 0) {
+        output.writeInt32(15, localId_);
       }
       if (nBHCDKPBBOI_ != 0) {
         output.writeUInt32(20001, nBHCDKPBBOI_);
@@ -289,15 +289,15 @@ public final class AbilityIdentifierOuterClass {
       }
       if (instancedAbilityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, instancedAbilityId_);
-      }
-      if (localId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, localId_);
+          .computeUInt32Size(9, instancedAbilityId_);
       }
       if (instancedModifierId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, instancedModifierId_);
+          .computeUInt32Size(12, instancedModifierId_);
+      }
+      if (localId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, localId_);
       }
       if (nBHCDKPBBOI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -630,7 +630,7 @@ public final class AbilityIdentifierOuterClass {
 
       private int localId_ ;
       /**
-       * <code>int32 local_id = 8;</code>
+       * <code>int32 local_id = 15;</code>
        * @return The localId.
        */
       @java.lang.Override
@@ -638,7 +638,7 @@ public final class AbilityIdentifierOuterClass {
         return localId_;
       }
       /**
-       * <code>int32 local_id = 8;</code>
+       * <code>int32 local_id = 15;</code>
        * @param value The localId to set.
        * @return This builder for chaining.
        */
@@ -649,7 +649,7 @@ public final class AbilityIdentifierOuterClass {
         return this;
       }
       /**
-       * <code>int32 local_id = 8;</code>
+       * <code>int32 local_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocalId() {
@@ -661,7 +661,7 @@ public final class AbilityIdentifierOuterClass {
 
       private int instancedModifierId_ ;
       /**
-       * <code>uint32 instanced_modifier_id = 11;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @return The instancedModifierId.
        */
       @java.lang.Override
@@ -669,7 +669,7 @@ public final class AbilityIdentifierOuterClass {
         return instancedModifierId_;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 11;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @param value The instancedModifierId to set.
        * @return This builder for chaining.
        */
@@ -680,7 +680,7 @@ public final class AbilityIdentifierOuterClass {
         return this;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 11;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearInstancedModifierId() {
@@ -808,7 +808,7 @@ public final class AbilityIdentifierOuterClass {
 
       private int instancedAbilityId_ ;
       /**
-       * <code>uint32 instanced_ability_id = 7;</code>
+       * <code>uint32 instanced_ability_id = 9;</code>
        * @return The instancedAbilityId.
        */
       @java.lang.Override
@@ -816,7 +816,7 @@ public final class AbilityIdentifierOuterClass {
         return instancedAbilityId_;
       }
       /**
-       * <code>uint32 instanced_ability_id = 7;</code>
+       * <code>uint32 instanced_ability_id = 9;</code>
        * @param value The instancedAbilityId to set.
        * @return This builder for chaining.
        */
@@ -827,7 +827,7 @@ public final class AbilityIdentifierOuterClass {
         return this;
       }
       /**
-       * <code>uint32 instanced_ability_id = 7;</code>
+       * <code>uint32 instanced_ability_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearInstancedAbilityId() {
@@ -904,11 +904,11 @@ public final class AbilityIdentifierOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027AbilityIdentifier.proto\032\021LJGEHMILKEM.p" +
-      "roto\"\263\001\n\021AbilityIdentifier\022\020\n\010local_id\030\010" +
-      " \001(\005\022\035\n\025instanced_modifier_id\030\013 \001(\r\022!\n\013F" +
+      "roto\"\263\001\n\021AbilityIdentifier\022\020\n\010local_id\030\017" +
+      " \001(\005\022\035\n\025instanced_modifier_id\030\014 \001(\r\022!\n\013F" +
       "PDAONBEBHK\030\001 \001(\0162\014.LJGEHMILKEM\022\025\n\013NBHCDK" +
       "PBBOI\030\241\234\001 \001(\r\022\025\n\013DLLKGHINFBJ\030\242\234\001 \001(\r\022\034\n\024" +
-      "instanced_ability_id\030\007 \001(\rB8\n\031emu.grassc" +
+      "instanced_ability_id\030\t \001(\rB8\n\031emu.grassc" +
       "utter.net.protoB\033AbilityIdentifierOuterC" +
       "lassb\006proto3"
     };

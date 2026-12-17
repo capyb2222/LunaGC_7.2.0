@@ -19,13 +19,13 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_agreed = 4;</code>
+     * <code>bool is_agreed = 12;</code>
      * @return The isAgreed.
      */
     boolean getIsAgreed();
 
     /**
-     * <code>uint32 apply_uid = 8;</code>
+     * <code>uint32 apply_uid = 4;</code>
      * @return The applyUid.
      */
     int getApplyUid();
@@ -77,12 +77,12 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
               break;
             case 32: {
 
-              isAgreed_ = input.readBool();
+              applyUid_ = input.readUInt32();
               break;
             }
-            case 64: {
+            case 96: {
 
-              applyUid_ = input.readUInt32();
+              isAgreed_ = input.readBool();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
               emu.grasscutter.net.proto.PlayerApplyEnterMpResultReqOuterClass.PlayerApplyEnterMpResultReq.class, emu.grasscutter.net.proto.PlayerApplyEnterMpResultReqOuterClass.PlayerApplyEnterMpResultReq.Builder.class);
     }
 
-    public static final int IS_AGREED_FIELD_NUMBER = 4;
+    public static final int IS_AGREED_FIELD_NUMBER = 12;
     private boolean isAgreed_;
     /**
-     * <code>bool is_agreed = 4;</code>
+     * <code>bool is_agreed = 12;</code>
      * @return The isAgreed.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
       return isAgreed_;
     }
 
-    public static final int APPLY_UID_FIELD_NUMBER = 8;
+    public static final int APPLY_UID_FIELD_NUMBER = 4;
     private int applyUid_;
     /**
-     * <code>uint32 apply_uid = 8;</code>
+     * <code>uint32 apply_uid = 4;</code>
      * @return The applyUid.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isAgreed_ != false) {
-        output.writeBool(4, isAgreed_);
-      }
       if (applyUid_ != 0) {
-        output.writeUInt32(8, applyUid_);
+        output.writeUInt32(4, applyUid_);
+      }
+      if (isAgreed_ != false) {
+        output.writeBool(12, isAgreed_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (isAgreed_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isAgreed_);
-      }
       if (applyUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, applyUid_);
+          .computeUInt32Size(4, applyUid_);
+      }
+      if (isAgreed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isAgreed_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -461,7 +461,7 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
 
       private boolean isAgreed_ ;
       /**
-       * <code>bool is_agreed = 4;</code>
+       * <code>bool is_agreed = 12;</code>
        * @return The isAgreed.
        */
       @java.lang.Override
@@ -469,7 +469,7 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
         return isAgreed_;
       }
       /**
-       * <code>bool is_agreed = 4;</code>
+       * <code>bool is_agreed = 12;</code>
        * @param value The isAgreed to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
         return this;
       }
       /**
-       * <code>bool is_agreed = 4;</code>
+       * <code>bool is_agreed = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAgreed() {
@@ -492,7 +492,7 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
 
       private int applyUid_ ;
       /**
-       * <code>uint32 apply_uid = 8;</code>
+       * <code>uint32 apply_uid = 4;</code>
        * @return The applyUid.
        */
       @java.lang.Override
@@ -500,7 +500,7 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
         return applyUid_;
       }
       /**
-       * <code>uint32 apply_uid = 8;</code>
+       * <code>uint32 apply_uid = 4;</code>
        * @param value The applyUid to set.
        * @return This builder for chaining.
        */
@@ -511,7 +511,7 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 apply_uid = 8;</code>
+       * <code>uint32 apply_uid = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyUid() {
@@ -589,7 +589,7 @@ public final class PlayerApplyEnterMpResultReqOuterClass {
     java.lang.String[] descriptorData = {
       "\n!PlayerApplyEnterMpResultReq.proto\"C\n\033P" +
       "layerApplyEnterMpResultReq\022\021\n\tis_agreed\030" +
-      "\004 \001(\010\022\021\n\tapply_uid\030\010 \001(\rBB\n\031emu.grasscut" +
+      "\014 \001(\010\022\021\n\tapply_uid\030\004 \001(\rBB\n\031emu.grasscut" +
       "ter.net.protoB%PlayerApplyEnterMpResultR" +
       "eqOuterClassb\006proto3"
     };

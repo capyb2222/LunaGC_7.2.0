@@ -19,24 +19,24 @@ public final class MonsterAlertChangeNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 monster_entity_list = 5;</code>
+     * <code>repeated uint32 monster_entity_list = 1;</code>
      * @return A list containing the monsterEntityList.
      */
     java.util.List<java.lang.Integer> getMonsterEntityListList();
     /**
-     * <code>repeated uint32 monster_entity_list = 5;</code>
+     * <code>repeated uint32 monster_entity_list = 1;</code>
      * @return The count of monsterEntityList.
      */
     int getMonsterEntityListCount();
     /**
-     * <code>repeated uint32 monster_entity_list = 5;</code>
+     * <code>repeated uint32 monster_entity_list = 1;</code>
      * @param index The index of the element to return.
      * @return The monsterEntityList at the given index.
      */
     int getMonsterEntityList(int index);
 
     /**
-     * <code>uint32 is_alert = 10;</code>
+     * <code>uint32 is_alert = 4;</code>
      * @return The isAlert.
      */
     int getIsAlert();
@@ -94,12 +94,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-
-              avatarEntityId_ = input.readUInt32();
-              break;
-            }
-            case 40: {
+            case 8: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 monsterEntityList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -107,7 +102,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
               monsterEntityList_.addInt(input.readUInt32());
               break;
             }
-            case 42: {
+            case 10: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -120,7 +115,12 @@ public final class MonsterAlertChangeNotifyOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 80: {
+            case 16: {
+
+              avatarEntityId_ = input.readUInt32();
+              break;
+            }
+            case 32: {
 
               isAlert_ = input.readUInt32();
               break;
@@ -160,10 +160,10 @@ public final class MonsterAlertChangeNotifyOuterClass {
               emu.grasscutter.net.proto.MonsterAlertChangeNotifyOuterClass.MonsterAlertChangeNotify.class, emu.grasscutter.net.proto.MonsterAlertChangeNotifyOuterClass.MonsterAlertChangeNotify.Builder.class);
     }
 
-    public static final int MONSTER_ENTITY_LIST_FIELD_NUMBER = 5;
+    public static final int MONSTER_ENTITY_LIST_FIELD_NUMBER = 1;
     private com.google.protobuf.Internal.IntList monsterEntityList_;
     /**
-     * <code>repeated uint32 monster_entity_list = 5;</code>
+     * <code>repeated uint32 monster_entity_list = 1;</code>
      * @return A list containing the monsterEntityList.
      */
     @java.lang.Override
@@ -172,14 +172,14 @@ public final class MonsterAlertChangeNotifyOuterClass {
       return monsterEntityList_;
     }
     /**
-     * <code>repeated uint32 monster_entity_list = 5;</code>
+     * <code>repeated uint32 monster_entity_list = 1;</code>
      * @return The count of monsterEntityList.
      */
     public int getMonsterEntityListCount() {
       return monsterEntityList_.size();
     }
     /**
-     * <code>repeated uint32 monster_entity_list = 5;</code>
+     * <code>repeated uint32 monster_entity_list = 1;</code>
      * @param index The index of the element to return.
      * @return The monsterEntityList at the given index.
      */
@@ -188,10 +188,10 @@ public final class MonsterAlertChangeNotifyOuterClass {
     }
     private int monsterEntityListMemoizedSerializedSize = -1;
 
-    public static final int IS_ALERT_FIELD_NUMBER = 10;
+    public static final int IS_ALERT_FIELD_NUMBER = 4;
     private int isAlert_;
     /**
-     * <code>uint32 is_alert = 10;</code>
+     * <code>uint32 is_alert = 4;</code>
      * @return The isAlert.
      */
     @java.lang.Override
@@ -225,18 +225,18 @@ public final class MonsterAlertChangeNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (avatarEntityId_ != 0) {
-        output.writeUInt32(2, avatarEntityId_);
-      }
       if (getMonsterEntityListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(monsterEntityListMemoizedSerializedSize);
       }
       for (int i = 0; i < monsterEntityList_.size(); i++) {
         output.writeUInt32NoTag(monsterEntityList_.getInt(i));
       }
+      if (avatarEntityId_ != 0) {
+        output.writeUInt32(2, avatarEntityId_);
+      }
       if (isAlert_ != 0) {
-        output.writeUInt32(10, isAlert_);
+        output.writeUInt32(4, isAlert_);
       }
       unknownFields.writeTo(output);
     }
@@ -247,10 +247,6 @@ public final class MonsterAlertChangeNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (avatarEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, avatarEntityId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < monsterEntityList_.size(); i++) {
@@ -265,9 +261,13 @@ public final class MonsterAlertChangeNotifyOuterClass {
         }
         monsterEntityListMemoizedSerializedSize = dataSize;
       }
+      if (avatarEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, avatarEntityId_);
+      }
       if (isAlert_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, isAlert_);
+          .computeUInt32Size(4, isAlert_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -584,7 +584,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 monster_entity_list = 5;</code>
+       * <code>repeated uint32 monster_entity_list = 1;</code>
        * @return A list containing the monsterEntityList.
        */
       public java.util.List<java.lang.Integer>
@@ -593,14 +593,14 @@ public final class MonsterAlertChangeNotifyOuterClass {
                  java.util.Collections.unmodifiableList(monsterEntityList_) : monsterEntityList_;
       }
       /**
-       * <code>repeated uint32 monster_entity_list = 5;</code>
+       * <code>repeated uint32 monster_entity_list = 1;</code>
        * @return The count of monsterEntityList.
        */
       public int getMonsterEntityListCount() {
         return monsterEntityList_.size();
       }
       /**
-       * <code>repeated uint32 monster_entity_list = 5;</code>
+       * <code>repeated uint32 monster_entity_list = 1;</code>
        * @param index The index of the element to return.
        * @return The monsterEntityList at the given index.
        */
@@ -608,7 +608,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
         return monsterEntityList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 monster_entity_list = 5;</code>
+       * <code>repeated uint32 monster_entity_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The monsterEntityList to set.
        * @return This builder for chaining.
@@ -621,7 +621,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 monster_entity_list = 5;</code>
+       * <code>repeated uint32 monster_entity_list = 1;</code>
        * @param value The monsterEntityList to add.
        * @return This builder for chaining.
        */
@@ -632,7 +632,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 monster_entity_list = 5;</code>
+       * <code>repeated uint32 monster_entity_list = 1;</code>
        * @param values The monsterEntityList to add.
        * @return This builder for chaining.
        */
@@ -645,7 +645,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 monster_entity_list = 5;</code>
+       * <code>repeated uint32 monster_entity_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterEntityList() {
@@ -657,7 +657,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
 
       private int isAlert_ ;
       /**
-       * <code>uint32 is_alert = 10;</code>
+       * <code>uint32 is_alert = 4;</code>
        * @return The isAlert.
        */
       @java.lang.Override
@@ -665,7 +665,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
         return isAlert_;
       }
       /**
-       * <code>uint32 is_alert = 10;</code>
+       * <code>uint32 is_alert = 4;</code>
        * @param value The isAlert to set.
        * @return This builder for chaining.
        */
@@ -676,7 +676,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 is_alert = 10;</code>
+       * <code>uint32 is_alert = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAlert() {
@@ -785,7 +785,7 @@ public final class MonsterAlertChangeNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n\036MonsterAlertChangeNotify.proto\"c\n\030Mons" +
       "terAlertChangeNotify\022\033\n\023monster_entity_l" +
-      "ist\030\005 \003(\r\022\020\n\010is_alert\030\n \001(\r\022\030\n\020avatar_en" +
+      "ist\030\001 \003(\r\022\020\n\010is_alert\030\004 \001(\r\022\030\n\020avatar_en" +
       "tity_id\030\002 \001(\rB?\n\031emu.grasscutter.net.pro" +
       "toB\"MonsterAlertChangeNotifyOuterClassb\006" +
       "proto3"

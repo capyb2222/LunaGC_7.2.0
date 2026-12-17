@@ -19,52 +19,52 @@ public final class GetUgcReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 ugc_guid = 7;</code>
+     * <code>uint64 ugc_guid = 15;</code>
      * @return The ugcGuid.
      */
     long getUgcGuid();
 
     /**
-     * <code>.RecordUsage ugc_record_usage = 13;</code>
+     * <code>.RecordUsage ugc_record_usage = 11;</code>
      * @return The enum numeric value on the wire for ugcRecordUsage.
      */
     int getUgcRecordUsageValue();
     /**
-     * <code>.RecordUsage ugc_record_usage = 13;</code>
+     * <code>.RecordUsage ugc_record_usage = 11;</code>
      * @return The ugcRecordUsage.
      */
     emu.grasscutter.net.proto.RecordUsageOuterClass.RecordUsage getUgcRecordUsage();
 
     /**
-     * <code>.UgcType ugc_type = 5;</code>
+     * <code>.UgcType ugc_type = 10;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     int getUgcTypeValue();
     /**
-     * <code>.UgcType ugc_type = 5;</code>
+     * <code>.UgcType ugc_type = 10;</code>
      * @return The ugcType.
      */
     emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType();
 
     /**
-     * <code>.GetUgcType get_ugc_type = 14;</code>
+     * <code>.GetUgcType get_ugc_type = 2;</code>
      * @return The enum numeric value on the wire for getUgcType.
      */
     int getGetUgcTypeValue();
     /**
-     * <code>.GetUgcType get_ugc_type = 14;</code>
+     * <code>.GetUgcType get_ugc_type = 2;</code>
      * @return The getUgcType.
      */
     emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType getGetUgcType();
 
     /**
-     * <code>bool is_require_brief = 9;</code>
+     * <code>bool is_require_brief = 14;</code>
      * @return The isRequireBrief.
      */
     boolean getIsRequireBrief();
 
     /**
-     * <code>uint32 schedule_id = 8;</code>
+     * <code>uint32 schedule_id = 4;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
@@ -117,37 +117,37 @@ public final class GetUgcReqOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
+            case 16: {
+              int rawValue = input.readEnum();
+
+              getUgcType_ = rawValue;
+              break;
+            }
+            case 32: {
+
+              scheduleId_ = input.readUInt32();
+              break;
+            }
+            case 80: {
               int rawValue = input.readEnum();
 
               ugcType_ = rawValue;
               break;
             }
-            case 56: {
-
-              ugcGuid_ = input.readUInt64();
-              break;
-            }
-            case 64: {
-
-              scheduleId_ = input.readUInt32();
-              break;
-            }
-            case 72: {
-
-              isRequireBrief_ = input.readBool();
-              break;
-            }
-            case 104: {
+            case 88: {
               int rawValue = input.readEnum();
 
               ugcRecordUsage_ = rawValue;
               break;
             }
             case 112: {
-              int rawValue = input.readEnum();
 
-              getUgcType_ = rawValue;
+              isRequireBrief_ = input.readBool();
+              break;
+            }
+            case 120: {
+
+              ugcGuid_ = input.readUInt64();
               break;
             }
             default: {
@@ -182,10 +182,10 @@ public final class GetUgcReqOuterClass {
               emu.grasscutter.net.proto.GetUgcReqOuterClass.GetUgcReq.class, emu.grasscutter.net.proto.GetUgcReqOuterClass.GetUgcReq.Builder.class);
     }
 
-    public static final int UGC_GUID_FIELD_NUMBER = 7;
+    public static final int UGC_GUID_FIELD_NUMBER = 15;
     private long ugcGuid_;
     /**
-     * <code>uint64 ugc_guid = 7;</code>
+     * <code>uint64 ugc_guid = 15;</code>
      * @return The ugcGuid.
      */
     @java.lang.Override
@@ -193,17 +193,17 @@ public final class GetUgcReqOuterClass {
       return ugcGuid_;
     }
 
-    public static final int UGC_RECORD_USAGE_FIELD_NUMBER = 13;
+    public static final int UGC_RECORD_USAGE_FIELD_NUMBER = 11;
     private int ugcRecordUsage_;
     /**
-     * <code>.RecordUsage ugc_record_usage = 13;</code>
+     * <code>.RecordUsage ugc_record_usage = 11;</code>
      * @return The enum numeric value on the wire for ugcRecordUsage.
      */
     @java.lang.Override public int getUgcRecordUsageValue() {
       return ugcRecordUsage_;
     }
     /**
-     * <code>.RecordUsage ugc_record_usage = 13;</code>
+     * <code>.RecordUsage ugc_record_usage = 11;</code>
      * @return The ugcRecordUsage.
      */
     @java.lang.Override public emu.grasscutter.net.proto.RecordUsageOuterClass.RecordUsage getUgcRecordUsage() {
@@ -212,17 +212,17 @@ public final class GetUgcReqOuterClass {
       return result == null ? emu.grasscutter.net.proto.RecordUsageOuterClass.RecordUsage.UNRECOGNIZED : result;
     }
 
-    public static final int UGC_TYPE_FIELD_NUMBER = 5;
+    public static final int UGC_TYPE_FIELD_NUMBER = 10;
     private int ugcType_;
     /**
-     * <code>.UgcType ugc_type = 5;</code>
+     * <code>.UgcType ugc_type = 10;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     @java.lang.Override public int getUgcTypeValue() {
       return ugcType_;
     }
     /**
-     * <code>.UgcType ugc_type = 5;</code>
+     * <code>.UgcType ugc_type = 10;</code>
      * @return The ugcType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType() {
@@ -231,17 +231,17 @@ public final class GetUgcReqOuterClass {
       return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
     }
 
-    public static final int GET_UGC_TYPE_FIELD_NUMBER = 14;
+    public static final int GET_UGC_TYPE_FIELD_NUMBER = 2;
     private int getUgcType_;
     /**
-     * <code>.GetUgcType get_ugc_type = 14;</code>
+     * <code>.GetUgcType get_ugc_type = 2;</code>
      * @return The enum numeric value on the wire for getUgcType.
      */
     @java.lang.Override public int getGetUgcTypeValue() {
       return getUgcType_;
     }
     /**
-     * <code>.GetUgcType get_ugc_type = 14;</code>
+     * <code>.GetUgcType get_ugc_type = 2;</code>
      * @return The getUgcType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType getGetUgcType() {
@@ -250,10 +250,10 @@ public final class GetUgcReqOuterClass {
       return result == null ? emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType.UNRECOGNIZED : result;
     }
 
-    public static final int IS_REQUIRE_BRIEF_FIELD_NUMBER = 9;
+    public static final int IS_REQUIRE_BRIEF_FIELD_NUMBER = 14;
     private boolean isRequireBrief_;
     /**
-     * <code>bool is_require_brief = 9;</code>
+     * <code>bool is_require_brief = 14;</code>
      * @return The isRequireBrief.
      */
     @java.lang.Override
@@ -261,10 +261,10 @@ public final class GetUgcReqOuterClass {
       return isRequireBrief_;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 8;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 4;
     private int scheduleId_;
     /**
-     * <code>uint32 schedule_id = 8;</code>
+     * <code>uint32 schedule_id = 4;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -286,23 +286,23 @@ public final class GetUgcReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
-        output.writeEnum(5, ugcType_);
-      }
-      if (ugcGuid_ != 0L) {
-        output.writeUInt64(7, ugcGuid_);
+      if (getUgcType_ != emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType.GET_UGC_NONE.getNumber()) {
+        output.writeEnum(2, getUgcType_);
       }
       if (scheduleId_ != 0) {
-        output.writeUInt32(8, scheduleId_);
+        output.writeUInt32(4, scheduleId_);
       }
-      if (isRequireBrief_ != false) {
-        output.writeBool(9, isRequireBrief_);
+      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
+        output.writeEnum(10, ugcType_);
       }
       if (ugcRecordUsage_ != emu.grasscutter.net.proto.RecordUsageOuterClass.RecordUsage.UGC_RECORD_USAGE_NONE.getNumber()) {
-        output.writeEnum(13, ugcRecordUsage_);
+        output.writeEnum(11, ugcRecordUsage_);
       }
-      if (getUgcType_ != emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType.GET_UGC_NONE.getNumber()) {
-        output.writeEnum(14, getUgcType_);
+      if (isRequireBrief_ != false) {
+        output.writeBool(14, isRequireBrief_);
+      }
+      if (ugcGuid_ != 0L) {
+        output.writeUInt64(15, ugcGuid_);
       }
       unknownFields.writeTo(output);
     }
@@ -313,29 +313,29 @@ public final class GetUgcReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
+      if (getUgcType_ != emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType.GET_UGC_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, ugcType_);
-      }
-      if (ugcGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, ugcGuid_);
+          .computeEnumSize(2, getUgcType_);
       }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, scheduleId_);
+          .computeUInt32Size(4, scheduleId_);
       }
-      if (isRequireBrief_ != false) {
+      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isRequireBrief_);
+          .computeEnumSize(10, ugcType_);
       }
       if (ugcRecordUsage_ != emu.grasscutter.net.proto.RecordUsageOuterClass.RecordUsage.UGC_RECORD_USAGE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, ugcRecordUsage_);
+          .computeEnumSize(11, ugcRecordUsage_);
       }
-      if (getUgcType_ != emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType.GET_UGC_NONE.getNumber()) {
+      if (isRequireBrief_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, getUgcType_);
+          .computeBoolSize(14, isRequireBrief_);
+      }
+      if (ugcGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(15, ugcGuid_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -660,7 +660,7 @@ public final class GetUgcReqOuterClass {
 
       private long ugcGuid_ ;
       /**
-       * <code>uint64 ugc_guid = 7;</code>
+       * <code>uint64 ugc_guid = 15;</code>
        * @return The ugcGuid.
        */
       @java.lang.Override
@@ -668,7 +668,7 @@ public final class GetUgcReqOuterClass {
         return ugcGuid_;
       }
       /**
-       * <code>uint64 ugc_guid = 7;</code>
+       * <code>uint64 ugc_guid = 15;</code>
        * @param value The ugcGuid to set.
        * @return This builder for chaining.
        */
@@ -679,7 +679,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 ugc_guid = 7;</code>
+       * <code>uint64 ugc_guid = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcGuid() {
@@ -691,14 +691,14 @@ public final class GetUgcReqOuterClass {
 
       private int ugcRecordUsage_ = 0;
       /**
-       * <code>.RecordUsage ugc_record_usage = 13;</code>
+       * <code>.RecordUsage ugc_record_usage = 11;</code>
        * @return The enum numeric value on the wire for ugcRecordUsage.
        */
       @java.lang.Override public int getUgcRecordUsageValue() {
         return ugcRecordUsage_;
       }
       /**
-       * <code>.RecordUsage ugc_record_usage = 13;</code>
+       * <code>.RecordUsage ugc_record_usage = 11;</code>
        * @param value The enum numeric value on the wire for ugcRecordUsage to set.
        * @return This builder for chaining.
        */
@@ -709,7 +709,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.RecordUsage ugc_record_usage = 13;</code>
+       * <code>.RecordUsage ugc_record_usage = 11;</code>
        * @return The ugcRecordUsage.
        */
       @java.lang.Override
@@ -719,7 +719,7 @@ public final class GetUgcReqOuterClass {
         return result == null ? emu.grasscutter.net.proto.RecordUsageOuterClass.RecordUsage.UNRECOGNIZED : result;
       }
       /**
-       * <code>.RecordUsage ugc_record_usage = 13;</code>
+       * <code>.RecordUsage ugc_record_usage = 11;</code>
        * @param value The ugcRecordUsage to set.
        * @return This builder for chaining.
        */
@@ -733,7 +733,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.RecordUsage ugc_record_usage = 13;</code>
+       * <code>.RecordUsage ugc_record_usage = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcRecordUsage() {
@@ -745,14 +745,14 @@ public final class GetUgcReqOuterClass {
 
       private int ugcType_ = 0;
       /**
-       * <code>.UgcType ugc_type = 5;</code>
+       * <code>.UgcType ugc_type = 10;</code>
        * @return The enum numeric value on the wire for ugcType.
        */
       @java.lang.Override public int getUgcTypeValue() {
         return ugcType_;
       }
       /**
-       * <code>.UgcType ugc_type = 5;</code>
+       * <code>.UgcType ugc_type = 10;</code>
        * @param value The enum numeric value on the wire for ugcType to set.
        * @return This builder for chaining.
        */
@@ -763,7 +763,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 5;</code>
+       * <code>.UgcType ugc_type = 10;</code>
        * @return The ugcType.
        */
       @java.lang.Override
@@ -773,7 +773,7 @@ public final class GetUgcReqOuterClass {
         return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.UgcType ugc_type = 5;</code>
+       * <code>.UgcType ugc_type = 10;</code>
        * @param value The ugcType to set.
        * @return This builder for chaining.
        */
@@ -787,7 +787,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 5;</code>
+       * <code>.UgcType ugc_type = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcType() {
@@ -799,14 +799,14 @@ public final class GetUgcReqOuterClass {
 
       private int getUgcType_ = 0;
       /**
-       * <code>.GetUgcType get_ugc_type = 14;</code>
+       * <code>.GetUgcType get_ugc_type = 2;</code>
        * @return The enum numeric value on the wire for getUgcType.
        */
       @java.lang.Override public int getGetUgcTypeValue() {
         return getUgcType_;
       }
       /**
-       * <code>.GetUgcType get_ugc_type = 14;</code>
+       * <code>.GetUgcType get_ugc_type = 2;</code>
        * @param value The enum numeric value on the wire for getUgcType to set.
        * @return This builder for chaining.
        */
@@ -817,7 +817,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.GetUgcType get_ugc_type = 14;</code>
+       * <code>.GetUgcType get_ugc_type = 2;</code>
        * @return The getUgcType.
        */
       @java.lang.Override
@@ -827,7 +827,7 @@ public final class GetUgcReqOuterClass {
         return result == null ? emu.grasscutter.net.proto.GetUgcTypeOuterClass.GetUgcType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GetUgcType get_ugc_type = 14;</code>
+       * <code>.GetUgcType get_ugc_type = 2;</code>
        * @param value The getUgcType to set.
        * @return This builder for chaining.
        */
@@ -841,7 +841,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.GetUgcType get_ugc_type = 14;</code>
+       * <code>.GetUgcType get_ugc_type = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGetUgcType() {
@@ -853,7 +853,7 @@ public final class GetUgcReqOuterClass {
 
       private boolean isRequireBrief_ ;
       /**
-       * <code>bool is_require_brief = 9;</code>
+       * <code>bool is_require_brief = 14;</code>
        * @return The isRequireBrief.
        */
       @java.lang.Override
@@ -861,7 +861,7 @@ public final class GetUgcReqOuterClass {
         return isRequireBrief_;
       }
       /**
-       * <code>bool is_require_brief = 9;</code>
+       * <code>bool is_require_brief = 14;</code>
        * @param value The isRequireBrief to set.
        * @return This builder for chaining.
        */
@@ -872,7 +872,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>bool is_require_brief = 9;</code>
+       * <code>bool is_require_brief = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRequireBrief() {
@@ -884,7 +884,7 @@ public final class GetUgcReqOuterClass {
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 8;</code>
+       * <code>uint32 schedule_id = 4;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -892,7 +892,7 @@ public final class GetUgcReqOuterClass {
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 8;</code>
+       * <code>uint32 schedule_id = 4;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -903,7 +903,7 @@ public final class GetUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 8;</code>
+       * <code>uint32 schedule_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -981,11 +981,11 @@ public final class GetUgcReqOuterClass {
     java.lang.String[] descriptorData = {
       "\n\017GetUgcReq.proto\032\020GetUgcType.proto\032\021Rec" +
       "ordUsage.proto\032\rUgcType.proto\"\263\001\n\tGetUgc" +
-      "Req\022\020\n\010ugc_guid\030\007 \001(\004\022&\n\020ugc_record_usag" +
-      "e\030\r \001(\0162\014.RecordUsage\022\032\n\010ugc_type\030\005 \001(\0162" +
-      "\010.UgcType\022!\n\014get_ugc_type\030\016 \001(\0162\013.GetUgc" +
-      "Type\022\030\n\020is_require_brief\030\t \001(\010\022\023\n\013schedu" +
-      "le_id\030\010 \001(\rB0\n\031emu.grasscutter.net.proto" +
+      "Req\022\020\n\010ugc_guid\030\017 \001(\004\022&\n\020ugc_record_usag" +
+      "e\030\013 \001(\0162\014.RecordUsage\022\032\n\010ugc_type\030\n \001(\0162" +
+      "\010.UgcType\022!\n\014get_ugc_type\030\002 \001(\0162\013.GetUgc" +
+      "Type\022\030\n\020is_require_brief\030\016 \001(\010\022\023\n\013schedu" +
+      "le_id\030\004 \001(\rB0\n\031emu.grasscutter.net.proto" +
       "B\023GetUgcReqOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

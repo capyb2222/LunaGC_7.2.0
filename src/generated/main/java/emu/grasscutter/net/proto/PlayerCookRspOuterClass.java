@@ -19,82 +19,82 @@ public final class PlayerCookRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 2;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getExtralItemListList();
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getExtralItemList(int index);
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     int getExtralItemListCount();
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getExtralItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getExtralItemListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 cook_count = 14;</code>
+     * <code>uint32 cook_count = 15;</code>
      * @return The cookCount.
      */
     int getCookCount();
 
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>.CookRecipeData recipe_data = 13;</code>
+     * <code>.CookRecipeData recipe_data = 9;</code>
      * @return Whether the recipeData field is set.
      */
     boolean hasRecipeData();
     /**
-     * <code>.CookRecipeData recipe_data = 13;</code>
+     * <code>.CookRecipeData recipe_data = 9;</code>
      * @return The recipeData.
      */
     emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData getRecipeData();
     /**
-     * <code>.CookRecipeData recipe_data = 13;</code>
+     * <code>.CookRecipeData recipe_data = 9;</code>
      */
     emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataOrBuilder();
 
     /**
-     * <code>uint32 qte_quality = 1;</code>
+     * <code>uint32 qte_quality = 8;</code>
      * @return The qteQuality.
      */
     int getQteQuality();
@@ -147,26 +147,12 @@ public final class PlayerCookRspOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              qteQuality_ = input.readUInt32();
-              break;
-            }
-            case 42: {
-              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
-                itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
-                mutable_bitField0_ |= 0x00000002;
-              }
-              itemList_.add(
-                  input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
-              break;
-            }
-            case 72: {
+            case 16: {
 
               retcode_ = input.readInt32();
               break;
             }
-            case 90: {
+            case 42: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 extralItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
                 mutable_bitField0_ |= 0x00000001;
@@ -175,7 +161,12 @@ public final class PlayerCookRspOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
               break;
             }
-            case 106: {
+            case 64: {
+
+              qteQuality_ = input.readUInt32();
+              break;
+            }
+            case 74: {
               emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder subBuilder = null;
               if (recipeData_ != null) {
                 subBuilder = recipeData_.toBuilder();
@@ -188,7 +179,16 @@ public final class PlayerCookRspOuterClass {
 
               break;
             }
-            case 112: {
+            case 82: {
+              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
+                itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
+                mutable_bitField0_ |= 0x00000002;
+              }
+              itemList_.add(
+                  input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
+              break;
+            }
+            case 120: {
 
               cookCount_ = input.readUInt32();
               break;
@@ -208,11 +208,11 @@ public final class PlayerCookRspOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000002) != 0)) {
-          itemList_ = java.util.Collections.unmodifiableList(itemList_);
-        }
         if (((mutable_bitField0_ & 0x00000001) != 0)) {
           extralItemList_ = java.util.Collections.unmodifiableList(extralItemList_);
+        }
+        if (((mutable_bitField0_ & 0x00000002) != 0)) {
+          itemList_ = java.util.Collections.unmodifiableList(itemList_);
         }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
@@ -231,10 +231,10 @@ public final class PlayerCookRspOuterClass {
               emu.grasscutter.net.proto.PlayerCookRspOuterClass.PlayerCookRsp.class, emu.grasscutter.net.proto.PlayerCookRspOuterClass.PlayerCookRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
+    public static final int RETCODE_FIELD_NUMBER = 2;
     private int retcode_;
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 2;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -242,17 +242,17 @@ public final class PlayerCookRspOuterClass {
       return retcode_;
     }
 
-    public static final int EXTRAL_ITEM_LIST_FIELD_NUMBER = 11;
+    public static final int EXTRAL_ITEM_LIST_FIELD_NUMBER = 5;
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> extralItemList_;
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getExtralItemListList() {
       return extralItemList_;
     }
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -260,21 +260,21 @@ public final class PlayerCookRspOuterClass {
       return extralItemList_;
     }
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     @java.lang.Override
     public int getExtralItemListCount() {
       return extralItemList_.size();
     }
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getExtralItemList(int index) {
       return extralItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam extral_item_list = 11;</code>
+     * <code>repeated .ItemParam extral_item_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getExtralItemListOrBuilder(
@@ -282,10 +282,10 @@ public final class PlayerCookRspOuterClass {
       return extralItemList_.get(index);
     }
 
-    public static final int COOK_COUNT_FIELD_NUMBER = 14;
+    public static final int COOK_COUNT_FIELD_NUMBER = 15;
     private int cookCount_;
     /**
-     * <code>uint32 cook_count = 14;</code>
+     * <code>uint32 cook_count = 15;</code>
      * @return The cookCount.
      */
     @java.lang.Override
@@ -293,17 +293,17 @@ public final class PlayerCookRspOuterClass {
       return cookCount_;
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 5;
+    public static final int ITEM_LIST_FIELD_NUMBER = 10;
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -311,21 +311,21 @@ public final class PlayerCookRspOuterClass {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -333,10 +333,10 @@ public final class PlayerCookRspOuterClass {
       return itemList_.get(index);
     }
 
-    public static final int RECIPE_DATA_FIELD_NUMBER = 13;
+    public static final int RECIPE_DATA_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData recipeData_;
     /**
-     * <code>.CookRecipeData recipe_data = 13;</code>
+     * <code>.CookRecipeData recipe_data = 9;</code>
      * @return Whether the recipeData field is set.
      */
     @java.lang.Override
@@ -344,7 +344,7 @@ public final class PlayerCookRspOuterClass {
       return recipeData_ != null;
     }
     /**
-     * <code>.CookRecipeData recipe_data = 13;</code>
+     * <code>.CookRecipeData recipe_data = 9;</code>
      * @return The recipeData.
      */
     @java.lang.Override
@@ -352,17 +352,17 @@ public final class PlayerCookRspOuterClass {
       return recipeData_ == null ? emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.getDefaultInstance() : recipeData_;
     }
     /**
-     * <code>.CookRecipeData recipe_data = 13;</code>
+     * <code>.CookRecipeData recipe_data = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataOrBuilder() {
       return getRecipeData();
     }
 
-    public static final int QTE_QUALITY_FIELD_NUMBER = 1;
+    public static final int QTE_QUALITY_FIELD_NUMBER = 8;
     private int qteQuality_;
     /**
-     * <code>uint32 qte_quality = 1;</code>
+     * <code>uint32 qte_quality = 8;</code>
      * @return The qteQuality.
      */
     @java.lang.Override
@@ -384,23 +384,23 @@ public final class PlayerCookRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (qteQuality_ != 0) {
-        output.writeUInt32(1, qteQuality_);
-      }
-      for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(5, itemList_.get(i));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
+        output.writeInt32(2, retcode_);
       }
       for (int i = 0; i < extralItemList_.size(); i++) {
-        output.writeMessage(11, extralItemList_.get(i));
+        output.writeMessage(5, extralItemList_.get(i));
+      }
+      if (qteQuality_ != 0) {
+        output.writeUInt32(8, qteQuality_);
       }
       if (recipeData_ != null) {
-        output.writeMessage(13, getRecipeData());
+        output.writeMessage(9, getRecipeData());
+      }
+      for (int i = 0; i < itemList_.size(); i++) {
+        output.writeMessage(10, itemList_.get(i));
       }
       if (cookCount_ != 0) {
-        output.writeUInt32(14, cookCount_);
+        output.writeUInt32(15, cookCount_);
       }
       unknownFields.writeTo(output);
     }
@@ -411,29 +411,29 @@ public final class PlayerCookRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (qteQuality_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, qteQuality_);
-      }
-      for (int i = 0; i < itemList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, itemList_.get(i));
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
+          .computeInt32Size(2, retcode_);
       }
       for (int i = 0; i < extralItemList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, extralItemList_.get(i));
+          .computeMessageSize(5, extralItemList_.get(i));
+      }
+      if (qteQuality_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, qteQuality_);
       }
       if (recipeData_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getRecipeData());
+          .computeMessageSize(9, getRecipeData());
+      }
+      for (int i = 0; i < itemList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, itemList_.get(i));
       }
       if (cookCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, cookCount_);
+          .computeUInt32Size(15, cookCount_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -850,7 +850,7 @@ public final class PlayerCookRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 2;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -858,7 +858,7 @@ public final class PlayerCookRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 2;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -869,7 +869,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -892,7 +892,7 @@ public final class PlayerCookRspOuterClass {
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> extralItemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getExtralItemListList() {
         if (extralItemListBuilder_ == null) {
@@ -902,7 +902,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public int getExtralItemListCount() {
         if (extralItemListBuilder_ == null) {
@@ -912,7 +912,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getExtralItemList(int index) {
         if (extralItemListBuilder_ == null) {
@@ -922,7 +922,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder setExtralItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -939,7 +939,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder setExtralItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -953,7 +953,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder addExtralItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (extralItemListBuilder_ == null) {
@@ -969,7 +969,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder addExtralItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -986,7 +986,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder addExtralItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1000,7 +1000,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder addExtralItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1014,7 +1014,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder addAllExtralItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -1029,7 +1029,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder clearExtralItemList() {
         if (extralItemListBuilder_ == null) {
@@ -1042,7 +1042,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public Builder removeExtralItemList(int index) {
         if (extralItemListBuilder_ == null) {
@@ -1055,14 +1055,14 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getExtralItemListBuilder(
           int index) {
         return getExtralItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getExtralItemListOrBuilder(
           int index) {
@@ -1072,7 +1072,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getExtralItemListOrBuilderList() {
@@ -1083,14 +1083,14 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addExtralItemListBuilder() {
         return getExtralItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addExtralItemListBuilder(
           int index) {
@@ -1098,7 +1098,7 @@ public final class PlayerCookRspOuterClass {
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam extral_item_list = 11;</code>
+       * <code>repeated .ItemParam extral_item_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getExtralItemListBuilderList() {
@@ -1121,7 +1121,7 @@ public final class PlayerCookRspOuterClass {
 
       private int cookCount_ ;
       /**
-       * <code>uint32 cook_count = 14;</code>
+       * <code>uint32 cook_count = 15;</code>
        * @return The cookCount.
        */
       @java.lang.Override
@@ -1129,7 +1129,7 @@ public final class PlayerCookRspOuterClass {
         return cookCount_;
       }
       /**
-       * <code>uint32 cook_count = 14;</code>
+       * <code>uint32 cook_count = 15;</code>
        * @param value The cookCount to set.
        * @return This builder for chaining.
        */
@@ -1140,7 +1140,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 cook_count = 14;</code>
+       * <code>uint32 cook_count = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCookCount() {
@@ -1163,7 +1163,7 @@ public final class PlayerCookRspOuterClass {
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -1173,7 +1173,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -1183,7 +1183,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1193,7 +1193,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -1210,7 +1210,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1224,7 +1224,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -1240,7 +1240,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -1257,7 +1257,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1271,7 +1271,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1285,7 +1285,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -1300,7 +1300,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -1313,7 +1313,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1326,14 +1326,14 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return getItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -1343,7 +1343,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -1354,14 +1354,14 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return getItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -1369,7 +1369,7 @@ public final class PlayerCookRspOuterClass {
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -1394,14 +1394,14 @@ public final class PlayerCookRspOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> recipeDataBuilder_;
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        * @return Whether the recipeData field is set.
        */
       public boolean hasRecipeData() {
         return recipeDataBuilder_ != null || recipeData_ != null;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        * @return The recipeData.
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData getRecipeData() {
@@ -1412,7 +1412,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        */
       public Builder setRecipeData(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData value) {
         if (recipeDataBuilder_ == null) {
@@ -1428,7 +1428,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        */
       public Builder setRecipeData(
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder builderForValue) {
@@ -1442,7 +1442,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        */
       public Builder mergeRecipeData(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData value) {
         if (recipeDataBuilder_ == null) {
@@ -1460,7 +1460,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        */
       public Builder clearRecipeData() {
         if (recipeDataBuilder_ == null) {
@@ -1474,7 +1474,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder getRecipeDataBuilder() {
         
@@ -1482,7 +1482,7 @@ public final class PlayerCookRspOuterClass {
         return getRecipeDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataOrBuilder() {
         if (recipeDataBuilder_ != null) {
@@ -1493,7 +1493,7 @@ public final class PlayerCookRspOuterClass {
         }
       }
       /**
-       * <code>.CookRecipeData recipe_data = 13;</code>
+       * <code>.CookRecipeData recipe_data = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> 
@@ -1511,7 +1511,7 @@ public final class PlayerCookRspOuterClass {
 
       private int qteQuality_ ;
       /**
-       * <code>uint32 qte_quality = 1;</code>
+       * <code>uint32 qte_quality = 8;</code>
        * @return The qteQuality.
        */
       @java.lang.Override
@@ -1519,7 +1519,7 @@ public final class PlayerCookRspOuterClass {
         return qteQuality_;
       }
       /**
-       * <code>uint32 qte_quality = 1;</code>
+       * <code>uint32 qte_quality = 8;</code>
        * @param value The qteQuality to set.
        * @return This builder for chaining.
        */
@@ -1530,7 +1530,7 @@ public final class PlayerCookRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 qte_quality = 1;</code>
+       * <code>uint32 qte_quality = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearQteQuality() {
@@ -1608,10 +1608,10 @@ public final class PlayerCookRspOuterClass {
     java.lang.String[] descriptorData = {
       "\n\023PlayerCookRsp.proto\032\024CookRecipeData.pr" +
       "oto\032\017ItemParam.proto\"\264\001\n\rPlayerCookRsp\022\017" +
-      "\n\007retcode\030\t \001(\005\022$\n\020extral_item_list\030\013 \003(" +
-      "\0132\n.ItemParam\022\022\n\ncook_count\030\016 \001(\r\022\035\n\tite" +
-      "m_list\030\005 \003(\0132\n.ItemParam\022$\n\013recipe_data\030" +
-      "\r \001(\0132\017.CookRecipeData\022\023\n\013qte_quality\030\001 " +
+      "\n\007retcode\030\002 \001(\005\022$\n\020extral_item_list\030\005 \003(" +
+      "\0132\n.ItemParam\022\022\n\ncook_count\030\017 \001(\r\022\035\n\tite" +
+      "m_list\030\n \003(\0132\n.ItemParam\022$\n\013recipe_data\030" +
+      "\t \001(\0132\017.CookRecipeData\022\023\n\013qte_quality\030\010 " +
       "\001(\rB4\n\031emu.grasscutter.net.protoB\027Player" +
       "CookRspOuterClassb\006proto3"
     };

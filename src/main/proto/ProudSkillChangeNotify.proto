@@ -5,7 +5,7 @@ option java_outer_classname = "ProudSkillChangeNotifyOuterClass";
 
 message ProudSkillChangeNotify {
 	uint64 avatar_guid = 5;
-	uint32 entity_id = 2;
+	uint32 entity_id = 15;
 	uint32 skill_depot_id = 14;
-	repeated uint32 proud_skill_list = 9;
+	repeated uint32 proud_skill_list = 3;
 }

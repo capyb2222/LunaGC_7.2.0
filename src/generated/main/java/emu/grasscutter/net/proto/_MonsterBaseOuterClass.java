@@ -31,7 +31,7 @@ public final class _MonsterBaseOuterClass {
     int getNLACIAJDIGD();
 
     /**
-     * <code>float NDAPJMNKOGL = 20003;</code>
+     * <code>float NDAPJMNKOGL = 3;</code>
      * @return The nDAPJMNKOGL.
      */
     float getNDAPJMNKOGL();
@@ -107,6 +107,11 @@ public final class _MonsterBaseOuterClass {
             case 0:
               done = true;
               break;
+            case 29: {
+
+              nDAPJMNKOGL_ = input.readFloat();
+              break;
+            }
             case 160002: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 ePPLNKCAPHJ_ = new java.util.ArrayList<emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL>();
@@ -124,11 +129,6 @@ public final class _MonsterBaseOuterClass {
             case 160016: {
 
               gNHNOINLCFC_ = input.readUInt32();
-              break;
-            }
-            case 160029: {
-
-              nDAPJMNKOGL_ = input.readFloat();
               break;
             }
             default: {
@@ -188,10 +188,10 @@ public final class _MonsterBaseOuterClass {
       return nLACIAJDIGD_;
     }
 
-    public static final int NDAPJMNKOGL_FIELD_NUMBER = 20003;
+    public static final int NDAPJMNKOGL_FIELD_NUMBER = 3;
     private float nDAPJMNKOGL_;
     /**
-     * <code>float NDAPJMNKOGL = 20003;</code>
+     * <code>float NDAPJMNKOGL = 3;</code>
      * @return The nDAPJMNKOGL.
      */
     @java.lang.Override
@@ -253,6 +253,9 @@ public final class _MonsterBaseOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (nDAPJMNKOGL_ != 0F) {
+        output.writeFloat(3, nDAPJMNKOGL_);
+      }
       for (int i = 0; i < ePPLNKCAPHJ_.size(); i++) {
         output.writeMessage(20000, ePPLNKCAPHJ_.get(i));
       }
@@ -261,9 +264,6 @@ public final class _MonsterBaseOuterClass {
       }
       if (gNHNOINLCFC_ != 0) {
         output.writeUInt32(20002, gNHNOINLCFC_);
-      }
-      if (nDAPJMNKOGL_ != 0F) {
-        output.writeFloat(20003, nDAPJMNKOGL_);
       }
       unknownFields.writeTo(output);
     }
@@ -274,6 +274,10 @@ public final class _MonsterBaseOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (nDAPJMNKOGL_ != 0F) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, nDAPJMNKOGL_);
+      }
       for (int i = 0; i < ePPLNKCAPHJ_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, ePPLNKCAPHJ_.get(i));
@@ -285,10 +289,6 @@ public final class _MonsterBaseOuterClass {
       if (gNHNOINLCFC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20002, gNHNOINLCFC_);
-      }
-      if (nDAPJMNKOGL_ != 0F) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20003, nDAPJMNKOGL_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -698,7 +698,7 @@ public final class _MonsterBaseOuterClass {
 
       private float nDAPJMNKOGL_ ;
       /**
-       * <code>float NDAPJMNKOGL = 20003;</code>
+       * <code>float NDAPJMNKOGL = 3;</code>
        * @return The nDAPJMNKOGL.
        */
       @java.lang.Override
@@ -706,7 +706,7 @@ public final class _MonsterBaseOuterClass {
         return nDAPJMNKOGL_;
       }
       /**
-       * <code>float NDAPJMNKOGL = 20003;</code>
+       * <code>float NDAPJMNKOGL = 3;</code>
        * @param value The nDAPJMNKOGL to set.
        * @return This builder for chaining.
        */
@@ -717,7 +717,7 @@ public final class _MonsterBaseOuterClass {
         return this;
       }
       /**
-       * <code>float NDAPJMNKOGL = 20003;</code>
+       * <code>float NDAPJMNKOGL = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearNDAPJMNKOGL() {
@@ -1034,11 +1034,11 @@ public final class _MonsterBaseOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\022_MonsterBase.proto\032\021DJNNMCLAEBL.proto\"" +
-      "x\n\014_MonsterBase\022\025\n\013GNHNOINLCFC\030\242\234\001 \001(\r\022\025" +
-      "\n\013NLACIAJDIGD\030\241\234\001 \001(\r\022\025\n\013NDAPJMNKOGL\030\243\234\001" +
-      " \001(\002\022#\n\013EPPLNKCAPHJ\030\240\234\001 \003(\0132\014.DJNNMCLAEB" +
-      "LB3\n\031emu.grasscutter.net.protoB\026_Monster" +
-      "BaseOuterClassb\006proto3"
+      "v\n\014_MonsterBase\022\025\n\013GNHNOINLCFC\030\242\234\001 \001(\r\022\025" +
+      "\n\013NLACIAJDIGD\030\241\234\001 \001(\r\022\023\n\013NDAPJMNKOGL\030\003 \001" +
+      "(\002\022#\n\013EPPLNKCAPHJ\030\240\234\001 \003(\0132\014.DJNNMCLAEBLB" +
+      "3\n\031emu.grasscutter.net.protoB\026_MonsterBa" +
+      "seOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

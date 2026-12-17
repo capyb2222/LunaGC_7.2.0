@@ -7,9 +7,9 @@ import "DungeonSettleExhibitionInfo.proto";
 import "ExhibitionDisplayInfo.proto";
 
 message _Saurus1V3SettleInfo {
-	repeated ExhibitionDisplayInfo score_list = 14;
-	repeated uint32 winner_uid_list = 9;
-	repeated DungeonSettleExhibitionInfo settle_info_list = 5;
-	uint32 LLCEEFFOGBH = 15;
-	uint32 score = 6;
+	repeated ExhibitionDisplayInfo score_list = 8;
+	repeated uint32 winner_uid_list = 1;
+	repeated DungeonSettleExhibitionInfo settle_info_list = 7;
+	uint32 LLCEEFFOGBH = 11;
+	uint32 score = 5;
 }

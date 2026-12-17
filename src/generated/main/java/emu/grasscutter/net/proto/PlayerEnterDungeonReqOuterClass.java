@@ -25,17 +25,17 @@ public final class PlayerEnterDungeonReqOuterClass {
     int getBAEJLCIOPMI();
 
     /**
-     * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+     * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
      * @return Whether the enterPosInfo field is set.
      */
     boolean hasEnterPosInfo();
     /**
-     * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+     * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
      * @return The enterPosInfo.
      */
     emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo getEnterPosInfo();
     /**
-     * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+     * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
      */
     emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfoOrBuilder getEnterPosInfoOrBuilder();
 
@@ -46,19 +46,19 @@ public final class PlayerEnterDungeonReqOuterClass {
     int getCCIOMCLOGDK();
 
     /**
-     * <code>uint32 point_id = 14;</code>
+     * <code>uint32 point_id = 10;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 dungeon_id = 1;</code>
+     * <code>uint32 dungeon_id = 2;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
 
     /**
-     * <code>bool _is_continue = 13;</code>
+     * <code>bool _is_continue = 4;</code>
      * @return The isContinue.
      */
     boolean getIsContinue();
@@ -108,12 +108,22 @@ public final class PlayerEnterDungeonReqOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 16: {
 
               dungeonId_ = input.readUInt32();
               break;
             }
-            case 82: {
+            case 32: {
+
+              IsContinue_ = input.readBool();
+              break;
+            }
+            case 80: {
+
+              pointId_ = input.readUInt32();
+              break;
+            }
+            case 90: {
               emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.Builder subBuilder = null;
               if (enterPosInfo_ != null) {
                 subBuilder = enterPosInfo_.toBuilder();
@@ -124,16 +134,6 @@ public final class PlayerEnterDungeonReqOuterClass {
                 enterPosInfo_ = subBuilder.buildPartial();
               }
 
-              break;
-            }
-            case 104: {
-
-              IsContinue_ = input.readBool();
-              break;
-            }
-            case 112: {
-
-              pointId_ = input.readUInt32();
               break;
             }
             case 160000: {
@@ -189,10 +189,10 @@ public final class PlayerEnterDungeonReqOuterClass {
       return bAEJLCIOPMI_;
     }
 
-    public static final int ENTER_POS_INFO_FIELD_NUMBER = 10;
+    public static final int ENTER_POS_INFO_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo enterPosInfo_;
     /**
-     * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+     * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
      * @return Whether the enterPosInfo field is set.
      */
     @java.lang.Override
@@ -200,7 +200,7 @@ public final class PlayerEnterDungeonReqOuterClass {
       return enterPosInfo_ != null;
     }
     /**
-     * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+     * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
      * @return The enterPosInfo.
      */
     @java.lang.Override
@@ -208,7 +208,7 @@ public final class PlayerEnterDungeonReqOuterClass {
       return enterPosInfo_ == null ? emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.getDefaultInstance() : enterPosInfo_;
     }
     /**
-     * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+     * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfoOrBuilder getEnterPosInfoOrBuilder() {
@@ -226,10 +226,10 @@ public final class PlayerEnterDungeonReqOuterClass {
       return cCIOMCLOGDK_;
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 14;
+    public static final int POINT_ID_FIELD_NUMBER = 10;
     private int pointId_;
     /**
-     * <code>uint32 point_id = 14;</code>
+     * <code>uint32 point_id = 10;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -237,10 +237,10 @@ public final class PlayerEnterDungeonReqOuterClass {
       return pointId_;
     }
 
-    public static final int DUNGEON_ID_FIELD_NUMBER = 1;
+    public static final int DUNGEON_ID_FIELD_NUMBER = 2;
     private int dungeonId_;
     /**
-     * <code>uint32 dungeon_id = 1;</code>
+     * <code>uint32 dungeon_id = 2;</code>
      * @return The dungeonId.
      */
     @java.lang.Override
@@ -248,10 +248,10 @@ public final class PlayerEnterDungeonReqOuterClass {
       return dungeonId_;
     }
 
-    public static final int _IS_CONTINUE_FIELD_NUMBER = 13;
+    public static final int _IS_CONTINUE_FIELD_NUMBER = 4;
     private boolean IsContinue_;
     /**
-     * <code>bool _is_continue = 13;</code>
+     * <code>bool _is_continue = 4;</code>
      * @return The isContinue.
      */
     @java.lang.Override
@@ -274,16 +274,16 @@ public final class PlayerEnterDungeonReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (dungeonId_ != 0) {
-        output.writeUInt32(1, dungeonId_);
-      }
-      if (enterPosInfo_ != null) {
-        output.writeMessage(10, getEnterPosInfo());
+        output.writeUInt32(2, dungeonId_);
       }
       if (IsContinue_ != false) {
-        output.writeBool(13, IsContinue_);
+        output.writeBool(4, IsContinue_);
       }
       if (pointId_ != 0) {
-        output.writeUInt32(14, pointId_);
+        output.writeUInt32(10, pointId_);
+      }
+      if (enterPosInfo_ != null) {
+        output.writeMessage(11, getEnterPosInfo());
       }
       if (bAEJLCIOPMI_ != 0) {
         output.writeUInt32(20000, bAEJLCIOPMI_);
@@ -302,19 +302,19 @@ public final class PlayerEnterDungeonReqOuterClass {
       size = 0;
       if (dungeonId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, dungeonId_);
-      }
-      if (enterPosInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getEnterPosInfo());
+          .computeUInt32Size(2, dungeonId_);
       }
       if (IsContinue_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, IsContinue_);
+          .computeBoolSize(4, IsContinue_);
       }
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, pointId_);
+          .computeUInt32Size(10, pointId_);
+      }
+      if (enterPosInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getEnterPosInfo());
       }
       if (bAEJLCIOPMI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -695,14 +695,14 @@ public final class PlayerEnterDungeonReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo, emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.Builder, emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfoOrBuilder> enterPosInfoBuilder_;
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        * @return Whether the enterPosInfo field is set.
        */
       public boolean hasEnterPosInfo() {
         return enterPosInfoBuilder_ != null || enterPosInfo_ != null;
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        * @return The enterPosInfo.
        */
       public emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo getEnterPosInfo() {
@@ -713,7 +713,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         }
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        */
       public Builder setEnterPosInfo(emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo value) {
         if (enterPosInfoBuilder_ == null) {
@@ -729,7 +729,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return this;
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        */
       public Builder setEnterPosInfo(
           emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.Builder builderForValue) {
@@ -743,7 +743,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return this;
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        */
       public Builder mergeEnterPosInfo(emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo value) {
         if (enterPosInfoBuilder_ == null) {
@@ -761,7 +761,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return this;
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        */
       public Builder clearEnterPosInfo() {
         if (enterPosInfoBuilder_ == null) {
@@ -775,7 +775,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return this;
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        */
       public emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.Builder getEnterPosInfoBuilder() {
         
@@ -783,7 +783,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return getEnterPosInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        */
       public emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfoOrBuilder getEnterPosInfoOrBuilder() {
         if (enterPosInfoBuilder_ != null) {
@@ -794,7 +794,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         }
       }
       /**
-       * <code>.DungeonEnterPosInfo enter_pos_info = 10;</code>
+       * <code>.DungeonEnterPosInfo enter_pos_info = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo, emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.Builder, emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfoOrBuilder> 
@@ -843,7 +843,7 @@ public final class PlayerEnterDungeonReqOuterClass {
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 14;</code>
+       * <code>uint32 point_id = 10;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -851,7 +851,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 14;</code>
+       * <code>uint32 point_id = 10;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -862,7 +862,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 point_id = 14;</code>
+       * <code>uint32 point_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -874,7 +874,7 @@ public final class PlayerEnterDungeonReqOuterClass {
 
       private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 2;</code>
        * @return The dungeonId.
        */
       @java.lang.Override
@@ -882,7 +882,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return dungeonId_;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 2;</code>
        * @param value The dungeonId to set.
        * @return This builder for chaining.
        */
@@ -893,7 +893,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
@@ -905,7 +905,7 @@ public final class PlayerEnterDungeonReqOuterClass {
 
       private boolean IsContinue_ ;
       /**
-       * <code>bool _is_continue = 13;</code>
+       * <code>bool _is_continue = 4;</code>
        * @return The isContinue.
        */
       @java.lang.Override
@@ -913,7 +913,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return IsContinue_;
       }
       /**
-       * <code>bool _is_continue = 13;</code>
+       * <code>bool _is_continue = 4;</code>
        * @param value The isContinue to set.
        * @return This builder for chaining.
        */
@@ -924,7 +924,7 @@ public final class PlayerEnterDungeonReqOuterClass {
         return this;
       }
       /**
-       * <code>bool _is_continue = 13;</code>
+       * <code>bool _is_continue = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsContinue() {
@@ -1003,9 +1003,9 @@ public final class PlayerEnterDungeonReqOuterClass {
       "\n\033PlayerEnterDungeonReq.proto\032\031DungeonEn" +
       "terPosInfo.proto\"\257\001\n\025PlayerEnterDungeonR" +
       "eq\022\025\n\013BAEJLCIOPMI\030\240\234\001 \001(\r\022,\n\016enter_pos_i" +
-      "nfo\030\n \001(\0132\024.DungeonEnterPosInfo\022\025\n\013CCIOM" +
-      "CLOGDK\030\241\234\001 \001(\r\022\020\n\010point_id\030\016 \001(\r\022\022\n\ndung" +
-      "eon_id\030\001 \001(\r\022\024\n\014_is_continue\030\r \001(\010B<\n\031em" +
+      "nfo\030\013 \001(\0132\024.DungeonEnterPosInfo\022\025\n\013CCIOM" +
+      "CLOGDK\030\241\234\001 \001(\r\022\020\n\010point_id\030\n \001(\r\022\022\n\ndung" +
+      "eon_id\030\002 \001(\r\022\024\n\014_is_continue\030\004 \001(\010B<\n\031em" +
       "u.grasscutter.net.protoB\037PlayerEnterDung" +
       "eonReqOuterClassb\006proto3"
     };

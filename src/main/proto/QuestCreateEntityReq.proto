@@ -6,8 +6,8 @@ option java_outer_classname = "QuestCreateEntityReqOuterClass";
 import "CreateEntityInfo.proto";
 
 message QuestCreateEntityReq {
-	uint32 quest_id = 3;
+	uint32 quest_id = 6;
 	CreateEntityInfo entity = 8;
-	bool is_rewind = 2;
+	bool is_rewind = 3;
 	uint32 parent_quest_id = 10;
 }

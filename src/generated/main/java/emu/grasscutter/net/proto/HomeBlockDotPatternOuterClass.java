@@ -19,19 +19,19 @@ public final class HomeBlockDotPatternOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 height = 4;</code>
+     * <code>uint32 height = 12;</code>
      * @return The height.
      */
     int getHeight();
 
     /**
-     * <code>bytes data = 8;</code>
+     * <code>bytes data = 11;</code>
      * @return The data.
      */
     com.google.protobuf.ByteString getData();
 
     /**
-     * <code>uint32 width = 11;</code>
+     * <code>uint32 width = 10;</code>
      * @return The width.
      */
     int getWidth();
@@ -82,19 +82,19 @@ public final class HomeBlockDotPatternOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
+            case 80: {
 
-              height_ = input.readUInt32();
+              width_ = input.readUInt32();
               break;
             }
-            case 66: {
+            case 90: {
 
               data_ = input.readBytes();
               break;
             }
-            case 88: {
+            case 96: {
 
-              width_ = input.readUInt32();
+              height_ = input.readUInt32();
               break;
             }
             default: {
@@ -129,10 +129,10 @@ public final class HomeBlockDotPatternOuterClass {
               emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern.class, emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern.Builder.class);
     }
 
-    public static final int HEIGHT_FIELD_NUMBER = 4;
+    public static final int HEIGHT_FIELD_NUMBER = 12;
     private int height_;
     /**
-     * <code>uint32 height = 4;</code>
+     * <code>uint32 height = 12;</code>
      * @return The height.
      */
     @java.lang.Override
@@ -140,10 +140,10 @@ public final class HomeBlockDotPatternOuterClass {
       return height_;
     }
 
-    public static final int DATA_FIELD_NUMBER = 8;
+    public static final int DATA_FIELD_NUMBER = 11;
     private com.google.protobuf.ByteString data_;
     /**
-     * <code>bytes data = 8;</code>
+     * <code>bytes data = 11;</code>
      * @return The data.
      */
     @java.lang.Override
@@ -151,10 +151,10 @@ public final class HomeBlockDotPatternOuterClass {
       return data_;
     }
 
-    public static final int WIDTH_FIELD_NUMBER = 11;
+    public static final int WIDTH_FIELD_NUMBER = 10;
     private int width_;
     /**
-     * <code>uint32 width = 11;</code>
+     * <code>uint32 width = 10;</code>
      * @return The width.
      */
     @java.lang.Override
@@ -176,14 +176,14 @@ public final class HomeBlockDotPatternOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (height_ != 0) {
-        output.writeUInt32(4, height_);
+      if (width_ != 0) {
+        output.writeUInt32(10, width_);
       }
       if (!data_.isEmpty()) {
-        output.writeBytes(8, data_);
+        output.writeBytes(11, data_);
       }
-      if (width_ != 0) {
-        output.writeUInt32(11, width_);
+      if (height_ != 0) {
+        output.writeUInt32(12, height_);
       }
       unknownFields.writeTo(output);
     }
@@ -194,17 +194,17 @@ public final class HomeBlockDotPatternOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (height_ != 0) {
+      if (width_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, height_);
+          .computeUInt32Size(10, width_);
       }
       if (!data_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(8, data_);
+          .computeBytesSize(11, data_);
       }
-      if (width_ != 0) {
+      if (height_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, width_);
+          .computeUInt32Size(12, height_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -500,7 +500,7 @@ public final class HomeBlockDotPatternOuterClass {
 
       private int height_ ;
       /**
-       * <code>uint32 height = 4;</code>
+       * <code>uint32 height = 12;</code>
        * @return The height.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class HomeBlockDotPatternOuterClass {
         return height_;
       }
       /**
-       * <code>uint32 height = 4;</code>
+       * <code>uint32 height = 12;</code>
        * @param value The height to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class HomeBlockDotPatternOuterClass {
         return this;
       }
       /**
-       * <code>uint32 height = 4;</code>
+       * <code>uint32 height = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearHeight() {
@@ -531,7 +531,7 @@ public final class HomeBlockDotPatternOuterClass {
 
       private com.google.protobuf.ByteString data_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes data = 8;</code>
+       * <code>bytes data = 11;</code>
        * @return The data.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class HomeBlockDotPatternOuterClass {
         return data_;
       }
       /**
-       * <code>bytes data = 8;</code>
+       * <code>bytes data = 11;</code>
        * @param value The data to set.
        * @return This builder for chaining.
        */
@@ -553,7 +553,7 @@ public final class HomeBlockDotPatternOuterClass {
         return this;
       }
       /**
-       * <code>bytes data = 8;</code>
+       * <code>bytes data = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearData() {
@@ -565,7 +565,7 @@ public final class HomeBlockDotPatternOuterClass {
 
       private int width_ ;
       /**
-       * <code>uint32 width = 11;</code>
+       * <code>uint32 width = 10;</code>
        * @return The width.
        */
       @java.lang.Override
@@ -573,7 +573,7 @@ public final class HomeBlockDotPatternOuterClass {
         return width_;
       }
       /**
-       * <code>uint32 width = 11;</code>
+       * <code>uint32 width = 10;</code>
        * @param value The width to set.
        * @return This builder for chaining.
        */
@@ -584,7 +584,7 @@ public final class HomeBlockDotPatternOuterClass {
         return this;
       }
       /**
-       * <code>uint32 width = 11;</code>
+       * <code>uint32 width = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearWidth() {
@@ -661,8 +661,8 @@ public final class HomeBlockDotPatternOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\031HomeBlockDotPattern.proto\"B\n\023HomeBlock" +
-      "DotPattern\022\016\n\006height\030\004 \001(\r\022\014\n\004data\030\010 \001(\014" +
-      "\022\r\n\005width\030\013 \001(\rB:\n\031emu.grasscutter.net.p" +
+      "DotPattern\022\016\n\006height\030\014 \001(\r\022\014\n\004data\030\013 \001(\014" +
+      "\022\r\n\005width\030\n \001(\rB:\n\031emu.grasscutter.net.p" +
       "rotoB\035HomeBlockDotPatternOuterClassb\006pro" +
       "to3"
     };

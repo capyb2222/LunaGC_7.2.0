@@ -6,7 +6,7 @@ option java_outer_classname = "GetInvestigationMonsterRspOuterClass";
 import "InvestigationMonster.proto";
 
 message GetInvestigationMonsterRsp {
-	int32 retcode = 4;
+	int32 retcode = 1;
 	bool is_for_mark = 9;
-	repeated InvestigationMonster monster_list = 5;
+	repeated InvestigationMonster monster_list = 12;
 }

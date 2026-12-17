@@ -59,73 +59,73 @@ public final class _AquariumDetailInfoOuterClass {
     int getGCCOJAGHNKJ(int index);
 
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getItemCountListList();
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getItemCountList(int index);
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     int getItemCountListCount();
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getItemCountListOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getItemCountListOrBuilder(
         int index);
 
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo> 
         getTaskListList();
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo getTaskList(int index);
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     int getTaskListCount();
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfoOrBuilder> 
         getTaskListOrBuilderList();
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfoOrBuilder getTaskListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getFKCIFOHLLBMList();
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFKCIFOHLLBM(int index);
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     int getFKCIFOHLLBMCount();
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getFKCIFOHLLBMOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFKCIFOHLLBMOrBuilder(
         int index);
@@ -172,7 +172,7 @@ public final class _AquariumDetailInfoOuterClass {
     boolean getPHIFBJJBPLK();
 
     /**
-     * <code>uint32 stage_id = 1;</code>
+     * <code>uint32 stage_id = 10;</code>
      * @return The stageId.
      */
     int getStageId();
@@ -213,25 +213,25 @@ public final class _AquariumDetailInfoOuterClass {
     int getPAEGHMOCAME(int index);
 
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     java.util.List<emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent> 
         getPCJNHLNMKFLList();
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent getPCJNHLNMKFL(int index);
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     int getPCJNHLNMKFLCount();
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder> 
         getPCJNHLNMKFLOrBuilderList();
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder getPCJNHLNMKFLOrBuilder(
         int index);
@@ -363,21 +363,7 @@ public final class _AquariumDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              stageId_ = input.readUInt32();
-              break;
-            }
-            case 98: {
-              if (!((mutable_bitField0_ & 0x00000008) != 0)) {
-                taskList_ = new java.util.ArrayList<emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo>();
-                mutable_bitField0_ |= 0x00000008;
-              }
-              taskList_.add(
-                  input.readMessage(emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.parser(), extensionRegistry));
-              break;
-            }
-            case 114: {
+            case 10: {
               if (!((mutable_bitField0_ & 0x00000004) != 0)) {
                 itemCountList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>();
                 mutable_bitField0_ |= 0x00000004;
@@ -386,7 +372,30 @@ public final class _AquariumDetailInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(), extensionRegistry));
               break;
             }
-            case 5106: {
+            case 42: {
+              if (!((mutable_bitField0_ & 0x00000010) != 0)) {
+                fKCIFOHLLBM_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>();
+                mutable_bitField0_ |= 0x00000010;
+              }
+              fKCIFOHLLBM_.add(
+                  input.readMessage(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(), extensionRegistry));
+              break;
+            }
+            case 80: {
+
+              stageId_ = input.readUInt32();
+              break;
+            }
+            case 122: {
+              if (!((mutable_bitField0_ & 0x00000008) != 0)) {
+                taskList_ = new java.util.ArrayList<emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo>();
+                mutable_bitField0_ |= 0x00000008;
+              }
+              taskList_.add(
+                  input.readMessage(emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.parser(), extensionRegistry));
+              break;
+            }
+            case 15354: {
               if (!((mutable_bitField0_ & 0x00000080) != 0)) {
                 pCJNHLNMKFL_ = new java.util.ArrayList<emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent>();
                 mutable_bitField0_ |= 0x00000080;
@@ -456,15 +465,6 @@ public final class _AquariumDetailInfoOuterClass {
                 hFGLFBIEAAM_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
-              break;
-            }
-            case 160026: {
-              if (!((mutable_bitField0_ & 0x00000010) != 0)) {
-                fKCIFOHLLBM_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>();
-                mutable_bitField0_ |= 0x00000010;
-              }
-              fKCIFOHLLBM_.add(
-                  input.readMessage(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(), extensionRegistry));
               break;
             }
             case 160032: {
@@ -604,11 +604,14 @@ public final class _AquariumDetailInfoOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000008) != 0)) {
-          taskList_ = java.util.Collections.unmodifiableList(taskList_);
-        }
         if (((mutable_bitField0_ & 0x00000004) != 0)) {
           itemCountList_ = java.util.Collections.unmodifiableList(itemCountList_);
+        }
+        if (((mutable_bitField0_ & 0x00000010) != 0)) {
+          fKCIFOHLLBM_ = java.util.Collections.unmodifiableList(fKCIFOHLLBM_);
+        }
+        if (((mutable_bitField0_ & 0x00000008) != 0)) {
+          taskList_ = java.util.Collections.unmodifiableList(taskList_);
         }
         if (((mutable_bitField0_ & 0x00000080) != 0)) {
           pCJNHLNMKFL_ = java.util.Collections.unmodifiableList(pCJNHLNMKFL_);
@@ -621,9 +624,6 @@ public final class _AquariumDetailInfoOuterClass {
         }
         if (((mutable_bitField0_ & 0x00000400) != 0)) {
           hFGLFBIEAAM_.makeImmutable(); // C
-        }
-        if (((mutable_bitField0_ & 0x00000010) != 0)) {
-          fKCIFOHLLBM_ = java.util.Collections.unmodifiableList(fKCIFOHLLBM_);
         }
         if (((mutable_bitField0_ & 0x00000020) != 0)) {
           oIECMONFHBM_.makeImmutable(); // C
@@ -721,17 +721,17 @@ public final class _AquariumDetailInfoOuterClass {
     }
     private int gCCOJAGHNKJMemoizedSerializedSize = -1;
 
-    public static final int ITEM_COUNT_LIST_FIELD_NUMBER = 14;
+    public static final int ITEM_COUNT_LIST_FIELD_NUMBER = 1;
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> itemCountList_;
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getItemCountListList() {
       return itemCountList_;
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -739,21 +739,21 @@ public final class _AquariumDetailInfoOuterClass {
       return itemCountList_;
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public int getItemCountListCount() {
       return itemCountList_.size();
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getItemCountList(int index) {
       return itemCountList_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getItemCountListOrBuilder(
@@ -761,17 +761,17 @@ public final class _AquariumDetailInfoOuterClass {
       return itemCountList_.get(index);
     }
 
-    public static final int TASK_LIST_FIELD_NUMBER = 12;
+    public static final int TASK_LIST_FIELD_NUMBER = 15;
     private java.util.List<emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo> taskList_;
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo> getTaskListList() {
       return taskList_;
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfoOrBuilder> 
@@ -779,21 +779,21 @@ public final class _AquariumDetailInfoOuterClass {
       return taskList_;
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public int getTaskListCount() {
       return taskList_.size();
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo getTaskList(int index) {
       return taskList_.get(index);
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfoOrBuilder getTaskListOrBuilder(
@@ -801,17 +801,17 @@ public final class _AquariumDetailInfoOuterClass {
       return taskList_.get(index);
     }
 
-    public static final int FKCIFOHLLBM_FIELD_NUMBER = 20003;
+    public static final int FKCIFOHLLBM_FIELD_NUMBER = 5;
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> fKCIFOHLLBM_;
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getFKCIFOHLLBMList() {
       return fKCIFOHLLBM_;
     }
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -819,21 +819,21 @@ public final class _AquariumDetailInfoOuterClass {
       return fKCIFOHLLBM_;
     }
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     @java.lang.Override
     public int getFKCIFOHLLBMCount() {
       return fKCIFOHLLBM_.size();
     }
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFKCIFOHLLBM(int index) {
       return fKCIFOHLLBM_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+     * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFKCIFOHLLBMOrBuilder(
@@ -913,10 +913,10 @@ public final class _AquariumDetailInfoOuterClass {
       return pHIFBJJBPLK_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    public static final int STAGE_ID_FIELD_NUMBER = 10;
     private int stageId_;
     /**
-     * <code>uint32 stage_id = 1;</code>
+     * <code>uint32 stage_id = 10;</code>
      * @return The stageId.
      */
     @java.lang.Override
@@ -985,17 +985,17 @@ public final class _AquariumDetailInfoOuterClass {
     }
     private int pAEGHMOCAMEMemoizedSerializedSize = -1;
 
-    public static final int PCJNHLNMKFL_FIELD_NUMBER = 638;
+    public static final int PCJNHLNMKFL_FIELD_NUMBER = 1919;
     private java.util.List<emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent> pCJNHLNMKFL_;
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent> getPCJNHLNMKFLList() {
       return pCJNHLNMKFL_;
     }
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder> 
@@ -1003,21 +1003,21 @@ public final class _AquariumDetailInfoOuterClass {
       return pCJNHLNMKFL_;
     }
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     @java.lang.Override
     public int getPCJNHLNMKFLCount() {
       return pCJNHLNMKFL_.size();
     }
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent getPCJNHLNMKFL(int index) {
       return pCJNHLNMKFL_.get(index);
     }
     /**
-     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+     * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder getPCJNHLNMKFLOrBuilder(
@@ -1158,17 +1158,20 @@ public final class _AquariumDetailInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < itemCountList_.size(); i++) {
+        output.writeMessage(1, itemCountList_.get(i));
+      }
+      for (int i = 0; i < fKCIFOHLLBM_.size(); i++) {
+        output.writeMessage(5, fKCIFOHLLBM_.get(i));
+      }
       if (stageId_ != 0) {
-        output.writeUInt32(1, stageId_);
+        output.writeUInt32(10, stageId_);
       }
       for (int i = 0; i < taskList_.size(); i++) {
-        output.writeMessage(12, taskList_.get(i));
-      }
-      for (int i = 0; i < itemCountList_.size(); i++) {
-        output.writeMessage(14, itemCountList_.get(i));
+        output.writeMessage(15, taskList_.get(i));
       }
       for (int i = 0; i < pCJNHLNMKFL_.size(); i++) {
-        output.writeMessage(638, pCJNHLNMKFL_.get(i));
+        output.writeMessage(1919, pCJNHLNMKFL_.get(i));
       }
       if (getMDCCIIFACFKList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -1190,9 +1193,6 @@ public final class _AquariumDetailInfoOuterClass {
       }
       for (int i = 0; i < hFGLFBIEAAM_.size(); i++) {
         output.writeUInt32NoTag(hFGLFBIEAAM_.getInt(i));
-      }
-      for (int i = 0; i < fKCIFOHLLBM_.size(); i++) {
-        output.writeMessage(20003, fKCIFOHLLBM_.get(i));
       }
       if (getOIECMONFHBMList().size() > 0) {
         output.writeUInt32NoTag(160034);
@@ -1257,21 +1257,25 @@ public final class _AquariumDetailInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      for (int i = 0; i < itemCountList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, itemCountList_.get(i));
+      }
+      for (int i = 0; i < fKCIFOHLLBM_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, fKCIFOHLLBM_.get(i));
+      }
       if (stageId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, stageId_);
+          .computeUInt32Size(10, stageId_);
       }
       for (int i = 0; i < taskList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, taskList_.get(i));
-      }
-      for (int i = 0; i < itemCountList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, itemCountList_.get(i));
+          .computeMessageSize(15, taskList_.get(i));
       }
       for (int i = 0; i < pCJNHLNMKFL_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(638, pCJNHLNMKFL_.get(i));
+          .computeMessageSize(1919, pCJNHLNMKFL_.get(i));
       }
       {
         int dataSize = 0;
@@ -1314,10 +1318,6 @@ public final class _AquariumDetailInfoOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         hFGLFBIEAAMMemoizedSerializedSize = dataSize;
-      }
-      for (int i = 0; i < fKCIFOHLLBM_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20003, fKCIFOHLLBM_.get(i));
       }
       {
         int dataSize = 0;
@@ -2363,7 +2363,7 @@ public final class _AquariumDetailInfoOuterClass {
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> itemCountListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getItemCountListList() {
         if (itemCountListBuilder_ == null) {
@@ -2373,7 +2373,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public int getItemCountListCount() {
         if (itemCountListBuilder_ == null) {
@@ -2383,7 +2383,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getItemCountList(int index) {
         if (itemCountListBuilder_ == null) {
@@ -2393,7 +2393,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder setItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -2410,7 +2410,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder setItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2424,7 +2424,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (itemCountListBuilder_ == null) {
@@ -2440,7 +2440,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -2457,7 +2457,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2471,7 +2471,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2485,7 +2485,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addAllItemCountList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -2500,7 +2500,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder clearItemCountList() {
         if (itemCountListBuilder_ == null) {
@@ -2513,7 +2513,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder removeItemCountList(int index) {
         if (itemCountListBuilder_ == null) {
@@ -2526,14 +2526,14 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getItemCountListBuilder(
           int index) {
         return getItemCountListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getItemCountListOrBuilder(
           int index) {
@@ -2543,7 +2543,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getItemCountListOrBuilderList() {
@@ -2554,14 +2554,14 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addItemCountListBuilder() {
         return getItemCountListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addItemCountListBuilder(
           int index) {
@@ -2569,7 +2569,7 @@ public final class _AquariumDetailInfoOuterClass {
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getItemCountListBuilderList() {
@@ -2603,7 +2603,7 @@ public final class _AquariumDetailInfoOuterClass {
           emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo, emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder, emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfoOrBuilder> taskListBuilder_;
 
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo> getTaskListList() {
         if (taskListBuilder_ == null) {
@@ -2613,7 +2613,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public int getTaskListCount() {
         if (taskListBuilder_ == null) {
@@ -2623,7 +2623,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo getTaskList(int index) {
         if (taskListBuilder_ == null) {
@@ -2633,7 +2633,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder setTaskList(
           int index, emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo value) {
@@ -2650,7 +2650,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder setTaskList(
           int index, emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder builderForValue) {
@@ -2664,7 +2664,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo value) {
         if (taskListBuilder_ == null) {
@@ -2680,7 +2680,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(
           int index, emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo value) {
@@ -2697,7 +2697,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(
           emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder builderForValue) {
@@ -2711,7 +2711,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(
           int index, emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder builderForValue) {
@@ -2725,7 +2725,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addAllTaskList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo> values) {
@@ -2740,7 +2740,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder clearTaskList() {
         if (taskListBuilder_ == null) {
@@ -2753,7 +2753,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder removeTaskList(int index) {
         if (taskListBuilder_ == null) {
@@ -2766,14 +2766,14 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder getTaskListBuilder(
           int index) {
         return getTaskListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfoOrBuilder getTaskListOrBuilder(
           int index) {
@@ -2783,7 +2783,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfoOrBuilder> 
            getTaskListOrBuilderList() {
@@ -2794,14 +2794,14 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder addTaskListBuilder() {
         return getTaskListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder addTaskListBuilder(
           int index) {
@@ -2809,7 +2809,7 @@ public final class _AquariumDetailInfoOuterClass {
             index, emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._AquariumDivingTaskInfoOuterClass._AquariumDivingTaskInfo.Builder> 
            getTaskListBuilderList() {
@@ -2843,7 +2843,7 @@ public final class _AquariumDetailInfoOuterClass {
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> fKCIFOHLLBMBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getFKCIFOHLLBMList() {
         if (fKCIFOHLLBMBuilder_ == null) {
@@ -2853,7 +2853,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public int getFKCIFOHLLBMCount() {
         if (fKCIFOHLLBMBuilder_ == null) {
@@ -2863,7 +2863,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFKCIFOHLLBM(int index) {
         if (fKCIFOHLLBMBuilder_ == null) {
@@ -2873,7 +2873,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder setFKCIFOHLLBM(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -2890,7 +2890,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder setFKCIFOHLLBM(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2904,7 +2904,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder addFKCIFOHLLBM(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (fKCIFOHLLBMBuilder_ == null) {
@@ -2920,7 +2920,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder addFKCIFOHLLBM(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -2937,7 +2937,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder addFKCIFOHLLBM(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2951,7 +2951,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder addFKCIFOHLLBM(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2965,7 +2965,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder addAllFKCIFOHLLBM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -2980,7 +2980,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder clearFKCIFOHLLBM() {
         if (fKCIFOHLLBMBuilder_ == null) {
@@ -2993,7 +2993,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public Builder removeFKCIFOHLLBM(int index) {
         if (fKCIFOHLLBMBuilder_ == null) {
@@ -3006,14 +3006,14 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getFKCIFOHLLBMBuilder(
           int index) {
         return getFKCIFOHLLBMFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFKCIFOHLLBMOrBuilder(
           int index) {
@@ -3023,7 +3023,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getFKCIFOHLLBMOrBuilderList() {
@@ -3034,14 +3034,14 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addFKCIFOHLLBMBuilder() {
         return getFKCIFOHLLBMFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addFKCIFOHLLBMBuilder(
           int index) {
@@ -3049,7 +3049,7 @@ public final class _AquariumDetailInfoOuterClass {
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair FKCIFOHLLBM = 20003;</code>
+       * <code>repeated .Uint32Pair FKCIFOHLLBM = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getFKCIFOHLLBMBuilderList() {
@@ -3275,7 +3275,7 @@ public final class _AquariumDetailInfoOuterClass {
 
       private int stageId_ ;
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 stage_id = 10;</code>
        * @return The stageId.
        */
       @java.lang.Override
@@ -3283,7 +3283,7 @@ public final class _AquariumDetailInfoOuterClass {
         return stageId_;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 stage_id = 10;</code>
        * @param value The stageId to set.
        * @return This builder for chaining.
        */
@@ -3294,7 +3294,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 stage_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
@@ -3489,7 +3489,7 @@ public final class _AquariumDetailInfoOuterClass {
           emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder> pCJNHLNMKFLBuilder_;
 
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent> getPCJNHLNMKFLList() {
         if (pCJNHLNMKFLBuilder_ == null) {
@@ -3499,7 +3499,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public int getPCJNHLNMKFLCount() {
         if (pCJNHLNMKFLBuilder_ == null) {
@@ -3509,7 +3509,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent getPCJNHLNMKFL(int index) {
         if (pCJNHLNMKFLBuilder_ == null) {
@@ -3519,7 +3519,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder setPCJNHLNMKFL(
           int index, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent value) {
@@ -3536,7 +3536,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder setPCJNHLNMKFL(
           int index, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder builderForValue) {
@@ -3550,7 +3550,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder addPCJNHLNMKFL(emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent value) {
         if (pCJNHLNMKFLBuilder_ == null) {
@@ -3566,7 +3566,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder addPCJNHLNMKFL(
           int index, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent value) {
@@ -3583,7 +3583,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder addPCJNHLNMKFL(
           emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder builderForValue) {
@@ -3597,7 +3597,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder addPCJNHLNMKFL(
           int index, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder builderForValue) {
@@ -3611,7 +3611,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder addAllPCJNHLNMKFL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent> values) {
@@ -3626,7 +3626,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder clearPCJNHLNMKFL() {
         if (pCJNHLNMKFLBuilder_ == null) {
@@ -3639,7 +3639,7 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public Builder removePCJNHLNMKFL(int index) {
         if (pCJNHLNMKFLBuilder_ == null) {
@@ -3652,14 +3652,14 @@ public final class _AquariumDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder getPCJNHLNMKFLBuilder(
           int index) {
         return getPCJNHLNMKFLFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder getPCJNHLNMKFLOrBuilder(
           int index) {
@@ -3669,7 +3669,7 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder> 
            getPCJNHLNMKFLOrBuilderList() {
@@ -3680,14 +3680,14 @@ public final class _AquariumDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder addPCJNHLNMKFLBuilder() {
         return getPCJNHLNMKFLFieldBuilder().addBuilder(
             emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder addPCJNHLNMKFLBuilder(
           int index) {
@@ -3695,7 +3695,7 @@ public final class _AquariumDetailInfoOuterClass {
             index, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 638;</code>
+       * <code>repeated ._AquariumDivingLevelEvent PCJNHLNMKFL = 1919;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder> 
            getPCJNHLNMKFLBuilderList() {
@@ -4245,24 +4245,24 @@ public final class _AquariumDetailInfoOuterClass {
       "\n\031_AquariumDetailInfo.proto\032\021IIOFHFIDENJ" +
       ".proto\032\020Uint32Pair.proto\032\037_AquariumDivin" +
       "gLevelEvent.proto\032\035_AquariumDivingTaskIn" +
-      "fo.proto\"\345\004\n\023_AquariumDetailInfo\022\025\n\013MDCC" +
+      "fo.proto\"\343\004\n\023_AquariumDetailInfo\022\025\n\013MDCC" +
       "IIFACFK\030\240\234\001 \003(\r\022\025\n\013DGJCEMANOCM\030\252\234\001 \001(\r\022\025" +
       "\n\013GCCOJAGHNKJ\030\245\234\001 \003(\r\022$\n\017item_count_list" +
-      "\030\016 \003(\0132\013.Uint32Pair\022+\n\ttask_list\030\014 \003(\0132\030" +
-      "._AquariumDivingTaskInfo\022\"\n\013FKCIFOHLLBM\030" +
-      "\243\234\001 \003(\0132\013.Uint32Pair\022\025\n\013OIECMONFHBM\030\244\234\001 " +
-      "\003(\r\022\025\n\013LABPMPANIDK\030\255\234\001 \001(\010\022\025\n\013FOPBJKEMJP" +
-      "F\030\251\234\001 \001(\r\022\025\n\013IMDGIKDEBOD\030\261\234\001 \001(\r\022\025\n\013PHIF" +
-      "BJJBPLK\030\257\234\001 \001(\010\022\020\n\010stage_id\030\001 \001(\r\022\025\n\013AKN" +
-      "KPOEJHBO\030\254\234\001 \001(\010\022\025\n\013NAOEDFPLOAE\030\262\234\001 \001(\r\022" +
-      "\025\n\013EDMCKBNOELC\030\260\234\001 \001(\r\022\025\n\013PAEGHMOCAME\030\247\234" +
-      "\001 \003(\r\0220\n\013PCJNHLNMKFL\030\376\004 \003(\0132\032._AquariumD" +
-      "ivingLevelEvent\022\025\n\013JMBAEDIMHFN\030\253\234\001 \001(\r\022\025" +
-      "\n\013OAOKCCGGMGB\030\256\234\001 \001(\010\022\025\n\013PMJLEBGOILE\030\241\234\001" +
-      " \003(\r\022#\n\013FLPPKAACIAA\030\246\234\001 \003(\0132\014.IIOFHFIDEN" +
-      "J\022\025\n\013HFGLFBIEAAM\030\242\234\001 \003(\rB:\n\031emu.grasscut" +
-      "ter.net.protoB\035_AquariumDetailInfoOuterC" +
-      "lassb\006proto3"
+      "\030\001 \003(\0132\013.Uint32Pair\022+\n\ttask_list\030\017 \003(\0132\030" +
+      "._AquariumDivingTaskInfo\022 \n\013FKCIFOHLLBM\030" +
+      "\005 \003(\0132\013.Uint32Pair\022\025\n\013OIECMONFHBM\030\244\234\001 \003(" +
+      "\r\022\025\n\013LABPMPANIDK\030\255\234\001 \001(\010\022\025\n\013FOPBJKEMJPF\030" +
+      "\251\234\001 \001(\r\022\025\n\013IMDGIKDEBOD\030\261\234\001 \001(\r\022\025\n\013PHIFBJ" +
+      "JBPLK\030\257\234\001 \001(\010\022\020\n\010stage_id\030\n \001(\r\022\025\n\013AKNKP" +
+      "OEJHBO\030\254\234\001 \001(\010\022\025\n\013NAOEDFPLOAE\030\262\234\001 \001(\r\022\025\n" +
+      "\013EDMCKBNOELC\030\260\234\001 \001(\r\022\025\n\013PAEGHMOCAME\030\247\234\001 " +
+      "\003(\r\0220\n\013PCJNHLNMKFL\030\377\016 \003(\0132\032._AquariumDiv" +
+      "ingLevelEvent\022\025\n\013JMBAEDIMHFN\030\253\234\001 \001(\r\022\025\n\013" +
+      "OAOKCCGGMGB\030\256\234\001 \001(\010\022\025\n\013PMJLEBGOILE\030\241\234\001 \003" +
+      "(\r\022#\n\013FLPPKAACIAA\030\246\234\001 \003(\0132\014.IIOFHFIDENJ\022" +
+      "\025\n\013HFGLFBIEAAM\030\242\234\001 \003(\rB:\n\031emu.grasscutte" +
+      "r.net.protoB\035_AquariumDetailInfoOuterCla" +
+      "ssb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -7,10 +7,10 @@ import "CookRecipeData.proto";
 import "ItemParam.proto";
 
 message PlayerCookRsp {
-	int32 retcode = 9;
-	repeated ItemParam extral_item_list = 11;
-	uint32 cook_count = 14;
-	repeated ItemParam item_list = 5;
-	CookRecipeData recipe_data = 13;
-	uint32 qte_quality = 1;
+	int32 retcode = 2;
+	repeated ItemParam extral_item_list = 5;
+	uint32 cook_count = 15;
+	repeated ItemParam item_list = 10;
+	CookRecipeData recipe_data = 9;
+	uint32 qte_quality = 8;
 }

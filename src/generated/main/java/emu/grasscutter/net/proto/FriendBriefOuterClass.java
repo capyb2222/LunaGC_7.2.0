@@ -217,19 +217,19 @@ public final class FriendBriefOuterClass {
     emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType getPlatformType();
 
     /**
-     * <code>bool is_in_duel = 28;</code>
+     * <code>bool is_in_duel = 29;</code>
      * @return The isInDuel.
      */
     boolean getIsInDuel();
 
     /**
-     * <code>bool is_duel_observable = 29;</code>
+     * <code>bool is_duel_observable = 30;</code>
      * @return The isDuelObservable.
      */
     boolean getIsDuelObservable();
 
     /**
-     * <code>bool kedkpaobhbh = 30;</code>
+     * <code>bool kedkpaobhbh = 28;</code>
      * @return The kedkpaobhbh.
      */
     boolean getKedkpaobhbh();
@@ -451,17 +451,17 @@ public final class FriendBriefOuterClass {
             }
             case 224: {
 
-              isInDuel_ = input.readBool();
+              kedkpaobhbh_ = input.readBool();
               break;
             }
             case 232: {
 
-              isDuelObservable_ = input.readBool();
+              isInDuel_ = input.readBool();
               break;
             }
             case 240: {
 
-              kedkpaobhbh_ = input.readBool();
+              isDuelObservable_ = input.readBool();
               break;
             }
             case 250: {
@@ -934,10 +934,10 @@ public final class FriendBriefOuterClass {
       return result == null ? emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.UNRECOGNIZED : result;
     }
 
-    public static final int IS_IN_DUEL_FIELD_NUMBER = 28;
+    public static final int IS_IN_DUEL_FIELD_NUMBER = 29;
     private boolean isInDuel_;
     /**
-     * <code>bool is_in_duel = 28;</code>
+     * <code>bool is_in_duel = 29;</code>
      * @return The isInDuel.
      */
     @java.lang.Override
@@ -945,10 +945,10 @@ public final class FriendBriefOuterClass {
       return isInDuel_;
     }
 
-    public static final int IS_DUEL_OBSERVABLE_FIELD_NUMBER = 29;
+    public static final int IS_DUEL_OBSERVABLE_FIELD_NUMBER = 30;
     private boolean isDuelObservable_;
     /**
-     * <code>bool is_duel_observable = 29;</code>
+     * <code>bool is_duel_observable = 30;</code>
      * @return The isDuelObservable.
      */
     @java.lang.Override
@@ -956,10 +956,10 @@ public final class FriendBriefOuterClass {
       return isDuelObservable_;
     }
 
-    public static final int KEDKPAOBHBH_FIELD_NUMBER = 30;
+    public static final int KEDKPAOBHBH_FIELD_NUMBER = 28;
     private boolean kedkpaobhbh_;
     /**
-     * <code>bool kedkpaobhbh = 30;</code>
+     * <code>bool kedkpaobhbh = 28;</code>
      * @return The kedkpaobhbh.
      */
     @java.lang.Override
@@ -1134,14 +1134,14 @@ public final class FriendBriefOuterClass {
       if (platformType_ != emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.PlatformType_EDITOR.getNumber()) {
         output.writeEnum(27, platformType_);
       }
+      if (kedkpaobhbh_ != false) {
+        output.writeBool(28, kedkpaobhbh_);
+      }
       if (isInDuel_ != false) {
-        output.writeBool(28, isInDuel_);
+        output.writeBool(29, isInDuel_);
       }
       if (isDuelObservable_ != false) {
-        output.writeBool(29, isDuelObservable_);
-      }
-      if (kedkpaobhbh_ != false) {
-        output.writeBool(30, kedkpaobhbh_);
+        output.writeBool(30, isDuelObservable_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(XboxGamertag_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 31, XboxGamertag_);
@@ -1245,17 +1245,17 @@ public final class FriendBriefOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(27, platformType_);
       }
+      if (kedkpaobhbh_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(28, kedkpaobhbh_);
+      }
       if (isInDuel_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(28, isInDuel_);
+          .computeBoolSize(29, isInDuel_);
       }
       if (isDuelObservable_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(29, isDuelObservable_);
-      }
-      if (kedkpaobhbh_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(30, kedkpaobhbh_);
+          .computeBoolSize(30, isDuelObservable_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(XboxGamertag_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(31, XboxGamertag_);
@@ -3103,7 +3103,7 @@ public final class FriendBriefOuterClass {
 
       private boolean isInDuel_ ;
       /**
-       * <code>bool is_in_duel = 28;</code>
+       * <code>bool is_in_duel = 29;</code>
        * @return The isInDuel.
        */
       @java.lang.Override
@@ -3111,7 +3111,7 @@ public final class FriendBriefOuterClass {
         return isInDuel_;
       }
       /**
-       * <code>bool is_in_duel = 28;</code>
+       * <code>bool is_in_duel = 29;</code>
        * @param value The isInDuel to set.
        * @return This builder for chaining.
        */
@@ -3122,7 +3122,7 @@ public final class FriendBriefOuterClass {
         return this;
       }
       /**
-       * <code>bool is_in_duel = 28;</code>
+       * <code>bool is_in_duel = 29;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsInDuel() {
@@ -3134,7 +3134,7 @@ public final class FriendBriefOuterClass {
 
       private boolean isDuelObservable_ ;
       /**
-       * <code>bool is_duel_observable = 29;</code>
+       * <code>bool is_duel_observable = 30;</code>
        * @return The isDuelObservable.
        */
       @java.lang.Override
@@ -3142,7 +3142,7 @@ public final class FriendBriefOuterClass {
         return isDuelObservable_;
       }
       /**
-       * <code>bool is_duel_observable = 29;</code>
+       * <code>bool is_duel_observable = 30;</code>
        * @param value The isDuelObservable to set.
        * @return This builder for chaining.
        */
@@ -3153,7 +3153,7 @@ public final class FriendBriefOuterClass {
         return this;
       }
       /**
-       * <code>bool is_duel_observable = 29;</code>
+       * <code>bool is_duel_observable = 30;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsDuelObservable() {
@@ -3165,7 +3165,7 @@ public final class FriendBriefOuterClass {
 
       private boolean kedkpaobhbh_ ;
       /**
-       * <code>bool kedkpaobhbh = 30;</code>
+       * <code>bool kedkpaobhbh = 28;</code>
        * @return The kedkpaobhbh.
        */
       @java.lang.Override
@@ -3173,7 +3173,7 @@ public final class FriendBriefOuterClass {
         return kedkpaobhbh_;
       }
       /**
-       * <code>bool kedkpaobhbh = 30;</code>
+       * <code>bool kedkpaobhbh = 28;</code>
        * @param value The kedkpaobhbh to set.
        * @return This builder for chaining.
        */
@@ -3184,7 +3184,7 @@ public final class FriendBriefOuterClass {
         return this;
       }
       /**
-       * <code>bool kedkpaobhbh = 30;</code>
+       * <code>bool kedkpaobhbh = 28;</code>
        * @return This builder for chaining.
        */
       public Builder clearKedkpaobhbh() {
@@ -3462,8 +3462,8 @@ public final class FriendBriefOuterClass {
       "ture\030\030 \001(\0132\017.ProfilePicture\022\026\n\016is_game_s" +
       "ource\030\031 \001(\010\022\025\n\ris_psn_source\030\032 \001(\010\022$\n\rpl" +
       "atform_type\030\033 \001(\0162\r.PlatformType\022\022\n\nis_i" +
-      "n_duel\030\034 \001(\010\022\032\n\022is_duel_observable\030\035 \001(\010" +
-      "\022\023\n\013kedkpaobhbh\030\036 \001(\010\022\026\n\016_xbox_gamertag\030" +
+      "n_duel\030\035 \001(\010\022\032\n\022is_duel_observable\030\036 \001(\010" +
+      "\022\023\n\013kedkpaobhbh\030\034 \001(\010\022\026\n\016_xbox_gamertag\030" +
       "\037 \001(\t\022\r\n\005_xuid\030  \001(\t\022\025\n\r_is_in_beyond\030! " +
       "\001(\010B2\n\031emu.grasscutter.net.protoB\025Friend" +
       "BriefOuterClassb\006proto3"

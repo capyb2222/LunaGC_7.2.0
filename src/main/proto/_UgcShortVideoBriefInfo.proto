@@ -6,16 +6,16 @@ option java_outer_classname = "_UgcShortVideoBriefInfoOuterClass";
 import "_UgcShortVideoAvatarInfo.proto";
 
 message _UgcShortVideoBriefInfo {
-	repeated uint32 avatar_id_list = 3;
+	repeated uint32 avatar_id_list = 1;
 	repeated uint32 LKCCHMHJNEF = 20001;
-	repeated _UgcShortVideoAvatarInfo avatar_info_list = 6;
-	bool FAAOOIKCIJO = 2;
+	repeated _UgcShortVideoAvatarInfo avatar_info_list = 11;
+	bool FAAOOIKCIJO = 7;
 	repeated uint32 KOKGKGKFDEI = 20000;
-	repeated uint32 tag_list = 1;
+	repeated uint32 tag_list = 10;
 	uint32 AAJNACIIKAD = 50002;
-	uint32 level_id = 4;
+	uint32 level_id = 9;
 	uint32 IILNHLANPGC = 50003;
 	uint32 GLEEDODENBP = 50004;
-	string _level_name = 14;
-	string IONHLOONKFG = 5;
+	string _level_name = 2;
+	string IONHLOONKFG = 4;
 }

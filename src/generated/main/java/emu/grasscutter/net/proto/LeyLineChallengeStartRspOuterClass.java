@@ -19,7 +19,7 @@ public final class LeyLineChallengeStartRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -88,7 +88,7 @@ public final class LeyLineChallengeStartRspOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
+            case 8: {
 
               retcode_ = input.readInt32();
               break;
@@ -149,10 +149,10 @@ public final class LeyLineChallengeStartRspOuterClass {
               emu.grasscutter.net.proto.LeyLineChallengeStartRspOuterClass.LeyLineChallengeStartRsp.class, emu.grasscutter.net.proto.LeyLineChallengeStartRspOuterClass.LeyLineChallengeStartRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -204,7 +204,7 @@ public final class LeyLineChallengeStartRspOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
+        output.writeInt32(1, retcode_);
       }
       if (getNKMEBMGFMLOList().size() > 0) {
         output.writeUInt32NoTag(82);
@@ -224,7 +224,7 @@ public final class LeyLineChallengeStartRspOuterClass {
       size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
+          .computeInt32Size(1, retcode_);
       }
       {
         int dataSize = 0;
@@ -539,7 +539,7 @@ public final class LeyLineChallengeStartRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class LeyLineChallengeStartRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class LeyLineChallengeStartRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -714,7 +714,7 @@ public final class LeyLineChallengeStartRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\036LeyLineChallengeStartRsp.proto\"@\n\030LeyL" +
-      "ineChallengeStartRsp\022\017\n\007retcode\030\004 \001(\005\022\023\n" +
+      "ineChallengeStartRsp\022\017\n\007retcode\030\001 \001(\005\022\023\n" +
       "\013NKMEBMGFMLO\030\n \003(\rB?\n\031emu.grasscutter.ne" +
       "t.protoB\"LeyLineChallengeStartRspOuterCl" +
       "assb\006proto3"

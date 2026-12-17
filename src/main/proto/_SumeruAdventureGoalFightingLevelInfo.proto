@@ -6,6 +6,6 @@ option java_outer_classname = "_SumeruAdventureGoalFightingLevelInfoOuterClass";
 import "NOJCFCNEIMJ.proto";
 
 message _SumeruAdventureGoalFightingLevelInfo {
-	NOJCFCNEIMJ MFJAFOAHPDA = 11;
-	uint32 LLGCHCADBJF = 14;
+	NOJCFCNEIMJ MFJAFOAHPDA = 50024;
+	uint32 LLGCHCADBJF = 11;
 }

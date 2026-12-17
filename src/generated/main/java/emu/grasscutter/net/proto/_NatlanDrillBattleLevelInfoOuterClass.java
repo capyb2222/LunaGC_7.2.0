@@ -58,7 +58,7 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
     int getDEADDOKKEHM();
 
     /**
-     * <code>bool is_finished = 4;</code>
+     * <code>bool is_finished = 9;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
@@ -114,14 +114,14 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
-
-              isFinished_ = input.readBool();
-              break;
-            }
             case 56: {
 
               dEADDOKKEHM_ = input.readUInt32();
+              break;
+            }
+            case 72: {
+
+              isFinished_ = input.readBool();
               break;
             }
             case 160002: {
@@ -259,10 +259,10 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
       return dEADDOKKEHM_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 4;
+    public static final int IS_FINISHED_FIELD_NUMBER = 9;
     private boolean isFinished_;
     /**
-     * <code>bool is_finished = 4;</code>
+     * <code>bool is_finished = 9;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -295,11 +295,11 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isFinished_ != false) {
-        output.writeBool(4, isFinished_);
-      }
       if (dEADDOKKEHM_ != 0) {
         output.writeUInt32(7, dEADDOKKEHM_);
+      }
+      if (isFinished_ != false) {
+        output.writeBool(9, isFinished_);
       }
       if (iANMIFHGOMJ_ != null) {
         output.writeMessage(20000, getIANMIFHGOMJ());
@@ -325,13 +325,13 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (isFinished_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isFinished_);
-      }
       if (dEADDOKKEHM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, dEADDOKKEHM_);
+      }
+      if (isFinished_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isFinished_);
       }
       if (iANMIFHGOMJ_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -944,7 +944,7 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 4;</code>
+       * <code>bool is_finished = 9;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -952,7 +952,7 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 4;</code>
+       * <code>bool is_finished = 9;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -963,7 +963,7 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_finished = 4;</code>
+       * <code>bool is_finished = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -1075,7 +1075,7 @@ public final class _NatlanDrillBattleLevelInfoOuterClass {
       "elInfo\022\025\n\013KECOPPMCKBN\030\244\234\001 \001(\r\022\025\n\013MOLLHFI" +
       "LBFO\030\241\234\001 \001(\r\022\025\n\013DHIFGDJPNCH\030\243\234\001 \001(\r\022#\n\013I" +
       "ANMIFHGOMJ\030\240\234\001 \001(\0132\014.IPHFKFLNBGH\022\023\n\013DEAD" +
-      "DOKKEHM\030\007 \001(\r\022\023\n\013is_finished\030\004 \001(\010\022\025\n\013LG" +
+      "DOKKEHM\030\007 \001(\r\022\023\n\013is_finished\030\t \001(\010\022\025\n\013LG" +
       "KKNHDOBHE\030\245\234\001 \001(\rBB\n\031emu.grasscutter.net" +
       ".protoB%_NatlanDrillBattleLevelInfoOuter" +
       "Classb\006proto3"

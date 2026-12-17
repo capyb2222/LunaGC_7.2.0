@@ -7,5 +7,5 @@ import "CustomGalleryProgressInfo.proto";
 
 message CustomGalleryProgressUpdateNotify {
 	CustomGalleryProgressInfo progress = 4;
-	uint32 gallery_id = 15;
+	uint32 gallery_id = 5;
 }

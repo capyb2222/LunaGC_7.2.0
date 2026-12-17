@@ -19,31 +19,31 @@ public final class GCGPlayCardCostInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 card_id = 15;</code>
+     * <code>uint32 card_id = 11;</code>
      * @return The cardId.
      */
     int getCardId();
 
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> 
         getTokenListList();
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG getTokenList(int index);
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     int getTokenListCount();
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> 
         getTokenListOrBuilderList();
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder getTokenListOrBuilder(
         int index);
@@ -95,7 +95,7 @@ public final class GCGPlayCardCostInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 106: {
+            case 26: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 tokenList_ = new java.util.ArrayList<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG>();
                 mutable_bitField0_ |= 0x00000001;
@@ -104,7 +104,7 @@ public final class GCGPlayCardCostInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.parser(), extensionRegistry));
               break;
             }
-            case 120: {
+            case 88: {
 
               cardId_ = input.readUInt32();
               break;
@@ -144,10 +144,10 @@ public final class GCGPlayCardCostInfoOuterClass {
               emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder.class);
     }
 
-    public static final int CARD_ID_FIELD_NUMBER = 15;
+    public static final int CARD_ID_FIELD_NUMBER = 11;
     private int cardId_;
     /**
-     * <code>uint32 card_id = 15;</code>
+     * <code>uint32 card_id = 11;</code>
      * @return The cardId.
      */
     @java.lang.Override
@@ -155,17 +155,17 @@ public final class GCGPlayCardCostInfoOuterClass {
       return cardId_;
     }
 
-    public static final int TOKEN_LIST_FIELD_NUMBER = 13;
+    public static final int TOKEN_LIST_FIELD_NUMBER = 3;
     private java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> tokenList_;
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> getTokenListList() {
       return tokenList_;
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> 
@@ -173,21 +173,21 @@ public final class GCGPlayCardCostInfoOuterClass {
       return tokenList_;
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     @java.lang.Override
     public int getTokenListCount() {
       return tokenList_.size();
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG getTokenList(int index) {
       return tokenList_.get(index);
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder getTokenListOrBuilder(
@@ -210,10 +210,10 @@ public final class GCGPlayCardCostInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < tokenList_.size(); i++) {
-        output.writeMessage(13, tokenList_.get(i));
+        output.writeMessage(3, tokenList_.get(i));
       }
       if (cardId_ != 0) {
-        output.writeUInt32(15, cardId_);
+        output.writeUInt32(11, cardId_);
       }
       unknownFields.writeTo(output);
     }
@@ -226,11 +226,11 @@ public final class GCGPlayCardCostInfoOuterClass {
       size = 0;
       for (int i = 0; i < tokenList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, tokenList_.get(i));
+          .computeMessageSize(3, tokenList_.get(i));
       }
       if (cardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, cardId_);
+          .computeUInt32Size(11, cardId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -556,7 +556,7 @@ public final class GCGPlayCardCostInfoOuterClass {
 
       private int cardId_ ;
       /**
-       * <code>uint32 card_id = 15;</code>
+       * <code>uint32 card_id = 11;</code>
        * @return The cardId.
        */
       @java.lang.Override
@@ -564,7 +564,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return cardId_;
       }
       /**
-       * <code>uint32 card_id = 15;</code>
+       * <code>uint32 card_id = 11;</code>
        * @param value The cardId to set.
        * @return This builder for chaining.
        */
@@ -575,7 +575,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 card_id = 15;</code>
+       * <code>uint32 card_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardId() {
@@ -598,7 +598,7 @@ public final class GCGPlayCardCostInfoOuterClass {
           emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> tokenListBuilder_;
 
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> getTokenListList() {
         if (tokenListBuilder_ == null) {
@@ -608,7 +608,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public int getTokenListCount() {
         if (tokenListBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG getTokenList(int index) {
         if (tokenListBuilder_ == null) {
@@ -628,7 +628,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder setTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG value) {
@@ -645,7 +645,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder setTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder builderForValue) {
@@ -659,7 +659,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder addTokenList(emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG value) {
         if (tokenListBuilder_ == null) {
@@ -675,7 +675,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder addTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG value) {
@@ -692,7 +692,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder addTokenList(
           emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder builderForValue) {
@@ -706,7 +706,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder addTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder builderForValue) {
@@ -720,7 +720,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder addAllTokenList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> values) {
@@ -735,7 +735,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder clearTokenList() {
         if (tokenListBuilder_ == null) {
@@ -748,7 +748,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public Builder removeTokenList(int index) {
         if (tokenListBuilder_ == null) {
@@ -761,14 +761,14 @@ public final class GCGPlayCardCostInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder getTokenListBuilder(
           int index) {
         return getTokenListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder getTokenListOrBuilder(
           int index) {
@@ -778,7 +778,7 @@ public final class GCGPlayCardCostInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> 
            getTokenListOrBuilderList() {
@@ -789,14 +789,14 @@ public final class GCGPlayCardCostInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder addTokenListBuilder() {
         return getTokenListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.getDefaultInstance());
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder addTokenListBuilder(
           int index) {
@@ -804,7 +804,7 @@ public final class GCGPlayCardCostInfoOuterClass {
             index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.getDefaultInstance());
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder> 
            getTokenListBuilderList() {
@@ -893,7 +893,7 @@ public final class GCGPlayCardCostInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\031GCGPlayCardCostInfo.proto\032\021NAOPGAHKGGG" +
       ".proto\"H\n\023GCGPlayCardCostInfo\022\017\n\007card_id" +
-      "\030\017 \001(\r\022 \n\ntoken_list\030\r \003(\0132\014.NAOPGAHKGGG" +
+      "\030\013 \001(\r\022 \n\ntoken_list\030\003 \003(\0132\014.NAOPGAHKGGG" +
       "B:\n\031emu.grasscutter.net.protoB\035GCGPlayCa" +
       "rdCostInfoOuterClassb\006proto3"
     };

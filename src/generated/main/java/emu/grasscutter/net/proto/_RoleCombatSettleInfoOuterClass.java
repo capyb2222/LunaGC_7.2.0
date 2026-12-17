@@ -40,7 +40,7 @@ public final class _RoleCombatSettleInfoOuterClass {
     emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJHOrBuilder getNAMEIDCGGIFOrBuilder();
 
     /**
-     * <code>uint32 coin_num = 7;</code>
+     * <code>uint32 coin_num = 9;</code>
      * @return The coinNum.
      */
     int getCoinNum();
@@ -76,36 +76,36 @@ public final class _RoleCombatSettleInfoOuterClass {
         int index);
 
     /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 8;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
      * @return A list containing the kNCAOGIMIJJ.
      */
     java.util.List<java.lang.Integer> getKNCAOGIMIJJList();
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
      * @return The count of kNCAOGIMIJJ.
      */
     int getKNCAOGIMIJJCount();
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
      * @param index The index of the element to return.
      * @return The kNCAOGIMIJJ at the given index.
      */
     int getKNCAOGIMIJJ(int index);
 
     /**
-     * <code>uint32 GBNCKPFLFIM = 15;</code>
+     * <code>uint32 GBNCKPFLFIM = 10;</code>
      * @return The gBNCKPFLFIM.
      */
     int getGBNCKPFLFIM();
 
     /**
-     * <code>uint32 use_time = 12;</code>
+     * <code>uint32 use_time = 14;</code>
      * @return The useTime.
      */
     int getUseTime();
@@ -122,34 +122,34 @@ public final class _RoleCombatSettleInfoOuterClass {
     emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA getPEENJAIFAEN();
 
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
      * @return A list containing the hFDHOLOKLJK.
      */
     java.util.List<java.lang.Long> getHFDHOLOKLJKList();
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
      * @return The count of hFDHOLOKLJK.
      */
     int getHFDHOLOKLJKCount();
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
      * @param index The index of the element to return.
      * @return The hFDHOLOKLJK at the given index.
      */
     long getHFDHOLOKLJK(int index);
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 11;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 11;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 11;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -206,7 +206,7 @@ public final class _RoleCombatSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 8: {
               if (!((mutable_bitField0_ & 0x00000002) != 0)) {
                 kNCAOGIMIJJ_ = newIntList();
                 mutable_bitField0_ |= 0x00000002;
@@ -214,7 +214,7 @@ public final class _RoleCombatSettleInfoOuterClass {
               kNCAOGIMIJJ_.addInt(input.readUInt32());
               break;
             }
-            case 26: {
+            case 10: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000002) != 0) && input.getBytesUntilLimit() > 0) {
@@ -233,16 +233,6 @@ public final class _RoleCombatSettleInfoOuterClass {
               break;
             }
             case 48: {
-
-              difficultyId_ = input.readUInt32();
-              break;
-            }
-            case 56: {
-
-              coinNum_ = input.readUInt32();
-              break;
-            }
-            case 88: {
               if (!((mutable_bitField0_ & 0x00000008) != 0)) {
                 avatarGuidList_ = newLongList();
                 mutable_bitField0_ |= 0x00000008;
@@ -250,7 +240,7 @@ public final class _RoleCombatSettleInfoOuterClass {
               avatarGuidList_.addLong(input.readUInt64());
               break;
             }
-            case 90: {
+            case 50: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000008) != 0) && input.getBytesUntilLimit() > 0) {
@@ -263,12 +253,22 @@ public final class _RoleCombatSettleInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 96: {
+            case 64: {
 
-              useTime_ = input.readUInt32();
+              difficultyId_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 72: {
+
+              coinNum_ = input.readUInt32();
+              break;
+            }
+            case 80: {
+
+              gBNCKPFLFIM_ = input.readUInt32();
+              break;
+            }
+            case 96: {
               if (!((mutable_bitField0_ & 0x00000004) != 0)) {
                 hFDHOLOKLJK_ = newLongList();
                 mutable_bitField0_ |= 0x00000004;
@@ -276,7 +276,7 @@ public final class _RoleCombatSettleInfoOuterClass {
               hFDHOLOKLJK_.addLong(input.readUInt64());
               break;
             }
-            case 106: {
+            case 98: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000004) != 0) && input.getBytesUntilLimit() > 0) {
@@ -289,9 +289,9 @@ public final class _RoleCombatSettleInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 120: {
+            case 112: {
 
-              gBNCKPFLFIM_ = input.readUInt32();
+              useTime_ = input.readUInt32();
               break;
             }
             case 160002: {
@@ -408,10 +408,10 @@ public final class _RoleCombatSettleInfoOuterClass {
       return getNAMEIDCGGIF();
     }
 
-    public static final int COIN_NUM_FIELD_NUMBER = 7;
+    public static final int COIN_NUM_FIELD_NUMBER = 9;
     private int coinNum_;
     /**
-     * <code>uint32 coin_num = 7;</code>
+     * <code>uint32 coin_num = 9;</code>
      * @return The coinNum.
      */
     @java.lang.Override
@@ -470,10 +470,10 @@ public final class _RoleCombatSettleInfoOuterClass {
       return hMINJJJIEBB_.get(index);
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 6;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 8;
     private int difficultyId_;
     /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 8;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -481,10 +481,10 @@ public final class _RoleCombatSettleInfoOuterClass {
       return difficultyId_;
     }
 
-    public static final int KNCAOGIMIJJ_FIELD_NUMBER = 3;
+    public static final int KNCAOGIMIJJ_FIELD_NUMBER = 1;
     private com.google.protobuf.Internal.IntList kNCAOGIMIJJ_;
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
      * @return A list containing the kNCAOGIMIJJ.
      */
     @java.lang.Override
@@ -493,14 +493,14 @@ public final class _RoleCombatSettleInfoOuterClass {
       return kNCAOGIMIJJ_;
     }
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
      * @return The count of kNCAOGIMIJJ.
      */
     public int getKNCAOGIMIJJCount() {
       return kNCAOGIMIJJ_.size();
     }
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
      * @param index The index of the element to return.
      * @return The kNCAOGIMIJJ at the given index.
      */
@@ -509,10 +509,10 @@ public final class _RoleCombatSettleInfoOuterClass {
     }
     private int kNCAOGIMIJJMemoizedSerializedSize = -1;
 
-    public static final int GBNCKPFLFIM_FIELD_NUMBER = 15;
+    public static final int GBNCKPFLFIM_FIELD_NUMBER = 10;
     private int gBNCKPFLFIM_;
     /**
-     * <code>uint32 GBNCKPFLFIM = 15;</code>
+     * <code>uint32 GBNCKPFLFIM = 10;</code>
      * @return The gBNCKPFLFIM.
      */
     @java.lang.Override
@@ -520,10 +520,10 @@ public final class _RoleCombatSettleInfoOuterClass {
       return gBNCKPFLFIM_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 12;
+    public static final int USE_TIME_FIELD_NUMBER = 14;
     private int useTime_;
     /**
-     * <code>uint32 use_time = 12;</code>
+     * <code>uint32 use_time = 14;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -550,10 +550,10 @@ public final class _RoleCombatSettleInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA.UNRECOGNIZED : result;
     }
 
-    public static final int HFDHOLOKLJK_FIELD_NUMBER = 13;
+    public static final int HFDHOLOKLJK_FIELD_NUMBER = 12;
     private com.google.protobuf.Internal.LongList hFDHOLOKLJK_;
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
      * @return A list containing the hFDHOLOKLJK.
      */
     @java.lang.Override
@@ -562,14 +562,14 @@ public final class _RoleCombatSettleInfoOuterClass {
       return hFDHOLOKLJK_;
     }
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
      * @return The count of hFDHOLOKLJK.
      */
     public int getHFDHOLOKLJKCount() {
       return hFDHOLOKLJK_.size();
     }
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
      * @param index The index of the element to return.
      * @return The hFDHOLOKLJK at the given index.
      */
@@ -578,10 +578,10 @@ public final class _RoleCombatSettleInfoOuterClass {
     }
     private int hFDHOLOKLJKMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 11;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 6;
     private com.google.protobuf.Internal.LongList avatarGuidList_;
     /**
-     * <code>repeated uint64 avatar_guid_list = 11;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -590,14 +590,14 @@ public final class _RoleCombatSettleInfoOuterClass {
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 11;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 11;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -622,7 +622,7 @@ public final class _RoleCombatSettleInfoOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (getKNCAOGIMIJJList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(kNCAOGIMIJJMemoizedSerializedSize);
       }
       for (int i = 0; i < kNCAOGIMIJJ_.size(); i++) {
@@ -631,31 +631,31 @@ public final class _RoleCombatSettleInfoOuterClass {
       if (fBHFAMPKPPK_ != false) {
         output.writeBool(4, fBHFAMPKPPK_);
       }
-      if (difficultyId_ != 0) {
-        output.writeUInt32(6, difficultyId_);
-      }
-      if (coinNum_ != 0) {
-        output.writeUInt32(7, coinNum_);
-      }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
         output.writeUInt64NoTag(avatarGuidList_.getLong(i));
       }
-      if (useTime_ != 0) {
-        output.writeUInt32(12, useTime_);
+      if (difficultyId_ != 0) {
+        output.writeUInt32(8, difficultyId_);
+      }
+      if (coinNum_ != 0) {
+        output.writeUInt32(9, coinNum_);
+      }
+      if (gBNCKPFLFIM_ != 0) {
+        output.writeUInt32(10, gBNCKPFLFIM_);
       }
       if (getHFDHOLOKLJKList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(hFDHOLOKLJKMemoizedSerializedSize);
       }
       for (int i = 0; i < hFDHOLOKLJK_.size(); i++) {
         output.writeUInt64NoTag(hFDHOLOKLJK_.getLong(i));
       }
-      if (gBNCKPFLFIM_ != 0) {
-        output.writeUInt32(15, gBNCKPFLFIM_);
+      if (useTime_ != 0) {
+        output.writeUInt32(14, useTime_);
       }
       for (int i = 0; i < hMINJJJIEBB_.size(); i++) {
         output.writeMessage(20000, hMINJJJIEBB_.get(i));
@@ -696,14 +696,6 @@ public final class _RoleCombatSettleInfoOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(4, fBHFAMPKPPK_);
       }
-      if (difficultyId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, difficultyId_);
-      }
-      if (coinNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, coinNum_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -718,9 +710,17 @@ public final class _RoleCombatSettleInfoOuterClass {
         }
         avatarGuidListMemoizedSerializedSize = dataSize;
       }
-      if (useTime_ != 0) {
+      if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, useTime_);
+          .computeUInt32Size(8, difficultyId_);
+      }
+      if (coinNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, coinNum_);
+      }
+      if (gBNCKPFLFIM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, gBNCKPFLFIM_);
       }
       {
         int dataSize = 0;
@@ -736,9 +736,9 @@ public final class _RoleCombatSettleInfoOuterClass {
         }
         hFDHOLOKLJKMemoizedSerializedSize = dataSize;
       }
-      if (gBNCKPFLFIM_ != 0) {
+      if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, gBNCKPFLFIM_);
+          .computeUInt32Size(14, useTime_);
       }
       for (int i = 0; i < hMINJJJIEBB_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -1383,7 +1383,7 @@ public final class _RoleCombatSettleInfoOuterClass {
 
       private int coinNum_ ;
       /**
-       * <code>uint32 coin_num = 7;</code>
+       * <code>uint32 coin_num = 9;</code>
        * @return The coinNum.
        */
       @java.lang.Override
@@ -1391,7 +1391,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return coinNum_;
       }
       /**
-       * <code>uint32 coin_num = 7;</code>
+       * <code>uint32 coin_num = 9;</code>
        * @param value The coinNum to set.
        * @return This builder for chaining.
        */
@@ -1402,7 +1402,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 coin_num = 7;</code>
+       * <code>uint32 coin_num = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCoinNum() {
@@ -1685,7 +1685,7 @@ public final class _RoleCombatSettleInfoOuterClass {
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -1693,7 +1693,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -1704,7 +1704,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -1722,7 +1722,7 @@ public final class _RoleCombatSettleInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
        * @return A list containing the kNCAOGIMIJJ.
        */
       public java.util.List<java.lang.Integer>
@@ -1731,14 +1731,14 @@ public final class _RoleCombatSettleInfoOuterClass {
                  java.util.Collections.unmodifiableList(kNCAOGIMIJJ_) : kNCAOGIMIJJ_;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
        * @return The count of kNCAOGIMIJJ.
        */
       public int getKNCAOGIMIJJCount() {
         return kNCAOGIMIJJ_.size();
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
        * @param index The index of the element to return.
        * @return The kNCAOGIMIJJ at the given index.
        */
@@ -1746,7 +1746,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return kNCAOGIMIJJ_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
        * @param index The index to set the value at.
        * @param value The kNCAOGIMIJJ to set.
        * @return This builder for chaining.
@@ -1759,7 +1759,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
        * @param value The kNCAOGIMIJJ to add.
        * @return This builder for chaining.
        */
@@ -1770,7 +1770,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
        * @param values The kNCAOGIMIJJ to add.
        * @return This builder for chaining.
        */
@@ -1783,7 +1783,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearKNCAOGIMIJJ() {
@@ -1795,7 +1795,7 @@ public final class _RoleCombatSettleInfoOuterClass {
 
       private int gBNCKPFLFIM_ ;
       /**
-       * <code>uint32 GBNCKPFLFIM = 15;</code>
+       * <code>uint32 GBNCKPFLFIM = 10;</code>
        * @return The gBNCKPFLFIM.
        */
       @java.lang.Override
@@ -1803,7 +1803,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return gBNCKPFLFIM_;
       }
       /**
-       * <code>uint32 GBNCKPFLFIM = 15;</code>
+       * <code>uint32 GBNCKPFLFIM = 10;</code>
        * @param value The gBNCKPFLFIM to set.
        * @return This builder for chaining.
        */
@@ -1814,7 +1814,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 GBNCKPFLFIM = 15;</code>
+       * <code>uint32 GBNCKPFLFIM = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBNCKPFLFIM() {
@@ -1826,7 +1826,7 @@ public final class _RoleCombatSettleInfoOuterClass {
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 12;</code>
+       * <code>uint32 use_time = 14;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -1834,7 +1834,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 12;</code>
+       * <code>uint32 use_time = 14;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -1845,7 +1845,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 use_time = 12;</code>
+       * <code>uint32 use_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -1917,7 +1917,7 @@ public final class _RoleCombatSettleInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
        * @return A list containing the hFDHOLOKLJK.
        */
       public java.util.List<java.lang.Long>
@@ -1926,14 +1926,14 @@ public final class _RoleCombatSettleInfoOuterClass {
                  java.util.Collections.unmodifiableList(hFDHOLOKLJK_) : hFDHOLOKLJK_;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
        * @return The count of hFDHOLOKLJK.
        */
       public int getHFDHOLOKLJKCount() {
         return hFDHOLOKLJK_.size();
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
        * @param index The index of the element to return.
        * @return The hFDHOLOKLJK at the given index.
        */
@@ -1941,7 +1941,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return hFDHOLOKLJK_.getLong(index);
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
        * @param index The index to set the value at.
        * @param value The hFDHOLOKLJK to set.
        * @return This builder for chaining.
@@ -1954,7 +1954,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
        * @param value The hFDHOLOKLJK to add.
        * @return This builder for chaining.
        */
@@ -1965,7 +1965,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
        * @param values The hFDHOLOKLJK to add.
        * @return This builder for chaining.
        */
@@ -1978,7 +1978,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearHFDHOLOKLJK() {
@@ -1996,7 +1996,7 @@ public final class _RoleCombatSettleInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 11;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -2005,14 +2005,14 @@ public final class _RoleCombatSettleInfoOuterClass {
                  java.util.Collections.unmodifiableList(avatarGuidList_) : avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 11;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 11;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -2020,7 +2020,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 11;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -2033,7 +2033,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 11;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -2044,7 +2044,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 11;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -2057,7 +2057,7 @@ public final class _RoleCombatSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 11;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -2137,13 +2137,13 @@ public final class _RoleCombatSettleInfoOuterClass {
       "JH.proto\032\021IGNEGGFGNHB.proto\032\021NBMAFDLIACA" +
       ".proto\"\306\002\n\025_RoleCombatSettleInfo\022\023\n\013FBHF" +
       "AMPKPPK\030\004 \001(\010\022#\n\013NAMEIDCGGIF\030\243\234\001 \001(\0132\014.D" +
-      "IGMMKNOMJH\022\020\n\010coin_num\030\007 \001(\r\022\025\n\013INIDHGHI" +
+      "IGMMKNOMJH\022\020\n\010coin_num\030\t \001(\r\022\025\n\013INIDHGHI" +
       "OOO\030\245\234\001 \001(\010\022#\n\013HMINJJJIEBB\030\240\234\001 \003(\0132\014.IGN" +
-      "EGGFGNHB\022\025\n\rdifficulty_id\030\006 \001(\r\022\023\n\013KNCAO" +
-      "GIMIJJ\030\003 \003(\r\022\023\n\013GBNCKPFLFIM\030\017 \001(\r\022\020\n\010use" +
-      "_time\030\014 \001(\r\022#\n\013PEENJAIFAEN\030\246\234\001 \001(\0162\014.NBM" +
-      "AFDLIACA\022\023\n\013HFDHOLOKLJK\030\r \003(\004\022\030\n\020avatar_" +
-      "guid_list\030\013 \003(\004B<\n\031emu.grasscutter.net.p" +
+      "EGGFGNHB\022\025\n\rdifficulty_id\030\010 \001(\r\022\023\n\013KNCAO" +
+      "GIMIJJ\030\001 \003(\r\022\023\n\013GBNCKPFLFIM\030\n \001(\r\022\020\n\010use" +
+      "_time\030\016 \001(\r\022#\n\013PEENJAIFAEN\030\246\234\001 \001(\0162\014.NBM" +
+      "AFDLIACA\022\023\n\013HFDHOLOKLJK\030\014 \003(\004\022\030\n\020avatar_" +
+      "guid_list\030\006 \003(\004B<\n\031emu.grasscutter.net.p" +
       "rotoB\037_RoleCombatSettleInfoOuterClassb\006p" +
       "roto3"
     };

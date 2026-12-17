@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "GalleryPreStartNotifyOuterClass";
 
 message GalleryPreStartNotify {
-	uint32 gallery_id = 3;
-	uint32 pre_start_end_time = 5;
+	uint32 gallery_id = 6;
+	uint32 pre_start_end_time = 11;
 }

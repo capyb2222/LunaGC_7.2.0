@@ -19,7 +19,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_show_constellation_num = 50000;</code>
+     * <code>bool is_show_constellation_num = 3;</code>
      * @return The isShowConstellationNum.
      */
     boolean getIsShowConstellationNum();
@@ -31,24 +31,24 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
     boolean getIsShowAvatar();
 
     /**
-     * <code>repeated uint32 show_avatar_id_list = 4;</code>
+     * <code>repeated uint32 show_avatar_id_list = 10;</code>
      * @return A list containing the showAvatarIdList.
      */
     java.util.List<java.lang.Integer> getShowAvatarIdListList();
     /**
-     * <code>repeated uint32 show_avatar_id_list = 4;</code>
+     * <code>repeated uint32 show_avatar_id_list = 10;</code>
      * @return The count of showAvatarIdList.
      */
     int getShowAvatarIdListCount();
     /**
-     * <code>repeated uint32 show_avatar_id_list = 4;</code>
+     * <code>repeated uint32 show_avatar_id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The showAvatarIdList at the given index.
      */
     int getShowAvatarIdList(int index);
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -102,10 +102,10 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
               break;
             case 24: {
 
-              retcode_ = input.readInt32();
+              isShowConstellationNum_ = input.readBool();
               break;
             }
-            case 32: {
+            case 80: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 showAvatarIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -113,7 +113,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
               showAvatarIdList_.addInt(input.readUInt32());
               break;
             }
-            case 34: {
+            case 82: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -126,14 +126,14 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
               input.popLimit(limit);
               break;
             }
+            case 104: {
+
+              retcode_ = input.readInt32();
+              break;
+            }
             case 120: {
 
               isShowAvatar_ = input.readBool();
-              break;
-            }
-            case 400000: {
-
-              isShowConstellationNum_ = input.readBool();
               break;
             }
             default: {
@@ -171,10 +171,10 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
               emu.grasscutter.net.proto.UpdatePlayerShowAvatarListRspOuterClass.UpdatePlayerShowAvatarListRsp.class, emu.grasscutter.net.proto.UpdatePlayerShowAvatarListRspOuterClass.UpdatePlayerShowAvatarListRsp.Builder.class);
     }
 
-    public static final int IS_SHOW_CONSTELLATION_NUM_FIELD_NUMBER = 50000;
+    public static final int IS_SHOW_CONSTELLATION_NUM_FIELD_NUMBER = 3;
     private boolean isShowConstellationNum_;
     /**
-     * <code>bool is_show_constellation_num = 50000;</code>
+     * <code>bool is_show_constellation_num = 3;</code>
      * @return The isShowConstellationNum.
      */
     @java.lang.Override
@@ -193,10 +193,10 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
       return isShowAvatar_;
     }
 
-    public static final int SHOW_AVATAR_ID_LIST_FIELD_NUMBER = 4;
+    public static final int SHOW_AVATAR_ID_LIST_FIELD_NUMBER = 10;
     private com.google.protobuf.Internal.IntList showAvatarIdList_;
     /**
-     * <code>repeated uint32 show_avatar_id_list = 4;</code>
+     * <code>repeated uint32 show_avatar_id_list = 10;</code>
      * @return A list containing the showAvatarIdList.
      */
     @java.lang.Override
@@ -205,14 +205,14 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
       return showAvatarIdList_;
     }
     /**
-     * <code>repeated uint32 show_avatar_id_list = 4;</code>
+     * <code>repeated uint32 show_avatar_id_list = 10;</code>
      * @return The count of showAvatarIdList.
      */
     public int getShowAvatarIdListCount() {
       return showAvatarIdList_.size();
     }
     /**
-     * <code>repeated uint32 show_avatar_id_list = 4;</code>
+     * <code>repeated uint32 show_avatar_id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The showAvatarIdList at the given index.
      */
@@ -221,10 +221,10 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
     }
     private int showAvatarIdListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 13;
     private int retcode_;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -247,21 +247,21 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+      if (isShowConstellationNum_ != false) {
+        output.writeBool(3, isShowConstellationNum_);
       }
       if (getShowAvatarIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(82);
         output.writeUInt32NoTag(showAvatarIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < showAvatarIdList_.size(); i++) {
         output.writeUInt32NoTag(showAvatarIdList_.getInt(i));
       }
+      if (retcode_ != 0) {
+        output.writeInt32(13, retcode_);
+      }
       if (isShowAvatar_ != false) {
         output.writeBool(15, isShowAvatar_);
-      }
-      if (isShowConstellationNum_ != false) {
-        output.writeBool(50000, isShowConstellationNum_);
       }
       unknownFields.writeTo(output);
     }
@@ -272,9 +272,9 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (retcode_ != 0) {
+      if (isShowConstellationNum_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeBoolSize(3, isShowConstellationNum_);
       }
       {
         int dataSize = 0;
@@ -290,13 +290,13 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         }
         showAvatarIdListMemoizedSerializedSize = dataSize;
       }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(13, retcode_);
+      }
       if (isShowAvatar_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(15, isShowAvatar_);
-      }
-      if (isShowConstellationNum_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(50000, isShowConstellationNum_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -619,7 +619,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
 
       private boolean isShowConstellationNum_ ;
       /**
-       * <code>bool is_show_constellation_num = 50000;</code>
+       * <code>bool is_show_constellation_num = 3;</code>
        * @return The isShowConstellationNum.
        */
       @java.lang.Override
@@ -627,7 +627,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return isShowConstellationNum_;
       }
       /**
-       * <code>bool is_show_constellation_num = 50000;</code>
+       * <code>bool is_show_constellation_num = 3;</code>
        * @param value The isShowConstellationNum to set.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return this;
       }
       /**
-       * <code>bool is_show_constellation_num = 50000;</code>
+       * <code>bool is_show_constellation_num = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsShowConstellationNum() {
@@ -687,7 +687,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 show_avatar_id_list = 4;</code>
+       * <code>repeated uint32 show_avatar_id_list = 10;</code>
        * @return A list containing the showAvatarIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -696,14 +696,14 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
                  java.util.Collections.unmodifiableList(showAvatarIdList_) : showAvatarIdList_;
       }
       /**
-       * <code>repeated uint32 show_avatar_id_list = 4;</code>
+       * <code>repeated uint32 show_avatar_id_list = 10;</code>
        * @return The count of showAvatarIdList.
        */
       public int getShowAvatarIdListCount() {
         return showAvatarIdList_.size();
       }
       /**
-       * <code>repeated uint32 show_avatar_id_list = 4;</code>
+       * <code>repeated uint32 show_avatar_id_list = 10;</code>
        * @param index The index of the element to return.
        * @return The showAvatarIdList at the given index.
        */
@@ -711,7 +711,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return showAvatarIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 show_avatar_id_list = 4;</code>
+       * <code>repeated uint32 show_avatar_id_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The showAvatarIdList to set.
        * @return This builder for chaining.
@@ -724,7 +724,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 show_avatar_id_list = 4;</code>
+       * <code>repeated uint32 show_avatar_id_list = 10;</code>
        * @param value The showAvatarIdList to add.
        * @return This builder for chaining.
        */
@@ -735,7 +735,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 show_avatar_id_list = 4;</code>
+       * <code>repeated uint32 show_avatar_id_list = 10;</code>
        * @param values The showAvatarIdList to add.
        * @return This builder for chaining.
        */
@@ -748,7 +748,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 show_avatar_id_list = 4;</code>
+       * <code>repeated uint32 show_avatar_id_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearShowAvatarIdList() {
@@ -760,7 +760,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 13;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -768,7 +768,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 13;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -779,7 +779,7 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -855,13 +855,13 @@ public final class UpdatePlayerShowAvatarListRspOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n#UpdatePlayerShowAvatarListRsp.proto\"\212\001" +
-      "\n\035UpdatePlayerShowAvatarListRsp\022#\n\031is_sh" +
-      "ow_constellation_num\030\320\206\003 \001(\010\022\026\n\016is_show_" +
-      "avatar\030\017 \001(\010\022\033\n\023show_avatar_id_list\030\004 \003(" +
-      "\r\022\017\n\007retcode\030\003 \001(\005BD\n\031emu.grasscutter.ne" +
-      "t.protoB\'UpdatePlayerShowAvatarListRspOu" +
-      "terClassb\006proto3"
+      "\n#UpdatePlayerShowAvatarListRsp.proto\"\210\001" +
+      "\n\035UpdatePlayerShowAvatarListRsp\022!\n\031is_sh" +
+      "ow_constellation_num\030\003 \001(\010\022\026\n\016is_show_av" +
+      "atar\030\017 \001(\010\022\033\n\023show_avatar_id_list\030\n \003(\r\022" +
+      "\017\n\007retcode\030\r \001(\005BD\n\031emu.grasscutter.net." +
+      "protoB\'UpdatePlayerShowAvatarListRspOute" +
+      "rClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

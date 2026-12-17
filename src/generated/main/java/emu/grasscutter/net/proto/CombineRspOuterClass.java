@@ -19,7 +19,7 @@ public final class CombineRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 combine_count = 14;</code>
+     * <code>uint32 combine_count = 8;</code>
      * @return The combineCount.
      */
     int getCombineCount();
@@ -97,43 +97,43 @@ public final class CombineRspOuterClass {
         int index);
 
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getResultItemListList();
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getResultItemList(int index);
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     int getResultItemListCount();
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getResultItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getResultItemListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint64 avatar_guid = 1;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 combine_id = 8;</code>
+     * <code>uint32 combine_id = 1;</code>
      * @return The combineId.
      */
     int getCombineId();
@@ -163,25 +163,25 @@ public final class CombineRspOuterClass {
         int index);
 
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getCostItemListList();
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getCostItemList(int index);
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     int getCostItemListCount();
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getCostItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getCostItemListOrBuilder(
         int index);
@@ -240,31 +240,40 @@ public final class CombineRspOuterClass {
               break;
             case 8: {
 
-              avatarGuid_ = input.readUInt64();
+              combineId_ = input.readUInt32();
               break;
             }
-            case 16: {
-
-              retcode_ = input.readInt32();
+            case 26: {
+              if (!((mutable_bitField0_ & 0x00000008) != 0)) {
+                resultItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
+                mutable_bitField0_ |= 0x00000008;
+              }
+              resultItemList_.add(
+                  input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
               break;
             }
             case 64: {
 
-              combineId_ = input.readUInt32();
+              combineCount_ = input.readUInt32();
               break;
             }
-            case 74: {
+            case 72: {
+
+              retcode_ = input.readInt32();
+              break;
+            }
+            case 80: {
+
+              avatarGuid_ = input.readUInt64();
+              break;
+            }
+            case 114: {
               if (!((mutable_bitField0_ & 0x00000020) != 0)) {
                 costItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
                 mutable_bitField0_ |= 0x00000020;
               }
               costItemList_.add(
                   input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
-              break;
-            }
-            case 112: {
-
-              combineCount_ = input.readUInt32();
               break;
             }
             case 160002: {
@@ -294,15 +303,6 @@ public final class CombineRspOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
               break;
             }
-            case 400026: {
-              if (!((mutable_bitField0_ & 0x00000008) != 0)) {
-                resultItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
-                mutable_bitField0_ |= 0x00000008;
-              }
-              resultItemList_.add(
-                  input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
-              break;
-            }
             case 400034: {
               if (!((mutable_bitField0_ & 0x00000010) != 0)) {
                 totalExtraItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
@@ -327,6 +327,9 @@ public final class CombineRspOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
+        if (((mutable_bitField0_ & 0x00000008) != 0)) {
+          resultItemList_ = java.util.Collections.unmodifiableList(resultItemList_);
+        }
         if (((mutable_bitField0_ & 0x00000020) != 0)) {
           costItemList_ = java.util.Collections.unmodifiableList(costItemList_);
         }
@@ -338,9 +341,6 @@ public final class CombineRspOuterClass {
         }
         if (((mutable_bitField0_ & 0x00000001) != 0)) {
           fBMBEJKABDH_ = java.util.Collections.unmodifiableList(fBMBEJKABDH_);
-        }
-        if (((mutable_bitField0_ & 0x00000008) != 0)) {
-          resultItemList_ = java.util.Collections.unmodifiableList(resultItemList_);
         }
         if (((mutable_bitField0_ & 0x00000010) != 0)) {
           totalExtraItemList_ = java.util.Collections.unmodifiableList(totalExtraItemList_);
@@ -362,10 +362,10 @@ public final class CombineRspOuterClass {
               emu.grasscutter.net.proto.CombineRspOuterClass.CombineRsp.class, emu.grasscutter.net.proto.CombineRspOuterClass.CombineRsp.Builder.class);
     }
 
-    public static final int COMBINE_COUNT_FIELD_NUMBER = 14;
+    public static final int COMBINE_COUNT_FIELD_NUMBER = 8;
     private int combineCount_;
     /**
-     * <code>uint32 combine_count = 14;</code>
+     * <code>uint32 combine_count = 8;</code>
      * @return The combineCount.
      */
     @java.lang.Override
@@ -493,17 +493,17 @@ public final class CombineRspOuterClass {
       return fIHLCAAADMG_.get(index);
     }
 
-    public static final int RESULT_ITEM_LIST_FIELD_NUMBER = 50003;
+    public static final int RESULT_ITEM_LIST_FIELD_NUMBER = 3;
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> resultItemList_;
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getResultItemListList() {
       return resultItemList_;
     }
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -511,21 +511,21 @@ public final class CombineRspOuterClass {
       return resultItemList_;
     }
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     @java.lang.Override
     public int getResultItemListCount() {
       return resultItemList_.size();
     }
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getResultItemList(int index) {
       return resultItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam result_item_list = 50003;</code>
+     * <code>repeated .ItemParam result_item_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getResultItemListOrBuilder(
@@ -533,10 +533,10 @@ public final class CombineRspOuterClass {
       return resultItemList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -544,10 +544,10 @@ public final class CombineRspOuterClass {
       return retcode_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 1;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
     private long avatarGuid_;
     /**
-     * <code>uint64 avatar_guid = 1;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -555,10 +555,10 @@ public final class CombineRspOuterClass {
       return avatarGuid_;
     }
 
-    public static final int COMBINE_ID_FIELD_NUMBER = 8;
+    public static final int COMBINE_ID_FIELD_NUMBER = 1;
     private int combineId_;
     /**
-     * <code>uint32 combine_id = 8;</code>
+     * <code>uint32 combine_id = 1;</code>
      * @return The combineId.
      */
     @java.lang.Override
@@ -606,17 +606,17 @@ public final class CombineRspOuterClass {
       return totalExtraItemList_.get(index);
     }
 
-    public static final int COST_ITEM_LIST_FIELD_NUMBER = 9;
+    public static final int COST_ITEM_LIST_FIELD_NUMBER = 14;
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_;
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getCostItemListList() {
       return costItemList_;
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -624,21 +624,21 @@ public final class CombineRspOuterClass {
       return costItemList_;
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     @java.lang.Override
     public int getCostItemListCount() {
       return costItemList_.size();
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getCostItemList(int index) {
       return costItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 9;</code>
+     * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getCostItemListOrBuilder(
@@ -660,20 +660,23 @@ public final class CombineRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(1, avatarGuid_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       if (combineId_ != 0) {
-        output.writeUInt32(8, combineId_);
+        output.writeUInt32(1, combineId_);
       }
-      for (int i = 0; i < costItemList_.size(); i++) {
-        output.writeMessage(9, costItemList_.get(i));
+      for (int i = 0; i < resultItemList_.size(); i++) {
+        output.writeMessage(3, resultItemList_.get(i));
       }
       if (combineCount_ != 0) {
-        output.writeUInt32(14, combineCount_);
+        output.writeUInt32(8, combineCount_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(9, retcode_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(10, avatarGuid_);
+      }
+      for (int i = 0; i < costItemList_.size(); i++) {
+        output.writeMessage(14, costItemList_.get(i));
       }
       for (int i = 0; i < dAPJDPKECGP_.size(); i++) {
         output.writeMessage(20000, dAPJDPKECGP_.get(i));
@@ -683,9 +686,6 @@ public final class CombineRspOuterClass {
       }
       for (int i = 0; i < fBMBEJKABDH_.size(); i++) {
         output.writeMessage(20004, fBMBEJKABDH_.get(i));
-      }
-      for (int i = 0; i < resultItemList_.size(); i++) {
-        output.writeMessage(50003, resultItemList_.get(i));
       }
       for (int i = 0; i < totalExtraItemList_.size(); i++) {
         output.writeMessage(50004, totalExtraItemList_.get(i));
@@ -699,25 +699,29 @@ public final class CombineRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, avatarGuid_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
       if (combineId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, combineId_);
+          .computeUInt32Size(1, combineId_);
       }
-      for (int i = 0; i < costItemList_.size(); i++) {
+      for (int i = 0; i < resultItemList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, costItemList_.get(i));
+          .computeMessageSize(3, resultItemList_.get(i));
       }
       if (combineCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, combineCount_);
+          .computeUInt32Size(8, combineCount_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(10, avatarGuid_);
+      }
+      for (int i = 0; i < costItemList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, costItemList_.get(i));
       }
       for (int i = 0; i < dAPJDPKECGP_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -730,10 +734,6 @@ public final class CombineRspOuterClass {
       for (int i = 0; i < fBMBEJKABDH_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20004, fBMBEJKABDH_.get(i));
-      }
-      for (int i = 0; i < resultItemList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(50003, resultItemList_.get(i));
       }
       for (int i = 0; i < totalExtraItemList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -1334,7 +1334,7 @@ public final class CombineRspOuterClass {
 
       private int combineCount_ ;
       /**
-       * <code>uint32 combine_count = 14;</code>
+       * <code>uint32 combine_count = 8;</code>
        * @return The combineCount.
        */
       @java.lang.Override
@@ -1342,7 +1342,7 @@ public final class CombineRspOuterClass {
         return combineCount_;
       }
       /**
-       * <code>uint32 combine_count = 14;</code>
+       * <code>uint32 combine_count = 8;</code>
        * @param value The combineCount to set.
        * @return This builder for chaining.
        */
@@ -1353,7 +1353,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 combine_count = 14;</code>
+       * <code>uint32 combine_count = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearCombineCount() {
@@ -2096,7 +2096,7 @@ public final class CombineRspOuterClass {
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> resultItemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getResultItemListList() {
         if (resultItemListBuilder_ == null) {
@@ -2106,7 +2106,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public int getResultItemListCount() {
         if (resultItemListBuilder_ == null) {
@@ -2116,7 +2116,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getResultItemList(int index) {
         if (resultItemListBuilder_ == null) {
@@ -2126,7 +2126,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder setResultItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -2143,7 +2143,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder setResultItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2157,7 +2157,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder addResultItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (resultItemListBuilder_ == null) {
@@ -2173,7 +2173,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder addResultItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -2190,7 +2190,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder addResultItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2204,7 +2204,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder addResultItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2218,7 +2218,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder addAllResultItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -2233,7 +2233,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder clearResultItemList() {
         if (resultItemListBuilder_ == null) {
@@ -2246,7 +2246,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public Builder removeResultItemList(int index) {
         if (resultItemListBuilder_ == null) {
@@ -2259,14 +2259,14 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getResultItemListBuilder(
           int index) {
         return getResultItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getResultItemListOrBuilder(
           int index) {
@@ -2276,7 +2276,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getResultItemListOrBuilderList() {
@@ -2287,14 +2287,14 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addResultItemListBuilder() {
         return getResultItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addResultItemListBuilder(
           int index) {
@@ -2302,7 +2302,7 @@ public final class CombineRspOuterClass {
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam result_item_list = 50003;</code>
+       * <code>repeated .ItemParam result_item_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getResultItemListBuilderList() {
@@ -2325,7 +2325,7 @@ public final class CombineRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 9;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -2333,7 +2333,7 @@ public final class CombineRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 9;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -2344,7 +2344,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -2356,7 +2356,7 @@ public final class CombineRspOuterClass {
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -2364,7 +2364,7 @@ public final class CombineRspOuterClass {
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -2375,7 +2375,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -2387,7 +2387,7 @@ public final class CombineRspOuterClass {
 
       private int combineId_ ;
       /**
-       * <code>uint32 combine_id = 8;</code>
+       * <code>uint32 combine_id = 1;</code>
        * @return The combineId.
        */
       @java.lang.Override
@@ -2395,7 +2395,7 @@ public final class CombineRspOuterClass {
         return combineId_;
       }
       /**
-       * <code>uint32 combine_id = 8;</code>
+       * <code>uint32 combine_id = 1;</code>
        * @param value The combineId to set.
        * @return This builder for chaining.
        */
@@ -2406,7 +2406,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 combine_id = 8;</code>
+       * <code>uint32 combine_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCombineId() {
@@ -2669,7 +2669,7 @@ public final class CombineRspOuterClass {
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> costItemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getCostItemListList() {
         if (costItemListBuilder_ == null) {
@@ -2679,7 +2679,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public int getCostItemListCount() {
         if (costItemListBuilder_ == null) {
@@ -2689,7 +2689,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getCostItemList(int index) {
         if (costItemListBuilder_ == null) {
@@ -2699,7 +2699,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder setCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -2716,7 +2716,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder setCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2730,7 +2730,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder addCostItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (costItemListBuilder_ == null) {
@@ -2746,7 +2746,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder addCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -2763,7 +2763,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder addCostItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2777,7 +2777,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder addCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2791,7 +2791,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder addAllCostItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -2806,7 +2806,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder clearCostItemList() {
         if (costItemListBuilder_ == null) {
@@ -2819,7 +2819,7 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public Builder removeCostItemList(int index) {
         if (costItemListBuilder_ == null) {
@@ -2832,14 +2832,14 @@ public final class CombineRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getCostItemListBuilder(
           int index) {
         return getCostItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getCostItemListOrBuilder(
           int index) {
@@ -2849,7 +2849,7 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getCostItemListOrBuilderList() {
@@ -2860,14 +2860,14 @@ public final class CombineRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addCostItemListBuilder() {
         return getCostItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addCostItemListBuilder(
           int index) {
@@ -2875,7 +2875,7 @@ public final class CombineRspOuterClass {
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 9;</code>
+       * <code>repeated .ItemParam cost_item_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getCostItemListBuilderList() {
@@ -2962,17 +2962,17 @@ public final class CombineRspOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020CombineRsp.proto\032\017ItemParam.proto\"\274\002\n\n" +
-      "CombineRsp\022\025\n\rcombine_count\030\016 \001(\r\022!\n\013FBM" +
+      "\n\020CombineRsp.proto\032\017ItemParam.proto\"\272\002\n\n" +
+      "CombineRsp\022\025\n\rcombine_count\030\010 \001(\r\022!\n\013FBM" +
       "BEJKABDH\030\244\234\001 \003(\0132\n.ItemParam\022!\n\013DAPJDPKE" +
       "CGP\030\240\234\001 \003(\0132\n.ItemParam\022!\n\013FIHLCAAADMG\030\242" +
-      "\234\001 \003(\0132\n.ItemParam\022&\n\020result_item_list\030\323" +
-      "\206\003 \003(\0132\n.ItemParam\022\017\n\007retcode\030\002 \001(\005\022\023\n\013a" +
-      "vatar_guid\030\001 \001(\004\022\022\n\ncombine_id\030\010 \001(\r\022(\n\022" +
-      "totalExtraItemList\030\324\206\003 \003(\0132\n.ItemParam\022\"" +
-      "\n\016cost_item_list\030\t \003(\0132\n.ItemParamB1\n\031em" +
-      "u.grasscutter.net.protoB\024CombineRspOuter" +
-      "Classb\006proto3"
+      "\234\001 \003(\0132\n.ItemParam\022$\n\020result_item_list\030\003" +
+      " \003(\0132\n.ItemParam\022\017\n\007retcode\030\t \001(\005\022\023\n\013ava" +
+      "tar_guid\030\n \001(\004\022\022\n\ncombine_id\030\001 \001(\r\022(\n\022to" +
+      "talExtraItemList\030\324\206\003 \003(\0132\n.ItemParam\022\"\n\016" +
+      "cost_item_list\030\016 \003(\0132\n.ItemParamB1\n\031emu." +
+      "grasscutter.net.protoB\024CombineRspOuterCl" +
+      "assb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -19,13 +19,13 @@ public final class AvatarChangeElementTypeReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 area_id = 7;</code>
+     * <code>uint32 area_id = 6;</code>
      * @return The areaId.
      */
     int getAreaId();
 
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 15;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -75,12 +75,12 @@ public final class AvatarChangeElementTypeReqOuterClass {
             case 0:
               done = true;
               break;
-            case 56: {
+            case 48: {
 
               areaId_ = input.readUInt32();
               break;
             }
-            case 80: {
+            case 120: {
 
               sceneId_ = input.readUInt32();
               break;
@@ -117,10 +117,10 @@ public final class AvatarChangeElementTypeReqOuterClass {
               emu.grasscutter.net.proto.AvatarChangeElementTypeReqOuterClass.AvatarChangeElementTypeReq.class, emu.grasscutter.net.proto.AvatarChangeElementTypeReqOuterClass.AvatarChangeElementTypeReq.Builder.class);
     }
 
-    public static final int AREA_ID_FIELD_NUMBER = 7;
+    public static final int AREA_ID_FIELD_NUMBER = 6;
     private int areaId_;
     /**
-     * <code>uint32 area_id = 7;</code>
+     * <code>uint32 area_id = 6;</code>
      * @return The areaId.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class AvatarChangeElementTypeReqOuterClass {
       return areaId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 10;
+    public static final int SCENE_ID_FIELD_NUMBER = 15;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 15;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class AvatarChangeElementTypeReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (areaId_ != 0) {
-        output.writeUInt32(7, areaId_);
+        output.writeUInt32(6, areaId_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(10, sceneId_);
+        output.writeUInt32(15, sceneId_);
       }
       unknownFields.writeTo(output);
     }
@@ -170,11 +170,11 @@ public final class AvatarChangeElementTypeReqOuterClass {
       size = 0;
       if (areaId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, areaId_);
+          .computeUInt32Size(6, areaId_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, sceneId_);
+          .computeUInt32Size(15, sceneId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class AvatarChangeElementTypeReqOuterClass {
 
       private int areaId_ ;
       /**
-       * <code>uint32 area_id = 7;</code>
+       * <code>uint32 area_id = 6;</code>
        * @return The areaId.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class AvatarChangeElementTypeReqOuterClass {
         return areaId_;
       }
       /**
-       * <code>uint32 area_id = 7;</code>
+       * <code>uint32 area_id = 6;</code>
        * @param value The areaId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class AvatarChangeElementTypeReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 area_id = 7;</code>
+       * <code>uint32 area_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaId() {
@@ -491,7 +491,7 @@ public final class AvatarChangeElementTypeReqOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 15;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class AvatarChangeElementTypeReqOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 15;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class AvatarChangeElementTypeReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -587,8 +587,8 @@ public final class AvatarChangeElementTypeReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n AvatarChangeElementTypeReq.proto\"?\n\032Av" +
-      "atarChangeElementTypeReq\022\017\n\007area_id\030\007 \001(" +
-      "\r\022\020\n\010scene_id\030\n \001(\rBA\n\031emu.grasscutter.n" +
+      "atarChangeElementTypeReq\022\017\n\007area_id\030\006 \001(" +
+      "\r\022\020\n\010scene_id\030\017 \001(\rBA\n\031emu.grasscutter.n" +
       "et.protoB$AvatarChangeElementTypeReqOute" +
       "rClassb\006proto3"
     };

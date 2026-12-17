@@ -36,7 +36,7 @@ public final class _WeekActiveDetailInfoOuterClass {
     int getJOHCCPGDECJ(int index);
 
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 6;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -65,7 +65,7 @@ public final class _WeekActiveDetailInfoOuterClass {
     boolean getIsWeekActiveViewed();
 
     /**
-     * <code>uint32 ILEHAFHFMJN = 14;</code>
+     * <code>uint32 ILEHAFHFMJN = 5;</code>
      * @return The iLEHAFHFMJN.
      */
     int getILEHAFHFMJN();
@@ -88,7 +88,7 @@ public final class _WeekActiveDetailInfoOuterClass {
     int getClaimedAvatarIdList(int index);
 
     /**
-     * <code>uint32 progress = 15;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     int getProgress();
@@ -142,24 +142,24 @@ public final class _WeekActiveDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
+            case 40: {
+
+              iLEHAFHFMJN_ = input.readUInt32();
+              break;
+            }
+            case 48: {
 
               avatarId_ = input.readUInt32();
+              break;
+            }
+            case 64: {
+
+              progress_ = input.readUInt32();
               break;
             }
             case 96: {
 
               IsWeekActiveViewed_ = input.readBool();
-              break;
-            }
-            case 112: {
-
-              iLEHAFHFMJN_ = input.readUInt32();
-              break;
-            }
-            case 120: {
-
-              progress_ = input.readUInt32();
               break;
             }
             case 160008: {
@@ -294,10 +294,10 @@ public final class _WeekActiveDetailInfoOuterClass {
     }
     private int jOHCCPGDECJMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 2;
+    public static final int AVATAR_ID_FIELD_NUMBER = 6;
     private int avatarId_;
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 6;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -344,10 +344,10 @@ public final class _WeekActiveDetailInfoOuterClass {
       return IsWeekActiveViewed_;
     }
 
-    public static final int ILEHAFHFMJN_FIELD_NUMBER = 14;
+    public static final int ILEHAFHFMJN_FIELD_NUMBER = 5;
     private int iLEHAFHFMJN_;
     /**
-     * <code>uint32 ILEHAFHFMJN = 14;</code>
+     * <code>uint32 ILEHAFHFMJN = 5;</code>
      * @return The iLEHAFHFMJN.
      */
     @java.lang.Override
@@ -383,10 +383,10 @@ public final class _WeekActiveDetailInfoOuterClass {
     }
     private int ClaimedAvatarIdListMemoizedSerializedSize = -1;
 
-    public static final int PROGRESS_FIELD_NUMBER = 15;
+    public static final int PROGRESS_FIELD_NUMBER = 8;
     private int progress_;
     /**
-     * <code>uint32 progress = 15;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -409,17 +409,17 @@ public final class _WeekActiveDetailInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (iLEHAFHFMJN_ != 0) {
+        output.writeUInt32(5, iLEHAFHFMJN_);
+      }
       if (avatarId_ != 0) {
-        output.writeUInt32(2, avatarId_);
+        output.writeUInt32(6, avatarId_);
+      }
+      if (progress_ != 0) {
+        output.writeUInt32(8, progress_);
       }
       if (IsWeekActiveViewed_ != false) {
         output.writeBool(12, IsWeekActiveViewed_);
-      }
-      if (iLEHAFHFMJN_ != 0) {
-        output.writeUInt32(14, iLEHAFHFMJN_);
-      }
-      if (progress_ != 0) {
-        output.writeUInt32(15, progress_);
       }
       if (getClaimedAvatarIdListList().size() > 0) {
         output.writeUInt32NoTag(160010);
@@ -451,21 +451,21 @@ public final class _WeekActiveDetailInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (iLEHAFHFMJN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, iLEHAFHFMJN_);
+      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, avatarId_);
+          .computeUInt32Size(6, avatarId_);
+      }
+      if (progress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, progress_);
       }
       if (IsWeekActiveViewed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, IsWeekActiveViewed_);
-      }
-      if (iLEHAFHFMJN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, iLEHAFHFMJN_);
-      }
-      if (progress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, progress_);
       }
       {
         int dataSize = 0;
@@ -964,7 +964,7 @@ public final class _WeekActiveDetailInfoOuterClass {
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -972,7 +972,7 @@ public final class _WeekActiveDetailInfoOuterClass {
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -983,7 +983,7 @@ public final class _WeekActiveDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -1105,7 +1105,7 @@ public final class _WeekActiveDetailInfoOuterClass {
 
       private int iLEHAFHFMJN_ ;
       /**
-       * <code>uint32 ILEHAFHFMJN = 14;</code>
+       * <code>uint32 ILEHAFHFMJN = 5;</code>
        * @return The iLEHAFHFMJN.
        */
       @java.lang.Override
@@ -1113,7 +1113,7 @@ public final class _WeekActiveDetailInfoOuterClass {
         return iLEHAFHFMJN_;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 14;</code>
+       * <code>uint32 ILEHAFHFMJN = 5;</code>
        * @param value The iLEHAFHFMJN to set.
        * @return This builder for chaining.
        */
@@ -1124,7 +1124,7 @@ public final class _WeekActiveDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 14;</code>
+       * <code>uint32 ILEHAFHFMJN = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearILEHAFHFMJN() {
@@ -1215,7 +1215,7 @@ public final class _WeekActiveDetailInfoOuterClass {
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -1223,7 +1223,7 @@ public final class _WeekActiveDetailInfoOuterClass {
         return progress_;
       }
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -1234,7 +1234,7 @@ public final class _WeekActiveDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -1312,10 +1312,10 @@ public final class _WeekActiveDetailInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\033_WeekActiveDetailInfo.proto\"\302\001\n\025_WeekA" +
       "ctiveDetailInfo\022\025\n\013JOHCCPGDECJ\030\242\234\001 \003(\r\022\021" +
-      "\n\tavatar_id\030\002 \001(\r\022\025\n\013LCOBFDMFKHK\030\321\206\003 \003(\r" +
+      "\n\tavatar_id\030\006 \001(\r\022\025\n\013LCOBFDMFKHK\030\321\206\003 \003(\r" +
       "\022\036\n\026_is_week_active_viewed\030\014 \001(\010\022\023\n\013ILEH" +
-      "AFHFMJN\030\016 \001(\r\022!\n\027_claimed_avatar_id_list" +
-      "\030\241\234\001 \003(\r\022\020\n\010progress\030\017 \001(\rB<\n\031emu.grassc" +
+      "AFHFMJN\030\005 \001(\r\022!\n\027_claimed_avatar_id_list" +
+      "\030\241\234\001 \003(\r\022\020\n\010progress\030\010 \001(\rB<\n\031emu.grassc" +
       "utter.net.protoB\037_WeekActiveDetailInfoOu" +
       "terClassb\006proto3"
     };

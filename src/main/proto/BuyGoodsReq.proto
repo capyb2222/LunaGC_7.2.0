@@ -6,7 +6,7 @@ option java_outer_classname = "BuyGoodsReqOuterClass";
 import "ShopGoods.proto";
 
 message BuyGoodsReq {
-	uint32 shop_type = 12;
+	uint32 shop_type = 4;
 	uint32 buy_count = 2;
-	ShopGoods goods = 5;
+	ShopGoods goods = 1;
 }

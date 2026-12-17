@@ -19,7 +19,7 @@ public final class _OrderInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 GCKDBLEMLNM = 6;</code>
+     * <code>uint32 GCKDBLEMLNM = 2;</code>
      * @return The gCKDBLEMLNM.
      */
     int getGCKDBLEMLNM();
@@ -31,17 +31,17 @@ public final class _OrderInfoOuterClass {
     boolean getLKIIDNBEBIM();
 
     /**
-     * <code>repeated uint32 npc_id_list = 3;</code>
+     * <code>repeated uint32 npc_id_list = 1;</code>
      * @return A list containing the npcIdList.
      */
     java.util.List<java.lang.Integer> getNpcIdListList();
     /**
-     * <code>repeated uint32 npc_id_list = 3;</code>
+     * <code>repeated uint32 npc_id_list = 1;</code>
      * @return The count of npcIdList.
      */
     int getNpcIdListCount();
     /**
-     * <code>repeated uint32 npc_id_list = 3;</code>
+     * <code>repeated uint32 npc_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The npcIdList at the given index.
      */
@@ -59,7 +59,7 @@ public final class _OrderInfoOuterClass {
     emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE getBHHGGMIGHHL();
 
     /**
-     * <code>uint32 id = 15;</code>
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     int getId();
@@ -112,7 +112,7 @@ public final class _OrderInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 8: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 npcIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -120,7 +120,7 @@ public final class _OrderInfoOuterClass {
               npcIdList_.addInt(input.readUInt32());
               break;
             }
-            case 26: {
+            case 10: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -133,9 +133,14 @@ public final class _OrderInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 48: {
+            case 16: {
 
               gCKDBLEMLNM_ = input.readUInt32();
+              break;
+            }
+            case 40: {
+
+              id_ = input.readUInt32();
               break;
             }
             case 64: {
@@ -147,11 +152,6 @@ public final class _OrderInfoOuterClass {
               int rawValue = input.readEnum();
 
               bHHGGMIGHHL_ = rawValue;
-              break;
-            }
-            case 120: {
-
-              id_ = input.readUInt32();
               break;
             }
             default: {
@@ -189,10 +189,10 @@ public final class _OrderInfoOuterClass {
               emu.grasscutter.net.proto._OrderInfoOuterClass._OrderInfo.class, emu.grasscutter.net.proto._OrderInfoOuterClass._OrderInfo.Builder.class);
     }
 
-    public static final int GCKDBLEMLNM_FIELD_NUMBER = 6;
+    public static final int GCKDBLEMLNM_FIELD_NUMBER = 2;
     private int gCKDBLEMLNM_;
     /**
-     * <code>uint32 GCKDBLEMLNM = 6;</code>
+     * <code>uint32 GCKDBLEMLNM = 2;</code>
      * @return The gCKDBLEMLNM.
      */
     @java.lang.Override
@@ -211,10 +211,10 @@ public final class _OrderInfoOuterClass {
       return lKIIDNBEBIM_;
     }
 
-    public static final int NPC_ID_LIST_FIELD_NUMBER = 3;
+    public static final int NPC_ID_LIST_FIELD_NUMBER = 1;
     private com.google.protobuf.Internal.IntList npcIdList_;
     /**
-     * <code>repeated uint32 npc_id_list = 3;</code>
+     * <code>repeated uint32 npc_id_list = 1;</code>
      * @return A list containing the npcIdList.
      */
     @java.lang.Override
@@ -223,14 +223,14 @@ public final class _OrderInfoOuterClass {
       return npcIdList_;
     }
     /**
-     * <code>repeated uint32 npc_id_list = 3;</code>
+     * <code>repeated uint32 npc_id_list = 1;</code>
      * @return The count of npcIdList.
      */
     public int getNpcIdListCount() {
       return npcIdList_.size();
     }
     /**
-     * <code>repeated uint32 npc_id_list = 3;</code>
+     * <code>repeated uint32 npc_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The npcIdList at the given index.
      */
@@ -258,10 +258,10 @@ public final class _OrderInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.UNRECOGNIZED : result;
     }
 
-    public static final int ID_FIELD_NUMBER = 15;
+    public static final int ID_FIELD_NUMBER = 5;
     private int id_;
     /**
-     * <code>uint32 id = 15;</code>
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -285,23 +285,23 @@ public final class _OrderInfoOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (getNpcIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(npcIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < npcIdList_.size(); i++) {
         output.writeUInt32NoTag(npcIdList_.getInt(i));
       }
       if (gCKDBLEMLNM_ != 0) {
-        output.writeUInt32(6, gCKDBLEMLNM_);
+        output.writeUInt32(2, gCKDBLEMLNM_);
+      }
+      if (id_ != 0) {
+        output.writeUInt32(5, id_);
       }
       if (lKIIDNBEBIM_ != false) {
         output.writeBool(8, lKIIDNBEBIM_);
       }
       if (bHHGGMIGHHL_ != emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.FGJFGPAPOHE_NONE.getNumber()) {
         output.writeEnum(10, bHHGGMIGHHL_);
-      }
-      if (id_ != 0) {
-        output.writeUInt32(15, id_);
       }
       unknownFields.writeTo(output);
     }
@@ -328,7 +328,11 @@ public final class _OrderInfoOuterClass {
       }
       if (gCKDBLEMLNM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, gCKDBLEMLNM_);
+          .computeUInt32Size(2, gCKDBLEMLNM_);
+      }
+      if (id_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, id_);
       }
       if (lKIIDNBEBIM_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -337,10 +341,6 @@ public final class _OrderInfoOuterClass {
       if (bHHGGMIGHHL_ != emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.FGJFGPAPOHE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(10, bHHGGMIGHHL_);
-      }
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, id_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -671,7 +671,7 @@ public final class _OrderInfoOuterClass {
 
       private int gCKDBLEMLNM_ ;
       /**
-       * <code>uint32 GCKDBLEMLNM = 6;</code>
+       * <code>uint32 GCKDBLEMLNM = 2;</code>
        * @return The gCKDBLEMLNM.
        */
       @java.lang.Override
@@ -679,7 +679,7 @@ public final class _OrderInfoOuterClass {
         return gCKDBLEMLNM_;
       }
       /**
-       * <code>uint32 GCKDBLEMLNM = 6;</code>
+       * <code>uint32 GCKDBLEMLNM = 2;</code>
        * @param value The gCKDBLEMLNM to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class _OrderInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 GCKDBLEMLNM = 6;</code>
+       * <code>uint32 GCKDBLEMLNM = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGCKDBLEMLNM() {
@@ -739,7 +739,7 @@ public final class _OrderInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 npc_id_list = 3;</code>
+       * <code>repeated uint32 npc_id_list = 1;</code>
        * @return A list containing the npcIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -748,14 +748,14 @@ public final class _OrderInfoOuterClass {
                  java.util.Collections.unmodifiableList(npcIdList_) : npcIdList_;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 3;</code>
+       * <code>repeated uint32 npc_id_list = 1;</code>
        * @return The count of npcIdList.
        */
       public int getNpcIdListCount() {
         return npcIdList_.size();
       }
       /**
-       * <code>repeated uint32 npc_id_list = 3;</code>
+       * <code>repeated uint32 npc_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The npcIdList at the given index.
        */
@@ -763,7 +763,7 @@ public final class _OrderInfoOuterClass {
         return npcIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 npc_id_list = 3;</code>
+       * <code>repeated uint32 npc_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The npcIdList to set.
        * @return This builder for chaining.
@@ -776,7 +776,7 @@ public final class _OrderInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 3;</code>
+       * <code>repeated uint32 npc_id_list = 1;</code>
        * @param value The npcIdList to add.
        * @return This builder for chaining.
        */
@@ -787,7 +787,7 @@ public final class _OrderInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 3;</code>
+       * <code>repeated uint32 npc_id_list = 1;</code>
        * @param values The npcIdList to add.
        * @return This builder for chaining.
        */
@@ -800,7 +800,7 @@ public final class _OrderInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 3;</code>
+       * <code>repeated uint32 npc_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearNpcIdList() {
@@ -866,7 +866,7 @@ public final class _OrderInfoOuterClass {
 
       private int id_ ;
       /**
-       * <code>uint32 id = 15;</code>
+       * <code>uint32 id = 5;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -874,7 +874,7 @@ public final class _OrderInfoOuterClass {
         return id_;
       }
       /**
-       * <code>uint32 id = 15;</code>
+       * <code>uint32 id = 5;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -885,7 +885,7 @@ public final class _OrderInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 id = 15;</code>
+       * <code>uint32 id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -962,9 +962,9 @@ public final class _OrderInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\020_OrderInfo.proto\032\021FGJFGPAPOHE.proto\"z\n" +
-      "\n_OrderInfo\022\023\n\013GCKDBLEMLNM\030\006 \001(\r\022\023\n\013LKII" +
-      "DNBEBIM\030\010 \001(\010\022\023\n\013npc_id_list\030\003 \003(\r\022!\n\013BH" +
-      "HGGMIGHHL\030\n \001(\0162\014.FGJFGPAPOHE\022\n\n\002id\030\017 \001(" +
+      "\n_OrderInfo\022\023\n\013GCKDBLEMLNM\030\002 \001(\r\022\023\n\013LKII" +
+      "DNBEBIM\030\010 \001(\010\022\023\n\013npc_id_list\030\001 \003(\r\022!\n\013BH" +
+      "HGGMIGHHL\030\n \001(\0162\014.FGJFGPAPOHE\022\n\n\002id\030\005 \001(" +
       "\rB1\n\031emu.grasscutter.net.protoB\024_OrderIn" +
       "foOuterClassb\006proto3"
     };

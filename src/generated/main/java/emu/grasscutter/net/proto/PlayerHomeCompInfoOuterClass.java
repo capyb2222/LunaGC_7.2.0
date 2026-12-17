@@ -53,28 +53,28 @@ public final class PlayerHomeCompInfoOuterClass {
     int getSeenModuleIdList(int index);
 
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The enum numeric value on the wire for friendEnterHomeOption.
      */
     int getFriendEnterHomeOptionValue();
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The friendEnterHomeOption.
      */
     emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption();
 
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return A list containing the levelupRewardGotLevelList.
      */
     java.util.List<java.lang.Integer> getLevelupRewardGotLevelListList();
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return The count of levelupRewardGotLevelList.
      */
     int getLevelupRewardGotLevelListCount();
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @param index The index of the element to return.
      * @return The levelupRewardGotLevelList at the given index.
      */
@@ -130,7 +130,13 @@ public final class PlayerHomeCompInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
+            case 72: {
+              int rawValue = input.readEnum();
+
+              friendEnterHomeOption_ = rawValue;
+              break;
+            }
+            case 80: {
               if (!((mutable_bitField0_ & 0x00000004) != 0)) {
                 levelupRewardGotLevelList_ = newIntList();
                 mutable_bitField0_ |= 0x00000004;
@@ -138,7 +144,7 @@ public final class PlayerHomeCompInfoOuterClass {
               levelupRewardGotLevelList_.addInt(input.readUInt32());
               break;
             }
-            case 18: {
+            case 82: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000004) != 0) && input.getBytesUntilLimit() > 0) {
@@ -170,12 +176,6 @@ public final class PlayerHomeCompInfoOuterClass {
                 seenModuleIdList_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
-              break;
-            }
-            case 112: {
-              int rawValue = input.readEnum();
-
-              friendEnterHomeOption_ = rawValue;
               break;
             }
             case 120: {
@@ -296,17 +296,17 @@ public final class PlayerHomeCompInfoOuterClass {
     }
     private int seenModuleIdListMemoizedSerializedSize = -1;
 
-    public static final int FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER = 14;
+    public static final int FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER = 9;
     private int friendEnterHomeOption_;
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The enum numeric value on the wire for friendEnterHomeOption.
      */
     @java.lang.Override public int getFriendEnterHomeOptionValue() {
       return friendEnterHomeOption_;
     }
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The friendEnterHomeOption.
      */
     @java.lang.Override public emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption() {
@@ -315,10 +315,10 @@ public final class PlayerHomeCompInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
     }
 
-    public static final int LEVELUP_REWARD_GOT_LEVEL_LIST_FIELD_NUMBER = 2;
+    public static final int LEVELUP_REWARD_GOT_LEVEL_LIST_FIELD_NUMBER = 10;
     private com.google.protobuf.Internal.IntList levelupRewardGotLevelList_;
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return A list containing the levelupRewardGotLevelList.
      */
     @java.lang.Override
@@ -327,14 +327,14 @@ public final class PlayerHomeCompInfoOuterClass {
       return levelupRewardGotLevelList_;
     }
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return The count of levelupRewardGotLevelList.
      */
     public int getLevelupRewardGotLevelListCount() {
       return levelupRewardGotLevelList_.size();
     }
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @param index The index of the element to return.
      * @return The levelupRewardGotLevelList at the given index.
      */
@@ -358,8 +358,11 @@ public final class PlayerHomeCompInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
+        output.writeEnum(9, friendEnterHomeOption_);
+      }
       if (getLevelupRewardGotLevelListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(82);
         output.writeUInt32NoTag(levelupRewardGotLevelListMemoizedSerializedSize);
       }
       for (int i = 0; i < levelupRewardGotLevelList_.size(); i++) {
@@ -371,9 +374,6 @@ public final class PlayerHomeCompInfoOuterClass {
       }
       for (int i = 0; i < seenModuleIdList_.size(); i++) {
         output.writeUInt32NoTag(seenModuleIdList_.getInt(i));
-      }
-      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
-        output.writeEnum(14, friendEnterHomeOption_);
       }
       if (getUnlockedModuleIdListList().size() > 0) {
         output.writeUInt32NoTag(122);
@@ -391,6 +391,10 @@ public final class PlayerHomeCompInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, friendEnterHomeOption_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < levelupRewardGotLevelList_.size(); i++) {
@@ -418,10 +422,6 @@ public final class PlayerHomeCompInfoOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         seenModuleIdListMemoizedSerializedSize = dataSize;
-      }
-      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, friendEnterHomeOption_);
       }
       {
         int dataSize = 0;
@@ -939,14 +939,14 @@ public final class PlayerHomeCompInfoOuterClass {
 
       private int friendEnterHomeOption_ = 0;
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @return The enum numeric value on the wire for friendEnterHomeOption.
        */
       @java.lang.Override public int getFriendEnterHomeOptionValue() {
         return friendEnterHomeOption_;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @param value The enum numeric value on the wire for friendEnterHomeOption to set.
        * @return This builder for chaining.
        */
@@ -957,7 +957,7 @@ public final class PlayerHomeCompInfoOuterClass {
         return this;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @return The friendEnterHomeOption.
        */
       @java.lang.Override
@@ -967,7 +967,7 @@ public final class PlayerHomeCompInfoOuterClass {
         return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @param value The friendEnterHomeOption to set.
        * @return This builder for chaining.
        */
@@ -981,7 +981,7 @@ public final class PlayerHomeCompInfoOuterClass {
         return this;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFriendEnterHomeOption() {
@@ -999,7 +999,7 @@ public final class PlayerHomeCompInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @return A list containing the levelupRewardGotLevelList.
        */
       public java.util.List<java.lang.Integer>
@@ -1008,14 +1008,14 @@ public final class PlayerHomeCompInfoOuterClass {
                  java.util.Collections.unmodifiableList(levelupRewardGotLevelList_) : levelupRewardGotLevelList_;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @return The count of levelupRewardGotLevelList.
        */
       public int getLevelupRewardGotLevelListCount() {
         return levelupRewardGotLevelList_.size();
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param index The index of the element to return.
        * @return The levelupRewardGotLevelList at the given index.
        */
@@ -1023,7 +1023,7 @@ public final class PlayerHomeCompInfoOuterClass {
         return levelupRewardGotLevelList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The levelupRewardGotLevelList to set.
        * @return This builder for chaining.
@@ -1036,7 +1036,7 @@ public final class PlayerHomeCompInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param value The levelupRewardGotLevelList to add.
        * @return This builder for chaining.
        */
@@ -1047,7 +1047,7 @@ public final class PlayerHomeCompInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param values The levelupRewardGotLevelList to add.
        * @return This builder for chaining.
        */
@@ -1060,7 +1060,7 @@ public final class PlayerHomeCompInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 2;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelupRewardGotLevelList() {
@@ -1140,8 +1140,8 @@ public final class PlayerHomeCompInfoOuterClass {
       "omeOption.proto\"\263\001\n\022PlayerHomeCompInfo\022\037" +
       "\n\027unlocked_module_id_list\030\017 \003(\r\022\033\n\023seen_" +
       "module_id_list\030\r \003(\r\0228\n\030friend_enter_hom" +
-      "e_option\030\016 \001(\0162\026.FriendEnterHomeOption\022%" +
-      "\n\035levelup_reward_got_level_list\030\002 \003(\rB9\n" +
+      "e_option\030\t \001(\0162\026.FriendEnterHomeOption\022%" +
+      "\n\035levelup_reward_got_level_list\030\n \003(\rB9\n" +
       "\031emu.grasscutter.net.protoB\034PlayerHomeCo" +
       "mpInfoOuterClassb\006proto3"
     };

@@ -9,13 +9,13 @@ import "VehicleInteractType.proto";
 import "VehicleMember.proto";
 
 message VehicleInteractRsp {
-	Vector _vehicle_rot = 5;
-	VehicleInteractType interact_type = 13;
+	Vector _vehicle_rot = 2;
+	VehicleInteractType interact_type = 1;
 	PKEOGNLGCPJ GAADBAPDACI = 50001;
-	VehicleMember member = 3;
-	uint32 _vehicle_type = 15;
-	int32 retcode = 11;
+	VehicleMember member = 6;
+	uint32 _vehicle_type = 4;
+	int32 retcode = 3;
 	uint32 gadget_id = 7;
-	uint32 entity_id = 9;
-	Vector _vehicle_pos = 2;
+	uint32 entity_id = 11;
+	Vector _vehicle_pos = 9;
 }

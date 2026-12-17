@@ -6,6 +6,6 @@ option java_outer_classname = "HomeResourceTakeHomeCoinRspOuterClass";
 import "HomeResource.proto";
 
 message HomeResourceTakeHomeCoinRsp {
-	HomeResource home_coin = 12;
-	int32 retcode = 8;
+	HomeResource home_coin = 2;
+	int32 retcode = 12;
 }

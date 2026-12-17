@@ -19,13 +19,13 @@ public final class GalleryPreStartNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gallery_id = 3;</code>
+     * <code>uint32 gallery_id = 6;</code>
      * @return The galleryId.
      */
     int getGalleryId();
 
     /**
-     * <code>uint32 pre_start_end_time = 5;</code>
+     * <code>uint32 pre_start_end_time = 11;</code>
      * @return The preStartEndTime.
      */
     int getPreStartEndTime();
@@ -75,12 +75,12 @@ public final class GalleryPreStartNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 48: {
 
               galleryId_ = input.readUInt32();
               break;
             }
-            case 40: {
+            case 88: {
 
               preStartEndTime_ = input.readUInt32();
               break;
@@ -117,10 +117,10 @@ public final class GalleryPreStartNotifyOuterClass {
               emu.grasscutter.net.proto.GalleryPreStartNotifyOuterClass.GalleryPreStartNotify.class, emu.grasscutter.net.proto.GalleryPreStartNotifyOuterClass.GalleryPreStartNotify.Builder.class);
     }
 
-    public static final int GALLERY_ID_FIELD_NUMBER = 3;
+    public static final int GALLERY_ID_FIELD_NUMBER = 6;
     private int galleryId_;
     /**
-     * <code>uint32 gallery_id = 3;</code>
+     * <code>uint32 gallery_id = 6;</code>
      * @return The galleryId.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class GalleryPreStartNotifyOuterClass {
       return galleryId_;
     }
 
-    public static final int PRE_START_END_TIME_FIELD_NUMBER = 5;
+    public static final int PRE_START_END_TIME_FIELD_NUMBER = 11;
     private int preStartEndTime_;
     /**
-     * <code>uint32 pre_start_end_time = 5;</code>
+     * <code>uint32 pre_start_end_time = 11;</code>
      * @return The preStartEndTime.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class GalleryPreStartNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (galleryId_ != 0) {
-        output.writeUInt32(3, galleryId_);
+        output.writeUInt32(6, galleryId_);
       }
       if (preStartEndTime_ != 0) {
-        output.writeUInt32(5, preStartEndTime_);
+        output.writeUInt32(11, preStartEndTime_);
       }
       unknownFields.writeTo(output);
     }
@@ -170,11 +170,11 @@ public final class GalleryPreStartNotifyOuterClass {
       size = 0;
       if (galleryId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, galleryId_);
+          .computeUInt32Size(6, galleryId_);
       }
       if (preStartEndTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, preStartEndTime_);
+          .computeUInt32Size(11, preStartEndTime_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class GalleryPreStartNotifyOuterClass {
 
       private int galleryId_ ;
       /**
-       * <code>uint32 gallery_id = 3;</code>
+       * <code>uint32 gallery_id = 6;</code>
        * @return The galleryId.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class GalleryPreStartNotifyOuterClass {
         return galleryId_;
       }
       /**
-       * <code>uint32 gallery_id = 3;</code>
+       * <code>uint32 gallery_id = 6;</code>
        * @param value The galleryId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class GalleryPreStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gallery_id = 3;</code>
+       * <code>uint32 gallery_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearGalleryId() {
@@ -491,7 +491,7 @@ public final class GalleryPreStartNotifyOuterClass {
 
       private int preStartEndTime_ ;
       /**
-       * <code>uint32 pre_start_end_time = 5;</code>
+       * <code>uint32 pre_start_end_time = 11;</code>
        * @return The preStartEndTime.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class GalleryPreStartNotifyOuterClass {
         return preStartEndTime_;
       }
       /**
-       * <code>uint32 pre_start_end_time = 5;</code>
+       * <code>uint32 pre_start_end_time = 11;</code>
        * @param value The preStartEndTime to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class GalleryPreStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 pre_start_end_time = 5;</code>
+       * <code>uint32 pre_start_end_time = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearPreStartEndTime() {
@@ -587,8 +587,8 @@ public final class GalleryPreStartNotifyOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\033GalleryPreStartNotify.proto\"G\n\025Gallery" +
-      "PreStartNotify\022\022\n\ngallery_id\030\003 \001(\r\022\032\n\022pr" +
-      "e_start_end_time\030\005 \001(\rB<\n\031emu.grasscutte" +
+      "PreStartNotify\022\022\n\ngallery_id\030\006 \001(\r\022\032\n\022pr" +
+      "e_start_end_time\030\013 \001(\rB<\n\031emu.grasscutte" +
       "r.net.protoB\037GalleryPreStartNotifyOuterC" +
       "lassb\006proto3"
     };

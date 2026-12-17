@@ -30,17 +30,17 @@ public final class StoreItemDelNotifyOuterClass {
     emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType();
 
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return A list containing the guidList.
      */
     java.util.List<java.lang.Long> getGuidListList();
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return The count of guidList.
      */
     int getGuidListCount();
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @param index The index of the element to return.
      * @return The guidList at the given index.
      */
@@ -94,13 +94,7 @@ public final class StoreItemDelNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 112: {
-              int rawValue = input.readEnum();
-
-              storeType_ = rawValue;
-              break;
-            }
-            case 120: {
+            case 104: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 guidList_ = newLongList();
                 mutable_bitField0_ |= 0x00000001;
@@ -108,7 +102,7 @@ public final class StoreItemDelNotifyOuterClass {
               guidList_.addLong(input.readUInt64());
               break;
             }
-            case 122: {
+            case 106: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -119,6 +113,12 @@ public final class StoreItemDelNotifyOuterClass {
                 guidList_.addLong(input.readUInt64());
               }
               input.popLimit(limit);
+              break;
+            }
+            case 112: {
+              int rawValue = input.readEnum();
+
+              storeType_ = rawValue;
               break;
             }
             default: {
@@ -175,10 +175,10 @@ public final class StoreItemDelNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
     }
 
-    public static final int GUID_LIST_FIELD_NUMBER = 15;
+    public static final int GUID_LIST_FIELD_NUMBER = 13;
     private com.google.protobuf.Internal.LongList guidList_;
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return A list containing the guidList.
      */
     @java.lang.Override
@@ -187,14 +187,14 @@ public final class StoreItemDelNotifyOuterClass {
       return guidList_;
     }
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return The count of guidList.
      */
     public int getGuidListCount() {
       return guidList_.size();
     }
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @param index The index of the element to return.
      * @return The guidList at the given index.
      */
@@ -218,15 +218,15 @@ public final class StoreItemDelNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        output.writeEnum(14, storeType_);
-      }
       if (getGuidListList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(guidListMemoizedSerializedSize);
       }
       for (int i = 0; i < guidList_.size(); i++) {
         output.writeUInt64NoTag(guidList_.getLong(i));
+      }
+      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+        output.writeEnum(14, storeType_);
       }
       unknownFields.writeTo(output);
     }
@@ -237,10 +237,6 @@ public final class StoreItemDelNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, storeType_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < guidList_.size(); i++) {
@@ -254,6 +250,10 @@ public final class StoreItemDelNotifyOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         guidListMemoizedSerializedSize = dataSize;
+      }
+      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(14, storeType_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -613,7 +613,7 @@ public final class StoreItemDelNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @return A list containing the guidList.
        */
       public java.util.List<java.lang.Long>
@@ -622,14 +622,14 @@ public final class StoreItemDelNotifyOuterClass {
                  java.util.Collections.unmodifiableList(guidList_) : guidList_;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @return The count of guidList.
        */
       public int getGuidListCount() {
         return guidList_.size();
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param index The index of the element to return.
        * @return The guidList at the given index.
        */
@@ -637,7 +637,7 @@ public final class StoreItemDelNotifyOuterClass {
         return guidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The guidList to set.
        * @return This builder for chaining.
@@ -650,7 +650,7 @@ public final class StoreItemDelNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param value The guidList to add.
        * @return This builder for chaining.
        */
@@ -661,7 +661,7 @@ public final class StoreItemDelNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param values The guidList to add.
        * @return This builder for chaining.
        */
@@ -674,7 +674,7 @@ public final class StoreItemDelNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuidList() {
@@ -752,7 +752,7 @@ public final class StoreItemDelNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n\030StoreItemDelNotify.proto\032\017StoreType.pr" +
       "oto\"G\n\022StoreItemDelNotify\022\036\n\nstore_type\030" +
-      "\016 \001(\0162\n.StoreType\022\021\n\tguid_list\030\017 \003(\004B9\n\031" +
+      "\016 \001(\0162\n.StoreType\022\021\n\tguid_list\030\r \003(\004B9\n\031" +
       "emu.grasscutter.net.protoB\034StoreItemDelN" +
       "otifyOuterClassb\006proto3"
     };

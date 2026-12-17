@@ -19,19 +19,19 @@ public final class _MapMarkSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 2;</code>
+     * <code>uint32 score = 8;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>bool is_new_record = 1;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>bool is_succ = 6;</code>
+     * <code>bool is_succ = 15;</code>
      * @return The isSucc.
      */
     boolean getIsSucc();
@@ -87,24 +87,24 @@ public final class _MapMarkSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 56: {
 
               isNewRecord_ = input.readBool();
               break;
             }
-            case 16: {
+            case 64: {
 
               score_ = input.readUInt32();
-              break;
-            }
-            case 48: {
-
-              isSucc_ = input.readBool();
               break;
             }
             case 96: {
 
               levelId_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              isSucc_ = input.readBool();
               break;
             }
             default: {
@@ -139,10 +139,10 @@ public final class _MapMarkSettleInfoOuterClass {
               emu.grasscutter.net.proto._MapMarkSettleInfoOuterClass._MapMarkSettleInfo.class, emu.grasscutter.net.proto._MapMarkSettleInfoOuterClass._MapMarkSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 2;
+    public static final int SCORE_FIELD_NUMBER = 8;
     private int score_;
     /**
-     * <code>uint32 score = 2;</code>
+     * <code>uint32 score = 8;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class _MapMarkSettleInfoOuterClass {
       return score_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 1;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_;
     /**
-     * <code>bool is_new_record = 1;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class _MapMarkSettleInfoOuterClass {
       return isNewRecord_;
     }
 
-    public static final int IS_SUCC_FIELD_NUMBER = 6;
+    public static final int IS_SUCC_FIELD_NUMBER = 15;
     private boolean isSucc_;
     /**
-     * <code>bool is_succ = 6;</code>
+     * <code>bool is_succ = 15;</code>
      * @return The isSucc.
      */
     @java.lang.Override
@@ -198,16 +198,16 @@ public final class _MapMarkSettleInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isNewRecord_ != false) {
-        output.writeBool(1, isNewRecord_);
+        output.writeBool(7, isNewRecord_);
       }
       if (score_ != 0) {
-        output.writeUInt32(2, score_);
-      }
-      if (isSucc_ != false) {
-        output.writeBool(6, isSucc_);
+        output.writeUInt32(8, score_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(12, levelId_);
+      }
+      if (isSucc_ != false) {
+        output.writeBool(15, isSucc_);
       }
       unknownFields.writeTo(output);
     }
@@ -220,19 +220,19 @@ public final class _MapMarkSettleInfoOuterClass {
       size = 0;
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isNewRecord_);
+          .computeBoolSize(7, isNewRecord_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, score_);
-      }
-      if (isSucc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isSucc_);
+          .computeUInt32Size(8, score_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, levelId_);
+      }
+      if (isSucc_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isSucc_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -540,7 +540,7 @@ public final class _MapMarkSettleInfoOuterClass {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 8;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -548,7 +548,7 @@ public final class _MapMarkSettleInfoOuterClass {
         return score_;
       }
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 8;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class _MapMarkSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -571,7 +571,7 @@ public final class _MapMarkSettleInfoOuterClass {
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 1;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class _MapMarkSettleInfoOuterClass {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 1;</code>
+       * <code>bool is_new_record = 7;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -590,7 +590,7 @@ public final class _MapMarkSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new_record = 1;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -602,7 +602,7 @@ public final class _MapMarkSettleInfoOuterClass {
 
       private boolean isSucc_ ;
       /**
-       * <code>bool is_succ = 6;</code>
+       * <code>bool is_succ = 15;</code>
        * @return The isSucc.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class _MapMarkSettleInfoOuterClass {
         return isSucc_;
       }
       /**
-       * <code>bool is_succ = 6;</code>
+       * <code>bool is_succ = 15;</code>
        * @param value The isSucc to set.
        * @return This builder for chaining.
        */
@@ -621,7 +621,7 @@ public final class _MapMarkSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_succ = 6;</code>
+       * <code>bool is_succ = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSucc() {
@@ -729,8 +729,8 @@ public final class _MapMarkSettleInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_MapMarkSettleInfo.proto\"]\n\022_MapMarkSe" +
-      "ttleInfo\022\r\n\005score\030\002 \001(\r\022\025\n\ris_new_record" +
-      "\030\001 \001(\010\022\017\n\007is_succ\030\006 \001(\010\022\020\n\010level_id\030\014 \001(" +
+      "ttleInfo\022\r\n\005score\030\010 \001(\r\022\025\n\ris_new_record" +
+      "\030\007 \001(\010\022\017\n\007is_succ\030\017 \001(\010\022\020\n\010level_id\030\014 \001(" +
       "\rB9\n\031emu.grasscutter.net.protoB\034_MapMark" +
       "SettleInfoOuterClassb\006proto3"
     };

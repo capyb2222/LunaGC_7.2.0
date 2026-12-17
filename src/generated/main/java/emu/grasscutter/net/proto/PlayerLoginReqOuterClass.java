@@ -19,121 +19,121 @@ public final class PlayerLoginReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_guest = 14;</code>
+     * <code>bool is_guest = 9;</code>
      * @return The isGuest.
      */
     boolean getIsGuest();
 
     /**
-     * <code>uint32 platform_type = 8;</code>
+     * <code>uint32 platform_type = 6;</code>
      * @return The platformType.
      */
     int getPlatformType();
 
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 10;</code>
      * @return The targetUid.
      */
     int getTargetUid();
 
     /**
-     * <code>string device_uuid = 50000;</code>
+     * <code>string device_uuid = 12;</code>
      * @return The deviceUuid.
      */
     java.lang.String getDeviceUuid();
     /**
-     * <code>string device_uuid = 50000;</code>
+     * <code>string device_uuid = 12;</code>
      * @return The bytes for deviceUuid.
      */
     com.google.protobuf.ByteString
         getDeviceUuidBytes();
 
     /**
-     * <code>string platform = 10;</code>
+     * <code>string platform = 7;</code>
      * @return The platform.
      */
     java.lang.String getPlatform();
     /**
-     * <code>string platform = 10;</code>
+     * <code>string platform = 7;</code>
      * @return The bytes for platform.
      */
     com.google.protobuf.ByteString
         getPlatformBytes();
 
     /**
-     * <code>string token = 3;</code>
+     * <code>string token = 8;</code>
      * @return The token.
      */
     java.lang.String getToken();
     /**
-     * <code>string token = 3;</code>
+     * <code>string token = 8;</code>
      * @return The bytes for token.
      */
     com.google.protobuf.ByteString
         getTokenBytes();
 
     /**
-     * <code>string system_version = 50001;</code>
+     * <code>string system_version = 3;</code>
      * @return The systemVersion.
      */
     java.lang.String getSystemVersion();
     /**
-     * <code>string system_version = 50001;</code>
+     * <code>string system_version = 3;</code>
      * @return The bytes for systemVersion.
      */
     com.google.protobuf.ByteString
         getSystemVersionBytes();
 
     /**
-     * <code>string client_version = 11;</code>
+     * <code>string client_version = 14;</code>
      * @return The clientVersion.
      */
     java.lang.String getClientVersion();
     /**
-     * <code>string client_version = 11;</code>
+     * <code>string client_version = 14;</code>
      * @return The bytes for clientVersion.
      */
     com.google.protobuf.ByteString
         getClientVersionBytes();
 
     /**
-     * <code>uint32 language_type = 1;</code>
+     * <code>uint32 language_type = 11;</code>
      * @return The languageType.
      */
     int getLanguageType();
 
     /**
-     * <code>string device_name = 50002;</code>
+     * <code>string device_name = 1;</code>
      * @return The deviceName.
      */
     java.lang.String getDeviceName();
     /**
-     * <code>string device_name = 50002;</code>
+     * <code>string device_name = 1;</code>
      * @return The bytes for deviceName.
      */
     com.google.protobuf.ByteString
         getDeviceNameBytes();
 
     /**
-     * <code>uint64 login_rand = 13;</code>
+     * <code>uint64 login_rand = 15;</code>
      * @return The loginRand.
      */
     long getLoginRand();
 
     /**
-     * <code>string device_info = 5;</code>
+     * <code>string device_info = 4;</code>
      * @return The deviceInfo.
      */
     java.lang.String getDeviceInfo();
     /**
-     * <code>string device_info = 5;</code>
+     * <code>string device_info = 4;</code>
      * @return The bytes for deviceInfo.
      */
     com.google.protobuf.ByteString
         getDeviceInfoBytes();
 
     /**
-     * <code>uint32 account_type = 50003;</code>
+     * <code>uint32 account_type = 5;</code>
      * @return The accountType.
      */
     int getAccountType();
@@ -151,7 +151,7 @@ public final class PlayerLoginReqOuterClass {
         getAccountUidBytes();
 
     /**
-     * <code>bool is_editor = 15;</code>
+     * <code>bool is_editor = 13;</code>
      * @return The isEditor.
      */
     boolean getIsEditor();
@@ -163,12 +163,12 @@ public final class PlayerLoginReqOuterClass {
     int getNBFMNCMEHGM();
 
     /**
-     * <code>string cps = 50005;</code>
+     * <code>string cps = 2004;</code>
      * @return The cps.
      */
     java.lang.String getCps();
     /**
-     * <code>string cps = 50005;</code>
+     * <code>string cps = 2004;</code>
      * @return The bytes for cps.
      */
     com.google.protobuf.ByteString
@@ -190,17 +190,17 @@ public final class PlayerLoginReqOuterClass {
     emu.grasscutter.net.proto.ALFKEHMLFLOOuterClass.ALFKEHMLFLOOrBuilder getDFNBAFNKCEDOrBuilder();
 
     /**
-     * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+     * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
      * @return Whether the iHMDHCDBHDJ field is set.
      */
     boolean hasIHMDHCDBHDJ();
     /**
-     * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+     * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
      * @return The iHMDHCDBHDJ.
      */
     emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int getIHMDHCDBHDJ();
     /**
-     * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+     * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
      */
     emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder getIHMDHCDBHDJOrBuilder();
 
@@ -211,49 +211,49 @@ public final class PlayerLoginReqOuterClass {
     boolean getCEADLMGKJMP();
 
     /**
-     * <code>uint32 channel_id = 672;</code>
+     * <code>uint32 channel_id = 2029;</code>
      * @return The channelId.
      */
     int getChannelId();
 
     /**
-     * <code>string _xuid = 1041;</code>
+     * <code>string _xuid = 699;</code>
      * @return The xuid.
      */
     java.lang.String getXuid();
     /**
-     * <code>string _xuid = 1041;</code>
+     * <code>string _xuid = 699;</code>
      * @return The bytes for xuid.
      */
     com.google.protobuf.ByteString
         getXuidBytes();
 
     /**
-     * <code>string checksum = 279;</code>
+     * <code>string checksum = 1829;</code>
      * @return The checksum.
      */
     java.lang.String getChecksum();
     /**
-     * <code>string checksum = 279;</code>
+     * <code>string checksum = 1829;</code>
      * @return The bytes for checksum.
      */
     com.google.protobuf.ByteString
         getChecksumBytes();
 
     /**
-     * <code>string psn_id = 1441;</code>
+     * <code>string psn_id = 1183;</code>
      * @return The psnId.
      */
     java.lang.String getPsnId();
     /**
-     * <code>string psn_id = 1441;</code>
+     * <code>string psn_id = 1183;</code>
      * @return The bytes for psnId.
      */
     com.google.protobuf.ByteString
         getPsnIdBytes();
 
     /**
-     * <code>uint32 timestamp = 1552;</code>
+     * <code>uint32 timestamp = 1702;</code>
      * @return The timestamp.
      */
     int getTimestamp();
@@ -271,12 +271,12 @@ public final class PlayerLoginReqOuterClass {
     boolean getCGMBIAPFHGE();
 
     /**
-     * <code>string online_id = 1047;</code>
+     * <code>string online_id = 2044;</code>
      * @return The onlineId.
      */
     java.lang.String getOnlineId();
     /**
-     * <code>string online_id = 1047;</code>
+     * <code>string online_id = 2044;</code>
      * @return The bytes for onlineId.
      */
     com.google.protobuf.ByteString
@@ -301,7 +301,7 @@ public final class PlayerLoginReqOuterClass {
         getSecurityLibraryMd5Bytes();
 
     /**
-     * <code>uint32 tag = 1665;</code>
+     * <code>uint32 tag = 956;</code>
      * @return The tag.
      */
     int getTag();
@@ -334,7 +334,7 @@ public final class PlayerLoginReqOuterClass {
         getECJHHHKAFIOBytes();
 
     /**
-     * <code>uint32 sub_channel_id = 50011;</code>
+     * <code>uint32 sub_channel_id = 2023;</code>
      * @return The subChannelId.
      */
     int getSubChannelId();
@@ -346,24 +346,24 @@ public final class PlayerLoginReqOuterClass {
     com.google.protobuf.ByteString getSecurityCmdReply();
 
     /**
-     * <code>bytes extra_bin_data = 745;</code>
+     * <code>bytes extra_bin_data = 656;</code>
      * @return The extraBinData.
      */
     com.google.protobuf.ByteString getExtraBinData();
 
     /**
-     * <code>uint32 cloud_client_ip = 671;</code>
+     * <code>uint32 cloud_client_ip = 1126;</code>
      * @return The cloudClientIp.
      */
     int getCloudClientIp();
 
     /**
-     * <code>string _xbox_gamertag = 499;</code>
+     * <code>string _xbox_gamertag = 725;</code>
      * @return The xboxGamertag.
      */
     java.lang.String getXboxGamertag();
     /**
-     * <code>string _xbox_gamertag = 499;</code>
+     * <code>string _xbox_gamertag = 725;</code>
      * @return The bytes for xboxGamertag.
      */
     com.google.protobuf.ByteString
@@ -376,12 +376,12 @@ public final class PlayerLoginReqOuterClass {
     int getMCKNOBKGGEM();
 
     /**
-     * <code>string country_code = 2019;</code>
+     * <code>string country_code = 1661;</code>
      * @return The countryCode.
      */
     java.lang.String getCountryCode();
     /**
-     * <code>string country_code = 2019;</code>
+     * <code>string country_code = 1661;</code>
      * @return The bytes for countryCode.
      */
     com.google.protobuf.ByteString
@@ -394,24 +394,24 @@ public final class PlayerLoginReqOuterClass {
     int getHPHGKOCDPJE();
 
     /**
-     * <code>string birthday = 1105;</code>
+     * <code>string birthday = 133;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
-     * <code>string birthday = 1105;</code>
+     * <code>string birthday = 133;</code>
      * @return The bytes for birthday.
      */
     com.google.protobuf.ByteString
         getBirthdayBytes();
 
     /**
-     * <code>string checksum_client_version = 50015;</code>
+     * <code>string checksum_client_version = 433;</code>
      * @return The checksumClientVersion.
      */
     java.lang.String getChecksumClientVersion();
     /**
-     * <code>string checksum_client_version = 50015;</code>
+     * <code>string checksum_client_version = 433;</code>
      * @return The bytes for checksumClientVersion.
      */
     com.google.protobuf.ByteString
@@ -466,7 +466,7 @@ public final class PlayerLoginReqOuterClass {
     int getKDIKBHLPKDJ();
 
     /**
-     * <code>uint32 client_data_version = 1440;</code>
+     * <code>uint32 client_data_version = 983;</code>
      * @return The clientDataVersion.
      */
     int getClientDataVersion();
@@ -585,9 +585,10 @@ public final class PlayerLoginReqOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
 
-              languageType_ = input.readUInt32();
+              deviceName_ = s;
               break;
             }
             case 18: {
@@ -599,56 +600,84 @@ public final class PlayerLoginReqOuterClass {
             case 26: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              token_ = s;
+              systemVersion_ = s;
               break;
             }
-            case 42: {
+            case 34: {
               java.lang.String s = input.readStringRequireUtf8();
 
               deviceInfo_ = s;
               break;
             }
-            case 48: {
+            case 40: {
 
-              targetUid_ = input.readUInt32();
+              accountType_ = input.readUInt32();
               break;
             }
-            case 64: {
+            case 48: {
 
               platformType_ = input.readUInt32();
               break;
             }
-            case 82: {
+            case 58: {
               java.lang.String s = input.readStringRequireUtf8();
 
               platform_ = s;
               break;
             }
-            case 90: {
+            case 66: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              token_ = s;
+              break;
+            }
+            case 72: {
+
+              isGuest_ = input.readBool();
+              break;
+            }
+            case 80: {
+
+              targetUid_ = input.readUInt32();
+              break;
+            }
+            case 88: {
+
+              languageType_ = input.readUInt32();
+              break;
+            }
+            case 98: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              deviceUuid_ = s;
+              break;
+            }
+            case 104: {
+
+              isEditor_ = input.readBool();
+              break;
+            }
+            case 114: {
               java.lang.String s = input.readStringRequireUtf8();
 
               clientVersion_ = s;
               break;
             }
-            case 104: {
+            case 120: {
 
               loginRand_ = input.readUInt64();
               break;
             }
-            case 112: {
-
-              isGuest_ = input.readBool();
-              break;
-            }
-            case 120: {
-
-              isEditor_ = input.readBool();
-              break;
-            }
-            case 2234: {
+            case 1066: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              checksum_ = s;
+              birthday_ = s;
+              break;
+            }
+            case 3466: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              checksumClientVersion_ = s;
               break;
             }
             case 3832: {
@@ -656,25 +685,21 @@ public final class PlayerLoginReqOuterClass {
               aLMPHOAOJEC_ = input.readUInt32();
               break;
             }
-            case 3994: {
+            case 5250: {
+
+              extraBinData_ = input.readBytes();
+              break;
+            }
+            case 5594: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              Xuid_ = s;
+              break;
+            }
+            case 5802: {
               java.lang.String s = input.readStringRequireUtf8();
 
               XboxGamertag_ = s;
-              break;
-            }
-            case 5368: {
-
-              cloudClientIp_ = input.readUInt32();
-              break;
-            }
-            case 5376: {
-
-              channelId_ = input.readUInt32();
-              break;
-            }
-            case 5962: {
-
-              extraBinData_ = input.readBytes();
               break;
             }
             case 7298: {
@@ -683,16 +708,14 @@ public final class PlayerLoginReqOuterClass {
               bKIICHHOJAF_ = s;
               break;
             }
-            case 8330: {
-              java.lang.String s = input.readStringRequireUtf8();
+            case 7648: {
 
-              Xuid_ = s;
+              tag_ = input.readUInt32();
               break;
             }
-            case 8378: {
-              java.lang.String s = input.readStringRequireUtf8();
+            case 7864: {
 
-              onlineId_ = s;
+              clientDataVersion_ = input.readUInt32();
               break;
             }
             case 8522: {
@@ -708,10 +731,15 @@ public final class PlayerLoginReqOuterClass {
 
               break;
             }
-            case 8842: {
+            case 9008: {
+
+              cloudClientIp_ = input.readUInt32();
+              break;
+            }
+            case 9466: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              birthday_ = s;
+              psnId_ = s;
               break;
             }
             case 10866: {
@@ -732,28 +760,24 @@ public final class PlayerLoginReqOuterClass {
               cGMBIAPFHGE_ = input.readBool();
               break;
             }
-            case 11520: {
-
-              clientDataVersion_ = input.readUInt32();
-              break;
-            }
-            case 11530: {
+            case 13290: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              psnId_ = s;
+              countryCode_ = s;
               break;
             }
-            case 12416: {
+            case 13616: {
 
               timestamp_ = input.readUInt32();
               break;
             }
-            case 13320: {
+            case 14634: {
+              java.lang.String s = input.readStringRequireUtf8();
 
-              tag_ = input.readUInt32();
+              checksum_ = s;
               break;
             }
-            case 13794: {
+            case 15666: {
               emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder subBuilder = null;
               if (iHMDHCDBHDJ_ != null) {
                 subBuilder = iHMDHCDBHDJ_.toBuilder();
@@ -766,44 +790,31 @@ public final class PlayerLoginReqOuterClass {
 
               break;
             }
-            case 16154: {
+            case 16034: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              countryCode_ = s;
+              cps_ = s;
               break;
             }
-            case 400002: {
+            case 16184: {
+
+              subChannelId_ = input.readUInt32();
+              break;
+            }
+            case 16232: {
+
+              channelId_ = input.readUInt32();
+              break;
+            }
+            case 16354: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              deviceUuid_ = s;
-              break;
-            }
-            case 400010: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              systemVersion_ = s;
-              break;
-            }
-            case 400018: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              deviceName_ = s;
-              break;
-            }
-            case 400024: {
-
-              accountType_ = input.readUInt32();
+              onlineId_ = s;
               break;
             }
             case 400032: {
 
               nBFMNCMEHGM_ = input.readUInt32();
-              break;
-            }
-            case 400042: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              cps_ = s;
               break;
             }
             case 400048: {
@@ -833,11 +844,6 @@ public final class PlayerLoginReqOuterClass {
               eCJHHHKAFIO_ = s;
               break;
             }
-            case 400088: {
-
-              subChannelId_ = input.readUInt32();
-              break;
-            }
             case 400098: {
 
               securityCmdReply_ = input.readBytes();
@@ -851,12 +857,6 @@ public final class PlayerLoginReqOuterClass {
             case 400112: {
 
               hPHGKOCDPJE_ = input.readUInt32();
-              break;
-            }
-            case 400122: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              checksumClientVersion_ = s;
               break;
             }
             case 400128: {
@@ -935,10 +935,10 @@ public final class PlayerLoginReqOuterClass {
               emu.grasscutter.net.proto.PlayerLoginReqOuterClass.PlayerLoginReq.class, emu.grasscutter.net.proto.PlayerLoginReqOuterClass.PlayerLoginReq.Builder.class);
     }
 
-    public static final int IS_GUEST_FIELD_NUMBER = 14;
+    public static final int IS_GUEST_FIELD_NUMBER = 9;
     private boolean isGuest_;
     /**
-     * <code>bool is_guest = 14;</code>
+     * <code>bool is_guest = 9;</code>
      * @return The isGuest.
      */
     @java.lang.Override
@@ -946,10 +946,10 @@ public final class PlayerLoginReqOuterClass {
       return isGuest_;
     }
 
-    public static final int PLATFORM_TYPE_FIELD_NUMBER = 8;
+    public static final int PLATFORM_TYPE_FIELD_NUMBER = 6;
     private int platformType_;
     /**
-     * <code>uint32 platform_type = 8;</code>
+     * <code>uint32 platform_type = 6;</code>
      * @return The platformType.
      */
     @java.lang.Override
@@ -957,10 +957,10 @@ public final class PlayerLoginReqOuterClass {
       return platformType_;
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 6;
+    public static final int TARGET_UID_FIELD_NUMBER = 10;
     private int targetUid_;
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 10;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -968,10 +968,10 @@ public final class PlayerLoginReqOuterClass {
       return targetUid_;
     }
 
-    public static final int DEVICE_UUID_FIELD_NUMBER = 50000;
+    public static final int DEVICE_UUID_FIELD_NUMBER = 12;
     private volatile java.lang.Object deviceUuid_;
     /**
-     * <code>string device_uuid = 50000;</code>
+     * <code>string device_uuid = 12;</code>
      * @return The deviceUuid.
      */
     @java.lang.Override
@@ -988,7 +988,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string device_uuid = 50000;</code>
+     * <code>string device_uuid = 12;</code>
      * @return The bytes for deviceUuid.
      */
     @java.lang.Override
@@ -1006,10 +1006,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int PLATFORM_FIELD_NUMBER = 10;
+    public static final int PLATFORM_FIELD_NUMBER = 7;
     private volatile java.lang.Object platform_;
     /**
-     * <code>string platform = 10;</code>
+     * <code>string platform = 7;</code>
      * @return The platform.
      */
     @java.lang.Override
@@ -1026,7 +1026,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string platform = 10;</code>
+     * <code>string platform = 7;</code>
      * @return The bytes for platform.
      */
     @java.lang.Override
@@ -1044,10 +1044,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int TOKEN_FIELD_NUMBER = 3;
+    public static final int TOKEN_FIELD_NUMBER = 8;
     private volatile java.lang.Object token_;
     /**
-     * <code>string token = 3;</code>
+     * <code>string token = 8;</code>
      * @return The token.
      */
     @java.lang.Override
@@ -1064,7 +1064,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string token = 3;</code>
+     * <code>string token = 8;</code>
      * @return The bytes for token.
      */
     @java.lang.Override
@@ -1082,10 +1082,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int SYSTEM_VERSION_FIELD_NUMBER = 50001;
+    public static final int SYSTEM_VERSION_FIELD_NUMBER = 3;
     private volatile java.lang.Object systemVersion_;
     /**
-     * <code>string system_version = 50001;</code>
+     * <code>string system_version = 3;</code>
      * @return The systemVersion.
      */
     @java.lang.Override
@@ -1102,7 +1102,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string system_version = 50001;</code>
+     * <code>string system_version = 3;</code>
      * @return The bytes for systemVersion.
      */
     @java.lang.Override
@@ -1120,10 +1120,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int CLIENT_VERSION_FIELD_NUMBER = 11;
+    public static final int CLIENT_VERSION_FIELD_NUMBER = 14;
     private volatile java.lang.Object clientVersion_;
     /**
-     * <code>string client_version = 11;</code>
+     * <code>string client_version = 14;</code>
      * @return The clientVersion.
      */
     @java.lang.Override
@@ -1140,7 +1140,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string client_version = 11;</code>
+     * <code>string client_version = 14;</code>
      * @return The bytes for clientVersion.
      */
     @java.lang.Override
@@ -1158,10 +1158,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int LANGUAGE_TYPE_FIELD_NUMBER = 1;
+    public static final int LANGUAGE_TYPE_FIELD_NUMBER = 11;
     private int languageType_;
     /**
-     * <code>uint32 language_type = 1;</code>
+     * <code>uint32 language_type = 11;</code>
      * @return The languageType.
      */
     @java.lang.Override
@@ -1169,10 +1169,10 @@ public final class PlayerLoginReqOuterClass {
       return languageType_;
     }
 
-    public static final int DEVICE_NAME_FIELD_NUMBER = 50002;
+    public static final int DEVICE_NAME_FIELD_NUMBER = 1;
     private volatile java.lang.Object deviceName_;
     /**
-     * <code>string device_name = 50002;</code>
+     * <code>string device_name = 1;</code>
      * @return The deviceName.
      */
     @java.lang.Override
@@ -1189,7 +1189,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string device_name = 50002;</code>
+     * <code>string device_name = 1;</code>
      * @return The bytes for deviceName.
      */
     @java.lang.Override
@@ -1207,10 +1207,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int LOGIN_RAND_FIELD_NUMBER = 13;
+    public static final int LOGIN_RAND_FIELD_NUMBER = 15;
     private long loginRand_;
     /**
-     * <code>uint64 login_rand = 13;</code>
+     * <code>uint64 login_rand = 15;</code>
      * @return The loginRand.
      */
     @java.lang.Override
@@ -1218,10 +1218,10 @@ public final class PlayerLoginReqOuterClass {
       return loginRand_;
     }
 
-    public static final int DEVICE_INFO_FIELD_NUMBER = 5;
+    public static final int DEVICE_INFO_FIELD_NUMBER = 4;
     private volatile java.lang.Object deviceInfo_;
     /**
-     * <code>string device_info = 5;</code>
+     * <code>string device_info = 4;</code>
      * @return The deviceInfo.
      */
     @java.lang.Override
@@ -1238,7 +1238,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string device_info = 5;</code>
+     * <code>string device_info = 4;</code>
      * @return The bytes for deviceInfo.
      */
     @java.lang.Override
@@ -1256,10 +1256,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int ACCOUNT_TYPE_FIELD_NUMBER = 50003;
+    public static final int ACCOUNT_TYPE_FIELD_NUMBER = 5;
     private int accountType_;
     /**
-     * <code>uint32 account_type = 50003;</code>
+     * <code>uint32 account_type = 5;</code>
      * @return The accountType.
      */
     @java.lang.Override
@@ -1305,10 +1305,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int IS_EDITOR_FIELD_NUMBER = 15;
+    public static final int IS_EDITOR_FIELD_NUMBER = 13;
     private boolean isEditor_;
     /**
-     * <code>bool is_editor = 15;</code>
+     * <code>bool is_editor = 13;</code>
      * @return The isEditor.
      */
     @java.lang.Override
@@ -1327,10 +1327,10 @@ public final class PlayerLoginReqOuterClass {
       return nBFMNCMEHGM_;
     }
 
-    public static final int CPS_FIELD_NUMBER = 50005;
+    public static final int CPS_FIELD_NUMBER = 2004;
     private volatile java.lang.Object cps_;
     /**
-     * <code>string cps = 50005;</code>
+     * <code>string cps = 2004;</code>
      * @return The cps.
      */
     @java.lang.Override
@@ -1347,7 +1347,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string cps = 50005;</code>
+     * <code>string cps = 2004;</code>
      * @return The bytes for cps.
      */
     @java.lang.Override
@@ -1391,10 +1391,10 @@ public final class PlayerLoginReqOuterClass {
       return getDFNBAFNKCED();
     }
 
-    public static final int IHMDHCDBHDJ_FIELD_NUMBER = 1724;
+    public static final int IHMDHCDBHDJ_FIELD_NUMBER = 1958;
     private emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int iHMDHCDBHDJ_;
     /**
-     * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+     * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
      * @return Whether the iHMDHCDBHDJ field is set.
      */
     @java.lang.Override
@@ -1402,7 +1402,7 @@ public final class PlayerLoginReqOuterClass {
       return iHMDHCDBHDJ_ != null;
     }
     /**
-     * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+     * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
      * @return The iHMDHCDBHDJ.
      */
     @java.lang.Override
@@ -1410,7 +1410,7 @@ public final class PlayerLoginReqOuterClass {
       return iHMDHCDBHDJ_ == null ? emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.getDefaultInstance() : iHMDHCDBHDJ_;
     }
     /**
-     * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+     * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder getIHMDHCDBHDJOrBuilder() {
@@ -1428,10 +1428,10 @@ public final class PlayerLoginReqOuterClass {
       return cEADLMGKJMP_;
     }
 
-    public static final int CHANNEL_ID_FIELD_NUMBER = 672;
+    public static final int CHANNEL_ID_FIELD_NUMBER = 2029;
     private int channelId_;
     /**
-     * <code>uint32 channel_id = 672;</code>
+     * <code>uint32 channel_id = 2029;</code>
      * @return The channelId.
      */
     @java.lang.Override
@@ -1439,10 +1439,10 @@ public final class PlayerLoginReqOuterClass {
       return channelId_;
     }
 
-    public static final int _XUID_FIELD_NUMBER = 1041;
+    public static final int _XUID_FIELD_NUMBER = 699;
     private volatile java.lang.Object Xuid_;
     /**
-     * <code>string _xuid = 1041;</code>
+     * <code>string _xuid = 699;</code>
      * @return The xuid.
      */
     @java.lang.Override
@@ -1459,7 +1459,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string _xuid = 1041;</code>
+     * <code>string _xuid = 699;</code>
      * @return The bytes for xuid.
      */
     @java.lang.Override
@@ -1477,10 +1477,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int CHECKSUM_FIELD_NUMBER = 279;
+    public static final int CHECKSUM_FIELD_NUMBER = 1829;
     private volatile java.lang.Object checksum_;
     /**
-     * <code>string checksum = 279;</code>
+     * <code>string checksum = 1829;</code>
      * @return The checksum.
      */
     @java.lang.Override
@@ -1497,7 +1497,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string checksum = 279;</code>
+     * <code>string checksum = 1829;</code>
      * @return The bytes for checksum.
      */
     @java.lang.Override
@@ -1515,10 +1515,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int PSN_ID_FIELD_NUMBER = 1441;
+    public static final int PSN_ID_FIELD_NUMBER = 1183;
     private volatile java.lang.Object psnId_;
     /**
-     * <code>string psn_id = 1441;</code>
+     * <code>string psn_id = 1183;</code>
      * @return The psnId.
      */
     @java.lang.Override
@@ -1535,7 +1535,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string psn_id = 1441;</code>
+     * <code>string psn_id = 1183;</code>
      * @return The bytes for psnId.
      */
     @java.lang.Override
@@ -1553,10 +1553,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 1552;
+    public static final int TIMESTAMP_FIELD_NUMBER = 1702;
     private int timestamp_;
     /**
-     * <code>uint32 timestamp = 1552;</code>
+     * <code>uint32 timestamp = 1702;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -1586,10 +1586,10 @@ public final class PlayerLoginReqOuterClass {
       return cGMBIAPFHGE_;
     }
 
-    public static final int ONLINE_ID_FIELD_NUMBER = 1047;
+    public static final int ONLINE_ID_FIELD_NUMBER = 2044;
     private volatile java.lang.Object onlineId_;
     /**
-     * <code>string online_id = 1047;</code>
+     * <code>string online_id = 2044;</code>
      * @return The onlineId.
      */
     @java.lang.Override
@@ -1606,7 +1606,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string online_id = 1047;</code>
+     * <code>string online_id = 2044;</code>
      * @return The bytes for onlineId.
      */
     @java.lang.Override
@@ -1673,10 +1673,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int TAG_FIELD_NUMBER = 1665;
+    public static final int TAG_FIELD_NUMBER = 956;
     private int tag_;
     /**
-     * <code>uint32 tag = 1665;</code>
+     * <code>uint32 tag = 956;</code>
      * @return The tag.
      */
     @java.lang.Override
@@ -1748,10 +1748,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int SUB_CHANNEL_ID_FIELD_NUMBER = 50011;
+    public static final int SUB_CHANNEL_ID_FIELD_NUMBER = 2023;
     private int subChannelId_;
     /**
-     * <code>uint32 sub_channel_id = 50011;</code>
+     * <code>uint32 sub_channel_id = 2023;</code>
      * @return The subChannelId.
      */
     @java.lang.Override
@@ -1770,10 +1770,10 @@ public final class PlayerLoginReqOuterClass {
       return securityCmdReply_;
     }
 
-    public static final int EXTRA_BIN_DATA_FIELD_NUMBER = 745;
+    public static final int EXTRA_BIN_DATA_FIELD_NUMBER = 656;
     private com.google.protobuf.ByteString extraBinData_;
     /**
-     * <code>bytes extra_bin_data = 745;</code>
+     * <code>bytes extra_bin_data = 656;</code>
      * @return The extraBinData.
      */
     @java.lang.Override
@@ -1781,10 +1781,10 @@ public final class PlayerLoginReqOuterClass {
       return extraBinData_;
     }
 
-    public static final int CLOUD_CLIENT_IP_FIELD_NUMBER = 671;
+    public static final int CLOUD_CLIENT_IP_FIELD_NUMBER = 1126;
     private int cloudClientIp_;
     /**
-     * <code>uint32 cloud_client_ip = 671;</code>
+     * <code>uint32 cloud_client_ip = 1126;</code>
      * @return The cloudClientIp.
      */
     @java.lang.Override
@@ -1792,10 +1792,10 @@ public final class PlayerLoginReqOuterClass {
       return cloudClientIp_;
     }
 
-    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 499;
+    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 725;
     private volatile java.lang.Object XboxGamertag_;
     /**
-     * <code>string _xbox_gamertag = 499;</code>
+     * <code>string _xbox_gamertag = 725;</code>
      * @return The xboxGamertag.
      */
     @java.lang.Override
@@ -1812,7 +1812,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string _xbox_gamertag = 499;</code>
+     * <code>string _xbox_gamertag = 725;</code>
      * @return The bytes for xboxGamertag.
      */
     @java.lang.Override
@@ -1841,10 +1841,10 @@ public final class PlayerLoginReqOuterClass {
       return mCKNOBKGGEM_;
     }
 
-    public static final int COUNTRY_CODE_FIELD_NUMBER = 2019;
+    public static final int COUNTRY_CODE_FIELD_NUMBER = 1661;
     private volatile java.lang.Object countryCode_;
     /**
-     * <code>string country_code = 2019;</code>
+     * <code>string country_code = 1661;</code>
      * @return The countryCode.
      */
     @java.lang.Override
@@ -1861,7 +1861,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string country_code = 2019;</code>
+     * <code>string country_code = 1661;</code>
      * @return The bytes for countryCode.
      */
     @java.lang.Override
@@ -1890,10 +1890,10 @@ public final class PlayerLoginReqOuterClass {
       return hPHGKOCDPJE_;
     }
 
-    public static final int BIRTHDAY_FIELD_NUMBER = 1105;
+    public static final int BIRTHDAY_FIELD_NUMBER = 133;
     private volatile java.lang.Object birthday_;
     /**
-     * <code>string birthday = 1105;</code>
+     * <code>string birthday = 133;</code>
      * @return The birthday.
      */
     @java.lang.Override
@@ -1910,7 +1910,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string birthday = 1105;</code>
+     * <code>string birthday = 133;</code>
      * @return The bytes for birthday.
      */
     @java.lang.Override
@@ -1928,10 +1928,10 @@ public final class PlayerLoginReqOuterClass {
       }
     }
 
-    public static final int CHECKSUM_CLIENT_VERSION_FIELD_NUMBER = 50015;
+    public static final int CHECKSUM_CLIENT_VERSION_FIELD_NUMBER = 433;
     private volatile java.lang.Object checksumClientVersion_;
     /**
-     * <code>string checksum_client_version = 50015;</code>
+     * <code>string checksum_client_version = 433;</code>
      * @return The checksumClientVersion.
      */
     @java.lang.Override
@@ -1948,7 +1948,7 @@ public final class PlayerLoginReqOuterClass {
       }
     }
     /**
-     * <code>string checksum_client_version = 50015;</code>
+     * <code>string checksum_client_version = 433;</code>
      * @return The bytes for checksumClientVersion.
      */
     @java.lang.Override
@@ -2086,10 +2086,10 @@ public final class PlayerLoginReqOuterClass {
       return kDIKBHLPKDJ_;
     }
 
-    public static final int CLIENT_DATA_VERSION_FIELD_NUMBER = 1440;
+    public static final int CLIENT_DATA_VERSION_FIELD_NUMBER = 983;
     private int clientDataVersion_;
     /**
-     * <code>uint32 client_data_version = 1440;</code>
+     * <code>uint32 client_data_version = 983;</code>
      * @return The clientDataVersion.
      */
     @java.lang.Override
@@ -2236,71 +2236,86 @@ public final class PlayerLoginReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (languageType_ != 0) {
-        output.writeUInt32(1, languageType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, deviceName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(accountUid_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, accountUid_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, token_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(systemVersion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, systemVersion_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceInfo_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, deviceInfo_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, deviceInfo_);
       }
-      if (targetUid_ != 0) {
-        output.writeUInt32(6, targetUid_);
+      if (accountType_ != 0) {
+        output.writeUInt32(5, accountType_);
       }
       if (platformType_ != 0) {
-        output.writeUInt32(8, platformType_);
+        output.writeUInt32(6, platformType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(platform_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, platform_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, platform_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientVersion_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, clientVersion_);
-      }
-      if (loginRand_ != 0L) {
-        output.writeUInt64(13, loginRand_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, token_);
       }
       if (isGuest_ != false) {
-        output.writeBool(14, isGuest_);
+        output.writeBool(9, isGuest_);
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(10, targetUid_);
+      }
+      if (languageType_ != 0) {
+        output.writeUInt32(11, languageType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceUuid_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, deviceUuid_);
       }
       if (isEditor_ != false) {
-        output.writeBool(15, isEditor_);
+        output.writeBool(13, isEditor_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksum_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 279, checksum_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientVersion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, clientVersion_);
+      }
+      if (loginRand_ != 0L) {
+        output.writeUInt64(15, loginRand_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 133, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksumClientVersion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 433, checksumClientVersion_);
       }
       if (aLMPHOAOJEC_ != 0) {
         output.writeUInt32(479, aLMPHOAOJEC_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(XboxGamertag_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 499, XboxGamertag_);
-      }
-      if (cloudClientIp_ != 0) {
-        output.writeUInt32(671, cloudClientIp_);
-      }
-      if (channelId_ != 0) {
-        output.writeUInt32(672, channelId_);
-      }
       if (!extraBinData_.isEmpty()) {
-        output.writeBytes(745, extraBinData_);
+        output.writeBytes(656, extraBinData_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(Xuid_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 699, Xuid_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(XboxGamertag_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 725, XboxGamertag_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bKIICHHOJAF_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 912, bKIICHHOJAF_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(Xuid_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1041, Xuid_);
+      if (tag_ != 0) {
+        output.writeUInt32(956, tag_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(onlineId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1047, onlineId_);
+      if (clientDataVersion_ != 0) {
+        output.writeUInt32(983, clientDataVersion_);
       }
       if (kJEMCDAJINF_ != null) {
         output.writeMessage(1065, getKJEMCDAJINF());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1105, birthday_);
+      if (cloudClientIp_ != 0) {
+        output.writeUInt32(1126, cloudClientIp_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psnId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1183, psnId_);
       }
       if (dFNBAFNKCED_ != null) {
         output.writeMessage(1358, getDFNBAFNKCED());
@@ -2308,41 +2323,32 @@ public final class PlayerLoginReqOuterClass {
       if (cGMBIAPFHGE_ != false) {
         output.writeBool(1368, cGMBIAPFHGE_);
       }
-      if (clientDataVersion_ != 0) {
-        output.writeUInt32(1440, clientDataVersion_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psnId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1441, psnId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1661, countryCode_);
       }
       if (timestamp_ != 0) {
-        output.writeUInt32(1552, timestamp_);
+        output.writeUInt32(1702, timestamp_);
       }
-      if (tag_ != 0) {
-        output.writeUInt32(1665, tag_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksum_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1829, checksum_);
       }
       if (iHMDHCDBHDJ_ != null) {
-        output.writeMessage(1724, getIHMDHCDBHDJ());
+        output.writeMessage(1958, getIHMDHCDBHDJ());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2019, countryCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cps_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2004, cps_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceUuid_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 50000, deviceUuid_);
+      if (subChannelId_ != 0) {
+        output.writeUInt32(2023, subChannelId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(systemVersion_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 50001, systemVersion_);
+      if (channelId_ != 0) {
+        output.writeUInt32(2029, channelId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 50002, deviceName_);
-      }
-      if (accountType_ != 0) {
-        output.writeUInt32(50003, accountType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(onlineId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2044, onlineId_);
       }
       if (nBFMNCMEHGM_ != 0) {
         output.writeUInt32(50004, nBFMNCMEHGM_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cps_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 50005, cps_);
       }
       if (cEADLMGKJMP_ != false) {
         output.writeBool(50006, cEADLMGKJMP_);
@@ -2359,9 +2365,6 @@ public final class PlayerLoginReqOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eCJHHHKAFIO_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 50010, eCJHHHKAFIO_);
       }
-      if (subChannelId_ != 0) {
-        output.writeUInt32(50011, subChannelId_);
-      }
       if (!securityCmdReply_.isEmpty()) {
         output.writeBytes(50012, securityCmdReply_);
       }
@@ -2370,9 +2373,6 @@ public final class PlayerLoginReqOuterClass {
       }
       if (hPHGKOCDPJE_ != 0) {
         output.writeUInt32(50014, hPHGKOCDPJE_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksumClientVersion_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 50015, checksumClientVersion_);
       }
       if (lFABPIKDHKL_ != false) {
         output.writeBool(50016, lFABPIKDHKL_);
@@ -2407,82 +2407,99 @@ public final class PlayerLoginReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (languageType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, languageType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, deviceName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(accountUid_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, accountUid_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, token_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(systemVersion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, systemVersion_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceInfo_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, deviceInfo_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, deviceInfo_);
       }
-      if (targetUid_ != 0) {
+      if (accountType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, targetUid_);
+          .computeUInt32Size(5, accountType_);
       }
       if (platformType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, platformType_);
+          .computeUInt32Size(6, platformType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(platform_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, platform_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, platform_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientVersion_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, clientVersion_);
-      }
-      if (loginRand_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, loginRand_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, token_);
       }
       if (isGuest_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isGuest_);
+          .computeBoolSize(9, isGuest_);
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, targetUid_);
+      }
+      if (languageType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, languageType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceUuid_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, deviceUuid_);
       }
       if (isEditor_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isEditor_);
+          .computeBoolSize(13, isEditor_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksum_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(279, checksum_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientVersion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, clientVersion_);
+      }
+      if (loginRand_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(15, loginRand_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(133, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksumClientVersion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(433, checksumClientVersion_);
       }
       if (aLMPHOAOJEC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(479, aLMPHOAOJEC_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(XboxGamertag_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(499, XboxGamertag_);
-      }
-      if (cloudClientIp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(671, cloudClientIp_);
-      }
-      if (channelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(672, channelId_);
-      }
       if (!extraBinData_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(745, extraBinData_);
+          .computeBytesSize(656, extraBinData_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(Xuid_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(699, Xuid_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(XboxGamertag_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(725, XboxGamertag_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(bKIICHHOJAF_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(912, bKIICHHOJAF_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(Xuid_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1041, Xuid_);
+      if (tag_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(956, tag_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(onlineId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1047, onlineId_);
+      if (clientDataVersion_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(983, clientDataVersion_);
       }
       if (kJEMCDAJINF_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1065, getKJEMCDAJINF());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1105, birthday_);
+      if (cloudClientIp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1126, cloudClientIp_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psnId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1183, psnId_);
       }
       if (dFNBAFNKCED_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -2492,47 +2509,37 @@ public final class PlayerLoginReqOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1368, cGMBIAPFHGE_);
       }
-      if (clientDataVersion_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1440, clientDataVersion_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psnId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1441, psnId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1661, countryCode_);
       }
       if (timestamp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1552, timestamp_);
+          .computeUInt32Size(1702, timestamp_);
       }
-      if (tag_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1665, tag_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksum_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1829, checksum_);
       }
       if (iHMDHCDBHDJ_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1724, getIHMDHCDBHDJ());
+          .computeMessageSize(1958, getIHMDHCDBHDJ());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2019, countryCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cps_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2004, cps_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceUuid_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50000, deviceUuid_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(systemVersion_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50001, systemVersion_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deviceName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50002, deviceName_);
-      }
-      if (accountType_ != 0) {
+      if (subChannelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(50003, accountType_);
+          .computeUInt32Size(2023, subChannelId_);
+      }
+      if (channelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2029, channelId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(onlineId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2044, onlineId_);
       }
       if (nBFMNCMEHGM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(50004, nBFMNCMEHGM_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cps_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50005, cps_);
       }
       if (cEADLMGKJMP_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -2552,10 +2559,6 @@ public final class PlayerLoginReqOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eCJHHHKAFIO_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50010, eCJHHHKAFIO_);
       }
-      if (subChannelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(50011, subChannelId_);
-      }
       if (!securityCmdReply_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
           .computeBytesSize(50012, securityCmdReply_);
@@ -2567,9 +2570,6 @@ public final class PlayerLoginReqOuterClass {
       if (hPHGKOCDPJE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(50014, hPHGKOCDPJE_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checksumClientVersion_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50015, checksumClientVersion_);
       }
       if (lFABPIKDHKL_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -3472,7 +3472,7 @@ public final class PlayerLoginReqOuterClass {
 
       private boolean isGuest_ ;
       /**
-       * <code>bool is_guest = 14;</code>
+       * <code>bool is_guest = 9;</code>
        * @return The isGuest.
        */
       @java.lang.Override
@@ -3480,7 +3480,7 @@ public final class PlayerLoginReqOuterClass {
         return isGuest_;
       }
       /**
-       * <code>bool is_guest = 14;</code>
+       * <code>bool is_guest = 9;</code>
        * @param value The isGuest to set.
        * @return This builder for chaining.
        */
@@ -3491,7 +3491,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>bool is_guest = 14;</code>
+       * <code>bool is_guest = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGuest() {
@@ -3503,7 +3503,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int platformType_ ;
       /**
-       * <code>uint32 platform_type = 8;</code>
+       * <code>uint32 platform_type = 6;</code>
        * @return The platformType.
        */
       @java.lang.Override
@@ -3511,7 +3511,7 @@ public final class PlayerLoginReqOuterClass {
         return platformType_;
       }
       /**
-       * <code>uint32 platform_type = 8;</code>
+       * <code>uint32 platform_type = 6;</code>
        * @param value The platformType to set.
        * @return This builder for chaining.
        */
@@ -3522,7 +3522,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 platform_type = 8;</code>
+       * <code>uint32 platform_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlatformType() {
@@ -3534,7 +3534,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 10;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -3542,7 +3542,7 @@ public final class PlayerLoginReqOuterClass {
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 10;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -3553,7 +3553,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -3565,7 +3565,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object deviceUuid_ = "";
       /**
-       * <code>string device_uuid = 50000;</code>
+       * <code>string device_uuid = 12;</code>
        * @return The deviceUuid.
        */
       public java.lang.String getDeviceUuid() {
@@ -3581,7 +3581,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string device_uuid = 50000;</code>
+       * <code>string device_uuid = 12;</code>
        * @return The bytes for deviceUuid.
        */
       public com.google.protobuf.ByteString
@@ -3598,7 +3598,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string device_uuid = 50000;</code>
+       * <code>string device_uuid = 12;</code>
        * @param value The deviceUuid to set.
        * @return This builder for chaining.
        */
@@ -3613,7 +3613,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string device_uuid = 50000;</code>
+       * <code>string device_uuid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceUuid() {
@@ -3623,7 +3623,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string device_uuid = 50000;</code>
+       * <code>string device_uuid = 12;</code>
        * @param value The bytes for deviceUuid to set.
        * @return This builder for chaining.
        */
@@ -3641,7 +3641,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object platform_ = "";
       /**
-       * <code>string platform = 10;</code>
+       * <code>string platform = 7;</code>
        * @return The platform.
        */
       public java.lang.String getPlatform() {
@@ -3657,7 +3657,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string platform = 10;</code>
+       * <code>string platform = 7;</code>
        * @return The bytes for platform.
        */
       public com.google.protobuf.ByteString
@@ -3674,7 +3674,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string platform = 10;</code>
+       * <code>string platform = 7;</code>
        * @param value The platform to set.
        * @return This builder for chaining.
        */
@@ -3689,7 +3689,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string platform = 10;</code>
+       * <code>string platform = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlatform() {
@@ -3699,7 +3699,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string platform = 10;</code>
+       * <code>string platform = 7;</code>
        * @param value The bytes for platform to set.
        * @return This builder for chaining.
        */
@@ -3717,7 +3717,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object token_ = "";
       /**
-       * <code>string token = 3;</code>
+       * <code>string token = 8;</code>
        * @return The token.
        */
       public java.lang.String getToken() {
@@ -3733,7 +3733,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string token = 3;</code>
+       * <code>string token = 8;</code>
        * @return The bytes for token.
        */
       public com.google.protobuf.ByteString
@@ -3750,7 +3750,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string token = 3;</code>
+       * <code>string token = 8;</code>
        * @param value The token to set.
        * @return This builder for chaining.
        */
@@ -3765,7 +3765,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string token = 3;</code>
+       * <code>string token = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearToken() {
@@ -3775,7 +3775,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string token = 3;</code>
+       * <code>string token = 8;</code>
        * @param value The bytes for token to set.
        * @return This builder for chaining.
        */
@@ -3793,7 +3793,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object systemVersion_ = "";
       /**
-       * <code>string system_version = 50001;</code>
+       * <code>string system_version = 3;</code>
        * @return The systemVersion.
        */
       public java.lang.String getSystemVersion() {
@@ -3809,7 +3809,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string system_version = 50001;</code>
+       * <code>string system_version = 3;</code>
        * @return The bytes for systemVersion.
        */
       public com.google.protobuf.ByteString
@@ -3826,7 +3826,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string system_version = 50001;</code>
+       * <code>string system_version = 3;</code>
        * @param value The systemVersion to set.
        * @return This builder for chaining.
        */
@@ -3841,7 +3841,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string system_version = 50001;</code>
+       * <code>string system_version = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSystemVersion() {
@@ -3851,7 +3851,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string system_version = 50001;</code>
+       * <code>string system_version = 3;</code>
        * @param value The bytes for systemVersion to set.
        * @return This builder for chaining.
        */
@@ -3869,7 +3869,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object clientVersion_ = "";
       /**
-       * <code>string client_version = 11;</code>
+       * <code>string client_version = 14;</code>
        * @return The clientVersion.
        */
       public java.lang.String getClientVersion() {
@@ -3885,7 +3885,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string client_version = 11;</code>
+       * <code>string client_version = 14;</code>
        * @return The bytes for clientVersion.
        */
       public com.google.protobuf.ByteString
@@ -3902,7 +3902,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string client_version = 11;</code>
+       * <code>string client_version = 14;</code>
        * @param value The clientVersion to set.
        * @return This builder for chaining.
        */
@@ -3917,7 +3917,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string client_version = 11;</code>
+       * <code>string client_version = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientVersion() {
@@ -3927,7 +3927,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string client_version = 11;</code>
+       * <code>string client_version = 14;</code>
        * @param value The bytes for clientVersion to set.
        * @return This builder for chaining.
        */
@@ -3945,7 +3945,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int languageType_ ;
       /**
-       * <code>uint32 language_type = 1;</code>
+       * <code>uint32 language_type = 11;</code>
        * @return The languageType.
        */
       @java.lang.Override
@@ -3953,7 +3953,7 @@ public final class PlayerLoginReqOuterClass {
         return languageType_;
       }
       /**
-       * <code>uint32 language_type = 1;</code>
+       * <code>uint32 language_type = 11;</code>
        * @param value The languageType to set.
        * @return This builder for chaining.
        */
@@ -3964,7 +3964,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 language_type = 1;</code>
+       * <code>uint32 language_type = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearLanguageType() {
@@ -3976,7 +3976,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object deviceName_ = "";
       /**
-       * <code>string device_name = 50002;</code>
+       * <code>string device_name = 1;</code>
        * @return The deviceName.
        */
       public java.lang.String getDeviceName() {
@@ -3992,7 +3992,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string device_name = 50002;</code>
+       * <code>string device_name = 1;</code>
        * @return The bytes for deviceName.
        */
       public com.google.protobuf.ByteString
@@ -4009,7 +4009,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string device_name = 50002;</code>
+       * <code>string device_name = 1;</code>
        * @param value The deviceName to set.
        * @return This builder for chaining.
        */
@@ -4024,7 +4024,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string device_name = 50002;</code>
+       * <code>string device_name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceName() {
@@ -4034,7 +4034,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string device_name = 50002;</code>
+       * <code>string device_name = 1;</code>
        * @param value The bytes for deviceName to set.
        * @return This builder for chaining.
        */
@@ -4052,7 +4052,7 @@ public final class PlayerLoginReqOuterClass {
 
       private long loginRand_ ;
       /**
-       * <code>uint64 login_rand = 13;</code>
+       * <code>uint64 login_rand = 15;</code>
        * @return The loginRand.
        */
       @java.lang.Override
@@ -4060,7 +4060,7 @@ public final class PlayerLoginReqOuterClass {
         return loginRand_;
       }
       /**
-       * <code>uint64 login_rand = 13;</code>
+       * <code>uint64 login_rand = 15;</code>
        * @param value The loginRand to set.
        * @return This builder for chaining.
        */
@@ -4071,7 +4071,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 login_rand = 13;</code>
+       * <code>uint64 login_rand = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLoginRand() {
@@ -4083,7 +4083,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object deviceInfo_ = "";
       /**
-       * <code>string device_info = 5;</code>
+       * <code>string device_info = 4;</code>
        * @return The deviceInfo.
        */
       public java.lang.String getDeviceInfo() {
@@ -4099,7 +4099,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string device_info = 5;</code>
+       * <code>string device_info = 4;</code>
        * @return The bytes for deviceInfo.
        */
       public com.google.protobuf.ByteString
@@ -4116,7 +4116,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string device_info = 5;</code>
+       * <code>string device_info = 4;</code>
        * @param value The deviceInfo to set.
        * @return This builder for chaining.
        */
@@ -4131,7 +4131,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string device_info = 5;</code>
+       * <code>string device_info = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeviceInfo() {
@@ -4141,7 +4141,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string device_info = 5;</code>
+       * <code>string device_info = 4;</code>
        * @param value The bytes for deviceInfo to set.
        * @return This builder for chaining.
        */
@@ -4159,7 +4159,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int accountType_ ;
       /**
-       * <code>uint32 account_type = 50003;</code>
+       * <code>uint32 account_type = 5;</code>
        * @return The accountType.
        */
       @java.lang.Override
@@ -4167,7 +4167,7 @@ public final class PlayerLoginReqOuterClass {
         return accountType_;
       }
       /**
-       * <code>uint32 account_type = 50003;</code>
+       * <code>uint32 account_type = 5;</code>
        * @param value The accountType to set.
        * @return This builder for chaining.
        */
@@ -4178,7 +4178,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 account_type = 50003;</code>
+       * <code>uint32 account_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAccountType() {
@@ -4266,7 +4266,7 @@ public final class PlayerLoginReqOuterClass {
 
       private boolean isEditor_ ;
       /**
-       * <code>bool is_editor = 15;</code>
+       * <code>bool is_editor = 13;</code>
        * @return The isEditor.
        */
       @java.lang.Override
@@ -4274,7 +4274,7 @@ public final class PlayerLoginReqOuterClass {
         return isEditor_;
       }
       /**
-       * <code>bool is_editor = 15;</code>
+       * <code>bool is_editor = 13;</code>
        * @param value The isEditor to set.
        * @return This builder for chaining.
        */
@@ -4285,7 +4285,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>bool is_editor = 15;</code>
+       * <code>bool is_editor = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEditor() {
@@ -4328,7 +4328,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object cps_ = "";
       /**
-       * <code>string cps = 50005;</code>
+       * <code>string cps = 2004;</code>
        * @return The cps.
        */
       public java.lang.String getCps() {
@@ -4344,7 +4344,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string cps = 50005;</code>
+       * <code>string cps = 2004;</code>
        * @return The bytes for cps.
        */
       public com.google.protobuf.ByteString
@@ -4361,7 +4361,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string cps = 50005;</code>
+       * <code>string cps = 2004;</code>
        * @param value The cps to set.
        * @return This builder for chaining.
        */
@@ -4376,7 +4376,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string cps = 50005;</code>
+       * <code>string cps = 2004;</code>
        * @return This builder for chaining.
        */
       public Builder clearCps() {
@@ -4386,7 +4386,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string cps = 50005;</code>
+       * <code>string cps = 2004;</code>
        * @param value The bytes for cps to set.
        * @return This builder for chaining.
        */
@@ -4525,14 +4525,14 @@ public final class PlayerLoginReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder> iHMDHCDBHDJBuilder_;
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        * @return Whether the iHMDHCDBHDJ field is set.
        */
       public boolean hasIHMDHCDBHDJ() {
         return iHMDHCDBHDJBuilder_ != null || iHMDHCDBHDJ_ != null;
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        * @return The iHMDHCDBHDJ.
        */
       public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int getIHMDHCDBHDJ() {
@@ -4543,7 +4543,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        */
       public Builder setIHMDHCDBHDJ(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int value) {
         if (iHMDHCDBHDJBuilder_ == null) {
@@ -4559,7 +4559,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        */
       public Builder setIHMDHCDBHDJ(
           emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder builderForValue) {
@@ -4573,7 +4573,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        */
       public Builder mergeIHMDHCDBHDJ(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int value) {
         if (iHMDHCDBHDJBuilder_ == null) {
@@ -4591,7 +4591,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        */
       public Builder clearIHMDHCDBHDJ() {
         if (iHMDHCDBHDJBuilder_ == null) {
@@ -4605,7 +4605,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        */
       public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder getIHMDHCDBHDJBuilder() {
         
@@ -4613,7 +4613,7 @@ public final class PlayerLoginReqOuterClass {
         return getIHMDHCDBHDJFieldBuilder().getBuilder();
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        */
       public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder getIHMDHCDBHDJOrBuilder() {
         if (iHMDHCDBHDJBuilder_ != null) {
@@ -4624,7 +4624,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>._Vector2Int IHMDHCDBHDJ = 1724;</code>
+       * <code>._Vector2Int IHMDHCDBHDJ = 1958;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder> 
@@ -4673,7 +4673,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int channelId_ ;
       /**
-       * <code>uint32 channel_id = 672;</code>
+       * <code>uint32 channel_id = 2029;</code>
        * @return The channelId.
        */
       @java.lang.Override
@@ -4681,7 +4681,7 @@ public final class PlayerLoginReqOuterClass {
         return channelId_;
       }
       /**
-       * <code>uint32 channel_id = 672;</code>
+       * <code>uint32 channel_id = 2029;</code>
        * @param value The channelId to set.
        * @return This builder for chaining.
        */
@@ -4692,7 +4692,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 channel_id = 672;</code>
+       * <code>uint32 channel_id = 2029;</code>
        * @return This builder for chaining.
        */
       public Builder clearChannelId() {
@@ -4704,7 +4704,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object Xuid_ = "";
       /**
-       * <code>string _xuid = 1041;</code>
+       * <code>string _xuid = 699;</code>
        * @return The xuid.
        */
       public java.lang.String getXuid() {
@@ -4720,7 +4720,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string _xuid = 1041;</code>
+       * <code>string _xuid = 699;</code>
        * @return The bytes for xuid.
        */
       public com.google.protobuf.ByteString
@@ -4737,7 +4737,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string _xuid = 1041;</code>
+       * <code>string _xuid = 699;</code>
        * @param value The xuid to set.
        * @return This builder for chaining.
        */
@@ -4752,7 +4752,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string _xuid = 1041;</code>
+       * <code>string _xuid = 699;</code>
        * @return This builder for chaining.
        */
       public Builder clearXuid() {
@@ -4762,7 +4762,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string _xuid = 1041;</code>
+       * <code>string _xuid = 699;</code>
        * @param value The bytes for xuid to set.
        * @return This builder for chaining.
        */
@@ -4780,7 +4780,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object checksum_ = "";
       /**
-       * <code>string checksum = 279;</code>
+       * <code>string checksum = 1829;</code>
        * @return The checksum.
        */
       public java.lang.String getChecksum() {
@@ -4796,7 +4796,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string checksum = 279;</code>
+       * <code>string checksum = 1829;</code>
        * @return The bytes for checksum.
        */
       public com.google.protobuf.ByteString
@@ -4813,7 +4813,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string checksum = 279;</code>
+       * <code>string checksum = 1829;</code>
        * @param value The checksum to set.
        * @return This builder for chaining.
        */
@@ -4828,7 +4828,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string checksum = 279;</code>
+       * <code>string checksum = 1829;</code>
        * @return This builder for chaining.
        */
       public Builder clearChecksum() {
@@ -4838,7 +4838,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string checksum = 279;</code>
+       * <code>string checksum = 1829;</code>
        * @param value The bytes for checksum to set.
        * @return This builder for chaining.
        */
@@ -4856,7 +4856,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object psnId_ = "";
       /**
-       * <code>string psn_id = 1441;</code>
+       * <code>string psn_id = 1183;</code>
        * @return The psnId.
        */
       public java.lang.String getPsnId() {
@@ -4872,7 +4872,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string psn_id = 1441;</code>
+       * <code>string psn_id = 1183;</code>
        * @return The bytes for psnId.
        */
       public com.google.protobuf.ByteString
@@ -4889,7 +4889,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string psn_id = 1441;</code>
+       * <code>string psn_id = 1183;</code>
        * @param value The psnId to set.
        * @return This builder for chaining.
        */
@@ -4904,7 +4904,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string psn_id = 1441;</code>
+       * <code>string psn_id = 1183;</code>
        * @return This builder for chaining.
        */
       public Builder clearPsnId() {
@@ -4914,7 +4914,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string psn_id = 1441;</code>
+       * <code>string psn_id = 1183;</code>
        * @param value The bytes for psnId to set.
        * @return This builder for chaining.
        */
@@ -4932,7 +4932,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int timestamp_ ;
       /**
-       * <code>uint32 timestamp = 1552;</code>
+       * <code>uint32 timestamp = 1702;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -4940,7 +4940,7 @@ public final class PlayerLoginReqOuterClass {
         return timestamp_;
       }
       /**
-       * <code>uint32 timestamp = 1552;</code>
+       * <code>uint32 timestamp = 1702;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -4951,7 +4951,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 timestamp = 1552;</code>
+       * <code>uint32 timestamp = 1702;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -5025,7 +5025,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object onlineId_ = "";
       /**
-       * <code>string online_id = 1047;</code>
+       * <code>string online_id = 2044;</code>
        * @return The onlineId.
        */
       public java.lang.String getOnlineId() {
@@ -5041,7 +5041,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string online_id = 1047;</code>
+       * <code>string online_id = 2044;</code>
        * @return The bytes for onlineId.
        */
       public com.google.protobuf.ByteString
@@ -5058,7 +5058,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string online_id = 1047;</code>
+       * <code>string online_id = 2044;</code>
        * @param value The onlineId to set.
        * @return This builder for chaining.
        */
@@ -5073,7 +5073,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string online_id = 1047;</code>
+       * <code>string online_id = 2044;</code>
        * @return This builder for chaining.
        */
       public Builder clearOnlineId() {
@@ -5083,7 +5083,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string online_id = 1047;</code>
+       * <code>string online_id = 2044;</code>
        * @param value The bytes for onlineId to set.
        * @return This builder for chaining.
        */
@@ -5208,7 +5208,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int tag_ ;
       /**
-       * <code>uint32 tag = 1665;</code>
+       * <code>uint32 tag = 956;</code>
        * @return The tag.
        */
       @java.lang.Override
@@ -5216,7 +5216,7 @@ public final class PlayerLoginReqOuterClass {
         return tag_;
       }
       /**
-       * <code>uint32 tag = 1665;</code>
+       * <code>uint32 tag = 956;</code>
        * @param value The tag to set.
        * @return This builder for chaining.
        */
@@ -5227,7 +5227,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 tag = 1665;</code>
+       * <code>uint32 tag = 956;</code>
        * @return This builder for chaining.
        */
       public Builder clearTag() {
@@ -5434,7 +5434,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int subChannelId_ ;
       /**
-       * <code>uint32 sub_channel_id = 50011;</code>
+       * <code>uint32 sub_channel_id = 2023;</code>
        * @return The subChannelId.
        */
       @java.lang.Override
@@ -5442,7 +5442,7 @@ public final class PlayerLoginReqOuterClass {
         return subChannelId_;
       }
       /**
-       * <code>uint32 sub_channel_id = 50011;</code>
+       * <code>uint32 sub_channel_id = 2023;</code>
        * @param value The subChannelId to set.
        * @return This builder for chaining.
        */
@@ -5453,7 +5453,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 sub_channel_id = 50011;</code>
+       * <code>uint32 sub_channel_id = 2023;</code>
        * @return This builder for chaining.
        */
       public Builder clearSubChannelId() {
@@ -5499,7 +5499,7 @@ public final class PlayerLoginReqOuterClass {
 
       private com.google.protobuf.ByteString extraBinData_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes extra_bin_data = 745;</code>
+       * <code>bytes extra_bin_data = 656;</code>
        * @return The extraBinData.
        */
       @java.lang.Override
@@ -5507,7 +5507,7 @@ public final class PlayerLoginReqOuterClass {
         return extraBinData_;
       }
       /**
-       * <code>bytes extra_bin_data = 745;</code>
+       * <code>bytes extra_bin_data = 656;</code>
        * @param value The extraBinData to set.
        * @return This builder for chaining.
        */
@@ -5521,7 +5521,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>bytes extra_bin_data = 745;</code>
+       * <code>bytes extra_bin_data = 656;</code>
        * @return This builder for chaining.
        */
       public Builder clearExtraBinData() {
@@ -5533,7 +5533,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int cloudClientIp_ ;
       /**
-       * <code>uint32 cloud_client_ip = 671;</code>
+       * <code>uint32 cloud_client_ip = 1126;</code>
        * @return The cloudClientIp.
        */
       @java.lang.Override
@@ -5541,7 +5541,7 @@ public final class PlayerLoginReqOuterClass {
         return cloudClientIp_;
       }
       /**
-       * <code>uint32 cloud_client_ip = 671;</code>
+       * <code>uint32 cloud_client_ip = 1126;</code>
        * @param value The cloudClientIp to set.
        * @return This builder for chaining.
        */
@@ -5552,7 +5552,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 cloud_client_ip = 671;</code>
+       * <code>uint32 cloud_client_ip = 1126;</code>
        * @return This builder for chaining.
        */
       public Builder clearCloudClientIp() {
@@ -5564,7 +5564,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object XboxGamertag_ = "";
       /**
-       * <code>string _xbox_gamertag = 499;</code>
+       * <code>string _xbox_gamertag = 725;</code>
        * @return The xboxGamertag.
        */
       public java.lang.String getXboxGamertag() {
@@ -5580,7 +5580,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string _xbox_gamertag = 499;</code>
+       * <code>string _xbox_gamertag = 725;</code>
        * @return The bytes for xboxGamertag.
        */
       public com.google.protobuf.ByteString
@@ -5597,7 +5597,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string _xbox_gamertag = 499;</code>
+       * <code>string _xbox_gamertag = 725;</code>
        * @param value The xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -5612,7 +5612,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 499;</code>
+       * <code>string _xbox_gamertag = 725;</code>
        * @return This builder for chaining.
        */
       public Builder clearXboxGamertag() {
@@ -5622,7 +5622,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 499;</code>
+       * <code>string _xbox_gamertag = 725;</code>
        * @param value The bytes for xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -5671,7 +5671,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object countryCode_ = "";
       /**
-       * <code>string country_code = 2019;</code>
+       * <code>string country_code = 1661;</code>
        * @return The countryCode.
        */
       public java.lang.String getCountryCode() {
@@ -5687,7 +5687,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string country_code = 2019;</code>
+       * <code>string country_code = 1661;</code>
        * @return The bytes for countryCode.
        */
       public com.google.protobuf.ByteString
@@ -5704,7 +5704,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string country_code = 2019;</code>
+       * <code>string country_code = 1661;</code>
        * @param value The countryCode to set.
        * @return This builder for chaining.
        */
@@ -5719,7 +5719,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string country_code = 2019;</code>
+       * <code>string country_code = 1661;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountryCode() {
@@ -5729,7 +5729,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string country_code = 2019;</code>
+       * <code>string country_code = 1661;</code>
        * @param value The bytes for countryCode to set.
        * @return This builder for chaining.
        */
@@ -5778,7 +5778,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object birthday_ = "";
       /**
-       * <code>string birthday = 1105;</code>
+       * <code>string birthday = 133;</code>
        * @return The birthday.
        */
       public java.lang.String getBirthday() {
@@ -5794,7 +5794,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string birthday = 1105;</code>
+       * <code>string birthday = 133;</code>
        * @return The bytes for birthday.
        */
       public com.google.protobuf.ByteString
@@ -5811,7 +5811,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string birthday = 1105;</code>
+       * <code>string birthday = 133;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
        */
@@ -5826,7 +5826,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string birthday = 1105;</code>
+       * <code>string birthday = 133;</code>
        * @return This builder for chaining.
        */
       public Builder clearBirthday() {
@@ -5836,7 +5836,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string birthday = 1105;</code>
+       * <code>string birthday = 133;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
        */
@@ -5854,7 +5854,7 @@ public final class PlayerLoginReqOuterClass {
 
       private java.lang.Object checksumClientVersion_ = "";
       /**
-       * <code>string checksum_client_version = 50015;</code>
+       * <code>string checksum_client_version = 433;</code>
        * @return The checksumClientVersion.
        */
       public java.lang.String getChecksumClientVersion() {
@@ -5870,7 +5870,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string checksum_client_version = 50015;</code>
+       * <code>string checksum_client_version = 433;</code>
        * @return The bytes for checksumClientVersion.
        */
       public com.google.protobuf.ByteString
@@ -5887,7 +5887,7 @@ public final class PlayerLoginReqOuterClass {
         }
       }
       /**
-       * <code>string checksum_client_version = 50015;</code>
+       * <code>string checksum_client_version = 433;</code>
        * @param value The checksumClientVersion to set.
        * @return This builder for chaining.
        */
@@ -5902,7 +5902,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string checksum_client_version = 50015;</code>
+       * <code>string checksum_client_version = 433;</code>
        * @return This builder for chaining.
        */
       public Builder clearChecksumClientVersion() {
@@ -5912,7 +5912,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>string checksum_client_version = 50015;</code>
+       * <code>string checksum_client_version = 433;</code>
        * @param value The bytes for checksumClientVersion to set.
        * @return This builder for chaining.
        */
@@ -6206,7 +6206,7 @@ public final class PlayerLoginReqOuterClass {
 
       private int clientDataVersion_ ;
       /**
-       * <code>uint32 client_data_version = 1440;</code>
+       * <code>uint32 client_data_version = 983;</code>
        * @return The clientDataVersion.
        */
       @java.lang.Override
@@ -6214,7 +6214,7 @@ public final class PlayerLoginReqOuterClass {
         return clientDataVersion_;
       }
       /**
-       * <code>uint32 client_data_version = 1440;</code>
+       * <code>uint32 client_data_version = 983;</code>
        * @param value The clientDataVersion to set.
        * @return This builder for chaining.
        */
@@ -6225,7 +6225,7 @@ public final class PlayerLoginReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 client_data_version = 1440;</code>
+       * <code>uint32 client_data_version = 983;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientDataVersion() {
@@ -6565,40 +6565,40 @@ public final class PlayerLoginReqOuterClass {
     java.lang.String[] descriptorData = {
       "\n\024PlayerLoginReq.proto\032\021ALFKEHMLFLO.prot" +
       "o\032\021FNGEEAFJCDG.proto\032\021_Vector2Int.proto\"" +
-      "\201\n\n\016PlayerLoginReq\022\020\n\010is_guest\030\016 \001(\010\022\025\n\r" +
-      "platform_type\030\010 \001(\r\022\022\n\ntarget_uid\030\006 \001(\r\022" +
-      "\025\n\013device_uuid\030\320\206\003 \001(\t\022\020\n\010platform\030\n \001(\t" +
-      "\022\r\n\005token\030\003 \001(\t\022\030\n\016system_version\030\321\206\003 \001(" +
-      "\t\022\026\n\016client_version\030\013 \001(\t\022\025\n\rlanguage_ty" +
-      "pe\030\001 \001(\r\022\025\n\013device_name\030\322\206\003 \001(\t\022\022\n\nlogin" +
-      "_rand\030\r \001(\004\022\023\n\013device_info\030\005 \001(\t\022\026\n\014acco" +
-      "unt_type\030\323\206\003 \001(\r\022\023\n\013account_uid\030\002 \001(\t\022\021\n" +
-      "\tis_editor\030\017 \001(\010\022\025\n\013NBFMNCMEHGM\030\324\206\003 \001(\r\022" +
-      "\r\n\003cps\030\325\206\003 \001(\t\022\"\n\013DFNBAFNKCED\030\316\n \001(\0132\014.A" +
-      "LFKEHMLFLO\022\"\n\013IHMDHCDBHDJ\030\274\r \001(\0132\014._Vect" +
-      "or2Int\022\025\n\013CEADLMGKJMP\030\326\206\003 \001(\010\022\023\n\nchannel" +
-      "_id\030\240\005 \001(\r\022\016\n\005_xuid\030\221\010 \001(\t\022\021\n\010checksum\030\227" +
-      "\002 \001(\t\022\017\n\006psn_id\030\241\013 \001(\t\022\022\n\ttimestamp\030\220\014 \001" +
-      "(\r\022\026\n\014reg_platform\030\327\206\003 \001(\r\022\024\n\013CGMBIAPFHG" +
-      "E\030\330\n \001(\010\022\022\n\tonline_id\030\227\010 \001(\t\022\020\n\006gm_uid\030\330" +
-      "\206\003 \001(\r\022\036\n\024security_library_md5\030\331\206\003 \001(\t\022\014" +
-      "\n\003tag\030\201\r \001(\r\022\"\n\013KJEMCDAJINF\030\251\010 \001(\0132\014.FNG" +
-      "EEAFJCDG\022\025\n\013ECJHHHKAFIO\030\332\206\003 \001(\t\022\030\n\016sub_c" +
-      "hannel_id\030\333\206\003 \001(\r\022\034\n\022security_cmd_reply\030" +
-      "\334\206\003 \001(\014\022\027\n\016extra_bin_data\030\351\005 \001(\014\022\030\n\017clou" +
-      "d_client_ip\030\237\005 \001(\r\022\027\n\016_xbox_gamertag\030\363\003 " +
-      "\001(\t\022\025\n\013MCKNOBKGGEM\030\335\206\003 \001(\r\022\025\n\014country_co" +
-      "de\030\343\017 \001(\t\022\025\n\013HPHGKOCDPJE\030\336\206\003 \001(\r\022\021\n\010birt" +
-      "hday\030\321\010 \001(\t\022!\n\027checksum_client_version\030\337" +
-      "\206\003 \001(\t\022\025\n\013LFABPIKDHKL\030\340\206\003 \001(\010\022\025\n\013OMBBHFF" +
-      "LNIM\030\341\206\003 \001(\t\022\025\n\013HENDBLEDPIG\030\342\206\003 \001(\r\022\025\n\013P" +
-      "MBCMNHEGHO\030\343\206\003 \001(\t\022\024\n\013ALMPHOAOJEC\030\337\003 \001(\r" +
-      "\022\025\n\013KDIKBHLPKDJ\030\344\206\003 \001(\r\022\034\n\023client_data_v" +
-      "ersion\030\240\013 \001(\r\022\024\n\013BKIICHHOJAF\030\220\007 \001(\t\022\025\n\013P" +
-      "DDPLNEPLJJ\030\345\206\003 \001(\t\022\035\n\023client_verison_has" +
-      "h\030\346\206\003 \001(\t\022 \n\026environment_error_code\030\347\206\003 " +
-      "\001(\014B5\n\031emu.grasscutter.net.protoB\030Player" +
-      "LoginReqOuterClassb\006proto3"
+      "\366\t\n\016PlayerLoginReq\022\020\n\010is_guest\030\t \001(\010\022\025\n\r" +
+      "platform_type\030\006 \001(\r\022\022\n\ntarget_uid\030\n \001(\r\022" +
+      "\023\n\013device_uuid\030\014 \001(\t\022\020\n\010platform\030\007 \001(\t\022\r" +
+      "\n\005token\030\010 \001(\t\022\026\n\016system_version\030\003 \001(\t\022\026\n" +
+      "\016client_version\030\016 \001(\t\022\025\n\rlanguage_type\030\013" +
+      " \001(\r\022\023\n\013device_name\030\001 \001(\t\022\022\n\nlogin_rand\030" +
+      "\017 \001(\004\022\023\n\013device_info\030\004 \001(\t\022\024\n\014account_ty" +
+      "pe\030\005 \001(\r\022\023\n\013account_uid\030\002 \001(\t\022\021\n\tis_edit" +
+      "or\030\r \001(\010\022\025\n\013NBFMNCMEHGM\030\324\206\003 \001(\r\022\014\n\003cps\030\324" +
+      "\017 \001(\t\022\"\n\013DFNBAFNKCED\030\316\n \001(\0132\014.ALFKEHMLFL" +
+      "O\022\"\n\013IHMDHCDBHDJ\030\246\017 \001(\0132\014._Vector2Int\022\025\n" +
+      "\013CEADLMGKJMP\030\326\206\003 \001(\010\022\023\n\nchannel_id\030\355\017 \001(" +
+      "\r\022\016\n\005_xuid\030\273\005 \001(\t\022\021\n\010checksum\030\245\016 \001(\t\022\017\n\006" +
+      "psn_id\030\237\t \001(\t\022\022\n\ttimestamp\030\246\r \001(\r\022\026\n\014reg" +
+      "_platform\030\327\206\003 \001(\r\022\024\n\013CGMBIAPFHGE\030\330\n \001(\010\022" +
+      "\022\n\tonline_id\030\374\017 \001(\t\022\020\n\006gm_uid\030\330\206\003 \001(\r\022\036\n" +
+      "\024security_library_md5\030\331\206\003 \001(\t\022\014\n\003tag\030\274\007 " +
+      "\001(\r\022\"\n\013KJEMCDAJINF\030\251\010 \001(\0132\014.FNGEEAFJCDG\022" +
+      "\025\n\013ECJHHHKAFIO\030\332\206\003 \001(\t\022\027\n\016sub_channel_id" +
+      "\030\347\017 \001(\r\022\034\n\022security_cmd_reply\030\334\206\003 \001(\014\022\027\n" +
+      "\016extra_bin_data\030\220\005 \001(\014\022\030\n\017cloud_client_i" +
+      "p\030\346\010 \001(\r\022\027\n\016_xbox_gamertag\030\325\005 \001(\t\022\025\n\013MCK" +
+      "NOBKGGEM\030\335\206\003 \001(\r\022\025\n\014country_code\030\375\014 \001(\t\022" +
+      "\025\n\013HPHGKOCDPJE\030\336\206\003 \001(\r\022\021\n\010birthday\030\205\001 \001(" +
+      "\t\022 \n\027checksum_client_version\030\261\003 \001(\t\022\025\n\013L" +
+      "FABPIKDHKL\030\340\206\003 \001(\010\022\025\n\013OMBBHFFLNIM\030\341\206\003 \001(" +
+      "\t\022\025\n\013HENDBLEDPIG\030\342\206\003 \001(\r\022\025\n\013PMBCMNHEGHO\030" +
+      "\343\206\003 \001(\t\022\024\n\013ALMPHOAOJEC\030\337\003 \001(\r\022\025\n\013KDIKBHL" +
+      "PKDJ\030\344\206\003 \001(\r\022\034\n\023client_data_version\030\327\007 \001" +
+      "(\r\022\024\n\013BKIICHHOJAF\030\220\007 \001(\t\022\025\n\013PDDPLNEPLJJ\030" +
+      "\345\206\003 \001(\t\022\035\n\023client_verison_hash\030\346\206\003 \001(\t\022 " +
+      "\n\026environment_error_code\030\347\206\003 \001(\014B5\n\031emu." +
+      "grasscutter.net.protoB\030PlayerLoginReqOut" +
+      "erClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

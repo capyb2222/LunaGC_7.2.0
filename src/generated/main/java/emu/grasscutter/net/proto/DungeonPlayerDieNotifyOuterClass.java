@@ -30,29 +30,29 @@ public final class DungeonPlayerDieNotifyOuterClass {
     int getGadgetId();
 
     /**
-     * <code>uint32 monster_id = 13;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return Whether the monsterId field is set.
      */
     boolean hasMonsterId();
     /**
-     * <code>uint32 monster_id = 13;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return The monsterId.
      */
     int getMonsterId();
 
     /**
-     * <code>.PlayerDieType die_type = 10;</code>
+     * <code>.PlayerDieType die_type = 15;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     int getDieTypeValue();
     /**
-     * <code>.PlayerDieType die_type = 10;</code>
+     * <code>.PlayerDieType die_type = 15;</code>
      * @return The dieType.
      */
     emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType();
 
     /**
-     * <code>uint32 murderer_entity_id = 4;</code>
+     * <code>uint32 murderer_entity_id = 5;</code>
      * @return The murdererEntityId.
      */
     int getMurdererEntityId();
@@ -64,32 +64,32 @@ public final class DungeonPlayerDieNotifyOuterClass {
     int getAOMDIHGJMNK();
 
     /**
-     * <code>.AbilityString cfadgphidli = 15;</code>
+     * <code>.AbilityString cfadgphidli = 13;</code>
      * @return Whether the cfadgphidli field is set.
      */
     boolean hasCfadgphidli();
     /**
-     * <code>.AbilityString cfadgphidli = 15;</code>
+     * <code>.AbilityString cfadgphidli = 13;</code>
      * @return The cfadgphidli.
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getCfadgphidli();
     /**
-     * <code>.AbilityString cfadgphidli = 15;</code>
+     * <code>.AbilityString cfadgphidli = 13;</code>
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getCfadgphidliOrBuilder();
 
     /**
-     * <code>uint32 revive_count = 1;</code>
+     * <code>uint32 revive_count = 4;</code>
      * @return The reviveCount.
      */
     int getReviveCount();
 
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
     int getStrengthenPointDataMapCount();
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
     boolean containsStrengthenPointDataMap(
         int key);
@@ -100,19 +100,19 @@ public final class DungeonPlayerDieNotifyOuterClass {
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData>
     getStrengthenPointDataMap();
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData>
     getStrengthenPointDataMapMap();
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
 
     emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData getStrengthenPointDataMapOrDefault(
         int key,
         emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defaultValue);
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
 
     emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData getStrengthenPointDataMapOrThrow(
@@ -125,13 +125,13 @@ public final class DungeonPlayerDieNotifyOuterClass {
     int getOBOKABMLGHI();
 
     /**
-     * <code>uint32 dungeon_id = 7;</code>
+     * <code>uint32 dungeon_id = 14;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
 
     /**
-     * <code>uint32 wait_time = 11;</code>
+     * <code>uint32 wait_time = 10;</code>
      * @return The waitTime.
      */
     int getWaitTime();
@@ -185,27 +185,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              reviveCount_ = input.readUInt32();
-              break;
-            }
-            case 32: {
-
-              murdererEntityId_ = input.readUInt32();
-              break;
-            }
-            case 48: {
-              entityCase_ = 6;
-              entity_ = input.readUInt32();
-              break;
-            }
-            case 56: {
-
-              dungeonId_ = input.readUInt32();
-              break;
-            }
-            case 74: {
+            case 26: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 strengthenPointDataMap_ = com.google.protobuf.MapField.newMapField(
                     StrengthenPointDataMapDefaultEntryHolder.defaultEntry);
@@ -218,23 +198,32 @@ public final class DungeonPlayerDieNotifyOuterClass {
                   strengthenPointDataMap__.getKey(), strengthenPointDataMap__.getValue());
               break;
             }
-            case 80: {
-              int rawValue = input.readEnum();
+            case 32: {
 
-              dieType_ = rawValue;
+              reviveCount_ = input.readUInt32();
               break;
             }
-            case 88: {
+            case 40: {
+
+              murdererEntityId_ = input.readUInt32();
+              break;
+            }
+            case 48: {
+              entityCase_ = 6;
+              entity_ = input.readUInt32();
+              break;
+            }
+            case 80: {
 
               waitTime_ = input.readUInt32();
               break;
             }
-            case 104: {
-              entityCase_ = 13;
+            case 96: {
+              entityCase_ = 12;
               entity_ = input.readUInt32();
               break;
             }
-            case 122: {
+            case 106: {
               emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder subBuilder = null;
               if (cfadgphidli_ != null) {
                 subBuilder = cfadgphidli_.toBuilder();
@@ -245,6 +234,17 @@ public final class DungeonPlayerDieNotifyOuterClass {
                 cfadgphidli_ = subBuilder.buildPartial();
               }
 
+              break;
+            }
+            case 112: {
+
+              dungeonId_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+              int rawValue = input.readEnum();
+
+              dieType_ = rawValue;
               break;
             }
             case 160016: {
@@ -286,7 +286,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
     protected com.google.protobuf.MapField internalGetMapField(
         int number) {
       switch (number) {
-        case 9:
+        case 3:
           return internalGetStrengthenPointDataMap();
         default:
           throw new RuntimeException(
@@ -307,7 +307,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
       GADGET_ID(6),
-      MONSTER_ID(13),
+      MONSTER_ID(12),
       ENTITY_NOT_SET(0);
       private final int value;
       private EntityCase(int value) {
@@ -326,7 +326,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       public static EntityCase forNumber(int value) {
         switch (value) {
           case 6: return GADGET_ID;
-          case 13: return MONSTER_ID;
+          case 12: return MONSTER_ID;
           case 0: return ENTITY_NOT_SET;
           default: return null;
         }
@@ -363,38 +363,38 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return 0;
     }
 
-    public static final int MONSTER_ID_FIELD_NUMBER = 13;
+    public static final int MONSTER_ID_FIELD_NUMBER = 12;
     /**
-     * <code>uint32 monster_id = 13;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return Whether the monsterId field is set.
      */
     @java.lang.Override
     public boolean hasMonsterId() {
-      return entityCase_ == 13;
+      return entityCase_ == 12;
     }
     /**
-     * <code>uint32 monster_id = 13;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return The monsterId.
      */
     @java.lang.Override
     public int getMonsterId() {
-      if (entityCase_ == 13) {
+      if (entityCase_ == 12) {
         return (java.lang.Integer) entity_;
       }
       return 0;
     }
 
-    public static final int DIE_TYPE_FIELD_NUMBER = 10;
+    public static final int DIE_TYPE_FIELD_NUMBER = 15;
     private int dieType_;
     /**
-     * <code>.PlayerDieType die_type = 10;</code>
+     * <code>.PlayerDieType die_type = 15;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     @java.lang.Override public int getDieTypeValue() {
       return dieType_;
     }
     /**
-     * <code>.PlayerDieType die_type = 10;</code>
+     * <code>.PlayerDieType die_type = 15;</code>
      * @return The dieType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType() {
@@ -403,10 +403,10 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
     }
 
-    public static final int MURDERER_ENTITY_ID_FIELD_NUMBER = 4;
+    public static final int MURDERER_ENTITY_ID_FIELD_NUMBER = 5;
     private int murdererEntityId_;
     /**
-     * <code>uint32 murderer_entity_id = 4;</code>
+     * <code>uint32 murderer_entity_id = 5;</code>
      * @return The murdererEntityId.
      */
     @java.lang.Override
@@ -425,10 +425,10 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return aOMDIHGJMNK_;
     }
 
-    public static final int CFADGPHIDLI_FIELD_NUMBER = 15;
+    public static final int CFADGPHIDLI_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString cfadgphidli_;
     /**
-     * <code>.AbilityString cfadgphidli = 15;</code>
+     * <code>.AbilityString cfadgphidli = 13;</code>
      * @return Whether the cfadgphidli field is set.
      */
     @java.lang.Override
@@ -436,7 +436,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return cfadgphidli_ != null;
     }
     /**
-     * <code>.AbilityString cfadgphidli = 15;</code>
+     * <code>.AbilityString cfadgphidli = 13;</code>
      * @return The cfadgphidli.
      */
     @java.lang.Override
@@ -444,17 +444,17 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return cfadgphidli_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : cfadgphidli_;
     }
     /**
-     * <code>.AbilityString cfadgphidli = 15;</code>
+     * <code>.AbilityString cfadgphidli = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getCfadgphidliOrBuilder() {
       return getCfadgphidli();
     }
 
-    public static final int REVIVE_COUNT_FIELD_NUMBER = 1;
+    public static final int REVIVE_COUNT_FIELD_NUMBER = 4;
     private int reviveCount_;
     /**
-     * <code>uint32 revive_count = 1;</code>
+     * <code>uint32 revive_count = 4;</code>
      * @return The reviveCount.
      */
     @java.lang.Override
@@ -462,7 +462,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return reviveCount_;
     }
 
-    public static final int STRENGTHEN_POINT_DATA_MAP_FIELD_NUMBER = 9;
+    public static final int STRENGTHEN_POINT_DATA_MAP_FIELD_NUMBER = 3;
     private static final class StrengthenPointDataMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData> defaultEntry =
@@ -489,7 +489,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return internalGetStrengthenPointDataMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
 
     @java.lang.Override
@@ -507,7 +507,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return getStrengthenPointDataMapMap();
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
     @java.lang.Override
 
@@ -515,7 +515,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return internalGetStrengthenPointDataMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
     @java.lang.Override
 
@@ -528,7 +528,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+     * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
      */
     @java.lang.Override
 
@@ -554,10 +554,10 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return oBOKABMLGHI_;
     }
 
-    public static final int DUNGEON_ID_FIELD_NUMBER = 7;
+    public static final int DUNGEON_ID_FIELD_NUMBER = 14;
     private int dungeonId_;
     /**
-     * <code>uint32 dungeon_id = 7;</code>
+     * <code>uint32 dungeon_id = 14;</code>
      * @return The dungeonId.
      */
     @java.lang.Override
@@ -565,10 +565,10 @@ public final class DungeonPlayerDieNotifyOuterClass {
       return dungeonId_;
     }
 
-    public static final int WAIT_TIME_FIELD_NUMBER = 11;
+    public static final int WAIT_TIME_FIELD_NUMBER = 10;
     private int waitTime_;
     /**
-     * <code>uint32 wait_time = 11;</code>
+     * <code>uint32 wait_time = 10;</code>
      * @return The waitTime.
      */
     @java.lang.Override
@@ -590,37 +590,37 @@ public final class DungeonPlayerDieNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (reviveCount_ != 0) {
-        output.writeUInt32(1, reviveCount_);
-      }
-      if (murdererEntityId_ != 0) {
-        output.writeUInt32(4, murdererEntityId_);
-      }
-      if (entityCase_ == 6) {
-        output.writeUInt32(
-            6, (int)((java.lang.Integer) entity_));
-      }
-      if (dungeonId_ != 0) {
-        output.writeUInt32(7, dungeonId_);
-      }
       com.google.protobuf.GeneratedMessageV3
         .serializeIntegerMapTo(
           output,
           internalGetStrengthenPointDataMap(),
           StrengthenPointDataMapDefaultEntryHolder.defaultEntry,
-          9);
-      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
-        output.writeEnum(10, dieType_);
+          3);
+      if (reviveCount_ != 0) {
+        output.writeUInt32(4, reviveCount_);
+      }
+      if (murdererEntityId_ != 0) {
+        output.writeUInt32(5, murdererEntityId_);
+      }
+      if (entityCase_ == 6) {
+        output.writeUInt32(
+            6, (int)((java.lang.Integer) entity_));
       }
       if (waitTime_ != 0) {
-        output.writeUInt32(11, waitTime_);
+        output.writeUInt32(10, waitTime_);
       }
-      if (entityCase_ == 13) {
+      if (entityCase_ == 12) {
         output.writeUInt32(
-            13, (int)((java.lang.Integer) entity_));
+            12, (int)((java.lang.Integer) entity_));
       }
       if (cfadgphidli_ != null) {
-        output.writeMessage(15, getCfadgphidli());
+        output.writeMessage(13, getCfadgphidli());
+      }
+      if (dungeonId_ != 0) {
+        output.writeUInt32(14, dungeonId_);
+      }
+      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
+        output.writeEnum(15, dieType_);
       }
       if (oBOKABMLGHI_ != 0) {
         output.writeUInt32(20002, oBOKABMLGHI_);
@@ -637,23 +637,6 @@ public final class DungeonPlayerDieNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (reviveCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, reviveCount_);
-      }
-      if (murdererEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, murdererEntityId_);
-      }
-      if (entityCase_ == 6) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(
-              6, (int)((java.lang.Integer) entity_));
-      }
-      if (dungeonId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, dungeonId_);
-      }
       for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData> entry
            : internalGetStrengthenPointDataMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData>
@@ -662,24 +645,41 @@ public final class DungeonPlayerDieNotifyOuterClass {
             .setValue(entry.getValue())
             .build();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(9, strengthenPointDataMap__);
+            .computeMessageSize(3, strengthenPointDataMap__);
       }
-      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
+      if (reviveCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(10, dieType_);
+          .computeUInt32Size(4, reviveCount_);
+      }
+      if (murdererEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, murdererEntityId_);
+      }
+      if (entityCase_ == 6) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(
+              6, (int)((java.lang.Integer) entity_));
       }
       if (waitTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, waitTime_);
+          .computeUInt32Size(10, waitTime_);
       }
-      if (entityCase_ == 13) {
+      if (entityCase_ == 12) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(
-              13, (int)((java.lang.Integer) entity_));
+              12, (int)((java.lang.Integer) entity_));
       }
       if (cfadgphidli_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getCfadgphidli());
+          .computeMessageSize(13, getCfadgphidli());
+      }
+      if (dungeonId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, dungeonId_);
+      }
+      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(15, dieType_);
       }
       if (oBOKABMLGHI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -730,7 +730,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
           if (getGadgetId()
               != other.getGadgetId()) return false;
           break;
-        case 13:
+        case 12:
           if (getMonsterId()
               != other.getMonsterId()) return false;
           break;
@@ -775,7 +775,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
           hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
           hash = (53 * hash) + getGadgetId();
           break;
-        case 13:
+        case 12:
           hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
           hash = (53 * hash) + getMonsterId();
           break;
@@ -893,7 +893,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       protected com.google.protobuf.MapField internalGetMapField(
           int number) {
         switch (number) {
-          case 9:
+          case 3:
             return internalGetStrengthenPointDataMap();
           default:
             throw new RuntimeException(
@@ -904,7 +904,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
       protected com.google.protobuf.MapField internalGetMutableMapField(
           int number) {
         switch (number) {
-          case 9:
+          case 3:
             return internalGetMutableStrengthenPointDataMap();
           default:
             throw new RuntimeException(
@@ -990,7 +990,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         if (entityCase_ == 6) {
           result.entity_ = entity_;
         }
-        if (entityCase_ == 13) {
+        if (entityCase_ == 12) {
           result.entity_ = entity_;
         }
         result.dieType_ = dieType_;
@@ -1182,39 +1182,39 @@ public final class DungeonPlayerDieNotifyOuterClass {
       }
 
       /**
-       * <code>uint32 monster_id = 13;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @return Whether the monsterId field is set.
        */
       public boolean hasMonsterId() {
-        return entityCase_ == 13;
+        return entityCase_ == 12;
       }
       /**
-       * <code>uint32 monster_id = 13;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @return The monsterId.
        */
       public int getMonsterId() {
-        if (entityCase_ == 13) {
+        if (entityCase_ == 12) {
           return (java.lang.Integer) entity_;
         }
         return 0;
       }
       /**
-       * <code>uint32 monster_id = 13;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @param value The monsterId to set.
        * @return This builder for chaining.
        */
       public Builder setMonsterId(int value) {
-        entityCase_ = 13;
+        entityCase_ = 12;
         entity_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 monster_id = 13;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterId() {
-        if (entityCase_ == 13) {
+        if (entityCase_ == 12) {
           entityCase_ = 0;
           entity_ = null;
           onChanged();
@@ -1224,14 +1224,14 @@ public final class DungeonPlayerDieNotifyOuterClass {
 
       private int dieType_ = 0;
       /**
-       * <code>.PlayerDieType die_type = 10;</code>
+       * <code>.PlayerDieType die_type = 15;</code>
        * @return The enum numeric value on the wire for dieType.
        */
       @java.lang.Override public int getDieTypeValue() {
         return dieType_;
       }
       /**
-       * <code>.PlayerDieType die_type = 10;</code>
+       * <code>.PlayerDieType die_type = 15;</code>
        * @param value The enum numeric value on the wire for dieType to set.
        * @return This builder for chaining.
        */
@@ -1242,7 +1242,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PlayerDieType die_type = 10;</code>
+       * <code>.PlayerDieType die_type = 15;</code>
        * @return The dieType.
        */
       @java.lang.Override
@@ -1252,7 +1252,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PlayerDieType die_type = 10;</code>
+       * <code>.PlayerDieType die_type = 15;</code>
        * @param value The dieType to set.
        * @return This builder for chaining.
        */
@@ -1266,7 +1266,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PlayerDieType die_type = 10;</code>
+       * <code>.PlayerDieType die_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearDieType() {
@@ -1278,7 +1278,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
 
       private int murdererEntityId_ ;
       /**
-       * <code>uint32 murderer_entity_id = 4;</code>
+       * <code>uint32 murderer_entity_id = 5;</code>
        * @return The murdererEntityId.
        */
       @java.lang.Override
@@ -1286,7 +1286,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return murdererEntityId_;
       }
       /**
-       * <code>uint32 murderer_entity_id = 4;</code>
+       * <code>uint32 murderer_entity_id = 5;</code>
        * @param value The murdererEntityId to set.
        * @return This builder for chaining.
        */
@@ -1297,7 +1297,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 murderer_entity_id = 4;</code>
+       * <code>uint32 murderer_entity_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMurdererEntityId() {
@@ -1342,14 +1342,14 @@ public final class DungeonPlayerDieNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> cfadgphidliBuilder_;
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        * @return Whether the cfadgphidli field is set.
        */
       public boolean hasCfadgphidli() {
         return cfadgphidliBuilder_ != null || cfadgphidli_ != null;
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        * @return The cfadgphidli.
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getCfadgphidli() {
@@ -1360,7 +1360,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         }
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        */
       public Builder setCfadgphidli(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (cfadgphidliBuilder_ == null) {
@@ -1376,7 +1376,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        */
       public Builder setCfadgphidli(
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
@@ -1390,7 +1390,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        */
       public Builder mergeCfadgphidli(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (cfadgphidliBuilder_ == null) {
@@ -1408,7 +1408,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        */
       public Builder clearCfadgphidli() {
         if (cfadgphidliBuilder_ == null) {
@@ -1422,7 +1422,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getCfadgphidliBuilder() {
         
@@ -1430,7 +1430,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return getCfadgphidliFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getCfadgphidliOrBuilder() {
         if (cfadgphidliBuilder_ != null) {
@@ -1441,7 +1441,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         }
       }
       /**
-       * <code>.AbilityString cfadgphidli = 15;</code>
+       * <code>.AbilityString cfadgphidli = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
@@ -1459,7 +1459,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
 
       private int reviveCount_ ;
       /**
-       * <code>uint32 revive_count = 1;</code>
+       * <code>uint32 revive_count = 4;</code>
        * @return The reviveCount.
        */
       @java.lang.Override
@@ -1467,7 +1467,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return reviveCount_;
       }
       /**
-       * <code>uint32 revive_count = 1;</code>
+       * <code>uint32 revive_count = 4;</code>
        * @param value The reviveCount to set.
        * @return This builder for chaining.
        */
@@ -1478,7 +1478,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 revive_count = 1;</code>
+       * <code>uint32 revive_count = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearReviveCount() {
@@ -1515,7 +1515,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return internalGetStrengthenPointDataMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
        */
 
       @java.lang.Override
@@ -1533,7 +1533,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return getStrengthenPointDataMapMap();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
        */
       @java.lang.Override
 
@@ -1541,7 +1541,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return internalGetStrengthenPointDataMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
        */
       @java.lang.Override
 
@@ -1554,7 +1554,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
        */
       @java.lang.Override
 
@@ -1575,7 +1575,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
        */
 
       public Builder removeStrengthenPointDataMap(
@@ -1594,7 +1594,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return internalGetMutableStrengthenPointDataMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
        */
       public Builder putStrengthenPointDataMap(
           int key,
@@ -1606,7 +1606,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 9;</code>
+       * <code>map&lt;uint32, .StrengthenPointData&gt; strengthen_point_data_map = 3;</code>
        */
 
       public Builder putAllStrengthenPointDataMap(
@@ -1649,7 +1649,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
 
       private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 7;</code>
+       * <code>uint32 dungeon_id = 14;</code>
        * @return The dungeonId.
        */
       @java.lang.Override
@@ -1657,7 +1657,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return dungeonId_;
       }
       /**
-       * <code>uint32 dungeon_id = 7;</code>
+       * <code>uint32 dungeon_id = 14;</code>
        * @param value The dungeonId to set.
        * @return This builder for chaining.
        */
@@ -1668,7 +1668,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 7;</code>
+       * <code>uint32 dungeon_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
@@ -1680,7 +1680,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
 
       private int waitTime_ ;
       /**
-       * <code>uint32 wait_time = 11;</code>
+       * <code>uint32 wait_time = 10;</code>
        * @return The waitTime.
        */
       @java.lang.Override
@@ -1688,7 +1688,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return waitTime_;
       }
       /**
-       * <code>uint32 wait_time = 11;</code>
+       * <code>uint32 wait_time = 10;</code>
        * @param value The waitTime to set.
        * @return This builder for chaining.
        */
@@ -1699,7 +1699,7 @@ public final class DungeonPlayerDieNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 wait_time = 11;</code>
+       * <code>uint32 wait_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearWaitTime() {
@@ -1784,14 +1784,14 @@ public final class DungeonPlayerDieNotifyOuterClass {
       "tring.proto\032\023PlayerDieType.proto\032\031Streng" +
       "thenPointData.proto\"\310\003\n\026DungeonPlayerDie" +
       "Notify\022\023\n\tgadget_id\030\006 \001(\rH\000\022\024\n\nmonster_i" +
-      "d\030\r \001(\rH\000\022 \n\010die_type\030\n \001(\0162\016.PlayerDieT" +
-      "ype\022\032\n\022murderer_entity_id\030\004 \001(\r\022\025\n\013AOMDI" +
-      "HGJMNK\030\243\234\001 \001(\r\022#\n\013cfadgphidli\030\017 \001(\0132\016.Ab" +
-      "ilityString\022\024\n\014revive_count\030\001 \001(\r\022V\n\031str" +
-      "engthen_point_data_map\030\t \003(\01323.DungeonPl" +
+      "d\030\014 \001(\rH\000\022 \n\010die_type\030\017 \001(\0162\016.PlayerDieT" +
+      "ype\022\032\n\022murderer_entity_id\030\005 \001(\r\022\025\n\013AOMDI" +
+      "HGJMNK\030\243\234\001 \001(\r\022#\n\013cfadgphidli\030\r \001(\0132\016.Ab" +
+      "ilityString\022\024\n\014revive_count\030\004 \001(\r\022V\n\031str" +
+      "engthen_point_data_map\030\003 \003(\01323.DungeonPl" +
       "ayerDieNotify.StrengthenPointDataMapEntr" +
-      "y\022\025\n\013OBOKABMLGHI\030\242\234\001 \001(\r\022\022\n\ndungeon_id\030\007" +
-      " \001(\r\022\021\n\twait_time\030\013 \001(\r\032S\n\033StrengthenPoi" +
+      "y\022\025\n\013OBOKABMLGHI\030\242\234\001 \001(\r\022\022\n\ndungeon_id\030\016" +
+      " \001(\r\022\021\n\twait_time\030\n \001(\r\032S\n\033StrengthenPoi" +
       "ntDataMapEntry\022\013\n\003key\030\001 \001(\r\022#\n\005value\030\002 \001" +
       "(\0132\024.StrengthenPointData:\0028\001B\010\n\006entityB=" +
       "\n\031emu.grasscutter.net.protoB DungeonPlay" +

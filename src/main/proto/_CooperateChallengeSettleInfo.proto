@@ -28,10 +28,10 @@ message _CooperateChallengeSettleInfo {
 		string nickname = 14;
 		repeated ExhibitionDisplayInfo card_list = 11;
 	}
-	uint32 IKLNEBCKENF = 3;
-	uint32 difficulty_id = 6;
-	repeated JOPDICINNLJ _settle_list = 5;
+	uint32 IKLNEBCKENF = 2;
+	uint32 difficulty_id = 8;
+	repeated JOPDICINNLJ _settle_list = 6;
 	repeated FGCJMIDEKMB GMNBBBOLHDH = 20000;
-	repeated uint32 MIFCBDAIKNH = 8;
+	repeated uint32 MIFCBDAIKNH = 9;
 	EACPNCPOKGE EBGPHJCLGKC = 20002;
 }

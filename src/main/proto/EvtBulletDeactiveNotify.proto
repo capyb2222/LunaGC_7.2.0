@@ -7,7 +7,7 @@ import "ForwardType.proto";
 import "Vector.proto";
 
 message EvtBulletDeactiveNotify {
-	uint32 entity_id = 5;
-	Vector disappear_pos = 1;
+	uint32 entity_id = 15;
+	Vector disappear_pos = 13;
 	ForwardType forward_type = 9;
 }

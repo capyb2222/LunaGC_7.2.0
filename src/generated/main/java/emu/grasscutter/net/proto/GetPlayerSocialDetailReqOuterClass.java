@@ -19,13 +19,13 @@ public final class GetPlayerSocialDetailReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param = 10;</code>
+     * <code>uint32 param = 15;</code>
      * @return The param.
      */
     int getParam();
 
     /**
-     * <code>uint32 uid = 3;</code>
+     * <code>uint32 uid = 1;</code>
      * @return The uid.
      */
     int getUid();
@@ -75,12 +75,12 @@ public final class GetPlayerSocialDetailReqOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 8: {
 
               uid_ = input.readUInt32();
               break;
             }
-            case 80: {
+            case 120: {
 
               param_ = input.readUInt32();
               break;
@@ -117,10 +117,10 @@ public final class GetPlayerSocialDetailReqOuterClass {
               emu.grasscutter.net.proto.GetPlayerSocialDetailReqOuterClass.GetPlayerSocialDetailReq.class, emu.grasscutter.net.proto.GetPlayerSocialDetailReqOuterClass.GetPlayerSocialDetailReq.Builder.class);
     }
 
-    public static final int PARAM_FIELD_NUMBER = 10;
+    public static final int PARAM_FIELD_NUMBER = 15;
     private int param_;
     /**
-     * <code>uint32 param = 10;</code>
+     * <code>uint32 param = 15;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class GetPlayerSocialDetailReqOuterClass {
       return param_;
     }
 
-    public static final int UID_FIELD_NUMBER = 3;
+    public static final int UID_FIELD_NUMBER = 1;
     private int uid_;
     /**
-     * <code>uint32 uid = 3;</code>
+     * <code>uint32 uid = 1;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class GetPlayerSocialDetailReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (uid_ != 0) {
-        output.writeUInt32(3, uid_);
+        output.writeUInt32(1, uid_);
       }
       if (param_ != 0) {
-        output.writeUInt32(10, param_);
+        output.writeUInt32(15, param_);
       }
       unknownFields.writeTo(output);
     }
@@ -170,11 +170,11 @@ public final class GetPlayerSocialDetailReqOuterClass {
       size = 0;
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, uid_);
+          .computeUInt32Size(1, uid_);
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, param_);
+          .computeUInt32Size(15, param_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class GetPlayerSocialDetailReqOuterClass {
 
       private int param_ ;
       /**
-       * <code>uint32 param = 10;</code>
+       * <code>uint32 param = 15;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class GetPlayerSocialDetailReqOuterClass {
         return param_;
       }
       /**
-       * <code>uint32 param = 10;</code>
+       * <code>uint32 param = 15;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class GetPlayerSocialDetailReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 param = 10;</code>
+       * <code>uint32 param = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -491,7 +491,7 @@ public final class GetPlayerSocialDetailReqOuterClass {
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 3;</code>
+       * <code>uint32 uid = 1;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class GetPlayerSocialDetailReqOuterClass {
         return uid_;
       }
       /**
-       * <code>uint32 uid = 3;</code>
+       * <code>uint32 uid = 1;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class GetPlayerSocialDetailReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 uid = 3;</code>
+       * <code>uint32 uid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -587,8 +587,8 @@ public final class GetPlayerSocialDetailReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\036GetPlayerSocialDetailReq.proto\"6\n\030GetP" +
-      "layerSocialDetailReq\022\r\n\005param\030\n \001(\r\022\013\n\003u" +
-      "id\030\003 \001(\rB?\n\031emu.grasscutter.net.protoB\"G" +
+      "layerSocialDetailReq\022\r\n\005param\030\017 \001(\r\022\013\n\003u" +
+      "id\030\001 \001(\rB?\n\031emu.grasscutter.net.protoB\"G" +
       "etPlayerSocialDetailReqOuterClassb\006proto" +
       "3"
     };

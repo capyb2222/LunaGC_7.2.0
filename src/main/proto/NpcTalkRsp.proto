@@ -4,8 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "NpcTalkRspOuterClass";
 
 message NpcTalkRsp {
-	uint32 cur_talk_id = 9;
-	int32 retcode = 10;
-	uint32 npc_entity_id = 14;
-	uint32 entity_id = 5;
+	uint32 cur_talk_id = 5;
+	int32 retcode = 1;
+	uint32 npc_entity_id = 11;
+	uint32 entity_id = 6;
 }

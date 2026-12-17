@@ -6,6 +6,6 @@ option java_outer_classname = "HomeResourceTakeFetterExpRspOuterClass";
 import "HomeResource.proto";
 
 message HomeResourceTakeFetterExpRsp {
-	HomeResource fetter_exp = 9;
-	int32 retcode = 8;
+	HomeResource fetter_exp = 1;
+	int32 retcode = 11;
 }

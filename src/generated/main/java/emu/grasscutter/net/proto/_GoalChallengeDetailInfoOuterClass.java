@@ -19,7 +19,7 @@ public final class _GoalChallengeDetailInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 AFLBMHKMOEF = 20000;</code>
+     * <code>uint32 AFLBMHKMOEF = 2;</code>
      * @return The aFLBMHKMOEF.
      */
     int getAFLBMHKMOEF();
@@ -104,7 +104,7 @@ public final class _GoalChallengeDetailInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.parser(), extensionRegistry));
               break;
             }
-            case 160000: {
+            case 16: {
 
               aFLBMHKMOEF_ = input.readUInt32();
               break;
@@ -144,10 +144,10 @@ public final class _GoalChallengeDetailInfoOuterClass {
               emu.grasscutter.net.proto._GoalChallengeDetailInfoOuterClass._GoalChallengeDetailInfo.class, emu.grasscutter.net.proto._GoalChallengeDetailInfoOuterClass._GoalChallengeDetailInfo.Builder.class);
     }
 
-    public static final int AFLBMHKMOEF_FIELD_NUMBER = 20000;
+    public static final int AFLBMHKMOEF_FIELD_NUMBER = 2;
     private int aFLBMHKMOEF_;
     /**
-     * <code>uint32 AFLBMHKMOEF = 20000;</code>
+     * <code>uint32 AFLBMHKMOEF = 2;</code>
      * @return The aFLBMHKMOEF.
      */
     @java.lang.Override
@@ -213,7 +213,7 @@ public final class _GoalChallengeDetailInfoOuterClass {
         output.writeMessage(1, stageInfoList_.get(i));
       }
       if (aFLBMHKMOEF_ != 0) {
-        output.writeUInt32(20000, aFLBMHKMOEF_);
+        output.writeUInt32(2, aFLBMHKMOEF_);
       }
       unknownFields.writeTo(output);
     }
@@ -230,7 +230,7 @@ public final class _GoalChallengeDetailInfoOuterClass {
       }
       if (aFLBMHKMOEF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, aFLBMHKMOEF_);
+          .computeUInt32Size(2, aFLBMHKMOEF_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -556,7 +556,7 @@ public final class _GoalChallengeDetailInfoOuterClass {
 
       private int aFLBMHKMOEF_ ;
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
+       * <code>uint32 AFLBMHKMOEF = 2;</code>
        * @return The aFLBMHKMOEF.
        */
       @java.lang.Override
@@ -564,7 +564,7 @@ public final class _GoalChallengeDetailInfoOuterClass {
         return aFLBMHKMOEF_;
       }
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
+       * <code>uint32 AFLBMHKMOEF = 2;</code>
        * @param value The aFLBMHKMOEF to set.
        * @return This builder for chaining.
        */
@@ -575,7 +575,7 @@ public final class _GoalChallengeDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
+       * <code>uint32 AFLBMHKMOEF = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAFLBMHKMOEF() {
@@ -892,11 +892,11 @@ public final class _GoalChallengeDetailInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\036_GoalChallengeDetailInfo.proto\032\021CCINMG" +
-      "MEJBN.proto\"X\n\030_GoalChallengeDetailInfo\022" +
-      "\025\n\013AFLBMHKMOEF\030\240\234\001 \001(\r\022%\n\017stage_info_lis" +
-      "t\030\001 \003(\0132\014.CCINMGMEJBNB?\n\031emu.grasscutter" +
-      ".net.protoB\"_GoalChallengeDetailInfoOute" +
-      "rClassb\006proto3"
+      "MEJBN.proto\"V\n\030_GoalChallengeDetailInfo\022" +
+      "\023\n\013AFLBMHKMOEF\030\002 \001(\r\022%\n\017stage_info_list\030" +
+      "\001 \003(\0132\014.CCINMGMEJBNB?\n\031emu.grasscutter.n" +
+      "et.protoB\"_GoalChallengeDetailInfoOuterC" +
+      "lassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

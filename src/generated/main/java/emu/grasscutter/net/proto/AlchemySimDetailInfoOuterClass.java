@@ -79,17 +79,17 @@ public final class AlchemySimDetailInfoOuterClass {
     emu.grasscutter.net.proto.CKFHELMIGOPOuterClass.CKFHELMIGOPOrBuilder getPMMPDHCPONPOrBuilder();
 
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return Whether the basicInfo field is set.
      */
     boolean hasBasicInfo();
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return The basicInfo.
      */
     emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ getBasicInfo();
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      */
     emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder getBasicInfoOrBuilder();
 
@@ -219,7 +219,7 @@ public final class AlchemySimDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 18: {
+            case 66: {
               emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder subBuilder = null;
               if (basicInfo_ != null) {
                 subBuilder = basicInfo_.toBuilder();
@@ -470,10 +470,10 @@ public final class AlchemySimDetailInfoOuterClass {
       return getPMMPDHCPONP();
     }
 
-    public static final int BASIC_INFO_FIELD_NUMBER = 2;
+    public static final int BASIC_INFO_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ basicInfo_;
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return Whether the basicInfo field is set.
      */
     @java.lang.Override
@@ -481,7 +481,7 @@ public final class AlchemySimDetailInfoOuterClass {
       return basicInfo_ != null;
     }
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return The basicInfo.
      */
     @java.lang.Override
@@ -489,7 +489,7 @@ public final class AlchemySimDetailInfoOuterClass {
       return basicInfo_ == null ? emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.getDefaultInstance() : basicInfo_;
     }
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder getBasicInfoOrBuilder() {
@@ -643,7 +643,7 @@ public final class AlchemySimDetailInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (basicInfo_ != null) {
-        output.writeMessage(2, getBasicInfo());
+        output.writeMessage(8, getBasicInfo());
       }
       if (hpmkggonkgp_ != null) {
         output.writeMessage(50000, getHpmkggonkgp());
@@ -680,7 +680,7 @@ public final class AlchemySimDetailInfoOuterClass {
       size = 0;
       if (basicInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBasicInfo());
+          .computeMessageSize(8, getBasicInfo());
       }
       if (hpmkggonkgp_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -1715,14 +1715,14 @@ public final class AlchemySimDetailInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder> basicInfoBuilder_;
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        * @return Whether the basicInfo field is set.
        */
       public boolean hasBasicInfo() {
         return basicInfoBuilder_ != null || basicInfo_ != null;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        * @return The basicInfo.
        */
       public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ getBasicInfo() {
@@ -1733,7 +1733,7 @@ public final class AlchemySimDetailInfoOuterClass {
         }
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder setBasicInfo(emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ value) {
         if (basicInfoBuilder_ == null) {
@@ -1749,7 +1749,7 @@ public final class AlchemySimDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder setBasicInfo(
           emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder builderForValue) {
@@ -1763,7 +1763,7 @@ public final class AlchemySimDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder mergeBasicInfo(emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ value) {
         if (basicInfoBuilder_ == null) {
@@ -1781,7 +1781,7 @@ public final class AlchemySimDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder clearBasicInfo() {
         if (basicInfoBuilder_ == null) {
@@ -1795,7 +1795,7 @@ public final class AlchemySimDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder getBasicInfoBuilder() {
         
@@ -1803,7 +1803,7 @@ public final class AlchemySimDetailInfoOuterClass {
         return getBasicInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder getBasicInfoOrBuilder() {
         if (basicInfoBuilder_ != null) {
@@ -1814,7 +1814,7 @@ public final class AlchemySimDetailInfoOuterClass {
         }
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder> 
@@ -2623,7 +2623,7 @@ public final class AlchemySimDetailInfoOuterClass {
       "\320\206\003 \001(\0132\014.GIMNDGBLHNL\022#\n\013hkkinpgdepc\030\321\206\003" +
       " \001(\0132\014.GJFNDOODMCB\022#\n\013BJLMKGHFMDA\030\322\206\003 \001(" +
       "\0132\014.MKJLLPCIMCM\022#\n\013PMMPDHCPONP\030\323\206\003 \001(\0132\014" +
-      ".CKFHELMIGOP\022 \n\nbasic_info\030\002 \001(\0132\014.BBCHH" +
+      ".CKFHELMIGOP\022 \n\nbasic_info\030\010 \001(\0132\014.BBCHH" +
       "KCMIOJ\022#\n\013NLKBEFDOFKN\030\324\206\003 \003(\0132\014.LGNCGIEI" +
       "CJJ\022#\n\013CCKABEMPMAP\030\325\206\003 \003(\0132\014.CDOHBLNEKCJ" +
       "\022#\n\013hahnbkedick\030\326\206\003 \001(\0132\014.INNBIIAMPIJ\022#\n" +

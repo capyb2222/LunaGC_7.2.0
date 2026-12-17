@@ -43,7 +43,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         int index);
 
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -88,32 +88,32 @@ public final class HomeSceneArrangementInfoOuterClass {
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getIILKHACKPAIOrBuilder();
 
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return Whether the mainHouse field is set.
      */
     boolean hasMainHouse();
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return The mainHouse.
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getMainHouse();
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getMainHouseOrBuilder();
 
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return Whether the bornPos field is set.
      */
     boolean hasBornPos();
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return The bornPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos();
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder();
 
@@ -124,23 +124,23 @@ public final class HomeSceneArrangementInfoOuterClass {
     boolean getKGGKIAHPDGO();
 
     /**
-     * <code>uint32 bgm_id = 13;</code>
+     * <code>uint32 bgm_id = 14;</code>
      * @return The bgmId.
      */
     int getBgmId();
 
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return Whether the djinnPos field is set.
      */
     boolean hasDjinnPos();
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return The djinnPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos();
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder();
 
@@ -290,17 +290,12 @@ public final class HomeSceneArrangementInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              sceneId_ = input.readUInt32();
-              break;
-            }
             case 16: {
 
               comfortValue_ = input.readUInt32();
               break;
             }
-            case 42: {
+            case 26: {
               emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
               if (bornPos_ != null) {
                 subBuilder = bornPos_.toBuilder();
@@ -313,7 +308,30 @@ public final class HomeSceneArrangementInfoOuterClass {
 
               break;
             }
-            case 50: {
+            case 32: {
+
+              sceneId_ = input.readUInt32();
+              break;
+            }
+            case 90: {
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
+              if (djinnPos_ != null) {
+                subBuilder = djinnPos_.toBuilder();
+              }
+              djinnPos_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(djinnPos_);
+                djinnPos_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 96: {
+
+              tmpVersion_ = input.readUInt32();
+              break;
+            }
+            case 106: {
               emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder subBuilder = null;
               if (mainHouse_ != null) {
                 subBuilder = mainHouse_.toBuilder();
@@ -326,27 +344,9 @@ public final class HomeSceneArrangementInfoOuterClass {
 
               break;
             }
-            case 96: {
-
-              tmpVersion_ = input.readUInt32();
-              break;
-            }
-            case 104: {
+            case 112: {
 
               bgmId_ = input.readUInt32();
-              break;
-            }
-            case 114: {
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
-              if (djinnPos_ != null) {
-                subBuilder = djinnPos_.toBuilder();
-              }
-              djinnPos_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(djinnPos_);
-                djinnPos_ = subBuilder.buildPartial();
-              }
-
               break;
             }
             case 122: {
@@ -518,10 +518,10 @@ public final class HomeSceneArrangementInfoOuterClass {
       return blockArrangementInfoList_.get(index);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 1;
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -595,10 +595,10 @@ public final class HomeSceneArrangementInfoOuterClass {
       return getIILKHACKPAI();
     }
 
-    public static final int MAIN_HOUSE_FIELD_NUMBER = 6;
+    public static final int MAIN_HOUSE_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData mainHouse_;
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return Whether the mainHouse field is set.
      */
     @java.lang.Override
@@ -606,7 +606,7 @@ public final class HomeSceneArrangementInfoOuterClass {
       return mainHouse_ != null;
     }
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return The mainHouse.
      */
     @java.lang.Override
@@ -614,17 +614,17 @@ public final class HomeSceneArrangementInfoOuterClass {
       return mainHouse_ == null ? emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.getDefaultInstance() : mainHouse_;
     }
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getMainHouseOrBuilder() {
       return getMainHouse();
     }
 
-    public static final int BORN_POS_FIELD_NUMBER = 5;
+    public static final int BORN_POS_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return Whether the bornPos field is set.
      */
     @java.lang.Override
@@ -632,7 +632,7 @@ public final class HomeSceneArrangementInfoOuterClass {
       return bornPos_ != null;
     }
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return The bornPos.
      */
     @java.lang.Override
@@ -640,7 +640,7 @@ public final class HomeSceneArrangementInfoOuterClass {
       return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
     }
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
@@ -658,10 +658,10 @@ public final class HomeSceneArrangementInfoOuterClass {
       return kGGKIAHPDGO_;
     }
 
-    public static final int BGM_ID_FIELD_NUMBER = 13;
+    public static final int BGM_ID_FIELD_NUMBER = 14;
     private int bgmId_;
     /**
-     * <code>uint32 bgm_id = 13;</code>
+     * <code>uint32 bgm_id = 14;</code>
      * @return The bgmId.
      */
     @java.lang.Override
@@ -669,10 +669,10 @@ public final class HomeSceneArrangementInfoOuterClass {
       return bgmId_;
     }
 
-    public static final int DJINN_POS_FIELD_NUMBER = 14;
+    public static final int DJINN_POS_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnPos_;
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return Whether the djinnPos field is set.
      */
     @java.lang.Override
@@ -680,7 +680,7 @@ public final class HomeSceneArrangementInfoOuterClass {
       return djinnPos_ != null;
     }
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return The djinnPos.
      */
     @java.lang.Override
@@ -688,7 +688,7 @@ public final class HomeSceneArrangementInfoOuterClass {
       return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
     }
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
@@ -874,26 +874,26 @@ public final class HomeSceneArrangementInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (sceneId_ != 0) {
-        output.writeUInt32(1, sceneId_);
-      }
       if (comfortValue_ != 0) {
         output.writeUInt32(2, comfortValue_);
       }
       if (bornPos_ != null) {
-        output.writeMessage(5, getBornPos());
+        output.writeMessage(3, getBornPos());
       }
-      if (mainHouse_ != null) {
-        output.writeMessage(6, getMainHouse());
+      if (sceneId_ != 0) {
+        output.writeUInt32(4, sceneId_);
+      }
+      if (djinnPos_ != null) {
+        output.writeMessage(11, getDjinnPos());
       }
       if (tmpVersion_ != 0) {
         output.writeUInt32(12, tmpVersion_);
       }
-      if (bgmId_ != 0) {
-        output.writeUInt32(13, bgmId_);
+      if (mainHouse_ != null) {
+        output.writeMessage(13, getMainHouse());
       }
-      if (djinnPos_ != null) {
-        output.writeMessage(14, getDjinnPos());
+      if (bgmId_ != 0) {
+        output.writeUInt32(14, bgmId_);
       }
       for (int i = 0; i < blockArrangementInfoList_.size(); i++) {
         output.writeMessage(15, blockArrangementInfoList_.get(i));
@@ -931,33 +931,33 @@ public final class HomeSceneArrangementInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sceneId_);
-      }
       if (comfortValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, comfortValue_);
       }
       if (bornPos_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getBornPos());
+          .computeMessageSize(3, getBornPos());
       }
-      if (mainHouse_ != null) {
+      if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getMainHouse());
+          .computeUInt32Size(4, sceneId_);
+      }
+      if (djinnPos_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getDjinnPos());
       }
       if (tmpVersion_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, tmpVersion_);
       }
+      if (mainHouse_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getMainHouse());
+      }
       if (bgmId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, bgmId_);
-      }
-      if (djinnPos_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getDjinnPos());
+          .computeUInt32Size(14, bgmId_);
       }
       for (int i = 0; i < blockArrangementInfoList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -1893,7 +1893,7 @@ public final class HomeSceneArrangementInfoOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -1901,7 +1901,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -1912,7 +1912,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -2285,14 +2285,14 @@ public final class HomeSceneArrangementInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> mainHouseBuilder_;
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        * @return Whether the mainHouse field is set.
        */
       public boolean hasMainHouse() {
         return mainHouseBuilder_ != null || mainHouse_ != null;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        * @return The mainHouse.
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getMainHouse() {
@@ -2303,7 +2303,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         }
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder setMainHouse(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
         if (mainHouseBuilder_ == null) {
@@ -2319,7 +2319,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder setMainHouse(
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -2333,7 +2333,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder mergeMainHouse(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
         if (mainHouseBuilder_ == null) {
@@ -2351,7 +2351,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder clearMainHouse() {
         if (mainHouseBuilder_ == null) {
@@ -2365,7 +2365,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder getMainHouseBuilder() {
         
@@ -2373,7 +2373,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return getMainHouseFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getMainHouseOrBuilder() {
         if (mainHouseBuilder_ != null) {
@@ -2384,7 +2384,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         }
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
@@ -2404,14 +2404,14 @@ public final class HomeSceneArrangementInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornPosBuilder_;
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        * @return Whether the bornPos field is set.
        */
       public boolean hasBornPos() {
         return bornPosBuilder_ != null || bornPos_ != null;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        * @return The bornPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
@@ -2422,7 +2422,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         }
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder setBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (bornPosBuilder_ == null) {
@@ -2438,7 +2438,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder setBornPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -2452,7 +2452,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder mergeBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (bornPosBuilder_ == null) {
@@ -2470,7 +2470,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder clearBornPos() {
         if (bornPosBuilder_ == null) {
@@ -2484,7 +2484,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornPosBuilder() {
         
@@ -2492,7 +2492,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return getBornPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
         if (bornPosBuilder_ != null) {
@@ -2503,7 +2503,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         }
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -2552,7 +2552,7 @@ public final class HomeSceneArrangementInfoOuterClass {
 
       private int bgmId_ ;
       /**
-       * <code>uint32 bgm_id = 13;</code>
+       * <code>uint32 bgm_id = 14;</code>
        * @return The bgmId.
        */
       @java.lang.Override
@@ -2560,7 +2560,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return bgmId_;
       }
       /**
-       * <code>uint32 bgm_id = 13;</code>
+       * <code>uint32 bgm_id = 14;</code>
        * @param value The bgmId to set.
        * @return This builder for chaining.
        */
@@ -2571,7 +2571,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 bgm_id = 13;</code>
+       * <code>uint32 bgm_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearBgmId() {
@@ -2585,14 +2585,14 @@ public final class HomeSceneArrangementInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> djinnPosBuilder_;
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        * @return Whether the djinnPos field is set.
        */
       public boolean hasDjinnPos() {
         return djinnPosBuilder_ != null || djinnPos_ != null;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        * @return The djinnPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos() {
@@ -2603,7 +2603,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         }
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder setDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (djinnPosBuilder_ == null) {
@@ -2619,7 +2619,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder setDjinnPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -2633,7 +2633,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder mergeDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (djinnPosBuilder_ == null) {
@@ -2651,7 +2651,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder clearDjinnPos() {
         if (djinnPosBuilder_ == null) {
@@ -2665,7 +2665,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDjinnPosBuilder() {
         
@@ -2673,7 +2673,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         return getDjinnPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
         if (djinnPosBuilder_ != null) {
@@ -2684,7 +2684,7 @@ public final class HomeSceneArrangementInfoOuterClass {
         }
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -3582,12 +3582,12 @@ public final class HomeSceneArrangementInfoOuterClass {
       "ata.proto\032\021MLLBFLGFLDN.proto\032\014Vector.pro" +
       "to\"\215\004\n\030HomeSceneArrangementInfo\022>\n\033block" +
       "_arrangement_info_list\030\017 \003(\0132\031.HomeBlock" +
-      "ArrangementInfo\022\020\n\010scene_id\030\001 \001(\r\022(\n\nsta" +
+      "ArrangementInfo\022\020\n\010scene_id\030\004 \001(\r\022(\n\nsta" +
       "ir_list\030\240\234\001 \003(\0132\022.HomeFurnitureData\022\036\n\013I" +
       "ILKHACKPAI\030\242\234\001 \001(\0132\007.Vector\022&\n\nmain_hous" +
-      "e\030\006 \001(\0132\022.HomeFurnitureData\022\031\n\010born_pos\030" +
-      "\005 \001(\0132\007.Vector\022\025\n\013KGGKIAHPDGO\030\246\234\001 \001(\010\022\016\n" +
-      "\006bgm_id\030\r \001(\r\022\032\n\tdjinn_pos\030\016 \001(\0132\007.Vecto" +
+      "e\030\r \001(\0132\022.HomeFurnitureData\022\031\n\010born_pos\030" +
+      "\003 \001(\0132\007.Vector\022\025\n\013KGGKIAHPDGO\030\246\234\001 \001(\010\022\016\n" +
+      "\006bgm_id\030\016 \001(\r\022\032\n\tdjinn_pos\030\013 \001(\0132\007.Vecto" +
       "r\022\036\n\013KAPPOHDCAKP\030\323\206\003 \001(\0132\007.Vector\022\023\n\013tmp" +
       "_version\030\014 \001(\r\022\025\n\rcomfort_value\030\002 \001(\r\022\025\n" +
       "\013OADJEMPMKIF\030\245\234\001 \001(\010\022\'\n\tdoor_list\030\243\234\001 \003(" +

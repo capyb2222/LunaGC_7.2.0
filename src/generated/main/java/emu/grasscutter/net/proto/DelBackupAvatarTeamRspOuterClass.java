@@ -19,13 +19,13 @@ public final class DelBackupAvatarTeamRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 backup_avatar_team_id = 2;</code>
+     * <code>uint32 backup_avatar_team_id = 7;</code>
      * @return The backupAvatarTeamId.
      */
     int getBackupAvatarTeamId();
 
     /**
-     * <code>int32 retcode = 20000;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -75,14 +75,14 @@ public final class DelBackupAvatarTeamRspOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-
-              backupAvatarTeamId_ = input.readUInt32();
-              break;
-            }
-            case 160000: {
+            case 8: {
 
               retcode_ = input.readInt32();
+              break;
+            }
+            case 56: {
+
+              backupAvatarTeamId_ = input.readUInt32();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class DelBackupAvatarTeamRspOuterClass {
               emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp.class, emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp.Builder.class);
     }
 
-    public static final int BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER = 2;
+    public static final int BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER = 7;
     private int backupAvatarTeamId_;
     /**
-     * <code>uint32 backup_avatar_team_id = 2;</code>
+     * <code>uint32 backup_avatar_team_id = 7;</code>
      * @return The backupAvatarTeamId.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class DelBackupAvatarTeamRspOuterClass {
       return backupAvatarTeamId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 20000;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_;
     /**
-     * <code>int32 retcode = 20000;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class DelBackupAvatarTeamRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (backupAvatarTeamId_ != 0) {
-        output.writeUInt32(2, backupAvatarTeamId_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(20000, retcode_);
+        output.writeInt32(1, retcode_);
+      }
+      if (backupAvatarTeamId_ != 0) {
+        output.writeUInt32(7, backupAvatarTeamId_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class DelBackupAvatarTeamRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (backupAvatarTeamId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, backupAvatarTeamId_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(20000, retcode_);
+          .computeInt32Size(1, retcode_);
+      }
+      if (backupAvatarTeamId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, backupAvatarTeamId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class DelBackupAvatarTeamRspOuterClass {
 
       private int backupAvatarTeamId_ ;
       /**
-       * <code>uint32 backup_avatar_team_id = 2;</code>
+       * <code>uint32 backup_avatar_team_id = 7;</code>
        * @return The backupAvatarTeamId.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class DelBackupAvatarTeamRspOuterClass {
         return backupAvatarTeamId_;
       }
       /**
-       * <code>uint32 backup_avatar_team_id = 2;</code>
+       * <code>uint32 backup_avatar_team_id = 7;</code>
        * @param value The backupAvatarTeamId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class DelBackupAvatarTeamRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 backup_avatar_team_id = 2;</code>
+       * <code>uint32 backup_avatar_team_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearBackupAvatarTeamId() {
@@ -491,7 +491,7 @@ public final class DelBackupAvatarTeamRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 20000;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class DelBackupAvatarTeamRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 20000;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class DelBackupAvatarTeamRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 20000;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -586,11 +586,11 @@ public final class DelBackupAvatarTeamRspOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034DelBackupAvatarTeamRsp.proto\"J\n\026DelBac" +
+      "\n\034DelBackupAvatarTeamRsp.proto\"H\n\026DelBac" +
       "kupAvatarTeamRsp\022\035\n\025backup_avatar_team_i" +
-      "d\030\002 \001(\r\022\021\n\007retcode\030\240\234\001 \001(\005B=\n\031emu.grassc" +
-      "utter.net.protoB DelBackupAvatarTeamRspO" +
-      "uterClassb\006proto3"
+      "d\030\007 \001(\r\022\017\n\007retcode\030\001 \001(\005B=\n\031emu.grasscut" +
+      "ter.net.protoB DelBackupAvatarTeamRspOut" +
+      "erClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,17 +31,17 @@ public final class SceneGalleryProgressInfoOuterClass {
         getKeyBytes();
 
     /**
-     * <code>repeated uint32 progress_stage_list = 9;</code>
+     * <code>repeated uint32 progress_stage_list = 11;</code>
      * @return A list containing the progressStageList.
      */
     java.util.List<java.lang.Integer> getProgressStageListList();
     /**
-     * <code>repeated uint32 progress_stage_list = 9;</code>
+     * <code>repeated uint32 progress_stage_list = 11;</code>
      * @return The count of progressStageList.
      */
     int getProgressStageListCount();
     /**
-     * <code>repeated uint32 progress_stage_list = 9;</code>
+     * <code>repeated uint32 progress_stage_list = 11;</code>
      * @param index The index of the element to return.
      * @return The progressStageList at the given index.
      */
@@ -54,7 +54,7 @@ public final class SceneGalleryProgressInfoOuterClass {
     int getProgress();
 
     /**
-     * <code>uint32 ui_form = 14;</code>
+     * <code>uint32 ui_form = 13;</code>
      * @return The uiForm.
      */
     int getUiForm();
@@ -113,7 +113,7 @@ public final class SceneGalleryProgressInfoOuterClass {
               key_ = s;
               break;
             }
-            case 72: {
+            case 88: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 progressStageList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -121,7 +121,7 @@ public final class SceneGalleryProgressInfoOuterClass {
               progressStageList_.addInt(input.readUInt32());
               break;
             }
-            case 74: {
+            case 90: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -139,7 +139,7 @@ public final class SceneGalleryProgressInfoOuterClass {
               progress_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 104: {
 
               uiForm_ = input.readUInt32();
               break;
@@ -217,10 +217,10 @@ public final class SceneGalleryProgressInfoOuterClass {
       }
     }
 
-    public static final int PROGRESS_STAGE_LIST_FIELD_NUMBER = 9;
+    public static final int PROGRESS_STAGE_LIST_FIELD_NUMBER = 11;
     private com.google.protobuf.Internal.IntList progressStageList_;
     /**
-     * <code>repeated uint32 progress_stage_list = 9;</code>
+     * <code>repeated uint32 progress_stage_list = 11;</code>
      * @return A list containing the progressStageList.
      */
     @java.lang.Override
@@ -229,14 +229,14 @@ public final class SceneGalleryProgressInfoOuterClass {
       return progressStageList_;
     }
     /**
-     * <code>repeated uint32 progress_stage_list = 9;</code>
+     * <code>repeated uint32 progress_stage_list = 11;</code>
      * @return The count of progressStageList.
      */
     public int getProgressStageListCount() {
       return progressStageList_.size();
     }
     /**
-     * <code>repeated uint32 progress_stage_list = 9;</code>
+     * <code>repeated uint32 progress_stage_list = 11;</code>
      * @param index The index of the element to return.
      * @return The progressStageList at the given index.
      */
@@ -256,10 +256,10 @@ public final class SceneGalleryProgressInfoOuterClass {
       return progress_;
     }
 
-    public static final int UI_FORM_FIELD_NUMBER = 14;
+    public static final int UI_FORM_FIELD_NUMBER = 13;
     private int uiForm_;
     /**
-     * <code>uint32 ui_form = 14;</code>
+     * <code>uint32 ui_form = 13;</code>
      * @return The uiForm.
      */
     @java.lang.Override
@@ -286,7 +286,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, key_);
       }
       if (getProgressStageListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(progressStageListMemoizedSerializedSize);
       }
       for (int i = 0; i < progressStageList_.size(); i++) {
@@ -296,7 +296,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         output.writeUInt32(12, progress_);
       }
       if (uiForm_ != 0) {
-        output.writeUInt32(14, uiForm_);
+        output.writeUInt32(13, uiForm_);
       }
       unknownFields.writeTo(output);
     }
@@ -330,7 +330,7 @@ public final class SceneGalleryProgressInfoOuterClass {
       }
       if (uiForm_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, uiForm_);
+          .computeUInt32Size(13, uiForm_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -734,7 +734,7 @@ public final class SceneGalleryProgressInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 progress_stage_list = 9;</code>
+       * <code>repeated uint32 progress_stage_list = 11;</code>
        * @return A list containing the progressStageList.
        */
       public java.util.List<java.lang.Integer>
@@ -743,14 +743,14 @@ public final class SceneGalleryProgressInfoOuterClass {
                  java.util.Collections.unmodifiableList(progressStageList_) : progressStageList_;
       }
       /**
-       * <code>repeated uint32 progress_stage_list = 9;</code>
+       * <code>repeated uint32 progress_stage_list = 11;</code>
        * @return The count of progressStageList.
        */
       public int getProgressStageListCount() {
         return progressStageList_.size();
       }
       /**
-       * <code>repeated uint32 progress_stage_list = 9;</code>
+       * <code>repeated uint32 progress_stage_list = 11;</code>
        * @param index The index of the element to return.
        * @return The progressStageList at the given index.
        */
@@ -758,7 +758,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         return progressStageList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 progress_stage_list = 9;</code>
+       * <code>repeated uint32 progress_stage_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The progressStageList to set.
        * @return This builder for chaining.
@@ -771,7 +771,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 progress_stage_list = 9;</code>
+       * <code>repeated uint32 progress_stage_list = 11;</code>
        * @param value The progressStageList to add.
        * @return This builder for chaining.
        */
@@ -782,7 +782,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 progress_stage_list = 9;</code>
+       * <code>repeated uint32 progress_stage_list = 11;</code>
        * @param values The progressStageList to add.
        * @return This builder for chaining.
        */
@@ -795,7 +795,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 progress_stage_list = 9;</code>
+       * <code>repeated uint32 progress_stage_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgressStageList() {
@@ -838,7 +838,7 @@ public final class SceneGalleryProgressInfoOuterClass {
 
       private int uiForm_ ;
       /**
-       * <code>uint32 ui_form = 14;</code>
+       * <code>uint32 ui_form = 13;</code>
        * @return The uiForm.
        */
       @java.lang.Override
@@ -846,7 +846,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         return uiForm_;
       }
       /**
-       * <code>uint32 ui_form = 14;</code>
+       * <code>uint32 ui_form = 13;</code>
        * @param value The uiForm to set.
        * @return This builder for chaining.
        */
@@ -857,7 +857,7 @@ public final class SceneGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 ui_form = 14;</code>
+       * <code>uint32 ui_form = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearUiForm() {
@@ -935,8 +935,8 @@ public final class SceneGalleryProgressInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\036SceneGalleryProgressInfo.proto\"g\n\030Scen" +
       "eGalleryProgressInfo\022\013\n\003key\030\002 \001(\t\022\033\n\023pro" +
-      "gress_stage_list\030\t \003(\r\022\020\n\010progress\030\014 \001(\r" +
-      "\022\017\n\007ui_form\030\016 \001(\rB?\n\031emu.grasscutter.net" +
+      "gress_stage_list\030\013 \003(\r\022\020\n\010progress\030\014 \001(\r" +
+      "\022\017\n\007ui_form\030\r \001(\rB?\n\031emu.grasscutter.net" +
       ".protoB\"SceneGalleryProgressInfoOuterCla" +
       "ssb\006proto3"
     };

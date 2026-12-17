@@ -6,7 +6,7 @@ option java_outer_classname = "ClientAbilityChangeNotifyOuterClass";
 import "AbilityInvokeEntry.proto";
 
 message ClientAbilityChangeNotify {
-	bool is_init_hash = 8;
-	repeated AbilityInvokeEntry invokes = 12;
-	uint32 entity_id = 2;
+	bool is_init_hash = 11;
+	repeated AbilityInvokeEntry invokes = 1;
+	uint32 entity_id = 6;
 }

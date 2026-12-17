@@ -6,7 +6,7 @@ option java_outer_classname = "AbilityActionCreateGadgetOuterClass";
 import "Vector.proto";
 
 message AbilityActionCreateGadget {
-	uint32 room_id = 1;
-	Vector rot = 3;
-	Vector pos = 13;
+	uint32 room_id = 7;
+	Vector rot = 14;
+	Vector pos = 12;
 }

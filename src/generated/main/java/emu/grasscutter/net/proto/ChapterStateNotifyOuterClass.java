@@ -34,18 +34,18 @@ public final class ChapterStateNotifyOuterClass {
     emu.grasscutter.net.proto.ChapterStateNotifyOuterClass.ChapterStateNotify.EFFIIMIDMPPOrBuilder getEHKKFCAGELKOrBuilder();
 
     /**
-     * <code>uint32 chapter_id = 5;</code>
+     * <code>uint32 chapter_id = 6;</code>
      * @return The chapterId.
      */
     int getChapterId();
 
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The enum numeric value on the wire for chapterState.
      */
     int getChapterStateValue();
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The chapterState.
      */
     emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState getChapterState();
@@ -111,15 +111,15 @@ public final class ChapterStateNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 48: {
+
+              chapterId_ = input.readUInt32();
+              break;
+            }
+            case 64: {
               int rawValue = input.readEnum();
 
               chapterState_ = rawValue;
-              break;
-            }
-            case 40: {
-
-              chapterId_ = input.readUInt32();
               break;
             }
             case 160002: {
@@ -1324,10 +1324,10 @@ public final class ChapterStateNotifyOuterClass {
       return getEHKKFCAGELK();
     }
 
-    public static final int CHAPTER_ID_FIELD_NUMBER = 5;
+    public static final int CHAPTER_ID_FIELD_NUMBER = 6;
     private int chapterId_;
     /**
-     * <code>uint32 chapter_id = 5;</code>
+     * <code>uint32 chapter_id = 6;</code>
      * @return The chapterId.
      */
     @java.lang.Override
@@ -1335,17 +1335,17 @@ public final class ChapterStateNotifyOuterClass {
       return chapterId_;
     }
 
-    public static final int CHAPTER_STATE_FIELD_NUMBER = 1;
+    public static final int CHAPTER_STATE_FIELD_NUMBER = 8;
     private int chapterState_;
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The enum numeric value on the wire for chapterState.
      */
     @java.lang.Override public int getChapterStateValue() {
       return chapterState_;
     }
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The chapterState.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState getChapterState() {
@@ -1394,11 +1394,11 @@ public final class ChapterStateNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.CHAPTER_STATE_INVALID.getNumber()) {
-        output.writeEnum(1, chapterState_);
-      }
       if (chapterId_ != 0) {
-        output.writeUInt32(5, chapterId_);
+        output.writeUInt32(6, chapterId_);
+      }
+      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.CHAPTER_STATE_INVALID.getNumber()) {
+        output.writeEnum(8, chapterState_);
       }
       if (mLBMNAKEEOM_ != null) {
         output.writeMessage(20000, getMLBMNAKEEOM());
@@ -1415,13 +1415,13 @@ public final class ChapterStateNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.CHAPTER_STATE_INVALID.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, chapterState_);
-      }
       if (chapterId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, chapterId_);
+          .computeUInt32Size(6, chapterId_);
+      }
+      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.CHAPTER_STATE_INVALID.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(8, chapterState_);
       }
       if (mLBMNAKEEOM_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -1879,7 +1879,7 @@ public final class ChapterStateNotifyOuterClass {
 
       private int chapterId_ ;
       /**
-       * <code>uint32 chapter_id = 5;</code>
+       * <code>uint32 chapter_id = 6;</code>
        * @return The chapterId.
        */
       @java.lang.Override
@@ -1887,7 +1887,7 @@ public final class ChapterStateNotifyOuterClass {
         return chapterId_;
       }
       /**
-       * <code>uint32 chapter_id = 5;</code>
+       * <code>uint32 chapter_id = 6;</code>
        * @param value The chapterId to set.
        * @return This builder for chaining.
        */
@@ -1898,7 +1898,7 @@ public final class ChapterStateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 chapter_id = 5;</code>
+       * <code>uint32 chapter_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearChapterId() {
@@ -1910,14 +1910,14 @@ public final class ChapterStateNotifyOuterClass {
 
       private int chapterState_ = 0;
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @return The enum numeric value on the wire for chapterState.
        */
       @java.lang.Override public int getChapterStateValue() {
         return chapterState_;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @param value The enum numeric value on the wire for chapterState to set.
        * @return This builder for chaining.
        */
@@ -1928,7 +1928,7 @@ public final class ChapterStateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @return The chapterState.
        */
       @java.lang.Override
@@ -1938,7 +1938,7 @@ public final class ChapterStateNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @param value The chapterState to set.
        * @return This builder for chaining.
        */
@@ -1952,7 +1952,7 @@ public final class ChapterStateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearChapterState() {
@@ -2160,8 +2160,8 @@ public final class ChapterStateNotifyOuterClass {
       "\n\030ChapterStateNotify.proto\032\022ChapterState" +
       ".proto\"\260\002\n\022ChapterStateNotify\0226\n\013EHKKFCA" +
       "GELK\030\241\234\001 \001(\0132\037.ChapterStateNotify.EFFIIM" +
-      "IDMPP\022\022\n\nchapter_id\030\005 \001(\r\022$\n\rchapter_sta" +
-      "te\030\001 \001(\0162\r.ChapterState\0226\n\013MLBMNAKEEOM\030\240" +
+      "IDMPP\022\022\n\nchapter_id\030\006 \001(\r\022$\n\rchapter_sta" +
+      "te\030\010 \001(\0162\r.ChapterState\0226\n\013MLBMNAKEEOM\030\240" +
       "\234\001 \001(\0132\037.ChapterStateNotify.MDKJMILIFBA\032" +
       "7\n\013MDKJMILIFBA\022\023\n\013ACHHOKJICHO\030\t \001(\r\022\023\n\013L" +
       "AJGHCIGKIN\030\n \001(\010\0327\n\013EFFIIMIDMPP\022\023\n\013LAJGH" +

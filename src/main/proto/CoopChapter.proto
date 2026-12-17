@@ -16,13 +16,13 @@ message CoopChapter {
 	}
 	map<uint32, uint32> seen_ending_map = 13;
 	repeated uint32 ODECGJCJBAB = 20000;
-	uint32 total_end_count = 15;
-	State state = 2;
-	uint32 finished_end_count = 8;
-	uint32 id = 6;
+	uint32 total_end_count = 3;
+	State state = 6;
+	uint32 finished_end_count = 11;
+	uint32 id = 15;
 	repeated uint32 JKAGGEGDKOH = 20001;
-	repeated uint32 lock_reason_list = 20002;
+	repeated uint32 lock_reason_list = 12;
 	repeated CoopPoint coop_point_list = 4;
-	repeated CoopCg coop_cg_list = 7;
-	repeated CoopReward coop_reward_list = 9;
+	repeated CoopCg coop_cg_list = 10;
+	repeated CoopReward coop_reward_list = 7;
 }

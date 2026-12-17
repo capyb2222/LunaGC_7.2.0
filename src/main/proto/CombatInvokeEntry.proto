@@ -7,8 +7,8 @@ import "CombatTypeArgument.proto";
 import "ForwardType.proto";
 
 message CombatInvokeEntry {
-	CombatTypeArgument argument_type = 6;
-	ForwardType forward_type = 15;
-	bytes combat_data = 8;
-	uint32 LDAODDFLPGB = 3;
+	CombatTypeArgument argument_type = 5;
+	ForwardType forward_type = 14;
+	bytes combat_data = 4;
+	uint32 LDAODDFLPGB = 15;
 }

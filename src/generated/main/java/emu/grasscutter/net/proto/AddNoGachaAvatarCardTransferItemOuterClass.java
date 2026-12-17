@@ -25,13 +25,13 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
     int getItemId();
 
     /**
-     * <code>bool is_new = 12;</code>
+     * <code>bool is_new = 9;</code>
      * @return The isNew.
      */
     boolean getIsNew();
 
     /**
-     * <code>uint32 count = 8;</code>
+     * <code>uint32 count = 14;</code>
      * @return The count.
      */
     int getCount();
@@ -86,14 +86,14 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
               itemId_ = input.readUInt32();
               break;
             }
-            case 64: {
-
-              count_ = input.readUInt32();
-              break;
-            }
-            case 96: {
+            case 72: {
 
               isNew_ = input.readBool();
+              break;
+            }
+            case 112: {
+
+              count_ = input.readUInt32();
               break;
             }
             default: {
@@ -139,10 +139,10 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
       return itemId_;
     }
 
-    public static final int IS_NEW_FIELD_NUMBER = 12;
+    public static final int IS_NEW_FIELD_NUMBER = 9;
     private boolean isNew_;
     /**
-     * <code>bool is_new = 12;</code>
+     * <code>bool is_new = 9;</code>
      * @return The isNew.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
       return isNew_;
     }
 
-    public static final int COUNT_FIELD_NUMBER = 8;
+    public static final int COUNT_FIELD_NUMBER = 14;
     private int count_;
     /**
-     * <code>uint32 count = 8;</code>
+     * <code>uint32 count = 14;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -178,11 +178,11 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
       if (itemId_ != 0) {
         output.writeUInt32(4, itemId_);
       }
-      if (count_ != 0) {
-        output.writeUInt32(8, count_);
-      }
       if (isNew_ != false) {
-        output.writeBool(12, isNew_);
+        output.writeBool(9, isNew_);
+      }
+      if (count_ != 0) {
+        output.writeUInt32(14, count_);
       }
       unknownFields.writeTo(output);
     }
@@ -197,13 +197,13 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, itemId_);
       }
-      if (count_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, count_);
-      }
       if (isNew_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isNew_);
+          .computeBoolSize(9, isNew_);
+      }
+      if (count_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, count_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -531,7 +531,7 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
 
       private boolean isNew_ ;
       /**
-       * <code>bool is_new = 12;</code>
+       * <code>bool is_new = 9;</code>
        * @return The isNew.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
         return isNew_;
       }
       /**
-       * <code>bool is_new = 12;</code>
+       * <code>bool is_new = 9;</code>
        * @param value The isNew to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new = 12;</code>
+       * <code>bool is_new = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNew() {
@@ -562,7 +562,7 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
 
       private int count_ ;
       /**
-       * <code>uint32 count = 8;</code>
+       * <code>uint32 count = 14;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -570,7 +570,7 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
         return count_;
       }
       /**
-       * <code>uint32 count = 8;</code>
+       * <code>uint32 count = 14;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
@@ -581,7 +581,7 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
         return this;
       }
       /**
-       * <code>uint32 count = 8;</code>
+       * <code>uint32 count = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
@@ -659,7 +659,7 @@ public final class AddNoGachaAvatarCardTransferItemOuterClass {
     java.lang.String[] descriptorData = {
       "\n&AddNoGachaAvatarCardTransferItem.proto" +
       "\"R\n AddNoGachaAvatarCardTransferItem\022\017\n\007" +
-      "item_id\030\004 \001(\r\022\016\n\006is_new\030\014 \001(\010\022\r\n\005count\030\010" +
+      "item_id\030\004 \001(\r\022\016\n\006is_new\030\t \001(\010\022\r\n\005count\030\016" +
       " \001(\rBG\n\031emu.grasscutter.net.protoB*AddNo" +
       "GachaAvatarCardTransferItemOuterClassb\006p" +
       "roto3"

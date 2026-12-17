@@ -19,7 +19,7 @@ public final class TowerBriefDataNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 schedule_start_time = 4;</code>
+     * <code>uint32 schedule_start_time = 14;</code>
      * @return The scheduleStartTime.
      */
     int getScheduleStartTime();
@@ -37,7 +37,7 @@ public final class TowerBriefDataNotifyOuterClass {
     int getGJJENPIMCAB();
 
     /**
-     * <code>uint32 next_schedule_change_time = 7;</code>
+     * <code>uint32 next_schedule_change_time = 13;</code>
      * @return The nextScheduleChangeTime.
      */
     int getNextScheduleChangeTime();
@@ -55,13 +55,13 @@ public final class TowerBriefDataNotifyOuterClass {
     int getKFBNGDLLNAG();
 
     /**
-     * <code>uint32 tower_schedule_id = 13;</code>
+     * <code>uint32 tower_schedule_id = 11;</code>
      * @return The towerScheduleId.
      */
     int getTowerScheduleId();
 
     /**
-     * <code>bool is_finished_entrance_floor = 14;</code>
+     * <code>bool is_finished_entrance_floor = 4;</code>
      * @return The isFinishedEntranceFloor.
      */
     boolean getIsFinishedEntranceFloor();
@@ -113,7 +113,7 @@ public final class TowerBriefDataNotifyOuterClass {
               break;
             case 32: {
 
-              scheduleStartTime_ = input.readUInt32();
+              isFinishedEntranceFloor_ = input.readBool();
               break;
             }
             case 40: {
@@ -126,14 +126,14 @@ public final class TowerBriefDataNotifyOuterClass {
               gJJENPIMCAB_ = input.readUInt32();
               break;
             }
-            case 56: {
-
-              nextScheduleChangeTime_ = input.readUInt32();
-              break;
-            }
             case 80: {
 
               pAFBKGLBGMC_ = input.readUInt32();
+              break;
+            }
+            case 88: {
+
+              towerScheduleId_ = input.readUInt32();
               break;
             }
             case 96: {
@@ -143,12 +143,12 @@ public final class TowerBriefDataNotifyOuterClass {
             }
             case 104: {
 
-              towerScheduleId_ = input.readUInt32();
+              nextScheduleChangeTime_ = input.readUInt32();
               break;
             }
             case 112: {
 
-              isFinishedEntranceFloor_ = input.readBool();
+              scheduleStartTime_ = input.readUInt32();
               break;
             }
             default: {
@@ -183,10 +183,10 @@ public final class TowerBriefDataNotifyOuterClass {
               emu.grasscutter.net.proto.TowerBriefDataNotifyOuterClass.TowerBriefDataNotify.class, emu.grasscutter.net.proto.TowerBriefDataNotifyOuterClass.TowerBriefDataNotify.Builder.class);
     }
 
-    public static final int SCHEDULE_START_TIME_FIELD_NUMBER = 4;
+    public static final int SCHEDULE_START_TIME_FIELD_NUMBER = 14;
     private int scheduleStartTime_;
     /**
-     * <code>uint32 schedule_start_time = 4;</code>
+     * <code>uint32 schedule_start_time = 14;</code>
      * @return The scheduleStartTime.
      */
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class TowerBriefDataNotifyOuterClass {
       return gJJENPIMCAB_;
     }
 
-    public static final int NEXT_SCHEDULE_CHANGE_TIME_FIELD_NUMBER = 7;
+    public static final int NEXT_SCHEDULE_CHANGE_TIME_FIELD_NUMBER = 13;
     private int nextScheduleChangeTime_;
     /**
-     * <code>uint32 next_schedule_change_time = 7;</code>
+     * <code>uint32 next_schedule_change_time = 13;</code>
      * @return The nextScheduleChangeTime.
      */
     @java.lang.Override
@@ -249,10 +249,10 @@ public final class TowerBriefDataNotifyOuterClass {
       return kFBNGDLLNAG_;
     }
 
-    public static final int TOWER_SCHEDULE_ID_FIELD_NUMBER = 13;
+    public static final int TOWER_SCHEDULE_ID_FIELD_NUMBER = 11;
     private int towerScheduleId_;
     /**
-     * <code>uint32 tower_schedule_id = 13;</code>
+     * <code>uint32 tower_schedule_id = 11;</code>
      * @return The towerScheduleId.
      */
     @java.lang.Override
@@ -260,10 +260,10 @@ public final class TowerBriefDataNotifyOuterClass {
       return towerScheduleId_;
     }
 
-    public static final int IS_FINISHED_ENTRANCE_FLOOR_FIELD_NUMBER = 14;
+    public static final int IS_FINISHED_ENTRANCE_FLOOR_FIELD_NUMBER = 4;
     private boolean isFinishedEntranceFloor_;
     /**
-     * <code>bool is_finished_entrance_floor = 14;</code>
+     * <code>bool is_finished_entrance_floor = 4;</code>
      * @return The isFinishedEntranceFloor.
      */
     @java.lang.Override
@@ -285,8 +285,8 @@ public final class TowerBriefDataNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (scheduleStartTime_ != 0) {
-        output.writeUInt32(4, scheduleStartTime_);
+      if (isFinishedEntranceFloor_ != false) {
+        output.writeBool(4, isFinishedEntranceFloor_);
       }
       if (bNJGIDCCPMF_ != 0) {
         output.writeUInt32(5, bNJGIDCCPMF_);
@@ -294,20 +294,20 @@ public final class TowerBriefDataNotifyOuterClass {
       if (gJJENPIMCAB_ != 0) {
         output.writeUInt32(6, gJJENPIMCAB_);
       }
-      if (nextScheduleChangeTime_ != 0) {
-        output.writeUInt32(7, nextScheduleChangeTime_);
-      }
       if (pAFBKGLBGMC_ != 0) {
         output.writeUInt32(10, pAFBKGLBGMC_);
+      }
+      if (towerScheduleId_ != 0) {
+        output.writeUInt32(11, towerScheduleId_);
       }
       if (kFBNGDLLNAG_ != 0) {
         output.writeUInt32(12, kFBNGDLLNAG_);
       }
-      if (towerScheduleId_ != 0) {
-        output.writeUInt32(13, towerScheduleId_);
+      if (nextScheduleChangeTime_ != 0) {
+        output.writeUInt32(13, nextScheduleChangeTime_);
       }
-      if (isFinishedEntranceFloor_ != false) {
-        output.writeBool(14, isFinishedEntranceFloor_);
+      if (scheduleStartTime_ != 0) {
+        output.writeUInt32(14, scheduleStartTime_);
       }
       unknownFields.writeTo(output);
     }
@@ -318,9 +318,9 @@ public final class TowerBriefDataNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (scheduleStartTime_ != 0) {
+      if (isFinishedEntranceFloor_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, scheduleStartTime_);
+          .computeBoolSize(4, isFinishedEntranceFloor_);
       }
       if (bNJGIDCCPMF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -330,25 +330,25 @@ public final class TowerBriefDataNotifyOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, gJJENPIMCAB_);
       }
-      if (nextScheduleChangeTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, nextScheduleChangeTime_);
-      }
       if (pAFBKGLBGMC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, pAFBKGLBGMC_);
+      }
+      if (towerScheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, towerScheduleId_);
       }
       if (kFBNGDLLNAG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, kFBNGDLLNAG_);
       }
-      if (towerScheduleId_ != 0) {
+      if (nextScheduleChangeTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, towerScheduleId_);
+          .computeUInt32Size(13, nextScheduleChangeTime_);
       }
-      if (isFinishedEntranceFloor_ != false) {
+      if (scheduleStartTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isFinishedEntranceFloor_);
+          .computeUInt32Size(14, scheduleStartTime_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -695,7 +695,7 @@ public final class TowerBriefDataNotifyOuterClass {
 
       private int scheduleStartTime_ ;
       /**
-       * <code>uint32 schedule_start_time = 4;</code>
+       * <code>uint32 schedule_start_time = 14;</code>
        * @return The scheduleStartTime.
        */
       @java.lang.Override
@@ -703,7 +703,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return scheduleStartTime_;
       }
       /**
-       * <code>uint32 schedule_start_time = 4;</code>
+       * <code>uint32 schedule_start_time = 14;</code>
        * @param value The scheduleStartTime to set.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 schedule_start_time = 4;</code>
+       * <code>uint32 schedule_start_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleStartTime() {
@@ -788,7 +788,7 @@ public final class TowerBriefDataNotifyOuterClass {
 
       private int nextScheduleChangeTime_ ;
       /**
-       * <code>uint32 next_schedule_change_time = 7;</code>
+       * <code>uint32 next_schedule_change_time = 13;</code>
        * @return The nextScheduleChangeTime.
        */
       @java.lang.Override
@@ -796,7 +796,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return nextScheduleChangeTime_;
       }
       /**
-       * <code>uint32 next_schedule_change_time = 7;</code>
+       * <code>uint32 next_schedule_change_time = 13;</code>
        * @param value The nextScheduleChangeTime to set.
        * @return This builder for chaining.
        */
@@ -807,7 +807,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 next_schedule_change_time = 7;</code>
+       * <code>uint32 next_schedule_change_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextScheduleChangeTime() {
@@ -881,7 +881,7 @@ public final class TowerBriefDataNotifyOuterClass {
 
       private int towerScheduleId_ ;
       /**
-       * <code>uint32 tower_schedule_id = 13;</code>
+       * <code>uint32 tower_schedule_id = 11;</code>
        * @return The towerScheduleId.
        */
       @java.lang.Override
@@ -889,7 +889,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return towerScheduleId_;
       }
       /**
-       * <code>uint32 tower_schedule_id = 13;</code>
+       * <code>uint32 tower_schedule_id = 11;</code>
        * @param value The towerScheduleId to set.
        * @return This builder for chaining.
        */
@@ -900,7 +900,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 tower_schedule_id = 13;</code>
+       * <code>uint32 tower_schedule_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearTowerScheduleId() {
@@ -912,7 +912,7 @@ public final class TowerBriefDataNotifyOuterClass {
 
       private boolean isFinishedEntranceFloor_ ;
       /**
-       * <code>bool is_finished_entrance_floor = 14;</code>
+       * <code>bool is_finished_entrance_floor = 4;</code>
        * @return The isFinishedEntranceFloor.
        */
       @java.lang.Override
@@ -920,7 +920,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return isFinishedEntranceFloor_;
       }
       /**
-       * <code>bool is_finished_entrance_floor = 14;</code>
+       * <code>bool is_finished_entrance_floor = 4;</code>
        * @param value The isFinishedEntranceFloor to set.
        * @return This builder for chaining.
        */
@@ -931,7 +931,7 @@ public final class TowerBriefDataNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool is_finished_entrance_floor = 14;</code>
+       * <code>bool is_finished_entrance_floor = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinishedEntranceFloor() {
@@ -1008,12 +1008,12 @@ public final class TowerBriefDataNotifyOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\032TowerBriefDataNotify.proto\"\351\001\n\024TowerBr" +
-      "iefDataNotify\022\033\n\023schedule_start_time\030\004 \001" +
+      "iefDataNotify\022\033\n\023schedule_start_time\030\016 \001" +
       "(\r\022\023\n\013BNJGIDCCPMF\030\005 \001(\r\022\023\n\013GJJENPIMCAB\030\006" +
-      " \001(\r\022!\n\031next_schedule_change_time\030\007 \001(\r\022" +
+      " \001(\r\022!\n\031next_schedule_change_time\030\r \001(\r\022" +
       "\023\n\013PAFBKGLBGMC\030\n \001(\r\022\023\n\013KFBNGDLLNAG\030\014 \001(" +
-      "\r\022\031\n\021tower_schedule_id\030\r \001(\r\022\"\n\032is_finis" +
-      "hed_entrance_floor\030\016 \001(\010B;\n\031emu.grasscut" +
+      "\r\022\031\n\021tower_schedule_id\030\013 \001(\r\022\"\n\032is_finis" +
+      "hed_entrance_floor\030\004 \001(\010B;\n\031emu.grasscut" +
       "ter.net.protoB\036TowerBriefDataNotifyOuter" +
       "Classb\006proto3"
     };

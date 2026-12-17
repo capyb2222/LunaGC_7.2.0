@@ -19,23 +19,23 @@ public final class EvtBulletDeactiveNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 15;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>.Vector disappear_pos = 1;</code>
+     * <code>.Vector disappear_pos = 13;</code>
      * @return Whether the disappearPos field is set.
      */
     boolean hasDisappearPos();
     /**
-     * <code>.Vector disappear_pos = 1;</code>
+     * <code>.Vector disappear_pos = 13;</code>
      * @return The disappearPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDisappearPos();
     /**
-     * <code>.Vector disappear_pos = 1;</code>
+     * <code>.Vector disappear_pos = 13;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDisappearPosOrBuilder();
 
@@ -96,7 +96,13 @@ public final class EvtBulletDeactiveNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 10: {
+            case 72: {
+              int rawValue = input.readEnum();
+
+              forwardType_ = rawValue;
+              break;
+            }
+            case 106: {
               emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
               if (disappearPos_ != null) {
                 subBuilder = disappearPos_.toBuilder();
@@ -109,15 +115,9 @@ public final class EvtBulletDeactiveNotifyOuterClass {
 
               break;
             }
-            case 40: {
+            case 120: {
 
               entityId_ = input.readUInt32();
-              break;
-            }
-            case 72: {
-              int rawValue = input.readEnum();
-
-              forwardType_ = rawValue;
               break;
             }
             default: {
@@ -152,10 +152,10 @@ public final class EvtBulletDeactiveNotifyOuterClass {
               emu.grasscutter.net.proto.EvtBulletDeactiveNotifyOuterClass.EvtBulletDeactiveNotify.class, emu.grasscutter.net.proto.EvtBulletDeactiveNotifyOuterClass.EvtBulletDeactiveNotify.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 15;
     private int entityId_;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 15;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -163,10 +163,10 @@ public final class EvtBulletDeactiveNotifyOuterClass {
       return entityId_;
     }
 
-    public static final int DISAPPEAR_POS_FIELD_NUMBER = 1;
+    public static final int DISAPPEAR_POS_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector disappearPos_;
     /**
-     * <code>.Vector disappear_pos = 1;</code>
+     * <code>.Vector disappear_pos = 13;</code>
      * @return Whether the disappearPos field is set.
      */
     @java.lang.Override
@@ -174,7 +174,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
       return disappearPos_ != null;
     }
     /**
-     * <code>.Vector disappear_pos = 1;</code>
+     * <code>.Vector disappear_pos = 13;</code>
      * @return The disappearPos.
      */
     @java.lang.Override
@@ -182,7 +182,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
       return disappearPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : disappearPos_;
     }
     /**
-     * <code>.Vector disappear_pos = 1;</code>
+     * <code>.Vector disappear_pos = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDisappearPosOrBuilder() {
@@ -222,14 +222,14 @@ public final class EvtBulletDeactiveNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (disappearPos_ != null) {
-        output.writeMessage(1, getDisappearPos());
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
-      }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         output.writeEnum(9, forwardType_);
+      }
+      if (disappearPos_ != null) {
+        output.writeMessage(13, getDisappearPos());
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(15, entityId_);
       }
       unknownFields.writeTo(output);
     }
@@ -240,17 +240,17 @@ public final class EvtBulletDeactiveNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (disappearPos_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getDisappearPos());
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
-      }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(9, forwardType_);
+      }
+      if (disappearPos_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getDisappearPos());
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, entityId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -558,7 +558,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 15;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -566,7 +566,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 15;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -577,7 +577,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -591,14 +591,14 @@ public final class EvtBulletDeactiveNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> disappearPosBuilder_;
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        * @return Whether the disappearPos field is set.
        */
       public boolean hasDisappearPos() {
         return disappearPosBuilder_ != null || disappearPos_ != null;
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        * @return The disappearPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDisappearPos() {
@@ -609,7 +609,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        */
       public Builder setDisappearPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (disappearPosBuilder_ == null) {
@@ -625,7 +625,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        */
       public Builder setDisappearPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        */
       public Builder mergeDisappearPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (disappearPosBuilder_ == null) {
@@ -657,7 +657,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        */
       public Builder clearDisappearPos() {
         if (disappearPosBuilder_ == null) {
@@ -671,7 +671,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDisappearPosBuilder() {
         
@@ -679,7 +679,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         return getDisappearPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDisappearPosOrBuilder() {
         if (disappearPosBuilder_ != null) {
@@ -690,7 +690,7 @@ public final class EvtBulletDeactiveNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector disappear_pos = 1;</code>
+       * <code>.Vector disappear_pos = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -828,8 +828,8 @@ public final class EvtBulletDeactiveNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n\035EvtBulletDeactiveNotify.proto\032\021Forward" +
       "Type.proto\032\014Vector.proto\"p\n\027EvtBulletDea" +
-      "ctiveNotify\022\021\n\tentity_id\030\005 \001(\r\022\036\n\rdisapp" +
-      "ear_pos\030\001 \001(\0132\007.Vector\022\"\n\014forward_type\030\t" +
+      "ctiveNotify\022\021\n\tentity_id\030\017 \001(\r\022\036\n\rdisapp" +
+      "ear_pos\030\r \001(\0132\007.Vector\022\"\n\014forward_type\030\t" +
       " \001(\0162\014.ForwardTypeB>\n\031emu.grasscutter.ne" +
       "t.protoB!EvtBulletDeactiveNotifyOuterCla" +
       "ssb\006proto3"

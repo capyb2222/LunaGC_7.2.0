@@ -19,7 +19,7 @@ public final class DungeonWayPointActivateReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 way_point_id = 14;</code>
+     * <code>uint32 way_point_id = 10;</code>
      * @return The wayPointId.
      */
     int getWayPointId();
@@ -69,7 +69,7 @@ public final class DungeonWayPointActivateReqOuterClass {
             case 0:
               done = true;
               break;
-            case 112: {
+            case 80: {
 
               wayPointId_ = input.readUInt32();
               break;
@@ -106,10 +106,10 @@ public final class DungeonWayPointActivateReqOuterClass {
               emu.grasscutter.net.proto.DungeonWayPointActivateReqOuterClass.DungeonWayPointActivateReq.class, emu.grasscutter.net.proto.DungeonWayPointActivateReqOuterClass.DungeonWayPointActivateReq.Builder.class);
     }
 
-    public static final int WAY_POINT_ID_FIELD_NUMBER = 14;
+    public static final int WAY_POINT_ID_FIELD_NUMBER = 10;
     private int wayPointId_;
     /**
-     * <code>uint32 way_point_id = 14;</code>
+     * <code>uint32 way_point_id = 10;</code>
      * @return The wayPointId.
      */
     @java.lang.Override
@@ -132,7 +132,7 @@ public final class DungeonWayPointActivateReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (wayPointId_ != 0) {
-        output.writeUInt32(14, wayPointId_);
+        output.writeUInt32(10, wayPointId_);
       }
       unknownFields.writeTo(output);
     }
@@ -145,7 +145,7 @@ public final class DungeonWayPointActivateReqOuterClass {
       size = 0;
       if (wayPointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, wayPointId_);
+          .computeUInt32Size(10, wayPointId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -421,7 +421,7 @@ public final class DungeonWayPointActivateReqOuterClass {
 
       private int wayPointId_ ;
       /**
-       * <code>uint32 way_point_id = 14;</code>
+       * <code>uint32 way_point_id = 10;</code>
        * @return The wayPointId.
        */
       @java.lang.Override
@@ -429,7 +429,7 @@ public final class DungeonWayPointActivateReqOuterClass {
         return wayPointId_;
       }
       /**
-       * <code>uint32 way_point_id = 14;</code>
+       * <code>uint32 way_point_id = 10;</code>
        * @param value The wayPointId to set.
        * @return This builder for chaining.
        */
@@ -440,7 +440,7 @@ public final class DungeonWayPointActivateReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 way_point_id = 14;</code>
+       * <code>uint32 way_point_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearWayPointId() {
@@ -518,7 +518,7 @@ public final class DungeonWayPointActivateReqOuterClass {
     java.lang.String[] descriptorData = {
       "\n DungeonWayPointActivateReq.proto\"2\n\032Du" +
       "ngeonWayPointActivateReq\022\024\n\014way_point_id" +
-      "\030\016 \001(\rBA\n\031emu.grasscutter.net.protoB$Dun" +
+      "\030\n \001(\rBA\n\031emu.grasscutter.net.protoB$Dun" +
       "geonWayPointActivateReqOuterClassb\006proto" +
       "3"
     };

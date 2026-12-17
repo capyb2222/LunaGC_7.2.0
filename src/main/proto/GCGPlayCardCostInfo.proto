@@ -6,6 +6,6 @@ option java_outer_classname = "GCGPlayCardCostInfoOuterClass";
 import "NAOPGAHKGGG.proto";
 
 message GCGPlayCardCostInfo {
-	uint32 card_id = 15;
-	repeated NAOPGAHKGGG token_list = 13;
+	uint32 card_id = 11;
+	repeated NAOPGAHKGGG token_list = 3;
 }

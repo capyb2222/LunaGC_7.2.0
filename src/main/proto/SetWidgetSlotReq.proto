@@ -6,6 +6,6 @@ option java_outer_classname = "SetWidgetSlotReqOuterClass";
 import "WidgetSlotOp.proto";
 
 message SetWidgetSlotReq {
-	WidgetSlotOp op = 4;
-	uint32 material_id = 5;
+	WidgetSlotOp op = 8;
+	uint32 material_id = 14;
 }

@@ -9,6 +9,6 @@ message _HideAndSeekV4ActivityDetailInfo {
 	repeated uint32 KNDGADIAKME = 20002;
 	repeated BCMGBIKCCFB LINFLLHOJEE = 20000;
 	repeated uint32 BBKJJPHJADK = 20001;
-	bool LBCGNOOJDIC = 13;
+	bool LBCGNOOJDIC = 9;
 	repeated BCMGBIKCCFB EDECCPJFDAF = 20003;
 }

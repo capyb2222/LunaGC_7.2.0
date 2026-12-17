@@ -19,13 +19,13 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 difficulty = 10;</code>
+     * <code>uint32 difficulty = 3;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>uint32 BKLAKFGNCIH = 1;</code>
+     * <code>uint32 BKLAKFGNCIH = 50024;</code>
      * @return The bKLAKFGNCIH.
      */
     int getBKLAKFGNCIH();
@@ -43,19 +43,19 @@ public final class _TpsMercenariesSettleInfoOuterClass {
     int getKDLJHPGCKEK();
 
     /**
-     * <code>uint32 use_time = 13;</code>
+     * <code>uint32 use_time = 11;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_new_record = 11;</code>
+     * <code>bool is_new_record = 12;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -73,7 +73,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
     int getGADNKLEDPAK();
 
     /**
-     * <code>uint32 left_time = 3;</code>
+     * <code>uint32 left_time = 7;</code>
      * @return The leftTime.
      */
     int getLeftTime();
@@ -85,7 +85,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
     int getICLCODDOBDM();
 
     /**
-     * <code>bool ICBLEOKBPAJ = 9;</code>
+     * <code>bool ICBLEOKBPAJ = 13;</code>
      * @return The iCBLEOKBPAJ.
      */
     boolean getICBLEOKBPAJ();
@@ -97,23 +97,23 @@ public final class _TpsMercenariesSettleInfoOuterClass {
     float getNBFANLFNCCO();
 
     /**
-     * <code>uint32 score = 6;</code>
+     * <code>uint32 score = 4;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+     * <code>repeated uint32 FHINHGGMCEI = 6;</code>
      * @return A list containing the fHINHGGMCEI.
      */
     java.util.List<java.lang.Integer> getFHINHGGMCEIList();
     /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+     * <code>repeated uint32 FHINHGGMCEI = 6;</code>
      * @return The count of fHINHGGMCEI.
      */
     int getFHINHGGMCEICount();
     /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+     * <code>repeated uint32 FHINHGGMCEI = 6;</code>
      * @param index The index of the element to return.
      * @return The fHINHGGMCEI at the given index.
      */
@@ -168,10 +168,20 @@ public final class _TpsMercenariesSettleInfoOuterClass {
               break;
             case 8: {
 
-              bKLAKFGNCIH_ = input.readUInt32();
+              levelId_ = input.readUInt32();
               break;
             }
-            case 16: {
+            case 24: {
+
+              difficulty_ = input.readUInt32();
+              break;
+            }
+            case 32: {
+
+              score_ = input.readUInt32();
+              break;
+            }
+            case 48: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 fHINHGGMCEI_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -179,7 +189,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
               fHINHGGMCEI_.addInt(input.readUInt32());
               break;
             }
-            case 18: {
+            case 50: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -192,39 +202,24 @@ public final class _TpsMercenariesSettleInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 24: {
+            case 56: {
 
               leftTime_ = input.readUInt32();
               break;
             }
-            case 40: {
-
-              levelId_ = input.readUInt32();
-              break;
-            }
-            case 48: {
-
-              score_ = input.readUInt32();
-              break;
-            }
-            case 72: {
-
-              iCBLEOKBPAJ_ = input.readBool();
-              break;
-            }
-            case 80: {
-
-              difficulty_ = input.readUInt32();
-              break;
-            }
             case 88: {
+
+              useTime_ = input.readUInt32();
+              break;
+            }
+            case 96: {
 
               isNewRecord_ = input.readBool();
               break;
             }
             case 104: {
 
-              useTime_ = input.readUInt32();
+              iCBLEOKBPAJ_ = input.readBool();
               break;
             }
             case 160013: {
@@ -255,6 +250,11 @@ public final class _TpsMercenariesSettleInfoOuterClass {
             case 160056: {
 
               dLCKFLBGLPL_ = input.readUInt32();
+              break;
+            }
+            case 400192: {
+
+              bKLAKFGNCIH_ = input.readUInt32();
               break;
             }
             default: {
@@ -292,10 +292,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
               emu.grasscutter.net.proto._TpsMercenariesSettleInfoOuterClass._TpsMercenariesSettleInfo.class, emu.grasscutter.net.proto._TpsMercenariesSettleInfoOuterClass._TpsMercenariesSettleInfo.Builder.class);
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 10;
+    public static final int DIFFICULTY_FIELD_NUMBER = 3;
     private int difficulty_;
     /**
-     * <code>uint32 difficulty = 10;</code>
+     * <code>uint32 difficulty = 3;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -303,10 +303,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return difficulty_;
     }
 
-    public static final int BKLAKFGNCIH_FIELD_NUMBER = 1;
+    public static final int BKLAKFGNCIH_FIELD_NUMBER = 50024;
     private int bKLAKFGNCIH_;
     /**
-     * <code>uint32 BKLAKFGNCIH = 1;</code>
+     * <code>uint32 BKLAKFGNCIH = 50024;</code>
      * @return The bKLAKFGNCIH.
      */
     @java.lang.Override
@@ -336,10 +336,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return kDLJHPGCKEK_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 13;
+    public static final int USE_TIME_FIELD_NUMBER = 11;
     private int useTime_;
     /**
-     * <code>uint32 use_time = 13;</code>
+     * <code>uint32 use_time = 11;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -347,10 +347,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return useTime_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 5;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -358,10 +358,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return levelId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 11;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 12;
     private boolean isNewRecord_;
     /**
-     * <code>bool is_new_record = 11;</code>
+     * <code>bool is_new_record = 12;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -391,10 +391,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return gADNKLEDPAK_;
     }
 
-    public static final int LEFT_TIME_FIELD_NUMBER = 3;
+    public static final int LEFT_TIME_FIELD_NUMBER = 7;
     private int leftTime_;
     /**
-     * <code>uint32 left_time = 3;</code>
+     * <code>uint32 left_time = 7;</code>
      * @return The leftTime.
      */
     @java.lang.Override
@@ -413,10 +413,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return iCLCODDOBDM_;
     }
 
-    public static final int ICBLEOKBPAJ_FIELD_NUMBER = 9;
+    public static final int ICBLEOKBPAJ_FIELD_NUMBER = 13;
     private boolean iCBLEOKBPAJ_;
     /**
-     * <code>bool ICBLEOKBPAJ = 9;</code>
+     * <code>bool ICBLEOKBPAJ = 13;</code>
      * @return The iCBLEOKBPAJ.
      */
     @java.lang.Override
@@ -435,10 +435,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return nBFANLFNCCO_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 6;
+    public static final int SCORE_FIELD_NUMBER = 4;
     private int score_;
     /**
-     * <code>uint32 score = 6;</code>
+     * <code>uint32 score = 4;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -446,10 +446,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return score_;
     }
 
-    public static final int FHINHGGMCEI_FIELD_NUMBER = 2;
+    public static final int FHINHGGMCEI_FIELD_NUMBER = 6;
     private com.google.protobuf.Internal.IntList fHINHGGMCEI_;
     /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+     * <code>repeated uint32 FHINHGGMCEI = 6;</code>
      * @return A list containing the fHINHGGMCEI.
      */
     @java.lang.Override
@@ -458,14 +458,14 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       return fHINHGGMCEI_;
     }
     /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+     * <code>repeated uint32 FHINHGGMCEI = 6;</code>
      * @return The count of fHINHGGMCEI.
      */
     public int getFHINHGGMCEICount() {
       return fHINHGGMCEI_.size();
     }
     /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+     * <code>repeated uint32 FHINHGGMCEI = 6;</code>
      * @param index The index of the element to return.
      * @return The fHINHGGMCEI at the given index.
      */
@@ -489,36 +489,33 @@ public final class _TpsMercenariesSettleInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (bKLAKFGNCIH_ != 0) {
-        output.writeUInt32(1, bKLAKFGNCIH_);
+      if (levelId_ != 0) {
+        output.writeUInt32(1, levelId_);
+      }
+      if (difficulty_ != 0) {
+        output.writeUInt32(3, difficulty_);
+      }
+      if (score_ != 0) {
+        output.writeUInt32(4, score_);
       }
       if (getFHINHGGMCEIList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(fHINHGGMCEIMemoizedSerializedSize);
       }
       for (int i = 0; i < fHINHGGMCEI_.size(); i++) {
         output.writeUInt32NoTag(fHINHGGMCEI_.getInt(i));
       }
       if (leftTime_ != 0) {
-        output.writeUInt32(3, leftTime_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(5, levelId_);
-      }
-      if (score_ != 0) {
-        output.writeUInt32(6, score_);
-      }
-      if (iCBLEOKBPAJ_ != false) {
-        output.writeBool(9, iCBLEOKBPAJ_);
-      }
-      if (difficulty_ != 0) {
-        output.writeUInt32(10, difficulty_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(11, isNewRecord_);
+        output.writeUInt32(7, leftTime_);
       }
       if (useTime_ != 0) {
-        output.writeUInt32(13, useTime_);
+        output.writeUInt32(11, useTime_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(12, isNewRecord_);
+      }
+      if (iCBLEOKBPAJ_ != false) {
+        output.writeBool(13, iCBLEOKBPAJ_);
       }
       if (lCGFBJHGFHF_ != 0F) {
         output.writeFloat(20001, lCGFBJHGFHF_);
@@ -538,6 +535,9 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       if (dLCKFLBGLPL_ != 0) {
         output.writeUInt32(20007, dLCKFLBGLPL_);
       }
+      if (bKLAKFGNCIH_ != 0) {
+        output.writeUInt32(50024, bKLAKFGNCIH_);
+      }
       unknownFields.writeTo(output);
     }
 
@@ -547,9 +547,17 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (bKLAKFGNCIH_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, bKLAKFGNCIH_);
+          .computeUInt32Size(1, levelId_);
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, difficulty_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, score_);
       }
       {
         int dataSize = 0;
@@ -567,31 +575,19 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       }
       if (leftTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, leftTime_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, levelId_);
-      }
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, score_);
-      }
-      if (iCBLEOKBPAJ_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, iCBLEOKBPAJ_);
-      }
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, difficulty_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isNewRecord_);
+          .computeUInt32Size(7, leftTime_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, useTime_);
+          .computeUInt32Size(11, useTime_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isNewRecord_);
+      }
+      if (iCBLEOKBPAJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, iCBLEOKBPAJ_);
       }
       if (lCGFBJHGFHF_ != 0F) {
         size += com.google.protobuf.CodedOutputStream
@@ -616,6 +612,10 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       if (dLCKFLBGLPL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20007, dLCKFLBGLPL_);
+      }
+      if (bKLAKFGNCIH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(50024, bKLAKFGNCIH_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -1052,7 +1052,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 3;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -1060,7 +1060,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 3;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -1071,7 +1071,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -1083,7 +1083,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private int bKLAKFGNCIH_ ;
       /**
-       * <code>uint32 BKLAKFGNCIH = 1;</code>
+       * <code>uint32 BKLAKFGNCIH = 50024;</code>
        * @return The bKLAKFGNCIH.
        */
       @java.lang.Override
@@ -1091,7 +1091,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return bKLAKFGNCIH_;
       }
       /**
-       * <code>uint32 BKLAKFGNCIH = 1;</code>
+       * <code>uint32 BKLAKFGNCIH = 50024;</code>
        * @param value The bKLAKFGNCIH to set.
        * @return This builder for chaining.
        */
@@ -1102,7 +1102,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 BKLAKFGNCIH = 1;</code>
+       * <code>uint32 BKLAKFGNCIH = 50024;</code>
        * @return This builder for chaining.
        */
       public Builder clearBKLAKFGNCIH() {
@@ -1176,7 +1176,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 13;</code>
+       * <code>uint32 use_time = 11;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -1184,7 +1184,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 13;</code>
+       * <code>uint32 use_time = 11;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -1195,7 +1195,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 use_time = 13;</code>
+       * <code>uint32 use_time = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -1207,7 +1207,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1215,7 +1215,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 1;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1226,7 +1226,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1238,7 +1238,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 11;</code>
+       * <code>bool is_new_record = 12;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -1246,7 +1246,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 11;</code>
+       * <code>bool is_new_record = 12;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -1257,7 +1257,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new_record = 11;</code>
+       * <code>bool is_new_record = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -1331,7 +1331,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private int leftTime_ ;
       /**
-       * <code>uint32 left_time = 3;</code>
+       * <code>uint32 left_time = 7;</code>
        * @return The leftTime.
        */
       @java.lang.Override
@@ -1339,7 +1339,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return leftTime_;
       }
       /**
-       * <code>uint32 left_time = 3;</code>
+       * <code>uint32 left_time = 7;</code>
        * @param value The leftTime to set.
        * @return This builder for chaining.
        */
@@ -1350,7 +1350,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 left_time = 3;</code>
+       * <code>uint32 left_time = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLeftTime() {
@@ -1393,7 +1393,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private boolean iCBLEOKBPAJ_ ;
       /**
-       * <code>bool ICBLEOKBPAJ = 9;</code>
+       * <code>bool ICBLEOKBPAJ = 13;</code>
        * @return The iCBLEOKBPAJ.
        */
       @java.lang.Override
@@ -1401,7 +1401,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return iCBLEOKBPAJ_;
       }
       /**
-       * <code>bool ICBLEOKBPAJ = 9;</code>
+       * <code>bool ICBLEOKBPAJ = 13;</code>
        * @param value The iCBLEOKBPAJ to set.
        * @return This builder for chaining.
        */
@@ -1412,7 +1412,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool ICBLEOKBPAJ = 9;</code>
+       * <code>bool ICBLEOKBPAJ = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearICBLEOKBPAJ() {
@@ -1455,7 +1455,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 4;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -1463,7 +1463,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return score_;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 4;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -1474,7 +1474,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -1492,7 +1492,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+       * <code>repeated uint32 FHINHGGMCEI = 6;</code>
        * @return A list containing the fHINHGGMCEI.
        */
       public java.util.List<java.lang.Integer>
@@ -1501,14 +1501,14 @@ public final class _TpsMercenariesSettleInfoOuterClass {
                  java.util.Collections.unmodifiableList(fHINHGGMCEI_) : fHINHGGMCEI_;
       }
       /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+       * <code>repeated uint32 FHINHGGMCEI = 6;</code>
        * @return The count of fHINHGGMCEI.
        */
       public int getFHINHGGMCEICount() {
         return fHINHGGMCEI_.size();
       }
       /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+       * <code>repeated uint32 FHINHGGMCEI = 6;</code>
        * @param index The index of the element to return.
        * @return The fHINHGGMCEI at the given index.
        */
@@ -1516,7 +1516,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return fHINHGGMCEI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+       * <code>repeated uint32 FHINHGGMCEI = 6;</code>
        * @param index The index to set the value at.
        * @param value The fHINHGGMCEI to set.
        * @return This builder for chaining.
@@ -1529,7 +1529,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+       * <code>repeated uint32 FHINHGGMCEI = 6;</code>
        * @param value The fHINHGGMCEI to add.
        * @return This builder for chaining.
        */
@@ -1540,7 +1540,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+       * <code>repeated uint32 FHINHGGMCEI = 6;</code>
        * @param values The fHINHGGMCEI to add.
        * @return This builder for chaining.
        */
@@ -1553,7 +1553,7 @@ public final class _TpsMercenariesSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
+       * <code>repeated uint32 FHINHGGMCEI = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearFHINHGGMCEI() {
@@ -1629,18 +1629,18 @@ public final class _TpsMercenariesSettleInfoOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_TpsMercenariesSettleInfo.proto\"\325\002\n\031_T" +
-      "psMercenariesSettleInfo\022\022\n\ndifficulty\030\n " +
-      "\001(\r\022\023\n\013BKLAKFGNCIH\030\001 \001(\r\022\025\n\013DLCKFLBGLPL\030" +
-      "\247\234\001 \001(\r\022\025\n\013KDLJHPGCKEK\030\246\234\001 \001(\r\022\020\n\010use_ti" +
-      "me\030\r \001(\r\022\020\n\010level_id\030\005 \001(\r\022\025\n\ris_new_rec" +
-      "ord\030\013 \001(\010\022\025\n\013LCGFBJHGFHF\030\241\234\001 \001(\002\022\025\n\013GADN" +
-      "KLEDPAK\030\245\234\001 \001(\r\022\021\n\tleft_time\030\003 \001(\r\022\025\n\013IC" +
-      "LCODDOBDM\030\242\234\001 \001(\r\022\023\n\013ICBLEOKBPAJ\030\t \001(\010\022\025" +
-      "\n\013NBFANLFNCCO\030\243\234\001 \001(\002\022\r\n\005score\030\006 \001(\r\022\023\n\013" +
-      "FHINHGGMCEI\030\002 \003(\rB@\n\031emu.grasscutter.net" +
-      ".protoB#_TpsMercenariesSettleInfoOuterCl" +
-      "assb\006proto3"
+      "\n\037_TpsMercenariesSettleInfo.proto\"\327\002\n\031_T" +
+      "psMercenariesSettleInfo\022\022\n\ndifficulty\030\003 " +
+      "\001(\r\022\025\n\013BKLAKFGNCIH\030\350\206\003 \001(\r\022\025\n\013DLCKFLBGLP" +
+      "L\030\247\234\001 \001(\r\022\025\n\013KDLJHPGCKEK\030\246\234\001 \001(\r\022\020\n\010use_" +
+      "time\030\013 \001(\r\022\020\n\010level_id\030\001 \001(\r\022\025\n\ris_new_r" +
+      "ecord\030\014 \001(\010\022\025\n\013LCGFBJHGFHF\030\241\234\001 \001(\002\022\025\n\013GA" +
+      "DNKLEDPAK\030\245\234\001 \001(\r\022\021\n\tleft_time\030\007 \001(\r\022\025\n\013" +
+      "ICLCODDOBDM\030\242\234\001 \001(\r\022\023\n\013ICBLEOKBPAJ\030\r \001(\010" +
+      "\022\025\n\013NBFANLFNCCO\030\243\234\001 \001(\002\022\r\n\005score\030\004 \001(\r\022\023" +
+      "\n\013FHINHGGMCEI\030\006 \003(\rB@\n\031emu.grasscutter.n" +
+      "et.protoB#_TpsMercenariesSettleInfoOuter" +
+      "Classb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

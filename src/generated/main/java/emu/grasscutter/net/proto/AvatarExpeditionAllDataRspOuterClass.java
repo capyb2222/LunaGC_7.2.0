@@ -59,23 +59,23 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         long key);
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return A list containing the openExpeditionList.
      */
     java.util.List<java.lang.Integer> getOpenExpeditionListList();
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return The count of openExpeditionList.
      */
     int getOpenExpeditionListCount();
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @param index The index of the element to return.
      * @return The openExpeditionList at the given index.
      */
@@ -128,32 +128,6 @@ public final class AvatarExpeditionAllDataRspOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
-
-              retcode_ = input.readInt32();
-              break;
-            }
-            case 48: {
-              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
-                openExpeditionList_ = newIntList();
-                mutable_bitField0_ |= 0x00000002;
-              }
-              openExpeditionList_.addInt(input.readUInt32());
-              break;
-            }
-            case 50: {
-              int length = input.readRawVarint32();
-              int limit = input.pushLimit(length);
-              if (!((mutable_bitField0_ & 0x00000002) != 0) && input.getBytesUntilLimit() > 0) {
-                openExpeditionList_ = newIntList();
-                mutable_bitField0_ |= 0x00000002;
-              }
-              while (input.getBytesUntilLimit() > 0) {
-                openExpeditionList_.addInt(input.readUInt32());
-              }
-              input.popLimit(limit);
-              break;
-            }
             case 56: {
 
               expeditionCountLimit_ = input.readUInt32();
@@ -170,6 +144,32 @@ public final class AvatarExpeditionAllDataRspOuterClass {
                   ExpeditionInfoMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
               expeditionInfoMap_.getMutableMap().put(
                   expeditionInfoMap__.getKey(), expeditionInfoMap__.getValue());
+              break;
+            }
+            case 72: {
+              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
+                openExpeditionList_ = newIntList();
+                mutable_bitField0_ |= 0x00000002;
+              }
+              openExpeditionList_.addInt(input.readUInt32());
+              break;
+            }
+            case 74: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000002) != 0) && input.getBytesUntilLimit() > 0) {
+                openExpeditionList_ = newIntList();
+                mutable_bitField0_ |= 0x00000002;
+              }
+              while (input.getBytesUntilLimit() > 0) {
+                openExpeditionList_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
+              break;
+            }
+            case 112: {
+
+              retcode_ = input.readInt32();
               break;
             }
             default: {
@@ -311,10 +311,10 @@ public final class AvatarExpeditionAllDataRspOuterClass {
       return map.get(key);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 14;
     private int retcode_;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -322,10 +322,10 @@ public final class AvatarExpeditionAllDataRspOuterClass {
       return retcode_;
     }
 
-    public static final int OPEN_EXPEDITION_LIST_FIELD_NUMBER = 6;
+    public static final int OPEN_EXPEDITION_LIST_FIELD_NUMBER = 9;
     private com.google.protobuf.Internal.IntList openExpeditionList_;
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return A list containing the openExpeditionList.
      */
     @java.lang.Override
@@ -334,14 +334,14 @@ public final class AvatarExpeditionAllDataRspOuterClass {
       return openExpeditionList_;
     }
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return The count of openExpeditionList.
      */
     public int getOpenExpeditionListCount() {
       return openExpeditionList_.size();
     }
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @param index The index of the element to return.
      * @return The openExpeditionList at the given index.
      */
@@ -365,16 +365,6 @@ public final class AvatarExpeditionAllDataRspOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
-      }
-      if (getOpenExpeditionListList().size() > 0) {
-        output.writeUInt32NoTag(50);
-        output.writeUInt32NoTag(openExpeditionListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < openExpeditionList_.size(); i++) {
-        output.writeUInt32NoTag(openExpeditionList_.getInt(i));
-      }
       if (expeditionCountLimit_ != 0) {
         output.writeUInt32(7, expeditionCountLimit_);
       }
@@ -384,6 +374,16 @@ public final class AvatarExpeditionAllDataRspOuterClass {
           internalGetExpeditionInfoMap(),
           ExpeditionInfoMapDefaultEntryHolder.defaultEntry,
           8);
+      if (getOpenExpeditionListList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(openExpeditionListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < openExpeditionList_.size(); i++) {
+        output.writeUInt32NoTag(openExpeditionList_.getInt(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
+      }
       unknownFields.writeTo(output);
     }
 
@@ -393,9 +393,19 @@ public final class AvatarExpeditionAllDataRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (retcode_ != 0) {
+      if (expeditionCountLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
+          .computeUInt32Size(7, expeditionCountLimit_);
+      }
+      for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> entry
+           : internalGetExpeditionInfoMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
+        expeditionInfoMap__ = ExpeditionInfoMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .build();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(8, expeditionInfoMap__);
       }
       {
         int dataSize = 0;
@@ -411,19 +421,9 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         }
         openExpeditionListMemoizedSerializedSize = dataSize;
       }
-      if (expeditionCountLimit_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, expeditionCountLimit_);
-      }
-      for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> entry
-           : internalGetExpeditionInfoMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
-        expeditionInfoMap__ = ExpeditionInfoMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .build();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(8, expeditionInfoMap__);
+          .computeInt32Size(14, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -926,7 +926,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -934,7 +934,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -945,7 +945,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -963,7 +963,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @return A list containing the openExpeditionList.
        */
       public java.util.List<java.lang.Integer>
@@ -972,14 +972,14 @@ public final class AvatarExpeditionAllDataRspOuterClass {
                  java.util.Collections.unmodifiableList(openExpeditionList_) : openExpeditionList_;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @return The count of openExpeditionList.
        */
       public int getOpenExpeditionListCount() {
         return openExpeditionList_.size();
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param index The index of the element to return.
        * @return The openExpeditionList at the given index.
        */
@@ -987,7 +987,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         return openExpeditionList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The openExpeditionList to set.
        * @return This builder for chaining.
@@ -1000,7 +1000,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param value The openExpeditionList to add.
        * @return This builder for chaining.
        */
@@ -1011,7 +1011,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param values The openExpeditionList to add.
        * @return This builder for chaining.
        */
@@ -1024,7 +1024,7 @@ public final class AvatarExpeditionAllDataRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenExpeditionList() {
@@ -1110,8 +1110,8 @@ public final class AvatarExpeditionAllDataRspOuterClass {
       "ionAllDataRsp\022\036\n\026expedition_count_limit\030" +
       "\007 \001(\r\022O\n\023expedition_info_map\030\010 \003(\01322.Ava" +
       "tarExpeditionAllDataRsp.ExpeditionInfoMa" +
-      "pEntry\022\017\n\007retcode\030\004 \001(\005\022\034\n\024open_expediti" +
-      "on_list\030\006 \003(\r\032O\n\026ExpeditionInfoMapEntry\022" +
+      "pEntry\022\017\n\007retcode\030\016 \001(\005\022\034\n\024open_expediti" +
+      "on_list\030\t \003(\r\032O\n\026ExpeditionInfoMapEntry\022" +
       "\013\n\003key\030\001 \001(\004\022$\n\005value\030\002 \001(\0132\025.AvatarExpe" +
       "ditionInfo:\0028\001BA\n\031emu.grasscutter.net.pr" +
       "otoB$AvatarExpeditionAllDataRspOuterClas" +

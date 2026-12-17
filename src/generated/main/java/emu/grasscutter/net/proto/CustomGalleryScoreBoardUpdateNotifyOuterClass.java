@@ -19,23 +19,23 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gallery_id = 8;</code>
+     * <code>uint32 gallery_id = 12;</code>
      * @return The galleryId.
      */
     int getGalleryId();
 
     /**
-     * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+     * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
      * @return Whether the scoreBoard field is set.
      */
     boolean hasScoreBoard();
     /**
-     * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+     * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
      * @return The scoreBoard.
      */
     emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo getScoreBoard();
     /**
-     * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+     * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder getScoreBoardOrBuilder();
   }
@@ -84,12 +84,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 64: {
-
-              galleryId_ = input.readUInt32();
-              break;
-            }
-            case 98: {
+            case 10: {
               emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder subBuilder = null;
               if (scoreBoard_ != null) {
                 subBuilder = scoreBoard_.toBuilder();
@@ -100,6 +95,11 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
                 scoreBoard_ = subBuilder.buildPartial();
               }
 
+              break;
+            }
+            case 96: {
+
+              galleryId_ = input.readUInt32();
               break;
             }
             default: {
@@ -134,10 +134,10 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
               emu.grasscutter.net.proto.CustomGalleryScoreBoardUpdateNotifyOuterClass.CustomGalleryScoreBoardUpdateNotify.class, emu.grasscutter.net.proto.CustomGalleryScoreBoardUpdateNotifyOuterClass.CustomGalleryScoreBoardUpdateNotify.Builder.class);
     }
 
-    public static final int GALLERY_ID_FIELD_NUMBER = 8;
+    public static final int GALLERY_ID_FIELD_NUMBER = 12;
     private int galleryId_;
     /**
-     * <code>uint32 gallery_id = 8;</code>
+     * <code>uint32 gallery_id = 12;</code>
      * @return The galleryId.
      */
     @java.lang.Override
@@ -145,10 +145,10 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
       return galleryId_;
     }
 
-    public static final int SCORE_BOARD_FIELD_NUMBER = 12;
+    public static final int SCORE_BOARD_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo scoreBoard_;
     /**
-     * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+     * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
      * @return Whether the scoreBoard field is set.
      */
     @java.lang.Override
@@ -156,7 +156,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
       return scoreBoard_ != null;
     }
     /**
-     * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+     * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
      * @return The scoreBoard.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
       return scoreBoard_ == null ? emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.getDefaultInstance() : scoreBoard_;
     }
     /**
-     * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+     * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder getScoreBoardOrBuilder() {
@@ -185,11 +185,11 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (galleryId_ != 0) {
-        output.writeUInt32(8, galleryId_);
-      }
       if (scoreBoard_ != null) {
-        output.writeMessage(12, getScoreBoard());
+        output.writeMessage(1, getScoreBoard());
+      }
+      if (galleryId_ != 0) {
+        output.writeUInt32(12, galleryId_);
       }
       unknownFields.writeTo(output);
     }
@@ -200,13 +200,13 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (galleryId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, galleryId_);
-      }
       if (scoreBoard_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getScoreBoard());
+          .computeMessageSize(1, getScoreBoard());
+      }
+      if (galleryId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, galleryId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -505,7 +505,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
 
       private int galleryId_ ;
       /**
-       * <code>uint32 gallery_id = 8;</code>
+       * <code>uint32 gallery_id = 12;</code>
        * @return The galleryId.
        */
       @java.lang.Override
@@ -513,7 +513,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         return galleryId_;
       }
       /**
-       * <code>uint32 gallery_id = 8;</code>
+       * <code>uint32 gallery_id = 12;</code>
        * @param value The galleryId to set.
        * @return This builder for chaining.
        */
@@ -524,7 +524,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gallery_id = 8;</code>
+       * <code>uint32 gallery_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearGalleryId() {
@@ -538,14 +538,14 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder> scoreBoardBuilder_;
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        * @return Whether the scoreBoard field is set.
        */
       public boolean hasScoreBoard() {
         return scoreBoardBuilder_ != null || scoreBoard_ != null;
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        * @return The scoreBoard.
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo getScoreBoard() {
@@ -556,7 +556,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         }
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        */
       public Builder setScoreBoard(emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo value) {
         if (scoreBoardBuilder_ == null) {
@@ -572,7 +572,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        */
       public Builder setScoreBoard(
           emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder builderForValue) {
@@ -586,7 +586,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        */
       public Builder mergeScoreBoard(emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo value) {
         if (scoreBoardBuilder_ == null) {
@@ -604,7 +604,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        */
       public Builder clearScoreBoard() {
         if (scoreBoardBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder getScoreBoardBuilder() {
         
@@ -626,7 +626,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         return getScoreBoardFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder getScoreBoardOrBuilder() {
         if (scoreBoardBuilder_ != null) {
@@ -637,7 +637,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
         }
       }
       /**
-       * <code>.CustomGalleryScoreBoardInfo score_board = 12;</code>
+       * <code>.CustomGalleryScoreBoardInfo score_board = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder> 
@@ -722,7 +722,7 @@ public final class CustomGalleryScoreBoardUpdateNotifyOuterClass {
       "\n)CustomGalleryScoreBoardUpdateNotify.pr" +
       "oto\032!CustomGalleryScoreBoardInfo.proto\"l" +
       "\n#CustomGalleryScoreBoardUpdateNotify\022\022\n" +
-      "\ngallery_id\030\010 \001(\r\0221\n\013score_board\030\014 \001(\0132\034" +
+      "\ngallery_id\030\014 \001(\r\0221\n\013score_board\030\001 \001(\0132\034" +
       ".CustomGalleryScoreBoardInfoBJ\n\031emu.gras" +
       "scutter.net.protoB-CustomGalleryScoreBoa" +
       "rdUpdateNotifyOuterClassb\006proto3"

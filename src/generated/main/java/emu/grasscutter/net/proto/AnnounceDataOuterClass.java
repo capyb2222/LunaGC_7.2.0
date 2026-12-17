@@ -19,25 +19,25 @@ public final class AnnounceDataOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+     * <code>bool is_center_system_last_5_every_minutes = 4;</code>
      * @return The isCenterSystemLast5EveryMinutes.
      */
     boolean getIsCenterSystemLast5EveryMinutes();
 
     /**
-     * <code>uint32 end_time = 15;</code>
+     * <code>uint32 end_time = 13;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>uint32 begin_time = 4;</code>
+     * <code>uint32 begin_time = 8;</code>
      * @return The beginTime.
      */
     int getBeginTime();
 
     /**
-     * <code>uint32 center_system_frequency = 6;</code>
+     * <code>uint32 center_system_frequency = 9;</code>
      * @return The centerSystemFrequency.
      */
     int getCenterSystemFrequency();
@@ -49,7 +49,7 @@ public final class AnnounceDataOuterClass {
     int getCountDownFrequency();
 
     /**
-     * <code>uint32 config_id = 2;</code>
+     * <code>uint32 config_id = 6;</code>
      * @return The configId.
      */
     int getConfigId();
@@ -138,22 +138,22 @@ public final class AnnounceDataOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 32: {
 
               isCenterSystemLast5EveryMinutes_ = input.readBool();
               break;
             }
-            case 16: {
+            case 48: {
 
               configId_ = input.readUInt32();
               break;
             }
-            case 32: {
+            case 64: {
 
               beginTime_ = input.readUInt32();
               break;
             }
-            case 48: {
+            case 72: {
 
               centerSystemFrequency_ = input.readUInt32();
               break;
@@ -163,7 +163,7 @@ public final class AnnounceDataOuterClass {
               countDownFrequency_ = input.readUInt32();
               break;
             }
-            case 120: {
+            case 104: {
 
               endTime_ = input.readUInt32();
               break;
@@ -218,10 +218,10 @@ public final class AnnounceDataOuterClass {
               emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class, emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.Builder.class);
     }
 
-    public static final int IS_CENTER_SYSTEM_LAST_5_EVERY_MINUTES_FIELD_NUMBER = 1;
+    public static final int IS_CENTER_SYSTEM_LAST_5_EVERY_MINUTES_FIELD_NUMBER = 4;
     private boolean isCenterSystemLast5EveryMinutes_;
     /**
-     * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+     * <code>bool is_center_system_last_5_every_minutes = 4;</code>
      * @return The isCenterSystemLast5EveryMinutes.
      */
     @java.lang.Override
@@ -229,10 +229,10 @@ public final class AnnounceDataOuterClass {
       return isCenterSystemLast5EveryMinutes_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 15;
+    public static final int END_TIME_FIELD_NUMBER = 13;
     private int endTime_;
     /**
-     * <code>uint32 end_time = 15;</code>
+     * <code>uint32 end_time = 13;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -240,10 +240,10 @@ public final class AnnounceDataOuterClass {
       return endTime_;
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 4;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 8;
     private int beginTime_;
     /**
-     * <code>uint32 begin_time = 4;</code>
+     * <code>uint32 begin_time = 8;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -251,10 +251,10 @@ public final class AnnounceDataOuterClass {
       return beginTime_;
     }
 
-    public static final int CENTER_SYSTEM_FREQUENCY_FIELD_NUMBER = 6;
+    public static final int CENTER_SYSTEM_FREQUENCY_FIELD_NUMBER = 9;
     private int centerSystemFrequency_;
     /**
-     * <code>uint32 center_system_frequency = 6;</code>
+     * <code>uint32 center_system_frequency = 9;</code>
      * @return The centerSystemFrequency.
      */
     @java.lang.Override
@@ -273,10 +273,10 @@ public final class AnnounceDataOuterClass {
       return countDownFrequency_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 2;
+    public static final int CONFIG_ID_FIELD_NUMBER = 6;
     private int configId_;
     /**
-     * <code>uint32 config_id = 2;</code>
+     * <code>uint32 config_id = 6;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -413,22 +413,22 @@ public final class AnnounceDataOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isCenterSystemLast5EveryMinutes_ != false) {
-        output.writeBool(1, isCenterSystemLast5EveryMinutes_);
+        output.writeBool(4, isCenterSystemLast5EveryMinutes_);
       }
       if (configId_ != 0) {
-        output.writeUInt32(2, configId_);
+        output.writeUInt32(6, configId_);
       }
       if (beginTime_ != 0) {
-        output.writeUInt32(4, beginTime_);
+        output.writeUInt32(8, beginTime_);
       }
       if (centerSystemFrequency_ != 0) {
-        output.writeUInt32(6, centerSystemFrequency_);
+        output.writeUInt32(9, centerSystemFrequency_);
       }
       if (countDownFrequency_ != 0) {
         output.writeUInt32(11, countDownFrequency_);
       }
       if (endTime_ != 0) {
-        output.writeUInt32(15, endTime_);
+        output.writeUInt32(13, endTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eNGJGCGFMMM_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 50002, eNGJGCGFMMM_);
@@ -450,19 +450,19 @@ public final class AnnounceDataOuterClass {
       size = 0;
       if (isCenterSystemLast5EveryMinutes_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isCenterSystemLast5EveryMinutes_);
+          .computeBoolSize(4, isCenterSystemLast5EveryMinutes_);
       }
       if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, configId_);
+          .computeUInt32Size(6, configId_);
       }
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, beginTime_);
+          .computeUInt32Size(8, beginTime_);
       }
       if (centerSystemFrequency_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, centerSystemFrequency_);
+          .computeUInt32Size(9, centerSystemFrequency_);
       }
       if (countDownFrequency_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -470,7 +470,7 @@ public final class AnnounceDataOuterClass {
       }
       if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, endTime_);
+          .computeUInt32Size(13, endTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(eNGJGCGFMMM_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50002, eNGJGCGFMMM_);
@@ -839,7 +839,7 @@ public final class AnnounceDataOuterClass {
 
       private boolean isCenterSystemLast5EveryMinutes_ ;
       /**
-       * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+       * <code>bool is_center_system_last_5_every_minutes = 4;</code>
        * @return The isCenterSystemLast5EveryMinutes.
        */
       @java.lang.Override
@@ -847,7 +847,7 @@ public final class AnnounceDataOuterClass {
         return isCenterSystemLast5EveryMinutes_;
       }
       /**
-       * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+       * <code>bool is_center_system_last_5_every_minutes = 4;</code>
        * @param value The isCenterSystemLast5EveryMinutes to set.
        * @return This builder for chaining.
        */
@@ -858,7 +858,7 @@ public final class AnnounceDataOuterClass {
         return this;
       }
       /**
-       * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+       * <code>bool is_center_system_last_5_every_minutes = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsCenterSystemLast5EveryMinutes() {
@@ -870,7 +870,7 @@ public final class AnnounceDataOuterClass {
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 15;</code>
+       * <code>uint32 end_time = 13;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -878,7 +878,7 @@ public final class AnnounceDataOuterClass {
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 15;</code>
+       * <code>uint32 end_time = 13;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -889,7 +889,7 @@ public final class AnnounceDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 end_time = 15;</code>
+       * <code>uint32 end_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -901,7 +901,7 @@ public final class AnnounceDataOuterClass {
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 8;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -909,7 +909,7 @@ public final class AnnounceDataOuterClass {
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 8;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -920,7 +920,7 @@ public final class AnnounceDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -932,7 +932,7 @@ public final class AnnounceDataOuterClass {
 
       private int centerSystemFrequency_ ;
       /**
-       * <code>uint32 center_system_frequency = 6;</code>
+       * <code>uint32 center_system_frequency = 9;</code>
        * @return The centerSystemFrequency.
        */
       @java.lang.Override
@@ -940,7 +940,7 @@ public final class AnnounceDataOuterClass {
         return centerSystemFrequency_;
       }
       /**
-       * <code>uint32 center_system_frequency = 6;</code>
+       * <code>uint32 center_system_frequency = 9;</code>
        * @param value The centerSystemFrequency to set.
        * @return This builder for chaining.
        */
@@ -951,7 +951,7 @@ public final class AnnounceDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 center_system_frequency = 6;</code>
+       * <code>uint32 center_system_frequency = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCenterSystemFrequency() {
@@ -994,7 +994,7 @@ public final class AnnounceDataOuterClass {
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 6;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -1002,7 +1002,7 @@ public final class AnnounceDataOuterClass {
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 6;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -1013,7 +1013,7 @@ public final class AnnounceDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -1318,10 +1318,10 @@ public final class AnnounceDataOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\022AnnounceData.proto\"\372\001\n\014AnnounceData\022-\n" +
-      "%is_center_system_last_5_every_minutes\030\001" +
-      " \001(\010\022\020\n\010end_time\030\017 \001(\r\022\022\n\nbegin_time\030\004 \001" +
-      "(\r\022\037\n\027center_system_frequency\030\006 \001(\r\022\034\n\024c" +
-      "ount_down_frequency\030\013 \001(\r\022\021\n\tconfig_id\030\002" +
+      "%is_center_system_last_5_every_minutes\030\004" +
+      " \001(\010\022\020\n\010end_time\030\r \001(\r\022\022\n\nbegin_time\030\010 \001" +
+      "(\r\022\037\n\027center_system_frequency\030\t \001(\r\022\034\n\024c" +
+      "ount_down_frequency\030\013 \001(\r\022\021\n\tconfig_id\030\006" +
       " \001(\r\022\025\n\013ENGJGCGFMMM\030\322\206\003 \001(\t\022\025\n\013LHMGGPMCD" +
       "CN\030\323\206\003 \001(\t\022\025\n\013KFAGDOEAIPP\030\324\206\003 \001(\tB3\n\031emu" +
       ".grasscutter.net.protoB\026AnnounceDataOute" +

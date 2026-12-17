@@ -19,19 +19,19 @@ public final class _InvestigationMonsterConfigOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 3;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 monster_id = 5;</code>
+     * <code>uint32 monster_id = 1;</code>
      * @return The monsterId.
      */
     int getMonsterId();
 
     /**
-     * <code>uint32 group_id = 15;</code>
+     * <code>uint32 group_id = 4;</code>
      * @return The groupId.
      */
     int getGroupId();
@@ -81,17 +81,17 @@ public final class _InvestigationMonsterConfigOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
+            case 8: {
 
               monsterId_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 24: {
 
               sceneId_ = input.readUInt32();
               break;
             }
-            case 120: {
+            case 32: {
 
               groupId_ = input.readUInt32();
               break;
@@ -128,10 +128,10 @@ public final class _InvestigationMonsterConfigOuterClass {
               emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.class, emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 13;
+    public static final int SCENE_ID_FIELD_NUMBER = 3;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 3;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class _InvestigationMonsterConfigOuterClass {
       return sceneId_;
     }
 
-    public static final int MONSTER_ID_FIELD_NUMBER = 5;
+    public static final int MONSTER_ID_FIELD_NUMBER = 1;
     private int monsterId_;
     /**
-     * <code>uint32 monster_id = 5;</code>
+     * <code>uint32 monster_id = 1;</code>
      * @return The monsterId.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class _InvestigationMonsterConfigOuterClass {
       return monsterId_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 15;
+    public static final int GROUP_ID_FIELD_NUMBER = 4;
     private int groupId_;
     /**
-     * <code>uint32 group_id = 15;</code>
+     * <code>uint32 group_id = 4;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -176,13 +176,13 @@ public final class _InvestigationMonsterConfigOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (monsterId_ != 0) {
-        output.writeUInt32(5, monsterId_);
+        output.writeUInt32(1, monsterId_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(13, sceneId_);
+        output.writeUInt32(3, sceneId_);
       }
       if (groupId_ != 0) {
-        output.writeUInt32(15, groupId_);
+        output.writeUInt32(4, groupId_);
       }
       unknownFields.writeTo(output);
     }
@@ -195,15 +195,15 @@ public final class _InvestigationMonsterConfigOuterClass {
       size = 0;
       if (monsterId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, monsterId_);
+          .computeUInt32Size(1, monsterId_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, sceneId_);
+          .computeUInt32Size(3, sceneId_);
       }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, groupId_);
+          .computeUInt32Size(4, groupId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -499,7 +499,7 @@ public final class _InvestigationMonsterConfigOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 3;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class _InvestigationMonsterConfigOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 3;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class _InvestigationMonsterConfigOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -530,7 +530,7 @@ public final class _InvestigationMonsterConfigOuterClass {
 
       private int monsterId_ ;
       /**
-       * <code>uint32 monster_id = 5;</code>
+       * <code>uint32 monster_id = 1;</code>
        * @return The monsterId.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class _InvestigationMonsterConfigOuterClass {
         return monsterId_;
       }
       /**
-       * <code>uint32 monster_id = 5;</code>
+       * <code>uint32 monster_id = 1;</code>
        * @param value The monsterId to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class _InvestigationMonsterConfigOuterClass {
         return this;
       }
       /**
-       * <code>uint32 monster_id = 5;</code>
+       * <code>uint32 monster_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterId() {
@@ -561,7 +561,7 @@ public final class _InvestigationMonsterConfigOuterClass {
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 15;</code>
+       * <code>uint32 group_id = 4;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class _InvestigationMonsterConfigOuterClass {
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 15;</code>
+       * <code>uint32 group_id = 4;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -580,7 +580,7 @@ public final class _InvestigationMonsterConfigOuterClass {
         return this;
       }
       /**
-       * <code>uint32 group_id = 15;</code>
+       * <code>uint32 group_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -657,8 +657,8 @@ public final class _InvestigationMonsterConfigOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n!_InvestigationMonsterConfig.proto\"U\n\033_" +
-      "InvestigationMonsterConfig\022\020\n\010scene_id\030\r" +
-      " \001(\r\022\022\n\nmonster_id\030\005 \001(\r\022\020\n\010group_id\030\017 \001" +
+      "InvestigationMonsterConfig\022\020\n\010scene_id\030\003" +
+      " \001(\r\022\022\n\nmonster_id\030\001 \001(\r\022\020\n\010group_id\030\004 \001" +
       "(\rBB\n\031emu.grasscutter.net.protoB%_Invest" +
       "igationMonsterConfigOuterClassb\006proto3"
     };

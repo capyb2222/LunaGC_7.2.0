@@ -7,10 +7,10 @@ import "SceneReliquaryInfo.proto";
 import "SceneWeaponInfo.proto";
 
 message AvatarEquipChangeNotify {
-	uint32 item_id = 9;
-	uint64 equip_guid = 11;
-	uint64 avatar_guid = 10;
-	SceneReliquaryInfo reliquary = 8;
-	uint32 equip_type = 12;
-	SceneWeaponInfo weapon = 15;
+	uint32 item_id = 3;
+	uint64 equip_guid = 5;
+	uint64 avatar_guid = 14;
+	SceneReliquaryInfo reliquary = 10;
+	uint32 equip_type = 15;
+	SceneWeaponInfo weapon = 13;
 }

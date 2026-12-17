@@ -6,8 +6,8 @@ option java_outer_classname = "PersonalLineAllDataRspOuterClass";
 import "LockedPersonallineData.proto";
 
 message PersonalLineAllDataRsp {
-	int32 retcode = 5;
-	repeated LockedPersonallineData locked_personal_line_list = 4;
+	int32 retcode = 13;
+	repeated LockedPersonallineData locked_personal_line_list = 10;
 	repeated uint32 CLDEEBFDGDH = 50000;
 	uint32 cur_finished_daily_task_count = 7;
 	uint32 legendary_key_count = 2;

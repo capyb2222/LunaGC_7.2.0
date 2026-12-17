@@ -19,52 +19,52 @@ public final class ScenePlayerInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+     * <code>.OnlinePlayerInfo online_player_info = 2;</code>
      * @return Whether the onlinePlayerInfo field is set.
      */
     boolean hasOnlinePlayerInfo();
     /**
-     * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+     * <code>.OnlinePlayerInfo online_player_info = 2;</code>
      * @return The onlinePlayerInfo.
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getOnlinePlayerInfo();
     /**
-     * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+     * <code>.OnlinePlayerInfo online_player_info = 2;</code>
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getOnlinePlayerInfoOrBuilder();
 
     /**
-     * <code>uint32 peer_id = 6;</code>
+     * <code>uint32 peer_id = 14;</code>
      * @return The peerId.
      */
     int getPeerId();
 
     /**
-     * <code>uint32 uid = 9;</code>
+     * <code>uint32 uid = 12;</code>
      * @return The uid.
      */
     int getUid();
 
     /**
-     * <code>string name = 3;</code>
+     * <code>string name = 9;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
-     * <code>string name = 3;</code>
+     * <code>string name = 9;</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
         getNameBytes();
 
     /**
-     * <code>bool is_connected = 7;</code>
+     * <code>bool is_connected = 5;</code>
      * @return The isConnected.
      */
     boolean getIsConnected();
@@ -115,13 +115,7 @@ public final class ScenePlayerInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 26: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              name_ = s;
-              break;
-            }
-            case 34: {
+            case 18: {
               emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder subBuilder = null;
               if (onlinePlayerInfo_ != null) {
                 subBuilder = onlinePlayerInfo_.toBuilder();
@@ -134,24 +128,30 @@ public final class ScenePlayerInfoOuterClass {
 
               break;
             }
-            case 48: {
-
-              peerId_ = input.readUInt32();
-              break;
-            }
-            case 56: {
+            case 40: {
 
               isConnected_ = input.readBool();
               break;
             }
-            case 72: {
+            case 74: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              name_ = s;
+              break;
+            }
+            case 88: {
+
+              sceneId_ = input.readUInt32();
+              break;
+            }
+            case 96: {
 
               uid_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 112: {
 
-              sceneId_ = input.readUInt32();
+              peerId_ = input.readUInt32();
               break;
             }
             default: {
@@ -186,10 +186,10 @@ public final class ScenePlayerInfoOuterClass {
               emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 13;
+    public static final int SCENE_ID_FIELD_NUMBER = 11;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -197,10 +197,10 @@ public final class ScenePlayerInfoOuterClass {
       return sceneId_;
     }
 
-    public static final int ONLINE_PLAYER_INFO_FIELD_NUMBER = 4;
+    public static final int ONLINE_PLAYER_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo onlinePlayerInfo_;
     /**
-     * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+     * <code>.OnlinePlayerInfo online_player_info = 2;</code>
      * @return Whether the onlinePlayerInfo field is set.
      */
     @java.lang.Override
@@ -208,7 +208,7 @@ public final class ScenePlayerInfoOuterClass {
       return onlinePlayerInfo_ != null;
     }
     /**
-     * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+     * <code>.OnlinePlayerInfo online_player_info = 2;</code>
      * @return The onlinePlayerInfo.
      */
     @java.lang.Override
@@ -216,17 +216,17 @@ public final class ScenePlayerInfoOuterClass {
       return onlinePlayerInfo_ == null ? emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance() : onlinePlayerInfo_;
     }
     /**
-     * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+     * <code>.OnlinePlayerInfo online_player_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getOnlinePlayerInfoOrBuilder() {
       return getOnlinePlayerInfo();
     }
 
-    public static final int PEER_ID_FIELD_NUMBER = 6;
+    public static final int PEER_ID_FIELD_NUMBER = 14;
     private int peerId_;
     /**
-     * <code>uint32 peer_id = 6;</code>
+     * <code>uint32 peer_id = 14;</code>
      * @return The peerId.
      */
     @java.lang.Override
@@ -234,10 +234,10 @@ public final class ScenePlayerInfoOuterClass {
       return peerId_;
     }
 
-    public static final int UID_FIELD_NUMBER = 9;
+    public static final int UID_FIELD_NUMBER = 12;
     private int uid_;
     /**
-     * <code>uint32 uid = 9;</code>
+     * <code>uint32 uid = 12;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -245,10 +245,10 @@ public final class ScenePlayerInfoOuterClass {
       return uid_;
     }
 
-    public static final int NAME_FIELD_NUMBER = 3;
+    public static final int NAME_FIELD_NUMBER = 9;
     private volatile java.lang.Object name_;
     /**
-     * <code>string name = 3;</code>
+     * <code>string name = 9;</code>
      * @return The name.
      */
     @java.lang.Override
@@ -265,7 +265,7 @@ public final class ScenePlayerInfoOuterClass {
       }
     }
     /**
-     * <code>string name = 3;</code>
+     * <code>string name = 9;</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -283,10 +283,10 @@ public final class ScenePlayerInfoOuterClass {
       }
     }
 
-    public static final int IS_CONNECTED_FIELD_NUMBER = 7;
+    public static final int IS_CONNECTED_FIELD_NUMBER = 5;
     private boolean isConnected_;
     /**
-     * <code>bool is_connected = 7;</code>
+     * <code>bool is_connected = 5;</code>
      * @return The isConnected.
      */
     @java.lang.Override
@@ -308,23 +308,23 @@ public final class ScenePlayerInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
-      }
       if (onlinePlayerInfo_ != null) {
-        output.writeMessage(4, getOnlinePlayerInfo());
-      }
-      if (peerId_ != 0) {
-        output.writeUInt32(6, peerId_);
+        output.writeMessage(2, getOnlinePlayerInfo());
       }
       if (isConnected_ != false) {
-        output.writeBool(7, isConnected_);
+        output.writeBool(5, isConnected_);
       }
-      if (uid_ != 0) {
-        output.writeUInt32(9, uid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, name_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(13, sceneId_);
+        output.writeUInt32(11, sceneId_);
+      }
+      if (uid_ != 0) {
+        output.writeUInt32(12, uid_);
+      }
+      if (peerId_ != 0) {
+        output.writeUInt32(14, peerId_);
       }
       unknownFields.writeTo(output);
     }
@@ -335,28 +335,28 @@ public final class ScenePlayerInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
-      }
       if (onlinePlayerInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getOnlinePlayerInfo());
-      }
-      if (peerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, peerId_);
+          .computeMessageSize(2, getOnlinePlayerInfo());
       }
       if (isConnected_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isConnected_);
+          .computeBoolSize(5, isConnected_);
       }
-      if (uid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, uid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, name_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, sceneId_);
+          .computeUInt32Size(11, sceneId_);
+      }
+      if (uid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, uid_);
+      }
+      if (peerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, peerId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -697,7 +697,7 @@ public final class ScenePlayerInfoOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -705,7 +705,7 @@ public final class ScenePlayerInfoOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -716,7 +716,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -730,14 +730,14 @@ public final class ScenePlayerInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> onlinePlayerInfoBuilder_;
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        * @return Whether the onlinePlayerInfo field is set.
        */
       public boolean hasOnlinePlayerInfo() {
         return onlinePlayerInfoBuilder_ != null || onlinePlayerInfo_ != null;
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        * @return The onlinePlayerInfo.
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getOnlinePlayerInfo() {
@@ -748,7 +748,7 @@ public final class ScenePlayerInfoOuterClass {
         }
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        */
       public Builder setOnlinePlayerInfo(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (onlinePlayerInfoBuilder_ == null) {
@@ -764,7 +764,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        */
       public Builder setOnlinePlayerInfo(
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -778,7 +778,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        */
       public Builder mergeOnlinePlayerInfo(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (onlinePlayerInfoBuilder_ == null) {
@@ -796,7 +796,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        */
       public Builder clearOnlinePlayerInfo() {
         if (onlinePlayerInfoBuilder_ == null) {
@@ -810,7 +810,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder getOnlinePlayerInfoBuilder() {
         
@@ -818,7 +818,7 @@ public final class ScenePlayerInfoOuterClass {
         return getOnlinePlayerInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getOnlinePlayerInfoOrBuilder() {
         if (onlinePlayerInfoBuilder_ != null) {
@@ -829,7 +829,7 @@ public final class ScenePlayerInfoOuterClass {
         }
       }
       /**
-       * <code>.OnlinePlayerInfo online_player_info = 4;</code>
+       * <code>.OnlinePlayerInfo online_player_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
@@ -847,7 +847,7 @@ public final class ScenePlayerInfoOuterClass {
 
       private int peerId_ ;
       /**
-       * <code>uint32 peer_id = 6;</code>
+       * <code>uint32 peer_id = 14;</code>
        * @return The peerId.
        */
       @java.lang.Override
@@ -855,7 +855,7 @@ public final class ScenePlayerInfoOuterClass {
         return peerId_;
       }
       /**
-       * <code>uint32 peer_id = 6;</code>
+       * <code>uint32 peer_id = 14;</code>
        * @param value The peerId to set.
        * @return This builder for chaining.
        */
@@ -866,7 +866,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 peer_id = 6;</code>
+       * <code>uint32 peer_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPeerId() {
@@ -878,7 +878,7 @@ public final class ScenePlayerInfoOuterClass {
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 9;</code>
+       * <code>uint32 uid = 12;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -886,7 +886,7 @@ public final class ScenePlayerInfoOuterClass {
         return uid_;
       }
       /**
-       * <code>uint32 uid = 9;</code>
+       * <code>uint32 uid = 12;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -897,7 +897,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 uid = 9;</code>
+       * <code>uint32 uid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -909,7 +909,7 @@ public final class ScenePlayerInfoOuterClass {
 
       private java.lang.Object name_ = "";
       /**
-       * <code>string name = 3;</code>
+       * <code>string name = 9;</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -925,7 +925,7 @@ public final class ScenePlayerInfoOuterClass {
         }
       }
       /**
-       * <code>string name = 3;</code>
+       * <code>string name = 9;</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -942,7 +942,7 @@ public final class ScenePlayerInfoOuterClass {
         }
       }
       /**
-       * <code>string name = 3;</code>
+       * <code>string name = 9;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -957,7 +957,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>string name = 3;</code>
+       * <code>string name = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
@@ -967,7 +967,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>string name = 3;</code>
+       * <code>string name = 9;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -985,7 +985,7 @@ public final class ScenePlayerInfoOuterClass {
 
       private boolean isConnected_ ;
       /**
-       * <code>bool is_connected = 7;</code>
+       * <code>bool is_connected = 5;</code>
        * @return The isConnected.
        */
       @java.lang.Override
@@ -993,7 +993,7 @@ public final class ScenePlayerInfoOuterClass {
         return isConnected_;
       }
       /**
-       * <code>bool is_connected = 7;</code>
+       * <code>bool is_connected = 5;</code>
        * @param value The isConnected to set.
        * @return This builder for chaining.
        */
@@ -1004,7 +1004,7 @@ public final class ScenePlayerInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_connected = 7;</code>
+       * <code>bool is_connected = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsConnected() {
@@ -1082,9 +1082,9 @@ public final class ScenePlayerInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\025ScenePlayerInfo.proto\032\026OnlinePlayerInf" +
       "o.proto\"\224\001\n\017ScenePlayerInfo\022\020\n\010scene_id\030" +
-      "\r \001(\r\022-\n\022online_player_info\030\004 \001(\0132\021.Onli" +
-      "nePlayerInfo\022\017\n\007peer_id\030\006 \001(\r\022\013\n\003uid\030\t \001" +
-      "(\r\022\014\n\004name\030\003 \001(\t\022\024\n\014is_connected\030\007 \001(\010B6" +
+      "\013 \001(\r\022-\n\022online_player_info\030\002 \001(\0132\021.Onli" +
+      "nePlayerInfo\022\017\n\007peer_id\030\016 \001(\r\022\013\n\003uid\030\014 \001" +
+      "(\r\022\014\n\004name\030\t \001(\t\022\024\n\014is_connected\030\005 \001(\010B6" +
       "\n\031emu.grasscutter.net.protoB\031ScenePlayer" +
       "InfoOuterClassb\006proto3"
     };

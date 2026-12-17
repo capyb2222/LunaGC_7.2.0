@@ -19,13 +19,13 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 13;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 DPFLJBCLGDJ = 11;</code>
+     * <code>uint32 DPFLJBCLGDJ = 7;</code>
      * @return The dPFLJBCLGDJ.
      */
     int getDPFLJBCLGDJ();
@@ -37,7 +37,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
     int getUseTime();
 
     /**
-     * <code>bool is_new_record = 2;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -54,13 +54,13 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>uint32 item_num = 5;</code>
+     * <code>uint32 item_num = 10;</code>
      * @return The itemNum.
      */
     int getItemNum();
 
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -113,7 +113,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
               break;
             case 16: {
 
-              isNewRecord_ = input.readBool();
+              score_ = input.readUInt32();
               break;
             }
             case 32: {
@@ -122,14 +122,14 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
               reason_ = rawValue;
               break;
             }
-            case 40: {
-
-              itemNum_ = input.readUInt32();
-              break;
-            }
             case 56: {
 
-              levelId_ = input.readUInt32();
+              dPFLJBCLGDJ_ = input.readUInt32();
+              break;
+            }
+            case 64: {
+
+              isNewRecord_ = input.readBool();
               break;
             }
             case 72: {
@@ -137,14 +137,14 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
               useTime_ = input.readUInt32();
               break;
             }
-            case 88: {
+            case 80: {
 
-              dPFLJBCLGDJ_ = input.readUInt32();
+              itemNum_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 96: {
 
-              score_ = input.readUInt32();
+              levelId_ = input.readUInt32();
               break;
             }
             default: {
@@ -179,10 +179,10 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
               emu.grasscutter.net.proto._RankedMatchTrainSettleInfoOuterClass._RankedMatchTrainSettleInfo.class, emu.grasscutter.net.proto._RankedMatchTrainSettleInfoOuterClass._RankedMatchTrainSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 13;
+    public static final int SCORE_FIELD_NUMBER = 2;
     private int score_;
     /**
-     * <code>uint32 score = 13;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -190,10 +190,10 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
       return score_;
     }
 
-    public static final int DPFLJBCLGDJ_FIELD_NUMBER = 11;
+    public static final int DPFLJBCLGDJ_FIELD_NUMBER = 7;
     private int dPFLJBCLGDJ_;
     /**
-     * <code>uint32 DPFLJBCLGDJ = 11;</code>
+     * <code>uint32 DPFLJBCLGDJ = 7;</code>
      * @return The dPFLJBCLGDJ.
      */
     @java.lang.Override
@@ -212,10 +212,10 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
       return useTime_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 2;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
     private boolean isNewRecord_;
     /**
-     * <code>bool is_new_record = 2;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -242,10 +242,10 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int ITEM_NUM_FIELD_NUMBER = 5;
+    public static final int ITEM_NUM_FIELD_NUMBER = 10;
     private int itemNum_;
     /**
-     * <code>uint32 item_num = 5;</code>
+     * <code>uint32 item_num = 10;</code>
      * @return The itemNum.
      */
     @java.lang.Override
@@ -253,10 +253,10 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
       return itemNum_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 7;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -278,26 +278,26 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isNewRecord_ != false) {
-        output.writeBool(2, isNewRecord_);
+      if (score_ != 0) {
+        output.writeUInt32(2, score_);
       }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         output.writeEnum(4, reason_);
       }
-      if (itemNum_ != 0) {
-        output.writeUInt32(5, itemNum_);
+      if (dPFLJBCLGDJ_ != 0) {
+        output.writeUInt32(7, dPFLJBCLGDJ_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(7, levelId_);
+      if (isNewRecord_ != false) {
+        output.writeBool(8, isNewRecord_);
       }
       if (useTime_ != 0) {
         output.writeUInt32(9, useTime_);
       }
-      if (dPFLJBCLGDJ_ != 0) {
-        output.writeUInt32(11, dPFLJBCLGDJ_);
+      if (itemNum_ != 0) {
+        output.writeUInt32(10, itemNum_);
       }
-      if (score_ != 0) {
-        output.writeUInt32(13, score_);
+      if (levelId_ != 0) {
+        output.writeUInt32(12, levelId_);
       }
       unknownFields.writeTo(output);
     }
@@ -308,33 +308,33 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (isNewRecord_ != false) {
+      if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isNewRecord_);
+          .computeUInt32Size(2, score_);
       }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(4, reason_);
       }
-      if (itemNum_ != 0) {
+      if (dPFLJBCLGDJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, itemNum_);
+          .computeUInt32Size(7, dPFLJBCLGDJ_);
       }
-      if (levelId_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, levelId_);
+          .computeBoolSize(8, isNewRecord_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, useTime_);
       }
-      if (dPFLJBCLGDJ_ != 0) {
+      if (itemNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, dPFLJBCLGDJ_);
+          .computeUInt32Size(10, itemNum_);
       }
-      if (score_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, score_);
+          .computeUInt32Size(12, levelId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -670,7 +670,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 13;</code>
+       * <code>uint32 score = 2;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -678,7 +678,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return score_;
       }
       /**
-       * <code>uint32 score = 13;</code>
+       * <code>uint32 score = 2;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -689,7 +689,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 score = 13;</code>
+       * <code>uint32 score = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -701,7 +701,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
 
       private int dPFLJBCLGDJ_ ;
       /**
-       * <code>uint32 DPFLJBCLGDJ = 11;</code>
+       * <code>uint32 DPFLJBCLGDJ = 7;</code>
        * @return The dPFLJBCLGDJ.
        */
       @java.lang.Override
@@ -709,7 +709,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return dPFLJBCLGDJ_;
       }
       /**
-       * <code>uint32 DPFLJBCLGDJ = 11;</code>
+       * <code>uint32 DPFLJBCLGDJ = 7;</code>
        * @param value The dPFLJBCLGDJ to set.
        * @return This builder for chaining.
        */
@@ -720,7 +720,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 DPFLJBCLGDJ = 11;</code>
+       * <code>uint32 DPFLJBCLGDJ = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearDPFLJBCLGDJ() {
@@ -763,7 +763,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 8;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -782,7 +782,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -848,7 +848,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
 
       private int itemNum_ ;
       /**
-       * <code>uint32 item_num = 5;</code>
+       * <code>uint32 item_num = 10;</code>
        * @return The itemNum.
        */
       @java.lang.Override
@@ -856,7 +856,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return itemNum_;
       }
       /**
-       * <code>uint32 item_num = 5;</code>
+       * <code>uint32 item_num = 10;</code>
        * @param value The itemNum to set.
        * @return This builder for chaining.
        */
@@ -867,7 +867,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 item_num = 5;</code>
+       * <code>uint32 item_num = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemNum() {
@@ -879,7 +879,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -887,7 +887,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 12;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -898,7 +898,7 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -976,10 +976,10 @@ public final class _RankedMatchTrainSettleInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n!_RankedMatchTrainSettleInfo.proto\032\027Gal" +
       "leryStopReason.proto\"\262\001\n\033_RankedMatchTra" +
-      "inSettleInfo\022\r\n\005score\030\r \001(\r\022\023\n\013DPFLJBCLG" +
-      "DJ\030\013 \001(\r\022\020\n\010use_time\030\t \001(\r\022\025\n\ris_new_rec" +
-      "ord\030\002 \001(\010\022\"\n\006reason\030\004 \001(\0162\022.GalleryStopR" +
-      "eason\022\020\n\010item_num\030\005 \001(\r\022\020\n\010level_id\030\007 \001(" +
+      "inSettleInfo\022\r\n\005score\030\002 \001(\r\022\023\n\013DPFLJBCLG" +
+      "DJ\030\007 \001(\r\022\020\n\010use_time\030\t \001(\r\022\025\n\ris_new_rec" +
+      "ord\030\010 \001(\010\022\"\n\006reason\030\004 \001(\0162\022.GalleryStopR" +
+      "eason\022\020\n\010item_num\030\n \001(\r\022\020\n\010level_id\030\014 \001(" +
       "\rBB\n\031emu.grasscutter.net.protoB%_RankedM" +
       "atchTrainSettleInfoOuterClassb\006proto3"
     };

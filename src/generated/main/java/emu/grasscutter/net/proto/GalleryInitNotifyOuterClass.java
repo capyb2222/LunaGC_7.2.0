@@ -19,13 +19,13 @@ public final class GalleryInitNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gallery_id = 5;</code>
+     * <code>uint32 gallery_id = 9;</code>
      * @return The galleryId.
      */
     int getGalleryId();
 
     /**
-     * <code>uint64 MMFADIGLADG = 15;</code>
+     * <code>uint64 MMFADIGLADG = 10;</code>
      * @return The mMFADIGLADG.
      */
     long getMMFADIGLADG();
@@ -75,12 +75,12 @@ public final class GalleryInitNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
+            case 72: {
 
               galleryId_ = input.readUInt32();
               break;
             }
-            case 120: {
+            case 80: {
 
               mMFADIGLADG_ = input.readUInt64();
               break;
@@ -117,10 +117,10 @@ public final class GalleryInitNotifyOuterClass {
               emu.grasscutter.net.proto.GalleryInitNotifyOuterClass.GalleryInitNotify.class, emu.grasscutter.net.proto.GalleryInitNotifyOuterClass.GalleryInitNotify.Builder.class);
     }
 
-    public static final int GALLERY_ID_FIELD_NUMBER = 5;
+    public static final int GALLERY_ID_FIELD_NUMBER = 9;
     private int galleryId_;
     /**
-     * <code>uint32 gallery_id = 5;</code>
+     * <code>uint32 gallery_id = 9;</code>
      * @return The galleryId.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class GalleryInitNotifyOuterClass {
       return galleryId_;
     }
 
-    public static final int MMFADIGLADG_FIELD_NUMBER = 15;
+    public static final int MMFADIGLADG_FIELD_NUMBER = 10;
     private long mMFADIGLADG_;
     /**
-     * <code>uint64 MMFADIGLADG = 15;</code>
+     * <code>uint64 MMFADIGLADG = 10;</code>
      * @return The mMFADIGLADG.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class GalleryInitNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (galleryId_ != 0) {
-        output.writeUInt32(5, galleryId_);
+        output.writeUInt32(9, galleryId_);
       }
       if (mMFADIGLADG_ != 0L) {
-        output.writeUInt64(15, mMFADIGLADG_);
+        output.writeUInt64(10, mMFADIGLADG_);
       }
       unknownFields.writeTo(output);
     }
@@ -170,11 +170,11 @@ public final class GalleryInitNotifyOuterClass {
       size = 0;
       if (galleryId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, galleryId_);
+          .computeUInt32Size(9, galleryId_);
       }
       if (mMFADIGLADG_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, mMFADIGLADG_);
+          .computeUInt64Size(10, mMFADIGLADG_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -461,7 +461,7 @@ public final class GalleryInitNotifyOuterClass {
 
       private int galleryId_ ;
       /**
-       * <code>uint32 gallery_id = 5;</code>
+       * <code>uint32 gallery_id = 9;</code>
        * @return The galleryId.
        */
       @java.lang.Override
@@ -469,7 +469,7 @@ public final class GalleryInitNotifyOuterClass {
         return galleryId_;
       }
       /**
-       * <code>uint32 gallery_id = 5;</code>
+       * <code>uint32 gallery_id = 9;</code>
        * @param value The galleryId to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class GalleryInitNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gallery_id = 5;</code>
+       * <code>uint32 gallery_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearGalleryId() {
@@ -492,7 +492,7 @@ public final class GalleryInitNotifyOuterClass {
 
       private long mMFADIGLADG_ ;
       /**
-       * <code>uint64 MMFADIGLADG = 15;</code>
+       * <code>uint64 MMFADIGLADG = 10;</code>
        * @return The mMFADIGLADG.
        */
       @java.lang.Override
@@ -500,7 +500,7 @@ public final class GalleryInitNotifyOuterClass {
         return mMFADIGLADG_;
       }
       /**
-       * <code>uint64 MMFADIGLADG = 15;</code>
+       * <code>uint64 MMFADIGLADG = 10;</code>
        * @param value The mMFADIGLADG to set.
        * @return This builder for chaining.
        */
@@ -511,7 +511,7 @@ public final class GalleryInitNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint64 MMFADIGLADG = 15;</code>
+       * <code>uint64 MMFADIGLADG = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearMMFADIGLADG() {
@@ -588,8 +588,8 @@ public final class GalleryInitNotifyOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027GalleryInitNotify.proto\"<\n\021GalleryInit" +
-      "Notify\022\022\n\ngallery_id\030\005 \001(\r\022\023\n\013MMFADIGLAD" +
-      "G\030\017 \001(\004B8\n\031emu.grasscutter.net.protoB\033Ga" +
+      "Notify\022\022\n\ngallery_id\030\t \001(\r\022\023\n\013MMFADIGLAD" +
+      "G\030\n \001(\004B8\n\031emu.grasscutter.net.protoB\033Ga" +
       "lleryInitNotifyOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -19,43 +19,43 @@ public final class ForgeQueueDataOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 total_finish_timestamp = 20003;</code>
+     * <code>uint32 total_finish_timestamp = 10;</code>
      * @return The totalFinishTimestamp.
      */
     int getTotalFinishTimestamp();
 
     /**
-     * <code>uint32 forge_id = 2;</code>
+     * <code>uint32 forge_id = 15;</code>
      * @return The forgeId.
      */
     int getForgeId();
 
     /**
-     * <code>uint32 next_finish_timestamp = 20000;</code>
+     * <code>uint32 next_finish_timestamp = 9;</code>
      * @return The nextFinishTimestamp.
      */
     int getNextFinishTimestamp();
 
     /**
-     * <code>uint32 finish_count = 3;</code>
+     * <code>uint32 finish_count = 13;</code>
      * @return The finishCount.
      */
     int getFinishCount();
 
     /**
-     * <code>uint32 queue_id = 20002;</code>
+     * <code>uint32 queue_id = 7;</code>
      * @return The queueId.
      */
     int getQueueId();
 
     /**
-     * <code>uint32 unfinish_count = 20001;</code>
+     * <code>uint32 unfinish_count = 14;</code>
      * @return The unfinishCount.
      */
     int getUnfinishCount();
 
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 4;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -105,39 +105,39 @@ public final class ForgeQueueDataOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-
-              forgeId_ = input.readUInt32();
-              break;
-            }
-            case 24: {
-
-              finishCount_ = input.readUInt32();
-              break;
-            }
-            case 72: {
+            case 32: {
 
               avatarId_ = input.readUInt32();
               break;
             }
-            case 160000: {
-
-              nextFinishTimestamp_ = input.readUInt32();
-              break;
-            }
-            case 160008: {
-
-              unfinishCount_ = input.readUInt32();
-              break;
-            }
-            case 160016: {
+            case 56: {
 
               queueId_ = input.readUInt32();
               break;
             }
-            case 160024: {
+            case 72: {
+
+              nextFinishTimestamp_ = input.readUInt32();
+              break;
+            }
+            case 80: {
 
               totalFinishTimestamp_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              finishCount_ = input.readUInt32();
+              break;
+            }
+            case 112: {
+
+              unfinishCount_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              forgeId_ = input.readUInt32();
               break;
             }
             default: {
@@ -172,10 +172,10 @@ public final class ForgeQueueDataOuterClass {
               emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData.class, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData.Builder.class);
     }
 
-    public static final int TOTAL_FINISH_TIMESTAMP_FIELD_NUMBER = 20003;
+    public static final int TOTAL_FINISH_TIMESTAMP_FIELD_NUMBER = 10;
     private int totalFinishTimestamp_;
     /**
-     * <code>uint32 total_finish_timestamp = 20003;</code>
+     * <code>uint32 total_finish_timestamp = 10;</code>
      * @return The totalFinishTimestamp.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class ForgeQueueDataOuterClass {
       return totalFinishTimestamp_;
     }
 
-    public static final int FORGE_ID_FIELD_NUMBER = 2;
+    public static final int FORGE_ID_FIELD_NUMBER = 15;
     private int forgeId_;
     /**
-     * <code>uint32 forge_id = 2;</code>
+     * <code>uint32 forge_id = 15;</code>
      * @return The forgeId.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class ForgeQueueDataOuterClass {
       return forgeId_;
     }
 
-    public static final int NEXT_FINISH_TIMESTAMP_FIELD_NUMBER = 20000;
+    public static final int NEXT_FINISH_TIMESTAMP_FIELD_NUMBER = 9;
     private int nextFinishTimestamp_;
     /**
-     * <code>uint32 next_finish_timestamp = 20000;</code>
+     * <code>uint32 next_finish_timestamp = 9;</code>
      * @return The nextFinishTimestamp.
      */
     @java.lang.Override
@@ -205,10 +205,10 @@ public final class ForgeQueueDataOuterClass {
       return nextFinishTimestamp_;
     }
 
-    public static final int FINISH_COUNT_FIELD_NUMBER = 3;
+    public static final int FINISH_COUNT_FIELD_NUMBER = 13;
     private int finishCount_;
     /**
-     * <code>uint32 finish_count = 3;</code>
+     * <code>uint32 finish_count = 13;</code>
      * @return The finishCount.
      */
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class ForgeQueueDataOuterClass {
       return finishCount_;
     }
 
-    public static final int QUEUE_ID_FIELD_NUMBER = 20002;
+    public static final int QUEUE_ID_FIELD_NUMBER = 7;
     private int queueId_;
     /**
-     * <code>uint32 queue_id = 20002;</code>
+     * <code>uint32 queue_id = 7;</code>
      * @return The queueId.
      */
     @java.lang.Override
@@ -227,10 +227,10 @@ public final class ForgeQueueDataOuterClass {
       return queueId_;
     }
 
-    public static final int UNFINISH_COUNT_FIELD_NUMBER = 20001;
+    public static final int UNFINISH_COUNT_FIELD_NUMBER = 14;
     private int unfinishCount_;
     /**
-     * <code>uint32 unfinish_count = 20001;</code>
+     * <code>uint32 unfinish_count = 14;</code>
      * @return The unfinishCount.
      */
     @java.lang.Override
@@ -238,10 +238,10 @@ public final class ForgeQueueDataOuterClass {
       return unfinishCount_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 9;
+    public static final int AVATAR_ID_FIELD_NUMBER = 4;
     private int avatarId_;
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 4;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -263,26 +263,26 @@ public final class ForgeQueueDataOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (forgeId_ != 0) {
-        output.writeUInt32(2, forgeId_);
-      }
-      if (finishCount_ != 0) {
-        output.writeUInt32(3, finishCount_);
-      }
       if (avatarId_ != 0) {
-        output.writeUInt32(9, avatarId_);
-      }
-      if (nextFinishTimestamp_ != 0) {
-        output.writeUInt32(20000, nextFinishTimestamp_);
-      }
-      if (unfinishCount_ != 0) {
-        output.writeUInt32(20001, unfinishCount_);
+        output.writeUInt32(4, avatarId_);
       }
       if (queueId_ != 0) {
-        output.writeUInt32(20002, queueId_);
+        output.writeUInt32(7, queueId_);
+      }
+      if (nextFinishTimestamp_ != 0) {
+        output.writeUInt32(9, nextFinishTimestamp_);
       }
       if (totalFinishTimestamp_ != 0) {
-        output.writeUInt32(20003, totalFinishTimestamp_);
+        output.writeUInt32(10, totalFinishTimestamp_);
+      }
+      if (finishCount_ != 0) {
+        output.writeUInt32(13, finishCount_);
+      }
+      if (unfinishCount_ != 0) {
+        output.writeUInt32(14, unfinishCount_);
+      }
+      if (forgeId_ != 0) {
+        output.writeUInt32(15, forgeId_);
       }
       unknownFields.writeTo(output);
     }
@@ -293,33 +293,33 @@ public final class ForgeQueueDataOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (forgeId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, forgeId_);
-      }
-      if (finishCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, finishCount_);
-      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, avatarId_);
-      }
-      if (nextFinishTimestamp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, nextFinishTimestamp_);
-      }
-      if (unfinishCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, unfinishCount_);
+          .computeUInt32Size(4, avatarId_);
       }
       if (queueId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, queueId_);
+          .computeUInt32Size(7, queueId_);
+      }
+      if (nextFinishTimestamp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, nextFinishTimestamp_);
       }
       if (totalFinishTimestamp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, totalFinishTimestamp_);
+          .computeUInt32Size(10, totalFinishTimestamp_);
+      }
+      if (finishCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, finishCount_);
+      }
+      if (unfinishCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, unfinishCount_);
+      }
+      if (forgeId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, forgeId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -655,7 +655,7 @@ public final class ForgeQueueDataOuterClass {
 
       private int totalFinishTimestamp_ ;
       /**
-       * <code>uint32 total_finish_timestamp = 20003;</code>
+       * <code>uint32 total_finish_timestamp = 10;</code>
        * @return The totalFinishTimestamp.
        */
       @java.lang.Override
@@ -663,7 +663,7 @@ public final class ForgeQueueDataOuterClass {
         return totalFinishTimestamp_;
       }
       /**
-       * <code>uint32 total_finish_timestamp = 20003;</code>
+       * <code>uint32 total_finish_timestamp = 10;</code>
        * @param value The totalFinishTimestamp to set.
        * @return This builder for chaining.
        */
@@ -674,7 +674,7 @@ public final class ForgeQueueDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 total_finish_timestamp = 20003;</code>
+       * <code>uint32 total_finish_timestamp = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalFinishTimestamp() {
@@ -686,7 +686,7 @@ public final class ForgeQueueDataOuterClass {
 
       private int forgeId_ ;
       /**
-       * <code>uint32 forge_id = 2;</code>
+       * <code>uint32 forge_id = 15;</code>
        * @return The forgeId.
        */
       @java.lang.Override
@@ -694,7 +694,7 @@ public final class ForgeQueueDataOuterClass {
         return forgeId_;
       }
       /**
-       * <code>uint32 forge_id = 2;</code>
+       * <code>uint32 forge_id = 15;</code>
        * @param value The forgeId to set.
        * @return This builder for chaining.
        */
@@ -705,7 +705,7 @@ public final class ForgeQueueDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 forge_id = 2;</code>
+       * <code>uint32 forge_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearForgeId() {
@@ -717,7 +717,7 @@ public final class ForgeQueueDataOuterClass {
 
       private int nextFinishTimestamp_ ;
       /**
-       * <code>uint32 next_finish_timestamp = 20000;</code>
+       * <code>uint32 next_finish_timestamp = 9;</code>
        * @return The nextFinishTimestamp.
        */
       @java.lang.Override
@@ -725,7 +725,7 @@ public final class ForgeQueueDataOuterClass {
         return nextFinishTimestamp_;
       }
       /**
-       * <code>uint32 next_finish_timestamp = 20000;</code>
+       * <code>uint32 next_finish_timestamp = 9;</code>
        * @param value The nextFinishTimestamp to set.
        * @return This builder for chaining.
        */
@@ -736,7 +736,7 @@ public final class ForgeQueueDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 next_finish_timestamp = 20000;</code>
+       * <code>uint32 next_finish_timestamp = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextFinishTimestamp() {
@@ -748,7 +748,7 @@ public final class ForgeQueueDataOuterClass {
 
       private int finishCount_ ;
       /**
-       * <code>uint32 finish_count = 3;</code>
+       * <code>uint32 finish_count = 13;</code>
        * @return The finishCount.
        */
       @java.lang.Override
@@ -756,7 +756,7 @@ public final class ForgeQueueDataOuterClass {
         return finishCount_;
       }
       /**
-       * <code>uint32 finish_count = 3;</code>
+       * <code>uint32 finish_count = 13;</code>
        * @param value The finishCount to set.
        * @return This builder for chaining.
        */
@@ -767,7 +767,7 @@ public final class ForgeQueueDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 finish_count = 3;</code>
+       * <code>uint32 finish_count = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishCount() {
@@ -779,7 +779,7 @@ public final class ForgeQueueDataOuterClass {
 
       private int queueId_ ;
       /**
-       * <code>uint32 queue_id = 20002;</code>
+       * <code>uint32 queue_id = 7;</code>
        * @return The queueId.
        */
       @java.lang.Override
@@ -787,7 +787,7 @@ public final class ForgeQueueDataOuterClass {
         return queueId_;
       }
       /**
-       * <code>uint32 queue_id = 20002;</code>
+       * <code>uint32 queue_id = 7;</code>
        * @param value The queueId to set.
        * @return This builder for chaining.
        */
@@ -798,7 +798,7 @@ public final class ForgeQueueDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 queue_id = 20002;</code>
+       * <code>uint32 queue_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearQueueId() {
@@ -810,7 +810,7 @@ public final class ForgeQueueDataOuterClass {
 
       private int unfinishCount_ ;
       /**
-       * <code>uint32 unfinish_count = 20001;</code>
+       * <code>uint32 unfinish_count = 14;</code>
        * @return The unfinishCount.
        */
       @java.lang.Override
@@ -818,7 +818,7 @@ public final class ForgeQueueDataOuterClass {
         return unfinishCount_;
       }
       /**
-       * <code>uint32 unfinish_count = 20001;</code>
+       * <code>uint32 unfinish_count = 14;</code>
        * @param value The unfinishCount to set.
        * @return This builder for chaining.
        */
@@ -829,7 +829,7 @@ public final class ForgeQueueDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 unfinish_count = 20001;</code>
+       * <code>uint32 unfinish_count = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnfinishCount() {
@@ -841,7 +841,7 @@ public final class ForgeQueueDataOuterClass {
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -849,7 +849,7 @@ public final class ForgeQueueDataOuterClass {
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -860,7 +860,7 @@ public final class ForgeQueueDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -936,13 +936,13 @@ public final class ForgeQueueDataOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024ForgeQueueData.proto\"\274\001\n\016ForgeQueueDat" +
-      "a\022 \n\026total_finish_timestamp\030\243\234\001 \001(\r\022\020\n\010f" +
-      "orge_id\030\002 \001(\r\022\037\n\025next_finish_timestamp\030\240" +
-      "\234\001 \001(\r\022\024\n\014finish_count\030\003 \001(\r\022\022\n\010queue_id" +
-      "\030\242\234\001 \001(\r\022\030\n\016unfinish_count\030\241\234\001 \001(\r\022\021\n\tav" +
-      "atar_id\030\t \001(\rB5\n\031emu.grasscutter.net.pro" +
-      "toB\030ForgeQueueDataOuterClassb\006proto3"
+      "\n\024ForgeQueueData.proto\"\264\001\n\016ForgeQueueDat" +
+      "a\022\036\n\026total_finish_timestamp\030\n \001(\r\022\020\n\010for" +
+      "ge_id\030\017 \001(\r\022\035\n\025next_finish_timestamp\030\t \001" +
+      "(\r\022\024\n\014finish_count\030\r \001(\r\022\020\n\010queue_id\030\007 \001" +
+      "(\r\022\026\n\016unfinish_count\030\016 \001(\r\022\021\n\tavatar_id\030" +
+      "\004 \001(\rB5\n\031emu.grasscutter.net.protoB\030Forg" +
+      "eQueueDataOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

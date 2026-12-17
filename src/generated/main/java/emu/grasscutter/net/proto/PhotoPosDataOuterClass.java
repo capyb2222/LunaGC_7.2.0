@@ -19,56 +19,56 @@ public final class PhotoPosDataOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_view = 15;</code>
+     * <code>bool is_view = 6;</code>
      * @return The isView.
      */
     boolean getIsView();
 
     /**
-     * <code>bool is_open = 4;</code>
+     * <code>bool is_open = 5;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 pos_id = 13;</code>
+     * <code>uint32 pos_id = 14;</code>
      * @return The posId.
      */
     int getPosId();
 
     /**
-     * <code>uint32 open_time = 11;</code>
+     * <code>uint32 open_time = 4;</code>
      * @return The openTime.
      */
     int getOpenTime();
 
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return Whether the center field is set.
      */
     boolean hasCenter();
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return The center.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter();
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder();
 
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 3;</code>
      * @return A list containing the mNLKHICGNNH.
      */
     java.util.List<java.lang.Integer> getMNLKHICGNNHList();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 3;</code>
      * @return The count of mNLKHICGNNH.
      */
     int getMNLKHICGNNHCount();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 3;</code>
      * @param index The index of the element to return.
      * @return The mNLKHICGNNH at the given index.
      */
@@ -121,12 +121,7 @@ public final class PhotoPosDataOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
-
-              isOpen_ = input.readBool();
-              break;
-            }
-            case 42: {
+            case 10: {
               emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
               if (center_ != null) {
                 subBuilder = center_.toBuilder();
@@ -139,17 +134,7 @@ public final class PhotoPosDataOuterClass {
 
               break;
             }
-            case 88: {
-
-              openTime_ = input.readUInt32();
-              break;
-            }
-            case 104: {
-
-              posId_ = input.readUInt32();
-              break;
-            }
-            case 112: {
+            case 24: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 mNLKHICGNNH_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -157,7 +142,7 @@ public final class PhotoPosDataOuterClass {
               mNLKHICGNNH_.addInt(input.readUInt32());
               break;
             }
-            case 114: {
+            case 26: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -170,9 +155,24 @@ public final class PhotoPosDataOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 120: {
+            case 32: {
+
+              openTime_ = input.readUInt32();
+              break;
+            }
+            case 40: {
+
+              isOpen_ = input.readBool();
+              break;
+            }
+            case 48: {
 
               isView_ = input.readBool();
+              break;
+            }
+            case 112: {
+
+              posId_ = input.readUInt32();
               break;
             }
             default: {
@@ -210,10 +210,10 @@ public final class PhotoPosDataOuterClass {
               emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder.class);
     }
 
-    public static final int IS_VIEW_FIELD_NUMBER = 15;
+    public static final int IS_VIEW_FIELD_NUMBER = 6;
     private boolean isView_;
     /**
-     * <code>bool is_view = 15;</code>
+     * <code>bool is_view = 6;</code>
      * @return The isView.
      */
     @java.lang.Override
@@ -221,10 +221,10 @@ public final class PhotoPosDataOuterClass {
       return isView_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 4;
+    public static final int IS_OPEN_FIELD_NUMBER = 5;
     private boolean isOpen_;
     /**
-     * <code>bool is_open = 4;</code>
+     * <code>bool is_open = 5;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -232,10 +232,10 @@ public final class PhotoPosDataOuterClass {
       return isOpen_;
     }
 
-    public static final int POS_ID_FIELD_NUMBER = 13;
+    public static final int POS_ID_FIELD_NUMBER = 14;
     private int posId_;
     /**
-     * <code>uint32 pos_id = 13;</code>
+     * <code>uint32 pos_id = 14;</code>
      * @return The posId.
      */
     @java.lang.Override
@@ -243,10 +243,10 @@ public final class PhotoPosDataOuterClass {
       return posId_;
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 11;
+    public static final int OPEN_TIME_FIELD_NUMBER = 4;
     private int openTime_;
     /**
-     * <code>uint32 open_time = 11;</code>
+     * <code>uint32 open_time = 4;</code>
      * @return The openTime.
      */
     @java.lang.Override
@@ -254,10 +254,10 @@ public final class PhotoPosDataOuterClass {
       return openTime_;
     }
 
-    public static final int CENTER_FIELD_NUMBER = 5;
+    public static final int CENTER_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return Whether the center field is set.
      */
     @java.lang.Override
@@ -265,7 +265,7 @@ public final class PhotoPosDataOuterClass {
       return center_ != null;
     }
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return The center.
      */
     @java.lang.Override
@@ -273,17 +273,17 @@ public final class PhotoPosDataOuterClass {
       return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
     }
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
       return getCenter();
     }
 
-    public static final int MNLKHICGNNH_FIELD_NUMBER = 14;
+    public static final int MNLKHICGNNH_FIELD_NUMBER = 3;
     private com.google.protobuf.Internal.IntList mNLKHICGNNH_;
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 3;</code>
      * @return A list containing the mNLKHICGNNH.
      */
     @java.lang.Override
@@ -292,14 +292,14 @@ public final class PhotoPosDataOuterClass {
       return mNLKHICGNNH_;
     }
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 3;</code>
      * @return The count of mNLKHICGNNH.
      */
     public int getMNLKHICGNNHCount() {
       return mNLKHICGNNH_.size();
     }
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 3;</code>
      * @param index The index of the element to return.
      * @return The mNLKHICGNNH at the given index.
      */
@@ -323,27 +323,27 @@ public final class PhotoPosDataOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (isOpen_ != false) {
-        output.writeBool(4, isOpen_);
-      }
       if (center_ != null) {
-        output.writeMessage(5, getCenter());
-      }
-      if (openTime_ != 0) {
-        output.writeUInt32(11, openTime_);
-      }
-      if (posId_ != 0) {
-        output.writeUInt32(13, posId_);
+        output.writeMessage(1, getCenter());
       }
       if (getMNLKHICGNNHList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(mNLKHICGNNHMemoizedSerializedSize);
       }
       for (int i = 0; i < mNLKHICGNNH_.size(); i++) {
         output.writeUInt32NoTag(mNLKHICGNNH_.getInt(i));
       }
+      if (openTime_ != 0) {
+        output.writeUInt32(4, openTime_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(5, isOpen_);
+      }
       if (isView_ != false) {
-        output.writeBool(15, isView_);
+        output.writeBool(6, isView_);
+      }
+      if (posId_ != 0) {
+        output.writeUInt32(14, posId_);
       }
       unknownFields.writeTo(output);
     }
@@ -354,21 +354,9 @@ public final class PhotoPosDataOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isOpen_);
-      }
       if (center_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getCenter());
-      }
-      if (openTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, openTime_);
-      }
-      if (posId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, posId_);
+          .computeMessageSize(1, getCenter());
       }
       {
         int dataSize = 0;
@@ -384,9 +372,21 @@ public final class PhotoPosDataOuterClass {
         }
         mNLKHICGNNHMemoizedSerializedSize = dataSize;
       }
+      if (openTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, openTime_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, isOpen_);
+      }
       if (isView_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isView_);
+          .computeBoolSize(6, isView_);
+      }
+      if (posId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, posId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -742,7 +742,7 @@ public final class PhotoPosDataOuterClass {
 
       private boolean isView_ ;
       /**
-       * <code>bool is_view = 15;</code>
+       * <code>bool is_view = 6;</code>
        * @return The isView.
        */
       @java.lang.Override
@@ -750,7 +750,7 @@ public final class PhotoPosDataOuterClass {
         return isView_;
       }
       /**
-       * <code>bool is_view = 15;</code>
+       * <code>bool is_view = 6;</code>
        * @param value The isView to set.
        * @return This builder for chaining.
        */
@@ -761,7 +761,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>bool is_view = 15;</code>
+       * <code>bool is_view = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsView() {
@@ -773,7 +773,7 @@ public final class PhotoPosDataOuterClass {
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 4;</code>
+       * <code>bool is_open = 5;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -781,7 +781,7 @@ public final class PhotoPosDataOuterClass {
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 4;</code>
+       * <code>bool is_open = 5;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -792,7 +792,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>bool is_open = 4;</code>
+       * <code>bool is_open = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -804,7 +804,7 @@ public final class PhotoPosDataOuterClass {
 
       private int posId_ ;
       /**
-       * <code>uint32 pos_id = 13;</code>
+       * <code>uint32 pos_id = 14;</code>
        * @return The posId.
        */
       @java.lang.Override
@@ -812,7 +812,7 @@ public final class PhotoPosDataOuterClass {
         return posId_;
       }
       /**
-       * <code>uint32 pos_id = 13;</code>
+       * <code>uint32 pos_id = 14;</code>
        * @param value The posId to set.
        * @return This builder for chaining.
        */
@@ -823,7 +823,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 pos_id = 13;</code>
+       * <code>uint32 pos_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPosId() {
@@ -835,7 +835,7 @@ public final class PhotoPosDataOuterClass {
 
       private int openTime_ ;
       /**
-       * <code>uint32 open_time = 11;</code>
+       * <code>uint32 open_time = 4;</code>
        * @return The openTime.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class PhotoPosDataOuterClass {
         return openTime_;
       }
       /**
-       * <code>uint32 open_time = 11;</code>
+       * <code>uint32 open_time = 4;</code>
        * @param value The openTime to set.
        * @return This builder for chaining.
        */
@@ -854,7 +854,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 open_time = 11;</code>
+       * <code>uint32 open_time = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
@@ -868,14 +868,14 @@ public final class PhotoPosDataOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> centerBuilder_;
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        * @return Whether the center field is set.
        */
       public boolean hasCenter() {
         return centerBuilder_ != null || center_ != null;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        * @return The center.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
@@ -886,7 +886,7 @@ public final class PhotoPosDataOuterClass {
         }
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder setCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (centerBuilder_ == null) {
@@ -902,7 +902,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder setCenter(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -916,7 +916,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder mergeCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (centerBuilder_ == null) {
@@ -934,7 +934,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder clearCenter() {
         if (centerBuilder_ == null) {
@@ -948,7 +948,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getCenterBuilder() {
         
@@ -956,7 +956,7 @@ public final class PhotoPosDataOuterClass {
         return getCenterFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
         if (centerBuilder_ != null) {
@@ -967,7 +967,7 @@ public final class PhotoPosDataOuterClass {
         }
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -991,7 +991,7 @@ public final class PhotoPosDataOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 3;</code>
        * @return A list containing the mNLKHICGNNH.
        */
       public java.util.List<java.lang.Integer>
@@ -1000,14 +1000,14 @@ public final class PhotoPosDataOuterClass {
                  java.util.Collections.unmodifiableList(mNLKHICGNNH_) : mNLKHICGNNH_;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 3;</code>
        * @return The count of mNLKHICGNNH.
        */
       public int getMNLKHICGNNHCount() {
         return mNLKHICGNNH_.size();
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 3;</code>
        * @param index The index of the element to return.
        * @return The mNLKHICGNNH at the given index.
        */
@@ -1015,7 +1015,7 @@ public final class PhotoPosDataOuterClass {
         return mNLKHICGNNH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 3;</code>
        * @param index The index to set the value at.
        * @param value The mNLKHICGNNH to set.
        * @return This builder for chaining.
@@ -1028,7 +1028,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 3;</code>
        * @param value The mNLKHICGNNH to add.
        * @return This builder for chaining.
        */
@@ -1039,7 +1039,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 3;</code>
        * @param values The mNLKHICGNNH to add.
        * @return This builder for chaining.
        */
@@ -1052,7 +1052,7 @@ public final class PhotoPosDataOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMNLKHICGNNH() {
@@ -1129,10 +1129,10 @@ public final class PhotoPosDataOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\022PhotoPosData.proto\032\014Vector.proto\"\201\001\n\014P" +
-      "hotoPosData\022\017\n\007is_view\030\017 \001(\010\022\017\n\007is_open\030" +
-      "\004 \001(\010\022\016\n\006pos_id\030\r \001(\r\022\021\n\topen_time\030\013 \001(\r" +
-      "\022\027\n\006center\030\005 \001(\0132\007.Vector\022\023\n\013MNLKHICGNNH" +
-      "\030\016 \003(\rB3\n\031emu.grasscutter.net.protoB\026Pho" +
+      "hotoPosData\022\017\n\007is_view\030\006 \001(\010\022\017\n\007is_open\030" +
+      "\005 \001(\010\022\016\n\006pos_id\030\016 \001(\r\022\021\n\topen_time\030\004 \001(\r" +
+      "\022\027\n\006center\030\001 \001(\0132\007.Vector\022\023\n\013MNLKHICGNNH" +
+      "\030\003 \003(\rB3\n\031emu.grasscutter.net.protoB\026Pho" +
       "toPosDataOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

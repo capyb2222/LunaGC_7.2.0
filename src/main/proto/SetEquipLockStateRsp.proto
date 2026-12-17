@@ -4,7 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "SetEquipLockStateRspOuterClass";
 
 message SetEquipLockStateRsp {
-	uint64 target_equip_guid = 10;
-	int32 retcode = 9;
-	bool is_locked = 14;
+	uint64 target_equip_guid = 12;
+	int32 retcode = 15;
+	bool is_locked = 2;
 }

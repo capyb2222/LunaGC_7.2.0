@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "PlayerApplyEnterMpResultReqOuterClass";
 
 message PlayerApplyEnterMpResultReq {
-	bool is_agreed = 4;
-	uint32 apply_uid = 8;
+	bool is_agreed = 12;
+	uint32 apply_uid = 4;
 }

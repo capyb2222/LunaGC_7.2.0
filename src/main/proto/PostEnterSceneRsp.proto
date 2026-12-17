@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "PostEnterSceneRspOuterClass";
 
 message PostEnterSceneRsp {
-	int32 retcode = 6;
-	uint32 enter_scene_token = 2;
+	int32 retcode = 7;
+	uint32 enter_scene_token = 10;
 }

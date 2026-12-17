@@ -25,17 +25,17 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
     int getIHODOKLDAGG();
 
     /**
-     * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+     * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
      * @return Whether the bagDetail field is set.
      */
     boolean hasBagDetail();
     /**
-     * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+     * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
      * @return The bagDetail.
      */
     emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail getBagDetail();
     /**
-     * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+     * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
      */
     emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetailOrBuilder getBagDetailOrBuilder();
 
@@ -52,7 +52,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
     int getCFPHMDCAGDL();
 
     /**
-     * <code>uint32 _bait_count = 11;</code>
+     * <code>uint32 _bait_count = 13;</code>
      * @return The baitCount.
      */
     int getBaitCount();
@@ -75,17 +75,17 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
     int getFinishedTaskIdList(int index);
 
     /**
-     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
      * @return Whether the iDPMJLBKBNC field is set.
      */
     boolean hasIDPMJLBKBNC();
     /**
-     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
      * @return The iDPMJLBKBNC.
      */
     emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent getIDPMJLBKBNC();
     /**
-     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
      */
     emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder getIDPMJLBKBNCOrBuilder();
 
@@ -142,7 +142,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 58: {
+            case 34: {
               emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail.Builder subBuilder = null;
               if (BagDetail_ != null) {
                 subBuilder = BagDetail_.toBuilder();
@@ -176,12 +176,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 88: {
-
-              BaitCount_ = input.readUInt32();
-              break;
-            }
-            case 114: {
+            case 90: {
               emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder subBuilder = null;
               if (iDPMJLBKBNC_ != null) {
                 subBuilder = iDPMJLBKBNC_.toBuilder();
@@ -192,6 +187,11 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
                 iDPMJLBKBNC_ = subBuilder.buildPartial();
               }
 
+              break;
+            }
+            case 104: {
+
+              BaitCount_ = input.readUInt32();
               break;
             }
             case 160008: {
@@ -260,10 +260,10 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       return iHODOKLDAGG_;
     }
 
-    public static final int _BAG_DETAIL_FIELD_NUMBER = 7;
+    public static final int _BAG_DETAIL_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail BagDetail_;
     /**
-     * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+     * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
      * @return Whether the bagDetail field is set.
      */
     @java.lang.Override
@@ -271,7 +271,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       return BagDetail_ != null;
     }
     /**
-     * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+     * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
      * @return The bagDetail.
      */
     @java.lang.Override
@@ -279,7 +279,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       return BagDetail_ == null ? emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail.getDefaultInstance() : BagDetail_;
     }
     /**
-     * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+     * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetailOrBuilder getBagDetailOrBuilder() {
@@ -308,10 +308,10 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       return cFPHMDCAGDL_;
     }
 
-    public static final int _BAIT_COUNT_FIELD_NUMBER = 11;
+    public static final int _BAIT_COUNT_FIELD_NUMBER = 13;
     private int BaitCount_;
     /**
-     * <code>uint32 _bait_count = 11;</code>
+     * <code>uint32 _bait_count = 13;</code>
      * @return The baitCount.
      */
     @java.lang.Override
@@ -347,10 +347,10 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
     }
     private int FinishedTaskIdListMemoizedSerializedSize = -1;
 
-    public static final int IDPMJLBKBNC_FIELD_NUMBER = 14;
+    public static final int IDPMJLBKBNC_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent iDPMJLBKBNC_;
     /**
-     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
      * @return Whether the iDPMJLBKBNC field is set.
      */
     @java.lang.Override
@@ -358,7 +358,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       return iDPMJLBKBNC_ != null;
     }
     /**
-     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
      * @return The iDPMJLBKBNC.
      */
     @java.lang.Override
@@ -366,7 +366,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       return iDPMJLBKBNC_ == null ? emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.getDefaultInstance() : iDPMJLBKBNC_;
     }
     /**
-     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+     * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder getIDPMJLBKBNCOrBuilder() {
@@ -400,7 +400,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (BagDetail_ != null) {
-        output.writeMessage(7, getBagDetail());
+        output.writeMessage(4, getBagDetail());
       }
       if (getFinishedTaskIdListList().size() > 0) {
         output.writeUInt32NoTag(82);
@@ -409,11 +409,11 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       for (int i = 0; i < FinishedTaskIdList_.size(); i++) {
         output.writeUInt32NoTag(FinishedTaskIdList_.getInt(i));
       }
-      if (BaitCount_ != 0) {
-        output.writeUInt32(11, BaitCount_);
-      }
       if (iDPMJLBKBNC_ != null) {
-        output.writeMessage(14, getIDPMJLBKBNC());
+        output.writeMessage(11, getIDPMJLBKBNC());
+      }
+      if (BaitCount_ != 0) {
+        output.writeUInt32(13, BaitCount_);
       }
       if (cFPHMDCAGDL_ != 0) {
         output.writeUInt32(20001, cFPHMDCAGDL_);
@@ -438,7 +438,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       size = 0;
       if (BagDetail_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getBagDetail());
+          .computeMessageSize(4, getBagDetail());
       }
       {
         int dataSize = 0;
@@ -454,13 +454,13 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         }
         FinishedTaskIdListMemoizedSerializedSize = dataSize;
       }
-      if (BaitCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, BaitCount_);
-      }
       if (iDPMJLBKBNC_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getIDPMJLBKBNC());
+          .computeMessageSize(11, getIDPMJLBKBNC());
+      }
+      if (BaitCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, BaitCount_);
       }
       if (cFPHMDCAGDL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -896,14 +896,14 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail, emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail.Builder, emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetailOrBuilder> BagDetailBuilder_;
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        * @return Whether the bagDetail field is set.
        */
       public boolean hasBagDetail() {
         return BagDetailBuilder_ != null || BagDetail_ != null;
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        * @return The bagDetail.
        */
       public emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail getBagDetail() {
@@ -914,7 +914,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         }
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        */
       public Builder setBagDetail(emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail value) {
         if (BagDetailBuilder_ == null) {
@@ -930,7 +930,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        */
       public Builder setBagDetail(
           emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail.Builder builderForValue) {
@@ -944,7 +944,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        */
       public Builder mergeBagDetail(emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail value) {
         if (BagDetailBuilder_ == null) {
@@ -962,7 +962,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        */
       public Builder clearBagDetail() {
         if (BagDetailBuilder_ == null) {
@@ -976,7 +976,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail.Builder getBagDetailBuilder() {
         
@@ -984,7 +984,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return getBagDetailFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetailOrBuilder getBagDetailOrBuilder() {
         if (BagDetailBuilder_ != null) {
@@ -995,7 +995,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         }
       }
       /**
-       * <code>._AquariumDivingBagDetail _bag_detail = 7;</code>
+       * <code>._AquariumDivingBagDetail _bag_detail = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail, emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetail.Builder, emu.grasscutter.net.proto._AquariumDivingBagDetailOuterClass._AquariumDivingBagDetailOrBuilder> 
@@ -1075,7 +1075,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
 
       private int BaitCount_ ;
       /**
-       * <code>uint32 _bait_count = 11;</code>
+       * <code>uint32 _bait_count = 13;</code>
        * @return The baitCount.
        */
       @java.lang.Override
@@ -1083,7 +1083,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return BaitCount_;
       }
       /**
-       * <code>uint32 _bait_count = 11;</code>
+       * <code>uint32 _bait_count = 13;</code>
        * @param value The baitCount to set.
        * @return This builder for chaining.
        */
@@ -1094,7 +1094,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _bait_count = 11;</code>
+       * <code>uint32 _bait_count = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearBaitCount() {
@@ -1187,14 +1187,14 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder> iDPMJLBKBNCBuilder_;
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        * @return Whether the iDPMJLBKBNC field is set.
        */
       public boolean hasIDPMJLBKBNC() {
         return iDPMJLBKBNCBuilder_ != null || iDPMJLBKBNC_ != null;
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        * @return The iDPMJLBKBNC.
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent getIDPMJLBKBNC() {
@@ -1205,7 +1205,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         }
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        */
       public Builder setIDPMJLBKBNC(emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent value) {
         if (iDPMJLBKBNCBuilder_ == null) {
@@ -1221,7 +1221,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        */
       public Builder setIDPMJLBKBNC(
           emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder builderForValue) {
@@ -1235,7 +1235,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        */
       public Builder mergeIDPMJLBKBNC(emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent value) {
         if (iDPMJLBKBNCBuilder_ == null) {
@@ -1253,7 +1253,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        */
       public Builder clearIDPMJLBKBNC() {
         if (iDPMJLBKBNCBuilder_ == null) {
@@ -1267,7 +1267,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder getIDPMJLBKBNCBuilder() {
         
@@ -1275,7 +1275,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         return getIDPMJLBKBNCFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        */
       public emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder getIDPMJLBKBNCOrBuilder() {
         if (iDPMJLBKBNCBuilder_ != null) {
@@ -1286,7 +1286,7 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
         }
       }
       /**
-       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 14;</code>
+       * <code>._AquariumDivingLevelEvent IDPMJLBKBNC = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEvent.Builder, emu.grasscutter.net.proto._AquariumDivingLevelEventOuterClass._AquariumDivingLevelEventOrBuilder> 
@@ -1403,11 +1403,11 @@ public final class _AquariumDivingDungeonSettleInfoOuterClass {
       "\032\036_AquariumDivingBagDetail.proto\032\037_Aquar" +
       "iumDivingLevelEvent.proto\"\224\002\n _AquariumD" +
       "ivingDungeonSettleInfo\022\025\n\013IHODOKLDAGG\030\243\234" +
-      "\001 \001(\r\022.\n\013_bag_detail\030\007 \001(\0132\031._AquariumDi" +
+      "\001 \001(\r\022.\n\013_bag_detail\030\004 \001(\0132\031._AquariumDi" +
       "vingBagDetail\022\025\n\013EFPBHJOIBJH\030\321\206\003 \001(\r\022\025\n\013" +
-      "CFPHMDCAGDL\030\241\234\001 \001(\r\022\023\n\013_bait_count\030\013 \001(\r" +
+      "CFPHMDCAGDL\030\241\234\001 \001(\r\022\023\n\013_bait_count\030\r \001(\r" +
       "\022\036\n\026_finished_task_id_list\030\n \003(\r\022/\n\013IDPM" +
-      "JLBKBNC\030\016 \001(\0132\032._AquariumDivingLevelEven" +
+      "JLBKBNC\030\013 \001(\0132\032._AquariumDivingLevelEven" +
       "t\022\025\n\013GJFKPLMNGED\030\242\234\001 \001(\rBG\n\031emu.grasscut" +
       "ter.net.protoB*_AquariumDivingDungeonSet" +
       "tleInfoOuterClassb\006proto3"

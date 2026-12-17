@@ -19,76 +19,76 @@ public final class BlossomBriefInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>uint32 scene_id = 2;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 monster_level = 4;</code>
+     * <code>uint32 monster_level = 3;</code>
      * @return The monsterLevel.
      */
     int getMonsterLevel();
 
     /**
-     * <code>uint32 _map_layer_id = 9;</code>
+     * <code>uint32 _map_layer_id = 5;</code>
      * @return The mapLayerId.
      */
     int getMapLayerId();
 
     /**
-     * <code>uint32 city_id = 11;</code>
+     * <code>uint32 city_id = 13;</code>
      * @return The cityId.
      */
     int getCityId();
 
     /**
-     * <code>uint32 refresh_id = 7;</code>
+     * <code>uint32 refresh_id = 12;</code>
      * @return The refreshId.
      */
     int getRefreshId();
 
     /**
-     * <code>uint32 state = 3;</code>
+     * <code>uint32 state = 8;</code>
      * @return The state.
      */
     int getState();
 
     /**
-     * <code>uint32 resin = 10;</code>
+     * <code>uint32 resin = 11;</code>
      * @return The resin.
      */
     int getResin();
 
     /**
-     * <code>uint32 circle_camp_id = 1;</code>
+     * <code>uint32 circle_camp_id = 14;</code>
      * @return The circleCampId.
      */
     int getCircleCampId();
 
     /**
-     * <code>uint32 reward_id = 8;</code>
+     * <code>uint32 reward_id = 4;</code>
      * @return The rewardId.
      */
     int getRewardId();
 
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>bool is_guide_opened = 13;</code>
+     * <code>bool is_guide_opened = 10;</code>
      * @return The isGuideOpened.
      */
     boolean getIsGuideOpened();
@@ -138,57 +138,27 @@ public final class BlossomBriefInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              circleCampId_ = input.readUInt32();
-              break;
-            }
-            case 24: {
-
-              state_ = input.readUInt32();
-              break;
-            }
-            case 32: {
-
-              monsterLevel_ = input.readUInt32();
-              break;
-            }
-            case 56: {
-
-              refreshId_ = input.readUInt32();
-              break;
-            }
-            case 64: {
-
-              rewardId_ = input.readUInt32();
-              break;
-            }
-            case 72: {
-
-              MapLayerId_ = input.readUInt32();
-              break;
-            }
-            case 80: {
-
-              resin_ = input.readUInt32();
-              break;
-            }
-            case 88: {
-
-              cityId_ = input.readUInt32();
-              break;
-            }
-            case 96: {
+            case 16: {
 
               sceneId_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 24: {
 
-              isGuideOpened_ = input.readBool();
+              monsterLevel_ = input.readUInt32();
               break;
             }
-            case 114: {
+            case 32: {
+
+              rewardId_ = input.readUInt32();
+              break;
+            }
+            case 40: {
+
+              MapLayerId_ = input.readUInt32();
+              break;
+            }
+            case 50: {
               emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
               if (pos_ != null) {
                 subBuilder = pos_.toBuilder();
@@ -199,6 +169,36 @@ public final class BlossomBriefInfoOuterClass {
                 pos_ = subBuilder.buildPartial();
               }
 
+              break;
+            }
+            case 64: {
+
+              state_ = input.readUInt32();
+              break;
+            }
+            case 80: {
+
+              isGuideOpened_ = input.readBool();
+              break;
+            }
+            case 88: {
+
+              resin_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              refreshId_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              cityId_ = input.readUInt32();
+              break;
+            }
+            case 112: {
+
+              circleCampId_ = input.readUInt32();
               break;
             }
             default: {
@@ -233,10 +233,10 @@ public final class BlossomBriefInfoOuterClass {
               emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class, emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 12;
+    public static final int SCENE_ID_FIELD_NUMBER = 2;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>uint32 scene_id = 2;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -244,10 +244,10 @@ public final class BlossomBriefInfoOuterClass {
       return sceneId_;
     }
 
-    public static final int MONSTER_LEVEL_FIELD_NUMBER = 4;
+    public static final int MONSTER_LEVEL_FIELD_NUMBER = 3;
     private int monsterLevel_;
     /**
-     * <code>uint32 monster_level = 4;</code>
+     * <code>uint32 monster_level = 3;</code>
      * @return The monsterLevel.
      */
     @java.lang.Override
@@ -255,10 +255,10 @@ public final class BlossomBriefInfoOuterClass {
       return monsterLevel_;
     }
 
-    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 9;
+    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 5;
     private int MapLayerId_;
     /**
-     * <code>uint32 _map_layer_id = 9;</code>
+     * <code>uint32 _map_layer_id = 5;</code>
      * @return The mapLayerId.
      */
     @java.lang.Override
@@ -266,10 +266,10 @@ public final class BlossomBriefInfoOuterClass {
       return MapLayerId_;
     }
 
-    public static final int CITY_ID_FIELD_NUMBER = 11;
+    public static final int CITY_ID_FIELD_NUMBER = 13;
     private int cityId_;
     /**
-     * <code>uint32 city_id = 11;</code>
+     * <code>uint32 city_id = 13;</code>
      * @return The cityId.
      */
     @java.lang.Override
@@ -277,10 +277,10 @@ public final class BlossomBriefInfoOuterClass {
       return cityId_;
     }
 
-    public static final int REFRESH_ID_FIELD_NUMBER = 7;
+    public static final int REFRESH_ID_FIELD_NUMBER = 12;
     private int refreshId_;
     /**
-     * <code>uint32 refresh_id = 7;</code>
+     * <code>uint32 refresh_id = 12;</code>
      * @return The refreshId.
      */
     @java.lang.Override
@@ -288,10 +288,10 @@ public final class BlossomBriefInfoOuterClass {
       return refreshId_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 3;
+    public static final int STATE_FIELD_NUMBER = 8;
     private int state_;
     /**
-     * <code>uint32 state = 3;</code>
+     * <code>uint32 state = 8;</code>
      * @return The state.
      */
     @java.lang.Override
@@ -299,10 +299,10 @@ public final class BlossomBriefInfoOuterClass {
       return state_;
     }
 
-    public static final int RESIN_FIELD_NUMBER = 10;
+    public static final int RESIN_FIELD_NUMBER = 11;
     private int resin_;
     /**
-     * <code>uint32 resin = 10;</code>
+     * <code>uint32 resin = 11;</code>
      * @return The resin.
      */
     @java.lang.Override
@@ -310,10 +310,10 @@ public final class BlossomBriefInfoOuterClass {
       return resin_;
     }
 
-    public static final int CIRCLE_CAMP_ID_FIELD_NUMBER = 1;
+    public static final int CIRCLE_CAMP_ID_FIELD_NUMBER = 14;
     private int circleCampId_;
     /**
-     * <code>uint32 circle_camp_id = 1;</code>
+     * <code>uint32 circle_camp_id = 14;</code>
      * @return The circleCampId.
      */
     @java.lang.Override
@@ -321,10 +321,10 @@ public final class BlossomBriefInfoOuterClass {
       return circleCampId_;
     }
 
-    public static final int REWARD_ID_FIELD_NUMBER = 8;
+    public static final int REWARD_ID_FIELD_NUMBER = 4;
     private int rewardId_;
     /**
-     * <code>uint32 reward_id = 8;</code>
+     * <code>uint32 reward_id = 4;</code>
      * @return The rewardId.
      */
     @java.lang.Override
@@ -332,10 +332,10 @@ public final class BlossomBriefInfoOuterClass {
       return rewardId_;
     }
 
-    public static final int POS_FIELD_NUMBER = 14;
+    public static final int POS_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -343,7 +343,7 @@ public final class BlossomBriefInfoOuterClass {
       return pos_ != null;
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -351,17 +351,17 @@ public final class BlossomBriefInfoOuterClass {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return getPos();
     }
 
-    public static final int IS_GUIDE_OPENED_FIELD_NUMBER = 13;
+    public static final int IS_GUIDE_OPENED_FIELD_NUMBER = 10;
     private boolean isGuideOpened_;
     /**
-     * <code>bool is_guide_opened = 13;</code>
+     * <code>bool is_guide_opened = 10;</code>
      * @return The isGuideOpened.
      */
     @java.lang.Override
@@ -383,38 +383,38 @@ public final class BlossomBriefInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (circleCampId_ != 0) {
-        output.writeUInt32(1, circleCampId_);
-      }
-      if (state_ != 0) {
-        output.writeUInt32(3, state_);
+      if (sceneId_ != 0) {
+        output.writeUInt32(2, sceneId_);
       }
       if (monsterLevel_ != 0) {
-        output.writeUInt32(4, monsterLevel_);
-      }
-      if (refreshId_ != 0) {
-        output.writeUInt32(7, refreshId_);
+        output.writeUInt32(3, monsterLevel_);
       }
       if (rewardId_ != 0) {
-        output.writeUInt32(8, rewardId_);
+        output.writeUInt32(4, rewardId_);
       }
       if (MapLayerId_ != 0) {
-        output.writeUInt32(9, MapLayerId_);
-      }
-      if (resin_ != 0) {
-        output.writeUInt32(10, resin_);
-      }
-      if (cityId_ != 0) {
-        output.writeUInt32(11, cityId_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(12, sceneId_);
-      }
-      if (isGuideOpened_ != false) {
-        output.writeBool(13, isGuideOpened_);
+        output.writeUInt32(5, MapLayerId_);
       }
       if (pos_ != null) {
-        output.writeMessage(14, getPos());
+        output.writeMessage(6, getPos());
+      }
+      if (state_ != 0) {
+        output.writeUInt32(8, state_);
+      }
+      if (isGuideOpened_ != false) {
+        output.writeBool(10, isGuideOpened_);
+      }
+      if (resin_ != 0) {
+        output.writeUInt32(11, resin_);
+      }
+      if (refreshId_ != 0) {
+        output.writeUInt32(12, refreshId_);
+      }
+      if (cityId_ != 0) {
+        output.writeUInt32(13, cityId_);
+      }
+      if (circleCampId_ != 0) {
+        output.writeUInt32(14, circleCampId_);
       }
       unknownFields.writeTo(output);
     }
@@ -425,49 +425,49 @@ public final class BlossomBriefInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (circleCampId_ != 0) {
+      if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, circleCampId_);
-      }
-      if (state_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, state_);
+          .computeUInt32Size(2, sceneId_);
       }
       if (monsterLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, monsterLevel_);
-      }
-      if (refreshId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, refreshId_);
+          .computeUInt32Size(3, monsterLevel_);
       }
       if (rewardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, rewardId_);
+          .computeUInt32Size(4, rewardId_);
       }
       if (MapLayerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, MapLayerId_);
-      }
-      if (resin_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, resin_);
-      }
-      if (cityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, cityId_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, sceneId_);
-      }
-      if (isGuideOpened_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isGuideOpened_);
+          .computeUInt32Size(5, MapLayerId_);
       }
       if (pos_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPos());
+          .computeMessageSize(6, getPos());
+      }
+      if (state_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, state_);
+      }
+      if (isGuideOpened_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, isGuideOpened_);
+      }
+      if (resin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, resin_);
+      }
+      if (refreshId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, refreshId_);
+      }
+      if (cityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, cityId_);
+      }
+      if (circleCampId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, circleCampId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -857,7 +857,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 2;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -865,7 +865,7 @@ public final class BlossomBriefInfoOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 2;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -876,7 +876,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -888,7 +888,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int monsterLevel_ ;
       /**
-       * <code>uint32 monster_level = 4;</code>
+       * <code>uint32 monster_level = 3;</code>
        * @return The monsterLevel.
        */
       @java.lang.Override
@@ -896,7 +896,7 @@ public final class BlossomBriefInfoOuterClass {
         return monsterLevel_;
       }
       /**
-       * <code>uint32 monster_level = 4;</code>
+       * <code>uint32 monster_level = 3;</code>
        * @param value The monsterLevel to set.
        * @return This builder for chaining.
        */
@@ -907,7 +907,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 monster_level = 4;</code>
+       * <code>uint32 monster_level = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterLevel() {
@@ -919,7 +919,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int MapLayerId_ ;
       /**
-       * <code>uint32 _map_layer_id = 9;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @return The mapLayerId.
        */
       @java.lang.Override
@@ -927,7 +927,7 @@ public final class BlossomBriefInfoOuterClass {
         return MapLayerId_;
       }
       /**
-       * <code>uint32 _map_layer_id = 9;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @param value The mapLayerId to set.
        * @return This builder for chaining.
        */
@@ -938,7 +938,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _map_layer_id = 9;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMapLayerId() {
@@ -950,7 +950,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int cityId_ ;
       /**
-       * <code>uint32 city_id = 11;</code>
+       * <code>uint32 city_id = 13;</code>
        * @return The cityId.
        */
       @java.lang.Override
@@ -958,7 +958,7 @@ public final class BlossomBriefInfoOuterClass {
         return cityId_;
       }
       /**
-       * <code>uint32 city_id = 11;</code>
+       * <code>uint32 city_id = 13;</code>
        * @param value The cityId to set.
        * @return This builder for chaining.
        */
@@ -969,7 +969,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 city_id = 11;</code>
+       * <code>uint32 city_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityId() {
@@ -981,7 +981,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int refreshId_ ;
       /**
-       * <code>uint32 refresh_id = 7;</code>
+       * <code>uint32 refresh_id = 12;</code>
        * @return The refreshId.
        */
       @java.lang.Override
@@ -989,7 +989,7 @@ public final class BlossomBriefInfoOuterClass {
         return refreshId_;
       }
       /**
-       * <code>uint32 refresh_id = 7;</code>
+       * <code>uint32 refresh_id = 12;</code>
        * @param value The refreshId to set.
        * @return This builder for chaining.
        */
@@ -1000,7 +1000,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 refresh_id = 7;</code>
+       * <code>uint32 refresh_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRefreshId() {
@@ -1012,7 +1012,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int state_ ;
       /**
-       * <code>uint32 state = 3;</code>
+       * <code>uint32 state = 8;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -1020,7 +1020,7 @@ public final class BlossomBriefInfoOuterClass {
         return state_;
       }
       /**
-       * <code>uint32 state = 3;</code>
+       * <code>uint32 state = 8;</code>
        * @param value The state to set.
        * @return This builder for chaining.
        */
@@ -1031,7 +1031,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 state = 3;</code>
+       * <code>uint32 state = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -1043,7 +1043,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int resin_ ;
       /**
-       * <code>uint32 resin = 10;</code>
+       * <code>uint32 resin = 11;</code>
        * @return The resin.
        */
       @java.lang.Override
@@ -1051,7 +1051,7 @@ public final class BlossomBriefInfoOuterClass {
         return resin_;
       }
       /**
-       * <code>uint32 resin = 10;</code>
+       * <code>uint32 resin = 11;</code>
        * @param value The resin to set.
        * @return This builder for chaining.
        */
@@ -1062,7 +1062,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 resin = 10;</code>
+       * <code>uint32 resin = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearResin() {
@@ -1074,7 +1074,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int circleCampId_ ;
       /**
-       * <code>uint32 circle_camp_id = 1;</code>
+       * <code>uint32 circle_camp_id = 14;</code>
        * @return The circleCampId.
        */
       @java.lang.Override
@@ -1082,7 +1082,7 @@ public final class BlossomBriefInfoOuterClass {
         return circleCampId_;
       }
       /**
-       * <code>uint32 circle_camp_id = 1;</code>
+       * <code>uint32 circle_camp_id = 14;</code>
        * @param value The circleCampId to set.
        * @return This builder for chaining.
        */
@@ -1093,7 +1093,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 circle_camp_id = 1;</code>
+       * <code>uint32 circle_camp_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCircleCampId() {
@@ -1105,7 +1105,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private int rewardId_ ;
       /**
-       * <code>uint32 reward_id = 8;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @return The rewardId.
        */
       @java.lang.Override
@@ -1113,7 +1113,7 @@ public final class BlossomBriefInfoOuterClass {
         return rewardId_;
       }
       /**
-       * <code>uint32 reward_id = 8;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @param value The rewardId to set.
        * @return This builder for chaining.
        */
@@ -1124,7 +1124,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 reward_id = 8;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardId() {
@@ -1138,14 +1138,14 @@ public final class BlossomBriefInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return posBuilder_ != null || pos_ != null;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -1156,7 +1156,7 @@ public final class BlossomBriefInfoOuterClass {
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1172,7 +1172,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1186,7 +1186,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1204,7 +1204,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder clearPos() {
         if (posBuilder_ == null) {
@@ -1218,7 +1218,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         
@@ -1226,7 +1226,7 @@ public final class BlossomBriefInfoOuterClass {
         return getPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -1237,7 +1237,7 @@ public final class BlossomBriefInfoOuterClass {
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1255,7 +1255,7 @@ public final class BlossomBriefInfoOuterClass {
 
       private boolean isGuideOpened_ ;
       /**
-       * <code>bool is_guide_opened = 13;</code>
+       * <code>bool is_guide_opened = 10;</code>
        * @return The isGuideOpened.
        */
       @java.lang.Override
@@ -1263,7 +1263,7 @@ public final class BlossomBriefInfoOuterClass {
         return isGuideOpened_;
       }
       /**
-       * <code>bool is_guide_opened = 13;</code>
+       * <code>bool is_guide_opened = 10;</code>
        * @param value The isGuideOpened to set.
        * @return This builder for chaining.
        */
@@ -1274,7 +1274,7 @@ public final class BlossomBriefInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_guide_opened = 13;</code>
+       * <code>bool is_guide_opened = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGuideOpened() {
@@ -1351,12 +1351,12 @@ public final class BlossomBriefInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\026BlossomBriefInfo.proto\032\014Vector.proto\"\357" +
-      "\001\n\020BlossomBriefInfo\022\020\n\010scene_id\030\014 \001(\r\022\025\n" +
-      "\rmonster_level\030\004 \001(\r\022\025\n\r_map_layer_id\030\t " +
-      "\001(\r\022\017\n\007city_id\030\013 \001(\r\022\022\n\nrefresh_id\030\007 \001(\r" +
-      "\022\r\n\005state\030\003 \001(\r\022\r\n\005resin\030\n \001(\r\022\026\n\016circle" +
-      "_camp_id\030\001 \001(\r\022\021\n\treward_id\030\010 \001(\r\022\024\n\003pos" +
-      "\030\016 \001(\0132\007.Vector\022\027\n\017is_guide_opened\030\r \001(\010" +
+      "\001\n\020BlossomBriefInfo\022\020\n\010scene_id\030\002 \001(\r\022\025\n" +
+      "\rmonster_level\030\003 \001(\r\022\025\n\r_map_layer_id\030\005 " +
+      "\001(\r\022\017\n\007city_id\030\r \001(\r\022\022\n\nrefresh_id\030\014 \001(\r" +
+      "\022\r\n\005state\030\010 \001(\r\022\r\n\005resin\030\013 \001(\r\022\026\n\016circle" +
+      "_camp_id\030\016 \001(\r\022\021\n\treward_id\030\004 \001(\r\022\024\n\003pos" +
+      "\030\006 \001(\0132\007.Vector\022\027\n\017is_guide_opened\030\n \001(\010" +
       "B7\n\031emu.grasscutter.net.protoB\032BlossomBr" +
       "iefInfoOuterClassb\006proto3"
     };

@@ -19,30 +19,30 @@ public final class BattlePassRewardTagOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
      * @return The enum numeric value on the wire for unlockStatus.
      */
     int getUnlockStatusValue();
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
      * @return The unlockStatus.
      */
     emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus getUnlockStatus();
 
     /**
-     * <code>uint32 reward_id = 9;</code>
+     * <code>uint32 reward_id = 13;</code>
      * @return The rewardId.
      */
     int getRewardId();
 
     /**
-     * <code>uint32 gamkmjljind = 3;</code>
+     * <code>uint32 gamkmjljind = 10;</code>
      * @return The gamkmjljind.
      */
     int getGamkmjljind();
 
     /**
-     * <code>uint32 level = 6;</code>
+     * <code>uint32 level = 9;</code>
      * @return The level.
      */
     int getLevel();
@@ -93,22 +93,22 @@ public final class BattlePassRewardTagOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
-
-              gamkmjljind_ = input.readUInt32();
-              break;
-            }
-            case 48: {
+            case 72: {
 
               level_ = input.readUInt32();
               break;
             }
-            case 72: {
+            case 80: {
+
+              gamkmjljind_ = input.readUInt32();
+              break;
+            }
+            case 104: {
 
               rewardId_ = input.readUInt32();
               break;
             }
-            case 96: {
+            case 120: {
               int rawValue = input.readEnum();
 
               unlockStatus_ = rawValue;
@@ -146,17 +146,17 @@ public final class BattlePassRewardTagOuterClass {
               emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder.class);
     }
 
-    public static final int UNLOCK_STATUS_FIELD_NUMBER = 12;
+    public static final int UNLOCK_STATUS_FIELD_NUMBER = 15;
     private int unlockStatus_;
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
      * @return The enum numeric value on the wire for unlockStatus.
      */
     @java.lang.Override public int getUnlockStatusValue() {
       return unlockStatus_;
     }
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
      * @return The unlockStatus.
      */
     @java.lang.Override public emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus getUnlockStatus() {
@@ -165,10 +165,10 @@ public final class BattlePassRewardTagOuterClass {
       return result == null ? emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.UNRECOGNIZED : result;
     }
 
-    public static final int REWARD_ID_FIELD_NUMBER = 9;
+    public static final int REWARD_ID_FIELD_NUMBER = 13;
     private int rewardId_;
     /**
-     * <code>uint32 reward_id = 9;</code>
+     * <code>uint32 reward_id = 13;</code>
      * @return The rewardId.
      */
     @java.lang.Override
@@ -176,10 +176,10 @@ public final class BattlePassRewardTagOuterClass {
       return rewardId_;
     }
 
-    public static final int GAMKMJLJIND_FIELD_NUMBER = 3;
+    public static final int GAMKMJLJIND_FIELD_NUMBER = 10;
     private int gamkmjljind_;
     /**
-     * <code>uint32 gamkmjljind = 3;</code>
+     * <code>uint32 gamkmjljind = 10;</code>
      * @return The gamkmjljind.
      */
     @java.lang.Override
@@ -187,10 +187,10 @@ public final class BattlePassRewardTagOuterClass {
       return gamkmjljind_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 6;
+    public static final int LEVEL_FIELD_NUMBER = 9;
     private int level_;
     /**
-     * <code>uint32 level = 6;</code>
+     * <code>uint32 level = 9;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -212,17 +212,17 @@ public final class BattlePassRewardTagOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (gamkmjljind_ != 0) {
-        output.writeUInt32(3, gamkmjljind_);
-      }
       if (level_ != 0) {
-        output.writeUInt32(6, level_);
+        output.writeUInt32(9, level_);
+      }
+      if (gamkmjljind_ != 0) {
+        output.writeUInt32(10, gamkmjljind_);
       }
       if (rewardId_ != 0) {
-        output.writeUInt32(9, rewardId_);
+        output.writeUInt32(13, rewardId_);
       }
       if (unlockStatus_ != emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockSTATUS_BATTLE_PASS_UNLOCK_INVALID.getNumber()) {
-        output.writeEnum(12, unlockStatus_);
+        output.writeEnum(15, unlockStatus_);
       }
       unknownFields.writeTo(output);
     }
@@ -233,21 +233,21 @@ public final class BattlePassRewardTagOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (gamkmjljind_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gamkmjljind_);
-      }
       if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, level_);
+          .computeUInt32Size(9, level_);
+      }
+      if (gamkmjljind_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, gamkmjljind_);
       }
       if (rewardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, rewardId_);
+          .computeUInt32Size(13, rewardId_);
       }
       if (unlockStatus_ != emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockSTATUS_BATTLE_PASS_UNLOCK_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(12, unlockStatus_);
+          .computeEnumSize(15, unlockStatus_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -552,14 +552,14 @@ public final class BattlePassRewardTagOuterClass {
 
       private int unlockStatus_ = 0;
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
        * @return The enum numeric value on the wire for unlockStatus.
        */
       @java.lang.Override public int getUnlockStatusValue() {
         return unlockStatus_;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
        * @param value The enum numeric value on the wire for unlockStatus to set.
        * @return This builder for chaining.
        */
@@ -570,7 +570,7 @@ public final class BattlePassRewardTagOuterClass {
         return this;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
        * @return The unlockStatus.
        */
       @java.lang.Override
@@ -580,7 +580,7 @@ public final class BattlePassRewardTagOuterClass {
         return result == null ? emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.UNRECOGNIZED : result;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
        * @param value The unlockStatus to set.
        * @return This builder for chaining.
        */
@@ -594,7 +594,7 @@ public final class BattlePassRewardTagOuterClass {
         return this;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 12;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockStatus() {
@@ -606,7 +606,7 @@ public final class BattlePassRewardTagOuterClass {
 
       private int rewardId_ ;
       /**
-       * <code>uint32 reward_id = 9;</code>
+       * <code>uint32 reward_id = 13;</code>
        * @return The rewardId.
        */
       @java.lang.Override
@@ -614,7 +614,7 @@ public final class BattlePassRewardTagOuterClass {
         return rewardId_;
       }
       /**
-       * <code>uint32 reward_id = 9;</code>
+       * <code>uint32 reward_id = 13;</code>
        * @param value The rewardId to set.
        * @return This builder for chaining.
        */
@@ -625,7 +625,7 @@ public final class BattlePassRewardTagOuterClass {
         return this;
       }
       /**
-       * <code>uint32 reward_id = 9;</code>
+       * <code>uint32 reward_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardId() {
@@ -637,7 +637,7 @@ public final class BattlePassRewardTagOuterClass {
 
       private int gamkmjljind_ ;
       /**
-       * <code>uint32 gamkmjljind = 3;</code>
+       * <code>uint32 gamkmjljind = 10;</code>
        * @return The gamkmjljind.
        */
       @java.lang.Override
@@ -645,7 +645,7 @@ public final class BattlePassRewardTagOuterClass {
         return gamkmjljind_;
       }
       /**
-       * <code>uint32 gamkmjljind = 3;</code>
+       * <code>uint32 gamkmjljind = 10;</code>
        * @param value The gamkmjljind to set.
        * @return This builder for chaining.
        */
@@ -656,7 +656,7 @@ public final class BattlePassRewardTagOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gamkmjljind = 3;</code>
+       * <code>uint32 gamkmjljind = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearGamkmjljind() {
@@ -668,7 +668,7 @@ public final class BattlePassRewardTagOuterClass {
 
       private int level_ ;
       /**
-       * <code>uint32 level = 6;</code>
+       * <code>uint32 level = 9;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -676,7 +676,7 @@ public final class BattlePassRewardTagOuterClass {
         return level_;
       }
       /**
-       * <code>uint32 level = 6;</code>
+       * <code>uint32 level = 9;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -687,7 +687,7 @@ public final class BattlePassRewardTagOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level = 6;</code>
+       * <code>uint32 level = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -765,9 +765,9 @@ public final class BattlePassRewardTagOuterClass {
     java.lang.String[] descriptorData = {
       "\n\031BattlePassRewardTag.proto\032\034BattlePassU" +
       "nlockStatus.proto\"|\n\023BattlePassRewardTag" +
-      "\022.\n\runlock_status\030\014 \001(\0162\027.BattlePassUnlo" +
-      "ckStatus\022\021\n\treward_id\030\t \001(\r\022\023\n\013gamkmjlji" +
-      "nd\030\003 \001(\r\022\r\n\005level\030\006 \001(\rB:\n\031emu.grasscutt" +
+      "\022.\n\runlock_status\030\017 \001(\0162\027.BattlePassUnlo" +
+      "ckStatus\022\021\n\treward_id\030\r \001(\r\022\023\n\013gamkmjlji" +
+      "nd\030\n \001(\r\022\r\n\005level\030\t \001(\rB:\n\031emu.grasscutt" +
       "er.net.protoB\035BattlePassRewardTagOuterCl" +
       "assb\006proto3"
     };

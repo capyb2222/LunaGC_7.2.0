@@ -19,17 +19,17 @@ public final class _GalleryContextUpdateNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.PPOCEOJDNAL data = 13;</code>
+     * <code>.PPOCEOJDNAL data = 14;</code>
      * @return Whether the data field is set.
      */
     boolean hasData();
     /**
-     * <code>.PPOCEOJDNAL data = 13;</code>
+     * <code>.PPOCEOJDNAL data = 14;</code>
      * @return The data.
      */
     emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL getData();
     /**
-     * <code>.PPOCEOJDNAL data = 13;</code>
+     * <code>.PPOCEOJDNAL data = 14;</code>
      */
     emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNALOrBuilder getDataOrBuilder();
   }
@@ -78,7 +78,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 106: {
+            case 114: {
               emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL.Builder subBuilder = null;
               if (data_ != null) {
                 subBuilder = data_.toBuilder();
@@ -123,10 +123,10 @@ public final class _GalleryContextUpdateNotifyOuterClass {
               emu.grasscutter.net.proto._GalleryContextUpdateNotifyOuterClass._GalleryContextUpdateNotify.class, emu.grasscutter.net.proto._GalleryContextUpdateNotifyOuterClass._GalleryContextUpdateNotify.Builder.class);
     }
 
-    public static final int DATA_FIELD_NUMBER = 13;
+    public static final int DATA_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL data_;
     /**
-     * <code>.PPOCEOJDNAL data = 13;</code>
+     * <code>.PPOCEOJDNAL data = 14;</code>
      * @return Whether the data field is set.
      */
     @java.lang.Override
@@ -134,7 +134,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
       return data_ != null;
     }
     /**
-     * <code>.PPOCEOJDNAL data = 13;</code>
+     * <code>.PPOCEOJDNAL data = 14;</code>
      * @return The data.
      */
     @java.lang.Override
@@ -142,7 +142,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
       return data_ == null ? emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL.getDefaultInstance() : data_;
     }
     /**
-     * <code>.PPOCEOJDNAL data = 13;</code>
+     * <code>.PPOCEOJDNAL data = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNALOrBuilder getDataOrBuilder() {
@@ -164,7 +164,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (data_ != null) {
-        output.writeMessage(13, getData());
+        output.writeMessage(14, getData());
       }
       unknownFields.writeTo(output);
     }
@@ -177,7 +177,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
       size = 0;
       if (data_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getData());
+          .computeMessageSize(14, getData());
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -468,14 +468,14 @@ public final class _GalleryContextUpdateNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL, emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL.Builder, emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNALOrBuilder> dataBuilder_;
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        * @return Whether the data field is set.
        */
       public boolean hasData() {
         return dataBuilder_ != null || data_ != null;
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        * @return The data.
        */
       public emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL getData() {
@@ -486,7 +486,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
         }
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        */
       public Builder setData(emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL value) {
         if (dataBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        */
       public Builder setData(
           emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL.Builder builderForValue) {
@@ -516,7 +516,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        */
       public Builder mergeData(emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL value) {
         if (dataBuilder_ == null) {
@@ -534,7 +534,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        */
       public Builder clearData() {
         if (dataBuilder_ == null) {
@@ -548,7 +548,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        */
       public emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL.Builder getDataBuilder() {
         
@@ -556,7 +556,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
         return getDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        */
       public emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNALOrBuilder getDataOrBuilder() {
         if (dataBuilder_ != null) {
@@ -567,7 +567,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
         }
       }
       /**
-       * <code>.PPOCEOJDNAL data = 13;</code>
+       * <code>.PPOCEOJDNAL data = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL, emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNAL.Builder, emu.grasscutter.net.proto.PPOCEOJDNALOuterClass.PPOCEOJDNALOrBuilder> 
@@ -651,7 +651,7 @@ public final class _GalleryContextUpdateNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n!_GalleryContextUpdateNotify.proto\032\021PPO" +
       "CEOJDNAL.proto\"9\n\033_GalleryContextUpdateN" +
-      "otify\022\032\n\004data\030\r \001(\0132\014.PPOCEOJDNALBB\n\031emu" +
+      "otify\022\032\n\004data\030\016 \001(\0132\014.PPOCEOJDNALBB\n\031emu" +
       ".grasscutter.net.protoB%_GalleryContextU" +
       "pdateNotifyOuterClassb\006proto3"
     };

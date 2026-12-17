@@ -5,6 +5,6 @@ option java_outer_classname = "AddNoGachaAvatarCardTransferItemOuterClass";
 
 message AddNoGachaAvatarCardTransferItem {
 	uint32 item_id = 4;
-	bool is_new = 12;
-	uint32 count = 8;
+	bool is_new = 9;
+	uint32 count = 14;
 }

@@ -19,7 +19,7 @@ public final class TowerAllDataReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_interact = 7;</code>
+     * <code>bool is_interact = 2;</code>
      * @return The isInteract.
      */
     boolean getIsInteract();
@@ -69,7 +69,7 @@ public final class TowerAllDataReqOuterClass {
             case 0:
               done = true;
               break;
-            case 56: {
+            case 16: {
 
               isInteract_ = input.readBool();
               break;
@@ -106,10 +106,10 @@ public final class TowerAllDataReqOuterClass {
               emu.grasscutter.net.proto.TowerAllDataReqOuterClass.TowerAllDataReq.class, emu.grasscutter.net.proto.TowerAllDataReqOuterClass.TowerAllDataReq.Builder.class);
     }
 
-    public static final int IS_INTERACT_FIELD_NUMBER = 7;
+    public static final int IS_INTERACT_FIELD_NUMBER = 2;
     private boolean isInteract_;
     /**
-     * <code>bool is_interact = 7;</code>
+     * <code>bool is_interact = 2;</code>
      * @return The isInteract.
      */
     @java.lang.Override
@@ -132,7 +132,7 @@ public final class TowerAllDataReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isInteract_ != false) {
-        output.writeBool(7, isInteract_);
+        output.writeBool(2, isInteract_);
       }
       unknownFields.writeTo(output);
     }
@@ -145,7 +145,7 @@ public final class TowerAllDataReqOuterClass {
       size = 0;
       if (isInteract_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isInteract_);
+          .computeBoolSize(2, isInteract_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -422,7 +422,7 @@ public final class TowerAllDataReqOuterClass {
 
       private boolean isInteract_ ;
       /**
-       * <code>bool is_interact = 7;</code>
+       * <code>bool is_interact = 2;</code>
        * @return The isInteract.
        */
       @java.lang.Override
@@ -430,7 +430,7 @@ public final class TowerAllDataReqOuterClass {
         return isInteract_;
       }
       /**
-       * <code>bool is_interact = 7;</code>
+       * <code>bool is_interact = 2;</code>
        * @param value The isInteract to set.
        * @return This builder for chaining.
        */
@@ -441,7 +441,7 @@ public final class TowerAllDataReqOuterClass {
         return this;
       }
       /**
-       * <code>bool is_interact = 7;</code>
+       * <code>bool is_interact = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsInteract() {
@@ -518,7 +518,7 @@ public final class TowerAllDataReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025TowerAllDataReq.proto\"&\n\017TowerAllDataR" +
-      "eq\022\023\n\013is_interact\030\007 \001(\010B6\n\031emu.grasscutt" +
+      "eq\022\023\n\013is_interact\030\002 \001(\010B6\n\031emu.grasscutt" +
       "er.net.protoB\031TowerAllDataReqOuterClassb" +
       "\006proto3"
     };

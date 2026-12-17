@@ -19,7 +19,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 difficulty = 9;</code>
+     * <code>uint32 difficulty = 12;</code>
      * @return The difficulty.
      */
     int getDifficulty();
@@ -31,30 +31,30 @@ public final class _BadgetBattleSettleInfoOuterClass {
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 level_id = 12;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
      * @return A list containing the lLDFKPKHFFB.
      */
     java.util.List<java.lang.Integer> getLLDFKPKHFFBList();
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
      * @return The count of lLDFKPKHFFB.
      */
     int getLLDFKPKHFFBCount();
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
      * @param index The index of the element to return.
      * @return The lLDFKPKHFFB at the given index.
      */
     int getLLDFKPKHFFB(int index);
 
     /**
-     * <code>uint32 score = 4;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     int getScore();
@@ -106,7 +106,12 @@ public final class _BadgetBattleSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
+            case 16: {
+
+              levelId_ = input.readUInt32();
+              break;
+            }
+            case 24: {
 
               score_ = input.readUInt32();
               break;
@@ -117,16 +122,6 @@ public final class _BadgetBattleSettleInfoOuterClass {
               break;
             }
             case 72: {
-
-              difficulty_ = input.readUInt32();
-              break;
-            }
-            case 96: {
-
-              levelId_ = input.readUInt32();
-              break;
-            }
-            case 160000: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 lLDFKPKHFFB_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -134,7 +129,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
               lLDFKPKHFFB_.addInt(input.readUInt32());
               break;
             }
-            case 160002: {
+            case 74: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -145,6 +140,11 @@ public final class _BadgetBattleSettleInfoOuterClass {
                 lLDFKPKHFFB_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
+              break;
+            }
+            case 96: {
+
+              difficulty_ = input.readUInt32();
               break;
             }
             default: {
@@ -182,10 +182,10 @@ public final class _BadgetBattleSettleInfoOuterClass {
               emu.grasscutter.net.proto._BadgetBattleSettleInfoOuterClass._BadgetBattleSettleInfo.class, emu.grasscutter.net.proto._BadgetBattleSettleInfoOuterClass._BadgetBattleSettleInfo.Builder.class);
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 9;
+    public static final int DIFFICULTY_FIELD_NUMBER = 12;
     private int difficulty_;
     /**
-     * <code>uint32 difficulty = 9;</code>
+     * <code>uint32 difficulty = 12;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -204,10 +204,10 @@ public final class _BadgetBattleSettleInfoOuterClass {
       return isNewRecord_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 12;
+    public static final int LEVEL_ID_FIELD_NUMBER = 2;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 12;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -215,10 +215,10 @@ public final class _BadgetBattleSettleInfoOuterClass {
       return levelId_;
     }
 
-    public static final int LLDFKPKHFFB_FIELD_NUMBER = 20000;
+    public static final int LLDFKPKHFFB_FIELD_NUMBER = 9;
     private com.google.protobuf.Internal.IntList lLDFKPKHFFB_;
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
      * @return A list containing the lLDFKPKHFFB.
      */
     @java.lang.Override
@@ -227,14 +227,14 @@ public final class _BadgetBattleSettleInfoOuterClass {
       return lLDFKPKHFFB_;
     }
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
      * @return The count of lLDFKPKHFFB.
      */
     public int getLLDFKPKHFFBCount() {
       return lLDFKPKHFFB_.size();
     }
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
      * @param index The index of the element to return.
      * @return The lLDFKPKHFFB at the given index.
      */
@@ -243,10 +243,10 @@ public final class _BadgetBattleSettleInfoOuterClass {
     }
     private int lLDFKPKHFFBMemoizedSerializedSize = -1;
 
-    public static final int SCORE_FIELD_NUMBER = 4;
+    public static final int SCORE_FIELD_NUMBER = 3;
     private int score_;
     /**
-     * <code>uint32 score = 4;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -269,24 +269,24 @@ public final class _BadgetBattleSettleInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (levelId_ != 0) {
+        output.writeUInt32(2, levelId_);
+      }
       if (score_ != 0) {
-        output.writeUInt32(4, score_);
+        output.writeUInt32(3, score_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(7, isNewRecord_);
       }
-      if (difficulty_ != 0) {
-        output.writeUInt32(9, difficulty_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(12, levelId_);
-      }
       if (getLLDFKPKHFFBList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(lLDFKPKHFFBMemoizedSerializedSize);
       }
       for (int i = 0; i < lLDFKPKHFFB_.size(); i++) {
         output.writeUInt32NoTag(lLDFKPKHFFB_.getInt(i));
+      }
+      if (difficulty_ != 0) {
+        output.writeUInt32(12, difficulty_);
       }
       unknownFields.writeTo(output);
     }
@@ -297,21 +297,17 @@ public final class _BadgetBattleSettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, levelId_);
+      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, score_);
+          .computeUInt32Size(3, score_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(7, isNewRecord_);
-      }
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, difficulty_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, levelId_);
       }
       {
         int dataSize = 0;
@@ -321,11 +317,15 @@ public final class _BadgetBattleSettleInfoOuterClass {
         }
         size += dataSize;
         if (!getLLDFKPKHFFBList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         lLDFKPKHFFBMemoizedSerializedSize = dataSize;
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, difficulty_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -657,7 +657,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 9;</code>
+       * <code>uint32 difficulty = 12;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -665,7 +665,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 9;</code>
+       * <code>uint32 difficulty = 12;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -676,7 +676,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty = 9;</code>
+       * <code>uint32 difficulty = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -719,7 +719,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 2;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -727,7 +727,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 2;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -738,7 +738,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -756,7 +756,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
        * @return A list containing the lLDFKPKHFFB.
        */
       public java.util.List<java.lang.Integer>
@@ -765,14 +765,14 @@ public final class _BadgetBattleSettleInfoOuterClass {
                  java.util.Collections.unmodifiableList(lLDFKPKHFFB_) : lLDFKPKHFFB_;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
        * @return The count of lLDFKPKHFFB.
        */
       public int getLLDFKPKHFFBCount() {
         return lLDFKPKHFFB_.size();
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
        * @param index The index of the element to return.
        * @return The lLDFKPKHFFB at the given index.
        */
@@ -780,7 +780,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return lLDFKPKHFFB_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
        * @param index The index to set the value at.
        * @param value The lLDFKPKHFFB to set.
        * @return This builder for chaining.
@@ -793,7 +793,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
        * @param value The lLDFKPKHFFB to add.
        * @return This builder for chaining.
        */
@@ -804,7 +804,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
        * @param values The lLDFKPKHFFB to add.
        * @return This builder for chaining.
        */
@@ -817,7 +817,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLLDFKPKHFFB() {
@@ -829,7 +829,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 4;</code>
+       * <code>uint32 score = 3;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -837,7 +837,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return score_;
       }
       /**
-       * <code>uint32 score = 4;</code>
+       * <code>uint32 score = 3;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -848,7 +848,7 @@ public final class _BadgetBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 score = 4;</code>
+       * <code>uint32 score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -924,12 +924,12 @@ public final class _BadgetBattleSettleInfoOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_BadgetBattleSettleInfo.proto\"|\n\027_Badg" +
-      "etBattleSettleInfo\022\022\n\ndifficulty\030\t \001(\r\022\025" +
-      "\n\ris_new_record\030\007 \001(\010\022\020\n\010level_id\030\014 \001(\r\022" +
-      "\025\n\013LLDFKPKHFFB\030\240\234\001 \003(\r\022\r\n\005score\030\004 \001(\rB>\n" +
-      "\031emu.grasscutter.net.protoB!_BadgetBattl" +
-      "eSettleInfoOuterClassb\006proto3"
+      "\n\035_BadgetBattleSettleInfo.proto\"z\n\027_Badg" +
+      "etBattleSettleInfo\022\022\n\ndifficulty\030\014 \001(\r\022\025" +
+      "\n\ris_new_record\030\007 \001(\010\022\020\n\010level_id\030\002 \001(\r\022" +
+      "\023\n\013LLDFKPKHFFB\030\t \003(\r\022\r\n\005score\030\003 \001(\rB>\n\031e" +
+      "mu.grasscutter.net.protoB!_BadgetBattleS" +
+      "ettleInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

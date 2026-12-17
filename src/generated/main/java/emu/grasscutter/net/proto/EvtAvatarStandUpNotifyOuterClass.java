@@ -19,25 +19,25 @@ public final class EvtAvatarStandUpNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 performID = 3;</code>
+     * <code>int32 performID = 12;</code>
      * @return The performID.
      */
     int getPerformID();
 
     /**
-     * <code>uint32 entity_id = 8;</code>
+     * <code>uint32 entity_id = 7;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint64 chair_id = 14;</code>
+     * <code>uint64 chair_id = 3;</code>
      * @return The chairId.
      */
     long getChairId();
 
     /**
-     * <code>int32 direction = 9;</code>
+     * <code>int32 direction = 5;</code>
      * @return The direction.
      */
     int getDirection();
@@ -89,22 +89,22 @@ public final class EvtAvatarStandUpNotifyOuterClass {
               break;
             case 24: {
 
-              performID_ = input.readInt32();
+              chairId_ = input.readUInt64();
               break;
             }
-            case 64: {
-
-              entityId_ = input.readUInt32();
-              break;
-            }
-            case 72: {
+            case 40: {
 
               direction_ = input.readInt32();
               break;
             }
-            case 112: {
+            case 56: {
 
-              chairId_ = input.readUInt64();
+              entityId_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              performID_ = input.readInt32();
               break;
             }
             default: {
@@ -139,10 +139,10 @@ public final class EvtAvatarStandUpNotifyOuterClass {
               emu.grasscutter.net.proto.EvtAvatarStandUpNotifyOuterClass.EvtAvatarStandUpNotify.class, emu.grasscutter.net.proto.EvtAvatarStandUpNotifyOuterClass.EvtAvatarStandUpNotify.Builder.class);
     }
 
-    public static final int PERFORMID_FIELD_NUMBER = 3;
+    public static final int PERFORMID_FIELD_NUMBER = 12;
     private int performID_;
     /**
-     * <code>int32 performID = 3;</code>
+     * <code>int32 performID = 12;</code>
      * @return The performID.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class EvtAvatarStandUpNotifyOuterClass {
       return performID_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 8;
+    public static final int ENTITY_ID_FIELD_NUMBER = 7;
     private int entityId_;
     /**
-     * <code>uint32 entity_id = 8;</code>
+     * <code>uint32 entity_id = 7;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class EvtAvatarStandUpNotifyOuterClass {
       return entityId_;
     }
 
-    public static final int CHAIR_ID_FIELD_NUMBER = 14;
+    public static final int CHAIR_ID_FIELD_NUMBER = 3;
     private long chairId_;
     /**
-     * <code>uint64 chair_id = 14;</code>
+     * <code>uint64 chair_id = 3;</code>
      * @return The chairId.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class EvtAvatarStandUpNotifyOuterClass {
       return chairId_;
     }
 
-    public static final int DIRECTION_FIELD_NUMBER = 9;
+    public static final int DIRECTION_FIELD_NUMBER = 5;
     private int direction_;
     /**
-     * <code>int32 direction = 9;</code>
+     * <code>int32 direction = 5;</code>
      * @return The direction.
      */
     @java.lang.Override
@@ -197,17 +197,17 @@ public final class EvtAvatarStandUpNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (performID_ != 0) {
-        output.writeInt32(3, performID_);
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(8, entityId_);
+      if (chairId_ != 0L) {
+        output.writeUInt64(3, chairId_);
       }
       if (direction_ != 0) {
-        output.writeInt32(9, direction_);
+        output.writeInt32(5, direction_);
       }
-      if (chairId_ != 0L) {
-        output.writeUInt64(14, chairId_);
+      if (entityId_ != 0) {
+        output.writeUInt32(7, entityId_);
+      }
+      if (performID_ != 0) {
+        output.writeInt32(12, performID_);
       }
       unknownFields.writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class EvtAvatarStandUpNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (performID_ != 0) {
+      if (chairId_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, performID_);
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, entityId_);
+          .computeUInt64Size(3, chairId_);
       }
       if (direction_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, direction_);
+          .computeInt32Size(5, direction_);
       }
-      if (chairId_ != 0L) {
+      if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(14, chairId_);
+          .computeUInt32Size(7, entityId_);
+      }
+      if (performID_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, performID_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -539,7 +539,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
 
       private int performID_ ;
       /**
-       * <code>int32 performID = 3;</code>
+       * <code>int32 performID = 12;</code>
        * @return The performID.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return performID_;
       }
       /**
-       * <code>int32 performID = 3;</code>
+       * <code>int32 performID = 12;</code>
        * @param value The performID to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return this;
       }
       /**
-       * <code>int32 performID = 3;</code>
+       * <code>int32 performID = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearPerformID() {
@@ -570,7 +570,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 8;</code>
+       * <code>uint32 entity_id = 7;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -578,7 +578,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 8;</code>
+       * <code>uint32 entity_id = 7;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -589,7 +589,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 entity_id = 8;</code>
+       * <code>uint32 entity_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -601,7 +601,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
 
       private long chairId_ ;
       /**
-       * <code>uint64 chair_id = 14;</code>
+       * <code>uint64 chair_id = 3;</code>
        * @return The chairId.
        */
       @java.lang.Override
@@ -609,7 +609,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return chairId_;
       }
       /**
-       * <code>uint64 chair_id = 14;</code>
+       * <code>uint64 chair_id = 3;</code>
        * @param value The chairId to set.
        * @return This builder for chaining.
        */
@@ -620,7 +620,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint64 chair_id = 14;</code>
+       * <code>uint64 chair_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearChairId() {
@@ -632,7 +632,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
 
       private int direction_ ;
       /**
-       * <code>int32 direction = 9;</code>
+       * <code>int32 direction = 5;</code>
        * @return The direction.
        */
       @java.lang.Override
@@ -640,7 +640,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return direction_;
       }
       /**
-       * <code>int32 direction = 9;</code>
+       * <code>int32 direction = 5;</code>
        * @param value The direction to set.
        * @return This builder for chaining.
        */
@@ -651,7 +651,7 @@ public final class EvtAvatarStandUpNotifyOuterClass {
         return this;
       }
       /**
-       * <code>int32 direction = 9;</code>
+       * <code>int32 direction = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearDirection() {
@@ -728,9 +728,9 @@ public final class EvtAvatarStandUpNotifyOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\034EvtAvatarStandUpNotify.proto\"c\n\026EvtAva" +
-      "tarStandUpNotify\022\021\n\tperformID\030\003 \001(\005\022\021\n\te" +
-      "ntity_id\030\010 \001(\r\022\020\n\010chair_id\030\016 \001(\004\022\021\n\tdire" +
-      "ction\030\t \001(\005B=\n\031emu.grasscutter.net.proto" +
+      "tarStandUpNotify\022\021\n\tperformID\030\014 \001(\005\022\021\n\te" +
+      "ntity_id\030\007 \001(\r\022\020\n\010chair_id\030\003 \001(\004\022\021\n\tdire" +
+      "ction\030\005 \001(\005B=\n\031emu.grasscutter.net.proto" +
       "B EvtAvatarStandUpNotifyOuterClassb\006prot" +
       "o3"
     };

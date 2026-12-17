@@ -19,72 +19,72 @@ public final class CustomGalleryInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 modified_progress_id_list = 1;</code>
+     * <code>repeated uint32 modified_progress_id_list = 2;</code>
      * @return A list containing the modifiedProgressIdList.
      */
     java.util.List<java.lang.Integer> getModifiedProgressIdListList();
     /**
-     * <code>repeated uint32 modified_progress_id_list = 1;</code>
+     * <code>repeated uint32 modified_progress_id_list = 2;</code>
      * @return The count of modifiedProgressIdList.
      */
     int getModifiedProgressIdListCount();
     /**
-     * <code>repeated uint32 modified_progress_id_list = 1;</code>
+     * <code>repeated uint32 modified_progress_id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The modifiedProgressIdList at the given index.
      */
     int getModifiedProgressIdList(int index);
 
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo> 
         getProgressListList();
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo getProgressList(int index);
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     int getProgressListCount();
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder> 
         getProgressListOrBuilderList();
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder getProgressListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo> 
         getScoreBoardListList();
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo getScoreBoardList(int index);
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     int getScoreBoardListCount();
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder> 
         getScoreBoardListOrBuilderList();
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder getScoreBoardListOrBuilder(
         int index);
 
     /**
-     * <code>bool is_need_update = 5;</code>
+     * <code>bool is_need_update = 12;</code>
      * @return The isNeedUpdate.
      */
     boolean getIsNeedUpdate();
@@ -138,7 +138,16 @@ public final class CustomGalleryInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 10: {
+              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
+                progressList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo>();
+                mutable_bitField0_ |= 0x00000002;
+              }
+              progressList_.add(
+                  input.readMessage(emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.parser(), extensionRegistry));
+              break;
+            }
+            case 16: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 modifiedProgressIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -146,7 +155,7 @@ public final class CustomGalleryInfoOuterClass {
               modifiedProgressIdList_.addInt(input.readUInt32());
               break;
             }
-            case 10: {
+            case 18: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -159,16 +168,7 @@ public final class CustomGalleryInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 18: {
-              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
-                progressList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo>();
-                mutable_bitField0_ |= 0x00000002;
-              }
-              progressList_.add(
-                  input.readMessage(emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.parser(), extensionRegistry));
-              break;
-            }
-            case 34: {
+            case 90: {
               if (!((mutable_bitField0_ & 0x00000004) != 0)) {
                 scoreBoardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo>();
                 mutable_bitField0_ |= 0x00000004;
@@ -177,7 +177,7 @@ public final class CustomGalleryInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.parser(), extensionRegistry));
               break;
             }
-            case 40: {
+            case 96: {
 
               isNeedUpdate_ = input.readBool();
               break;
@@ -197,11 +197,11 @@ public final class CustomGalleryInfoOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000001) != 0)) {
-          modifiedProgressIdList_.makeImmutable(); // C
-        }
         if (((mutable_bitField0_ & 0x00000002) != 0)) {
           progressList_ = java.util.Collections.unmodifiableList(progressList_);
+        }
+        if (((mutable_bitField0_ & 0x00000001) != 0)) {
+          modifiedProgressIdList_.makeImmutable(); // C
         }
         if (((mutable_bitField0_ & 0x00000004) != 0)) {
           scoreBoardList_ = java.util.Collections.unmodifiableList(scoreBoardList_);
@@ -223,10 +223,10 @@ public final class CustomGalleryInfoOuterClass {
               emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.class, emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.Builder.class);
     }
 
-    public static final int MODIFIED_PROGRESS_ID_LIST_FIELD_NUMBER = 1;
+    public static final int MODIFIED_PROGRESS_ID_LIST_FIELD_NUMBER = 2;
     private com.google.protobuf.Internal.IntList modifiedProgressIdList_;
     /**
-     * <code>repeated uint32 modified_progress_id_list = 1;</code>
+     * <code>repeated uint32 modified_progress_id_list = 2;</code>
      * @return A list containing the modifiedProgressIdList.
      */
     @java.lang.Override
@@ -235,14 +235,14 @@ public final class CustomGalleryInfoOuterClass {
       return modifiedProgressIdList_;
     }
     /**
-     * <code>repeated uint32 modified_progress_id_list = 1;</code>
+     * <code>repeated uint32 modified_progress_id_list = 2;</code>
      * @return The count of modifiedProgressIdList.
      */
     public int getModifiedProgressIdListCount() {
       return modifiedProgressIdList_.size();
     }
     /**
-     * <code>repeated uint32 modified_progress_id_list = 1;</code>
+     * <code>repeated uint32 modified_progress_id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The modifiedProgressIdList at the given index.
      */
@@ -251,17 +251,17 @@ public final class CustomGalleryInfoOuterClass {
     }
     private int modifiedProgressIdListMemoizedSerializedSize = -1;
 
-    public static final int PROGRESS_LIST_FIELD_NUMBER = 2;
+    public static final int PROGRESS_LIST_FIELD_NUMBER = 1;
     private java.util.List<emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo> progressList_;
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo> getProgressListList() {
       return progressList_;
     }
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder> 
@@ -269,21 +269,21 @@ public final class CustomGalleryInfoOuterClass {
       return progressList_;
     }
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     @java.lang.Override
     public int getProgressListCount() {
       return progressList_.size();
     }
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo getProgressList(int index) {
       return progressList_.get(index);
     }
     /**
-     * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+     * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder getProgressListOrBuilder(
@@ -291,17 +291,17 @@ public final class CustomGalleryInfoOuterClass {
       return progressList_.get(index);
     }
 
-    public static final int SCORE_BOARD_LIST_FIELD_NUMBER = 4;
+    public static final int SCORE_BOARD_LIST_FIELD_NUMBER = 11;
     private java.util.List<emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo> scoreBoardList_;
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo> getScoreBoardListList() {
       return scoreBoardList_;
     }
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder> 
@@ -309,21 +309,21 @@ public final class CustomGalleryInfoOuterClass {
       return scoreBoardList_;
     }
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     @java.lang.Override
     public int getScoreBoardListCount() {
       return scoreBoardList_.size();
     }
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo getScoreBoardList(int index) {
       return scoreBoardList_.get(index);
     }
     /**
-     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+     * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder getScoreBoardListOrBuilder(
@@ -331,10 +331,10 @@ public final class CustomGalleryInfoOuterClass {
       return scoreBoardList_.get(index);
     }
 
-    public static final int IS_NEED_UPDATE_FIELD_NUMBER = 5;
+    public static final int IS_NEED_UPDATE_FIELD_NUMBER = 12;
     private boolean isNeedUpdate_;
     /**
-     * <code>bool is_need_update = 5;</code>
+     * <code>bool is_need_update = 12;</code>
      * @return The isNeedUpdate.
      */
     @java.lang.Override
@@ -357,21 +357,21 @@ public final class CustomGalleryInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < progressList_.size(); i++) {
+        output.writeMessage(1, progressList_.get(i));
+      }
       if (getModifiedProgressIdListList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(modifiedProgressIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < modifiedProgressIdList_.size(); i++) {
         output.writeUInt32NoTag(modifiedProgressIdList_.getInt(i));
       }
-      for (int i = 0; i < progressList_.size(); i++) {
-        output.writeMessage(2, progressList_.get(i));
-      }
       for (int i = 0; i < scoreBoardList_.size(); i++) {
-        output.writeMessage(4, scoreBoardList_.get(i));
+        output.writeMessage(11, scoreBoardList_.get(i));
       }
       if (isNeedUpdate_ != false) {
-        output.writeBool(5, isNeedUpdate_);
+        output.writeBool(12, isNeedUpdate_);
       }
       unknownFields.writeTo(output);
     }
@@ -382,6 +382,10 @@ public final class CustomGalleryInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      for (int i = 0; i < progressList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, progressList_.get(i));
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < modifiedProgressIdList_.size(); i++) {
@@ -396,17 +400,13 @@ public final class CustomGalleryInfoOuterClass {
         }
         modifiedProgressIdListMemoizedSerializedSize = dataSize;
       }
-      for (int i = 0; i < progressList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, progressList_.get(i));
-      }
       for (int i = 0; i < scoreBoardList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, scoreBoardList_.get(i));
+          .computeMessageSize(11, scoreBoardList_.get(i));
       }
       if (isNeedUpdate_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isNeedUpdate_);
+          .computeBoolSize(12, isNeedUpdate_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -810,7 +810,7 @@ public final class CustomGalleryInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 modified_progress_id_list = 1;</code>
+       * <code>repeated uint32 modified_progress_id_list = 2;</code>
        * @return A list containing the modifiedProgressIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -819,14 +819,14 @@ public final class CustomGalleryInfoOuterClass {
                  java.util.Collections.unmodifiableList(modifiedProgressIdList_) : modifiedProgressIdList_;
       }
       /**
-       * <code>repeated uint32 modified_progress_id_list = 1;</code>
+       * <code>repeated uint32 modified_progress_id_list = 2;</code>
        * @return The count of modifiedProgressIdList.
        */
       public int getModifiedProgressIdListCount() {
         return modifiedProgressIdList_.size();
       }
       /**
-       * <code>repeated uint32 modified_progress_id_list = 1;</code>
+       * <code>repeated uint32 modified_progress_id_list = 2;</code>
        * @param index The index of the element to return.
        * @return The modifiedProgressIdList at the given index.
        */
@@ -834,7 +834,7 @@ public final class CustomGalleryInfoOuterClass {
         return modifiedProgressIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 modified_progress_id_list = 1;</code>
+       * <code>repeated uint32 modified_progress_id_list = 2;</code>
        * @param index The index to set the value at.
        * @param value The modifiedProgressIdList to set.
        * @return This builder for chaining.
@@ -847,7 +847,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 modified_progress_id_list = 1;</code>
+       * <code>repeated uint32 modified_progress_id_list = 2;</code>
        * @param value The modifiedProgressIdList to add.
        * @return This builder for chaining.
        */
@@ -858,7 +858,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 modified_progress_id_list = 1;</code>
+       * <code>repeated uint32 modified_progress_id_list = 2;</code>
        * @param values The modifiedProgressIdList to add.
        * @return This builder for chaining.
        */
@@ -871,7 +871,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 modified_progress_id_list = 1;</code>
+       * <code>repeated uint32 modified_progress_id_list = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearModifiedProgressIdList() {
@@ -894,7 +894,7 @@ public final class CustomGalleryInfoOuterClass {
           emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo, emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder, emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder> progressListBuilder_;
 
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo> getProgressListList() {
         if (progressListBuilder_ == null) {
@@ -904,7 +904,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public int getProgressListCount() {
         if (progressListBuilder_ == null) {
@@ -914,7 +914,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo getProgressList(int index) {
         if (progressListBuilder_ == null) {
@@ -924,7 +924,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder setProgressList(
           int index, emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo value) {
@@ -941,7 +941,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder setProgressList(
           int index, emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder builderForValue) {
@@ -955,7 +955,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder addProgressList(emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo value) {
         if (progressListBuilder_ == null) {
@@ -971,7 +971,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder addProgressList(
           int index, emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo value) {
@@ -988,7 +988,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder addProgressList(
           emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder builderForValue) {
@@ -1002,7 +1002,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder addProgressList(
           int index, emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder builderForValue) {
@@ -1016,7 +1016,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder addAllProgressList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo> values) {
@@ -1031,7 +1031,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder clearProgressList() {
         if (progressListBuilder_ == null) {
@@ -1044,7 +1044,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public Builder removeProgressList(int index) {
         if (progressListBuilder_ == null) {
@@ -1057,14 +1057,14 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder getProgressListBuilder(
           int index) {
         return getProgressListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder getProgressListOrBuilder(
           int index) {
@@ -1074,7 +1074,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder> 
            getProgressListOrBuilderList() {
@@ -1085,14 +1085,14 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder addProgressListBuilder() {
         return getProgressListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder addProgressListBuilder(
           int index) {
@@ -1100,7 +1100,7 @@ public final class CustomGalleryInfoOuterClass {
             index, emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .CustomGalleryProgressInfo progress_list = 2;</code>
+       * <code>repeated .CustomGalleryProgressInfo progress_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfo.Builder> 
            getProgressListBuilderList() {
@@ -1134,7 +1134,7 @@ public final class CustomGalleryInfoOuterClass {
           emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder> scoreBoardListBuilder_;
 
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo> getScoreBoardListList() {
         if (scoreBoardListBuilder_ == null) {
@@ -1144,7 +1144,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public int getScoreBoardListCount() {
         if (scoreBoardListBuilder_ == null) {
@@ -1154,7 +1154,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo getScoreBoardList(int index) {
         if (scoreBoardListBuilder_ == null) {
@@ -1164,7 +1164,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder setScoreBoardList(
           int index, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo value) {
@@ -1181,7 +1181,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder setScoreBoardList(
           int index, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder builderForValue) {
@@ -1195,7 +1195,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder addScoreBoardList(emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo value) {
         if (scoreBoardListBuilder_ == null) {
@@ -1211,7 +1211,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder addScoreBoardList(
           int index, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo value) {
@@ -1228,7 +1228,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder addScoreBoardList(
           emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder builderForValue) {
@@ -1242,7 +1242,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder addScoreBoardList(
           int index, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder builderForValue) {
@@ -1256,7 +1256,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder addAllScoreBoardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo> values) {
@@ -1271,7 +1271,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder clearScoreBoardList() {
         if (scoreBoardListBuilder_ == null) {
@@ -1284,7 +1284,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public Builder removeScoreBoardList(int index) {
         if (scoreBoardListBuilder_ == null) {
@@ -1297,14 +1297,14 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder getScoreBoardListBuilder(
           int index) {
         return getScoreBoardListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder getScoreBoardListOrBuilder(
           int index) {
@@ -1314,7 +1314,7 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfoOrBuilder> 
            getScoreBoardListOrBuilderList() {
@@ -1325,14 +1325,14 @@ public final class CustomGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder addScoreBoardListBuilder() {
         return getScoreBoardListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder addScoreBoardListBuilder(
           int index) {
@@ -1340,7 +1340,7 @@ public final class CustomGalleryInfoOuterClass {
             index, emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 4;</code>
+       * <code>repeated .CustomGalleryScoreBoardInfo score_board_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CustomGalleryScoreBoardInfoOuterClass.CustomGalleryScoreBoardInfo.Builder> 
            getScoreBoardListBuilderList() {
@@ -1363,7 +1363,7 @@ public final class CustomGalleryInfoOuterClass {
 
       private boolean isNeedUpdate_ ;
       /**
-       * <code>bool is_need_update = 5;</code>
+       * <code>bool is_need_update = 12;</code>
        * @return The isNeedUpdate.
        */
       @java.lang.Override
@@ -1371,7 +1371,7 @@ public final class CustomGalleryInfoOuterClass {
         return isNeedUpdate_;
       }
       /**
-       * <code>bool is_need_update = 5;</code>
+       * <code>bool is_need_update = 12;</code>
        * @param value The isNeedUpdate to set.
        * @return This builder for chaining.
        */
@@ -1382,7 +1382,7 @@ public final class CustomGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_need_update = 5;</code>
+       * <code>bool is_need_update = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNeedUpdate() {
@@ -1461,10 +1461,10 @@ public final class CustomGalleryInfoOuterClass {
       "\n\027CustomGalleryInfo.proto\032\037CustomGallery" +
       "ProgressInfo.proto\032!CustomGalleryScoreBo" +
       "ardInfo.proto\"\271\001\n\021CustomGalleryInfo\022!\n\031m" +
-      "odified_progress_id_list\030\001 \003(\r\0221\n\rprogre" +
-      "ss_list\030\002 \003(\0132\032.CustomGalleryProgressInf" +
-      "o\0226\n\020score_board_list\030\004 \003(\0132\034.CustomGall" +
-      "eryScoreBoardInfo\022\026\n\016is_need_update\030\005 \001(" +
+      "odified_progress_id_list\030\002 \003(\r\0221\n\rprogre" +
+      "ss_list\030\001 \003(\0132\032.CustomGalleryProgressInf" +
+      "o\0226\n\020score_board_list\030\013 \003(\0132\034.CustomGall" +
+      "eryScoreBoardInfo\022\026\n\016is_need_update\030\014 \001(" +
       "\010B8\n\031emu.grasscutter.net.protoB\033CustomGa" +
       "lleryInfoOuterClassb\006proto3"
     };

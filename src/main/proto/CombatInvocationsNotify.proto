@@ -6,6 +6,6 @@ option java_outer_classname = "CombatInvocationsNotifyOuterClass";
 import "CombatInvokeEntry.proto";
 
 message CombatInvocationsNotify {
-	uint32 client_sequence_id = 4;
-	repeated CombatInvokeEntry invoke_list = 14;
+	uint32 client_sequence_id = 10;
+	repeated CombatInvokeEntry invoke_list = 11;
 }

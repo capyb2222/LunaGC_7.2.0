@@ -109,17 +109,17 @@ public final class _AdventurerStatueDetailInfoOuterClass {
     int getDLKAPMLCIGN();
 
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return A list containing the openStageList.
      */
     java.util.List<java.lang.Integer> getOpenStageListList();
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return The count of openStageList.
      */
     int getOpenStageListCount();
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @param index The index of the element to return.
      * @return The openStageList at the given index.
      */
@@ -175,7 +175,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
+            case 112: {
               if (!((mutable_bitField0_ & 0x00000008) != 0)) {
                 openStageList_ = newIntList();
                 mutable_bitField0_ |= 0x00000008;
@@ -183,7 +183,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
               openStageList_.addInt(input.readUInt32());
               break;
             }
-            case 42: {
+            case 114: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000008) != 0) && input.getBytesUntilLimit() > 0) {
@@ -435,10 +435,10 @@ public final class _AdventurerStatueDetailInfoOuterClass {
       return dLKAPMLCIGN_;
     }
 
-    public static final int OPEN_STAGE_LIST_FIELD_NUMBER = 5;
+    public static final int OPEN_STAGE_LIST_FIELD_NUMBER = 14;
     private com.google.protobuf.Internal.IntList openStageList_;
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return A list containing the openStageList.
      */
     @java.lang.Override
@@ -447,14 +447,14 @@ public final class _AdventurerStatueDetailInfoOuterClass {
       return openStageList_;
     }
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return The count of openStageList.
      */
     public int getOpenStageListCount() {
       return openStageList_.size();
     }
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @param index The index of the element to return.
      * @return The openStageList at the given index.
      */
@@ -479,7 +479,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (getOpenStageListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(openStageListMemoizedSerializedSize);
       }
       for (int i = 0; i < openStageList_.size(); i++) {
@@ -1832,7 +1832,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @return A list containing the openStageList.
        */
       public java.util.List<java.lang.Integer>
@@ -1841,14 +1841,14 @@ public final class _AdventurerStatueDetailInfoOuterClass {
                  java.util.Collections.unmodifiableList(openStageList_) : openStageList_;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @return The count of openStageList.
        */
       public int getOpenStageListCount() {
         return openStageList_.size();
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param index The index of the element to return.
        * @return The openStageList at the given index.
        */
@@ -1856,7 +1856,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
         return openStageList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param index The index to set the value at.
        * @param value The openStageList to set.
        * @return This builder for chaining.
@@ -1869,7 +1869,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param value The openStageList to add.
        * @return This builder for chaining.
        */
@@ -1880,7 +1880,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param values The openStageList to add.
        * @return This builder for chaining.
        */
@@ -1893,7 +1893,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenStageList() {
@@ -1976,7 +1976,7 @@ public final class _AdventurerStatueDetailInfoOuterClass {
       "\0132\014.GAEECEOCDEJ\022\025\n\013HAEEPFDNNIJ\030\244\234\001 \001(\r\022\025" +
       "\n\013MLJLLMKIAEK\030\243\234\001 \001(\r\022!\n\013LHPCAMJGPPN\030\241\234\001" +
       " \003(\0132\n.ItemParam\022\025\n\013DLKAPMLCIGN\030\242\234\001 \001(\r\022" +
-      "\027\n\017open_stage_list\030\005 \003(\rBB\n\031emu.grasscut" +
+      "\027\n\017open_stage_list\030\016 \003(\rBB\n\031emu.grasscut" +
       "ter.net.protoB%_AdventurerStatueDetailIn" +
       "foOuterClassb\006proto3"
     };

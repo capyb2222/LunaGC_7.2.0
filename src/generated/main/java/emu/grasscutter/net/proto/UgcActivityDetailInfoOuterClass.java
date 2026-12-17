@@ -19,25 +19,25 @@ public final class UgcActivityDetailInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> 
         getOfficialCustomDungeonListList();
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon getOfficialCustomDungeonList(int index);
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     int getOfficialCustomDungeonListCount();
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> 
         getOfficialCustomDungeonListOrBuilderList();
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder getOfficialCustomDungeonListOrBuilder(
         int index);
@@ -49,13 +49,13 @@ public final class UgcActivityDetailInfoOuterClass {
     int getCustomDungeonGroupId();
 
     /**
-     * <code>bool is_ugc_feature_closed = 14;</code>
+     * <code>bool is_ugc_feature_closed = 7;</code>
      * @return The isUgcFeatureClosed.
      */
     boolean getIsUgcFeatureClosed();
 
     /**
-     * <code>bool is_enable_ugc = 8;</code>
+     * <code>bool is_enable_ugc = 15;</code>
      * @return The isEnableUgc.
      */
     boolean getIsEnableUgc();
@@ -107,7 +107,12 @@ public final class UgcActivityDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 10: {
+            case 56: {
+
+              isUgcFeatureClosed_ = input.readBool();
+              break;
+            }
+            case 82: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 officialCustomDungeonList_ = new java.util.ArrayList<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon>();
                 mutable_bitField0_ |= 0x00000001;
@@ -116,19 +121,14 @@ public final class UgcActivityDetailInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.parser(), extensionRegistry));
               break;
             }
-            case 64: {
-
-              isEnableUgc_ = input.readBool();
-              break;
-            }
             case 104: {
 
               customDungeonGroupId_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 120: {
 
-              isUgcFeatureClosed_ = input.readBool();
+              isEnableUgc_ = input.readBool();
               break;
             }
             default: {
@@ -166,17 +166,17 @@ public final class UgcActivityDetailInfoOuterClass {
               emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo.class, emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo.Builder.class);
     }
 
-    public static final int OFFICIAL_CUSTOM_DUNGEON_LIST_FIELD_NUMBER = 1;
+    public static final int OFFICIAL_CUSTOM_DUNGEON_LIST_FIELD_NUMBER = 10;
     private java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> officialCustomDungeonList_;
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> getOfficialCustomDungeonListList() {
       return officialCustomDungeonList_;
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> 
@@ -184,21 +184,21 @@ public final class UgcActivityDetailInfoOuterClass {
       return officialCustomDungeonList_;
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public int getOfficialCustomDungeonListCount() {
       return officialCustomDungeonList_.size();
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon getOfficialCustomDungeonList(int index) {
       return officialCustomDungeonList_.get(index);
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder getOfficialCustomDungeonListOrBuilder(
@@ -217,10 +217,10 @@ public final class UgcActivityDetailInfoOuterClass {
       return customDungeonGroupId_;
     }
 
-    public static final int IS_UGC_FEATURE_CLOSED_FIELD_NUMBER = 14;
+    public static final int IS_UGC_FEATURE_CLOSED_FIELD_NUMBER = 7;
     private boolean isUgcFeatureClosed_;
     /**
-     * <code>bool is_ugc_feature_closed = 14;</code>
+     * <code>bool is_ugc_feature_closed = 7;</code>
      * @return The isUgcFeatureClosed.
      */
     @java.lang.Override
@@ -228,10 +228,10 @@ public final class UgcActivityDetailInfoOuterClass {
       return isUgcFeatureClosed_;
     }
 
-    public static final int IS_ENABLE_UGC_FIELD_NUMBER = 8;
+    public static final int IS_ENABLE_UGC_FIELD_NUMBER = 15;
     private boolean isEnableUgc_;
     /**
-     * <code>bool is_enable_ugc = 8;</code>
+     * <code>bool is_enable_ugc = 15;</code>
      * @return The isEnableUgc.
      */
     @java.lang.Override
@@ -253,17 +253,17 @@ public final class UgcActivityDetailInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < officialCustomDungeonList_.size(); i++) {
-        output.writeMessage(1, officialCustomDungeonList_.get(i));
+      if (isUgcFeatureClosed_ != false) {
+        output.writeBool(7, isUgcFeatureClosed_);
       }
-      if (isEnableUgc_ != false) {
-        output.writeBool(8, isEnableUgc_);
+      for (int i = 0; i < officialCustomDungeonList_.size(); i++) {
+        output.writeMessage(10, officialCustomDungeonList_.get(i));
       }
       if (customDungeonGroupId_ != 0) {
         output.writeUInt32(13, customDungeonGroupId_);
       }
-      if (isUgcFeatureClosed_ != false) {
-        output.writeBool(14, isUgcFeatureClosed_);
+      if (isEnableUgc_ != false) {
+        output.writeBool(15, isEnableUgc_);
       }
       unknownFields.writeTo(output);
     }
@@ -274,21 +274,21 @@ public final class UgcActivityDetailInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (isUgcFeatureClosed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isUgcFeatureClosed_);
+      }
       for (int i = 0; i < officialCustomDungeonList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, officialCustomDungeonList_.get(i));
-      }
-      if (isEnableUgc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isEnableUgc_);
+          .computeMessageSize(10, officialCustomDungeonList_.get(i));
       }
       if (customDungeonGroupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, customDungeonGroupId_);
       }
-      if (isUgcFeatureClosed_ != false) {
+      if (isEnableUgc_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isUgcFeatureClosed_);
+          .computeBoolSize(15, isEnableUgc_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -647,7 +647,7 @@ public final class UgcActivityDetailInfoOuterClass {
           emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> officialCustomDungeonListBuilder_;
 
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> getOfficialCustomDungeonListList() {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -657,7 +657,7 @@ public final class UgcActivityDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public int getOfficialCustomDungeonListCount() {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -667,7 +667,7 @@ public final class UgcActivityDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon getOfficialCustomDungeonList(int index) {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -677,7 +677,7 @@ public final class UgcActivityDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder setOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon value) {
@@ -694,7 +694,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder setOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder builderForValue) {
@@ -708,7 +708,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon value) {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -724,7 +724,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon value) {
@@ -741,7 +741,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(
           emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder builderForValue) {
@@ -755,7 +755,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder builderForValue) {
@@ -769,7 +769,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addAllOfficialCustomDungeonList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> values) {
@@ -784,7 +784,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder clearOfficialCustomDungeonList() {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -797,7 +797,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder removeOfficialCustomDungeonList(int index) {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -810,14 +810,14 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder getOfficialCustomDungeonListBuilder(
           int index) {
         return getOfficialCustomDungeonListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder getOfficialCustomDungeonListOrBuilder(
           int index) {
@@ -827,7 +827,7 @@ public final class UgcActivityDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> 
            getOfficialCustomDungeonListOrBuilderList() {
@@ -838,14 +838,14 @@ public final class UgcActivityDetailInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder addOfficialCustomDungeonListBuilder() {
         return getOfficialCustomDungeonListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.getDefaultInstance());
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder addOfficialCustomDungeonListBuilder(
           int index) {
@@ -853,7 +853,7 @@ public final class UgcActivityDetailInfoOuterClass {
             index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.getDefaultInstance());
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder> 
            getOfficialCustomDungeonListBuilderList() {
@@ -907,7 +907,7 @@ public final class UgcActivityDetailInfoOuterClass {
 
       private boolean isUgcFeatureClosed_ ;
       /**
-       * <code>bool is_ugc_feature_closed = 14;</code>
+       * <code>bool is_ugc_feature_closed = 7;</code>
        * @return The isUgcFeatureClosed.
        */
       @java.lang.Override
@@ -915,7 +915,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return isUgcFeatureClosed_;
       }
       /**
-       * <code>bool is_ugc_feature_closed = 14;</code>
+       * <code>bool is_ugc_feature_closed = 7;</code>
        * @param value The isUgcFeatureClosed to set.
        * @return This builder for chaining.
        */
@@ -926,7 +926,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_ugc_feature_closed = 14;</code>
+       * <code>bool is_ugc_feature_closed = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUgcFeatureClosed() {
@@ -938,7 +938,7 @@ public final class UgcActivityDetailInfoOuterClass {
 
       private boolean isEnableUgc_ ;
       /**
-       * <code>bool is_enable_ugc = 8;</code>
+       * <code>bool is_enable_ugc = 15;</code>
        * @return The isEnableUgc.
        */
       @java.lang.Override
@@ -946,7 +946,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return isEnableUgc_;
       }
       /**
-       * <code>bool is_enable_ugc = 8;</code>
+       * <code>bool is_enable_ugc = 15;</code>
        * @param value The isEnableUgc to set.
        * @return This builder for chaining.
        */
@@ -957,7 +957,7 @@ public final class UgcActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_enable_ugc = 8;</code>
+       * <code>bool is_enable_ugc = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnableUgc() {
@@ -1035,10 +1035,10 @@ public final class UgcActivityDetailInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\033UgcActivityDetailInfo.proto\032\033OfficialC" +
       "ustomDungeon.proto\"\254\001\n\025UgcActivityDetail" +
-      "Info\022<\n\034official_custom_dungeon_list\030\001 \003" +
+      "Info\022<\n\034official_custom_dungeon_list\030\n \003" +
       "(\0132\026.OfficialCustomDungeon\022\037\n\027custom_dun" +
       "geon_group_id\030\r \001(\r\022\035\n\025is_ugc_feature_cl" +
-      "osed\030\016 \001(\010\022\025\n\ris_enable_ugc\030\010 \001(\010B<\n\031emu" +
+      "osed\030\007 \001(\010\022\025\n\ris_enable_ugc\030\017 \001(\010B<\n\031emu" +
       ".grasscutter.net.protoB\037UgcActivityDetai" +
       "lInfoOuterClassb\006proto3"
     };

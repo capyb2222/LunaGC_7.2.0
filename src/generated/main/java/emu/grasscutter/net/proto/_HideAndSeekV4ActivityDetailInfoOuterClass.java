@@ -77,7 +77,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
     int getBBKJJPHJADK(int index);
 
     /**
-     * <code>bool LBCGNOOJDIC = 13;</code>
+     * <code>bool LBCGNOOJDIC = 9;</code>
      * @return The lBCGNOOJDIC.
      */
     boolean getLBCGNOOJDIC();
@@ -156,7 +156,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 104: {
+            case 72: {
 
               lBCGNOOJDIC_ = input.readBool();
               break;
@@ -361,10 +361,10 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
     }
     private int bBKJJPHJADKMemoizedSerializedSize = -1;
 
-    public static final int LBCGNOOJDIC_FIELD_NUMBER = 13;
+    public static final int LBCGNOOJDIC_FIELD_NUMBER = 9;
     private boolean lBCGNOOJDIC_;
     /**
-     * <code>bool LBCGNOOJDIC = 13;</code>
+     * <code>bool LBCGNOOJDIC = 9;</code>
      * @return The lBCGNOOJDIC.
      */
     @java.lang.Override
@@ -428,7 +428,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (lBCGNOOJDIC_ != false) {
-        output.writeBool(13, lBCGNOOJDIC_);
+        output.writeBool(9, lBCGNOOJDIC_);
       }
       for (int i = 0; i < lINFLLHOJEE_.size(); i++) {
         output.writeMessage(20000, lINFLLHOJEE_.get(i));
@@ -461,7 +461,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
       size = 0;
       if (lBCGNOOJDIC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, lBCGNOOJDIC_);
+          .computeBoolSize(9, lBCGNOOJDIC_);
       }
       for (int i = 0; i < lINFLLHOJEE_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -1316,7 +1316,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
 
       private boolean lBCGNOOJDIC_ ;
       /**
-       * <code>bool LBCGNOOJDIC = 13;</code>
+       * <code>bool LBCGNOOJDIC = 9;</code>
        * @return The lBCGNOOJDIC.
        */
       @java.lang.Override
@@ -1324,7 +1324,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
         return lBCGNOOJDIC_;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 13;</code>
+       * <code>bool LBCGNOOJDIC = 9;</code>
        * @param value The lBCGNOOJDIC to set.
        * @return This builder for chaining.
        */
@@ -1335,7 +1335,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 13;</code>
+       * <code>bool LBCGNOOJDIC = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLBCGNOOJDIC() {
@@ -1655,7 +1655,7 @@ public final class _HideAndSeekV4ActivityDetailInfoOuterClass {
       "\032\021BCMGBIKCCFB.proto\"\257\001\n _HideAndSeekV4Ac" +
       "tivityDetailInfo\022\025\n\013KNDGADIAKME\030\242\234\001 \003(\r\022" +
       "#\n\013LINFLLHOJEE\030\240\234\001 \003(\0132\014.BCMGBIKCCFB\022\025\n\013" +
-      "BBKJJPHJADK\030\241\234\001 \003(\r\022\023\n\013LBCGNOOJDIC\030\r \001(\010" +
+      "BBKJJPHJADK\030\241\234\001 \003(\r\022\023\n\013LBCGNOOJDIC\030\t \001(\010" +
       "\022#\n\013EDECCPJFDAF\030\243\234\001 \003(\0132\014.BCMGBIKCCFBBG\n" +
       "\031emu.grasscutter.net.protoB*_HideAndSeek" +
       "V4ActivityDetailInfoOuterClassb\006proto3"

@@ -9,6 +9,6 @@ message OtherPlayerEnterHomeNotify {
 		ENTER = 1;
 		LEAVE = 2;
 	}
-	string nickname = 14;
-	Reason reason = 6;
+	string nickname = 7;
+	Reason reason = 8;
 }

@@ -25,48 +25,48 @@ public final class CodexDataFullNotifyOuterClass {
     int getLastReadPushtipsCodexId();
 
     /**
-     * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+     * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
      * @return A list containing the recentViewedPushtipsList.
      */
     java.util.List<java.lang.Integer> getRecentViewedPushtipsListList();
     /**
-     * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+     * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
      * @return The count of recentViewedPushtipsList.
      */
     int getRecentViewedPushtipsListCount();
     /**
-     * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+     * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
      * @param index The index of the element to return.
      * @return The recentViewedPushtipsList at the given index.
      */
     int getRecentViewedPushtipsList(int index);
 
     /**
-     * <code>uint32 last_read_pushtips_type_id = 8;</code>
+     * <code>uint32 last_read_pushtips_type_id = 12;</code>
      * @return The lastReadPushtipsTypeId.
      */
     int getLastReadPushtipsTypeId();
 
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> 
         getTypeDataListList();
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData getTypeDataList(int index);
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     int getTypeDataListCount();
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeDataOrBuilder> 
         getTypeDataListOrBuilderList();
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeDataOrBuilder getTypeDataListOrBuilder(
         int index);
@@ -119,16 +119,7 @@ public final class CodexDataFullNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 18: {
-              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
-                typeDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData>();
-                mutable_bitField0_ |= 0x00000002;
-              }
-              typeDataList_.add(
-                  input.readMessage(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.parser(), extensionRegistry));
-              break;
-            }
-            case 24: {
+            case 8: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 recentViewedPushtipsList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -136,7 +127,7 @@ public final class CodexDataFullNotifyOuterClass {
               recentViewedPushtipsList_.addInt(input.readUInt32());
               break;
             }
-            case 26: {
+            case 10: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -149,9 +140,18 @@ public final class CodexDataFullNotifyOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 64: {
+            case 96: {
 
               lastReadPushtipsTypeId_ = input.readUInt32();
+              break;
+            }
+            case 106: {
+              if (!((mutable_bitField0_ & 0x00000002) != 0)) {
+                typeDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData>();
+                mutable_bitField0_ |= 0x00000002;
+              }
+              typeDataList_.add(
+                  input.readMessage(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.parser(), extensionRegistry));
               break;
             }
             case 120: {
@@ -174,11 +174,11 @@ public final class CodexDataFullNotifyOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000002) != 0)) {
-          typeDataList_ = java.util.Collections.unmodifiableList(typeDataList_);
-        }
         if (((mutable_bitField0_ & 0x00000001) != 0)) {
           recentViewedPushtipsList_.makeImmutable(); // C
+        }
+        if (((mutable_bitField0_ & 0x00000002) != 0)) {
+          typeDataList_ = java.util.Collections.unmodifiableList(typeDataList_);
         }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
@@ -208,10 +208,10 @@ public final class CodexDataFullNotifyOuterClass {
       return lastReadPushtipsCodexId_;
     }
 
-    public static final int RECENT_VIEWED_PUSHTIPS_LIST_FIELD_NUMBER = 3;
+    public static final int RECENT_VIEWED_PUSHTIPS_LIST_FIELD_NUMBER = 1;
     private com.google.protobuf.Internal.IntList recentViewedPushtipsList_;
     /**
-     * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+     * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
      * @return A list containing the recentViewedPushtipsList.
      */
     @java.lang.Override
@@ -220,14 +220,14 @@ public final class CodexDataFullNotifyOuterClass {
       return recentViewedPushtipsList_;
     }
     /**
-     * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+     * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
      * @return The count of recentViewedPushtipsList.
      */
     public int getRecentViewedPushtipsListCount() {
       return recentViewedPushtipsList_.size();
     }
     /**
-     * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+     * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
      * @param index The index of the element to return.
      * @return The recentViewedPushtipsList at the given index.
      */
@@ -236,10 +236,10 @@ public final class CodexDataFullNotifyOuterClass {
     }
     private int recentViewedPushtipsListMemoizedSerializedSize = -1;
 
-    public static final int LAST_READ_PUSHTIPS_TYPE_ID_FIELD_NUMBER = 8;
+    public static final int LAST_READ_PUSHTIPS_TYPE_ID_FIELD_NUMBER = 12;
     private int lastReadPushtipsTypeId_;
     /**
-     * <code>uint32 last_read_pushtips_type_id = 8;</code>
+     * <code>uint32 last_read_pushtips_type_id = 12;</code>
      * @return The lastReadPushtipsTypeId.
      */
     @java.lang.Override
@@ -247,17 +247,17 @@ public final class CodexDataFullNotifyOuterClass {
       return lastReadPushtipsTypeId_;
     }
 
-    public static final int TYPE_DATA_LIST_FIELD_NUMBER = 2;
+    public static final int TYPE_DATA_LIST_FIELD_NUMBER = 13;
     private java.util.List<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> typeDataList_;
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> getTypeDataListList() {
       return typeDataList_;
     }
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeDataOrBuilder> 
@@ -265,21 +265,21 @@ public final class CodexDataFullNotifyOuterClass {
       return typeDataList_;
     }
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     @java.lang.Override
     public int getTypeDataListCount() {
       return typeDataList_.size();
     }
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData getTypeDataList(int index) {
       return typeDataList_.get(index);
     }
     /**
-     * <code>repeated .CodexTypeData type_data_list = 2;</code>
+     * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeDataOrBuilder getTypeDataListOrBuilder(
@@ -302,18 +302,18 @@ public final class CodexDataFullNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < typeDataList_.size(); i++) {
-        output.writeMessage(2, typeDataList_.get(i));
-      }
       if (getRecentViewedPushtipsListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(recentViewedPushtipsListMemoizedSerializedSize);
       }
       for (int i = 0; i < recentViewedPushtipsList_.size(); i++) {
         output.writeUInt32NoTag(recentViewedPushtipsList_.getInt(i));
       }
       if (lastReadPushtipsTypeId_ != 0) {
-        output.writeUInt32(8, lastReadPushtipsTypeId_);
+        output.writeUInt32(12, lastReadPushtipsTypeId_);
+      }
+      for (int i = 0; i < typeDataList_.size(); i++) {
+        output.writeMessage(13, typeDataList_.get(i));
       }
       if (lastReadPushtipsCodexId_ != 0) {
         output.writeUInt32(15, lastReadPushtipsCodexId_);
@@ -327,10 +327,6 @@ public final class CodexDataFullNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < typeDataList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, typeDataList_.get(i));
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < recentViewedPushtipsList_.size(); i++) {
@@ -347,7 +343,11 @@ public final class CodexDataFullNotifyOuterClass {
       }
       if (lastReadPushtipsTypeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, lastReadPushtipsTypeId_);
+          .computeUInt32Size(12, lastReadPushtipsTypeId_);
+      }
+      for (int i = 0; i < typeDataList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, typeDataList_.get(i));
       }
       if (lastReadPushtipsCodexId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -747,7 +747,7 @@ public final class CodexDataFullNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+       * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
        * @return A list containing the recentViewedPushtipsList.
        */
       public java.util.List<java.lang.Integer>
@@ -756,14 +756,14 @@ public final class CodexDataFullNotifyOuterClass {
                  java.util.Collections.unmodifiableList(recentViewedPushtipsList_) : recentViewedPushtipsList_;
       }
       /**
-       * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+       * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
        * @return The count of recentViewedPushtipsList.
        */
       public int getRecentViewedPushtipsListCount() {
         return recentViewedPushtipsList_.size();
       }
       /**
-       * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+       * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
        * @param index The index of the element to return.
        * @return The recentViewedPushtipsList at the given index.
        */
@@ -771,7 +771,7 @@ public final class CodexDataFullNotifyOuterClass {
         return recentViewedPushtipsList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+       * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The recentViewedPushtipsList to set.
        * @return This builder for chaining.
@@ -784,7 +784,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+       * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
        * @param value The recentViewedPushtipsList to add.
        * @return This builder for chaining.
        */
@@ -795,7 +795,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+       * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
        * @param values The recentViewedPushtipsList to add.
        * @return This builder for chaining.
        */
@@ -808,7 +808,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 recent_viewed_pushtips_list = 3;</code>
+       * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRecentViewedPushtipsList() {
@@ -820,7 +820,7 @@ public final class CodexDataFullNotifyOuterClass {
 
       private int lastReadPushtipsTypeId_ ;
       /**
-       * <code>uint32 last_read_pushtips_type_id = 8;</code>
+       * <code>uint32 last_read_pushtips_type_id = 12;</code>
        * @return The lastReadPushtipsTypeId.
        */
       @java.lang.Override
@@ -828,7 +828,7 @@ public final class CodexDataFullNotifyOuterClass {
         return lastReadPushtipsTypeId_;
       }
       /**
-       * <code>uint32 last_read_pushtips_type_id = 8;</code>
+       * <code>uint32 last_read_pushtips_type_id = 12;</code>
        * @param value The lastReadPushtipsTypeId to set.
        * @return This builder for chaining.
        */
@@ -839,7 +839,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 last_read_pushtips_type_id = 8;</code>
+       * <code>uint32 last_read_pushtips_type_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLastReadPushtipsTypeId() {
@@ -862,7 +862,7 @@ public final class CodexDataFullNotifyOuterClass {
           emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeDataOrBuilder> typeDataListBuilder_;
 
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> getTypeDataListList() {
         if (typeDataListBuilder_ == null) {
@@ -872,7 +872,7 @@ public final class CodexDataFullNotifyOuterClass {
         }
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public int getTypeDataListCount() {
         if (typeDataListBuilder_ == null) {
@@ -882,7 +882,7 @@ public final class CodexDataFullNotifyOuterClass {
         }
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData getTypeDataList(int index) {
         if (typeDataListBuilder_ == null) {
@@ -892,7 +892,7 @@ public final class CodexDataFullNotifyOuterClass {
         }
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder setTypeDataList(
           int index, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData value) {
@@ -909,7 +909,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder setTypeDataList(
           int index, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder builderForValue) {
@@ -923,7 +923,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder addTypeDataList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData value) {
         if (typeDataListBuilder_ == null) {
@@ -939,7 +939,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder addTypeDataList(
           int index, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData value) {
@@ -956,7 +956,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder addTypeDataList(
           emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder builderForValue) {
@@ -970,7 +970,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder addTypeDataList(
           int index, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder builderForValue) {
@@ -984,7 +984,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder addAllTypeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> values) {
@@ -999,7 +999,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder clearTypeDataList() {
         if (typeDataListBuilder_ == null) {
@@ -1012,7 +1012,7 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public Builder removeTypeDataList(int index) {
         if (typeDataListBuilder_ == null) {
@@ -1025,14 +1025,14 @@ public final class CodexDataFullNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder getTypeDataListBuilder(
           int index) {
         return getTypeDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeDataOrBuilder getTypeDataListOrBuilder(
           int index) {
@@ -1042,7 +1042,7 @@ public final class CodexDataFullNotifyOuterClass {
         }
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeDataOrBuilder> 
            getTypeDataListOrBuilderList() {
@@ -1053,14 +1053,14 @@ public final class CodexDataFullNotifyOuterClass {
         }
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder addTypeDataListBuilder() {
         return getTypeDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder addTypeDataListBuilder(
           int index) {
@@ -1068,7 +1068,7 @@ public final class CodexDataFullNotifyOuterClass {
             index, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .CodexTypeData type_data_list = 2;</code>
+       * <code>repeated .CodexTypeData type_data_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder> 
            getTypeDataListBuilderList() {
@@ -1158,9 +1158,9 @@ public final class CodexDataFullNotifyOuterClass {
       "\n\031CodexDataFullNotify.proto\032\023CodexTypeDa" +
       "ta.proto\"\253\001\n\023CodexDataFullNotify\022#\n\033last" +
       "_read_pushtips_codex_id\030\017 \001(\r\022#\n\033recent_" +
-      "viewed_pushtips_list\030\003 \003(\r\022\"\n\032last_read_" +
-      "pushtips_type_id\030\010 \001(\r\022&\n\016type_data_list" +
-      "\030\002 \003(\0132\016.CodexTypeDataB:\n\031emu.grasscutte" +
+      "viewed_pushtips_list\030\001 \003(\r\022\"\n\032last_read_" +
+      "pushtips_type_id\030\014 \001(\r\022&\n\016type_data_list" +
+      "\030\r \003(\0132\016.CodexTypeDataB:\n\031emu.grasscutte" +
       "r.net.protoB\035CodexDataFullNotifyOuterCla" +
       "ssb\006proto3"
     };

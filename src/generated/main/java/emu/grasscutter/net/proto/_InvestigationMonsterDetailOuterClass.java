@@ -19,77 +19,77 @@ public final class _InvestigationMonsterDetailOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 max_boss_chest_num = 20003;</code>
+     * <code>uint32 max_boss_chest_num = 15;</code>
      * @return The maxBossChestNum.
      */
     int getMaxBossChestNum();
 
     /**
-     * <code>bool is_alive = 6;</code>
+     * <code>bool is_alive = 9;</code>
      * @return The isAlive.
      */
     boolean getIsAlive();
 
     /**
-     * <code>bool _is_respawning = 20001;</code>
+     * <code>bool _is_respawning = 1;</code>
      * @return The isRespawning.
      */
     boolean getIsRespawning();
 
     /**
-     * <code>uint32 refresh_interval = 11;</code>
+     * <code>uint32 refresh_interval = 3;</code>
      * @return The refreshInterval.
      */
     int getRefreshInterval();
 
     /**
-     * <code>uint32 resin = 9;</code>
+     * <code>uint32 resin = 2;</code>
      * @return The resin.
      */
     int getResin();
 
     /**
-     * <code>uint32 next_refresh_time = 7;</code>
+     * <code>uint32 next_refresh_time = 5;</code>
      * @return The nextRefreshTime.
      */
     int getNextRefreshTime();
 
     /**
-     * <code>uint32 boss_chest_num = 20000;</code>
+     * <code>uint32 boss_chest_num = 6;</code>
      * @return The bossChestNum.
      */
     int getBossChestNum();
 
     /**
-     * <code>bool is_area_locked = 20002;</code>
+     * <code>bool is_area_locked = 8;</code>
      * @return The isAreaLocked.
      */
     boolean getIsAreaLocked();
 
     /**
-     * <code>uint32 level = 5;</code>
+     * <code>uint32 level = 14;</code>
      * @return The level.
      */
     int getLevel();
 
     /**
-     * <code>uint32 _map_layer_id = 8;</code>
+     * <code>uint32 _map_layer_id = 12;</code>
      * @return The mapLayerId.
      */
     int getMapLayerId();
 
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
      * @return Whether the weeklyBossResinDiscountInfo field is set.
      */
     boolean hasWeeklyBossResinDiscountInfo();
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
      * @return The weeklyBossResinDiscountInfo.
      */
     emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo getWeeklyBossResinDiscountInfo();
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
      */
     emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder getWeeklyBossResinDiscountInfoOrBuilder();
 
@@ -100,32 +100,32 @@ public final class _InvestigationMonsterDetailOuterClass {
     int getNextBossChestRefreshTime();
 
     /**
-     * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+     * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
      * @return Whether the monsterConfig field is set.
      */
     boolean hasMonsterConfig();
     /**
-     * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+     * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
      * @return The monsterConfig.
      */
     emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig getMonsterConfig();
     /**
-     * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+     * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
      */
     emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfigOrBuilder getMonsterConfigOrBuilder();
 
     /**
-     * <code>.Vector pos = 12;</code>
+     * <code>.Vector pos = 4;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 12;</code>
+     * <code>.Vector pos = 4;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 12;</code>
+     * <code>.Vector pos = 4;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
   }
@@ -174,50 +174,22 @@ public final class _InvestigationMonsterDetailOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
+            case 8: {
 
-              level_ = input.readUInt32();
+              IsRespawning_ = input.readBool();
               break;
             }
-            case 48: {
-
-              isAlive_ = input.readBool();
-              break;
-            }
-            case 56: {
-
-              nextRefreshTime_ = input.readUInt32();
-              break;
-            }
-            case 64: {
-
-              MapLayerId_ = input.readUInt32();
-              break;
-            }
-            case 72: {
+            case 16: {
 
               resin_ = input.readUInt32();
               break;
             }
-            case 82: {
-              emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder subBuilder = null;
-              if (weeklyBossResinDiscountInfo_ != null) {
-                subBuilder = weeklyBossResinDiscountInfo_.toBuilder();
-              }
-              weeklyBossResinDiscountInfo_ = input.readMessage(emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(weeklyBossResinDiscountInfo_);
-                weeklyBossResinDiscountInfo_ = subBuilder.buildPartial();
-              }
-
-              break;
-            }
-            case 88: {
+            case 24: {
 
               refreshInterval_ = input.readUInt32();
               break;
             }
-            case 98: {
+            case 34: {
               emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
               if (pos_ != null) {
                 subBuilder = pos_.toBuilder();
@@ -230,12 +202,17 @@ public final class _InvestigationMonsterDetailOuterClass {
 
               break;
             }
-            case 104: {
+            case 40: {
 
-              nextBossChestRefreshTime_ = input.readUInt32();
+              nextRefreshTime_ = input.readUInt32();
               break;
             }
-            case 122: {
+            case 48: {
+
+              bossChestNum_ = input.readUInt32();
+              break;
+            }
+            case 58: {
               emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.Builder subBuilder = null;
               if (MonsterConfig_ != null) {
                 subBuilder = MonsterConfig_.toBuilder();
@@ -248,22 +225,45 @@ public final class _InvestigationMonsterDetailOuterClass {
 
               break;
             }
-            case 160000: {
-
-              bossChestNum_ = input.readUInt32();
-              break;
-            }
-            case 160008: {
-
-              IsRespawning_ = input.readBool();
-              break;
-            }
-            case 160016: {
+            case 64: {
 
               isAreaLocked_ = input.readBool();
               break;
             }
-            case 160024: {
+            case 72: {
+
+              isAlive_ = input.readBool();
+              break;
+            }
+            case 90: {
+              emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder subBuilder = null;
+              if (weeklyBossResinDiscountInfo_ != null) {
+                subBuilder = weeklyBossResinDiscountInfo_.toBuilder();
+              }
+              weeklyBossResinDiscountInfo_ = input.readMessage(emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(weeklyBossResinDiscountInfo_);
+                weeklyBossResinDiscountInfo_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 96: {
+
+              MapLayerId_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              nextBossChestRefreshTime_ = input.readUInt32();
+              break;
+            }
+            case 112: {
+
+              level_ = input.readUInt32();
+              break;
+            }
+            case 120: {
 
               maxBossChestNum_ = input.readUInt32();
               break;
@@ -300,10 +300,10 @@ public final class _InvestigationMonsterDetailOuterClass {
               emu.grasscutter.net.proto._InvestigationMonsterDetailOuterClass._InvestigationMonsterDetail.class, emu.grasscutter.net.proto._InvestigationMonsterDetailOuterClass._InvestigationMonsterDetail.Builder.class);
     }
 
-    public static final int MAX_BOSS_CHEST_NUM_FIELD_NUMBER = 20003;
+    public static final int MAX_BOSS_CHEST_NUM_FIELD_NUMBER = 15;
     private int maxBossChestNum_;
     /**
-     * <code>uint32 max_boss_chest_num = 20003;</code>
+     * <code>uint32 max_boss_chest_num = 15;</code>
      * @return The maxBossChestNum.
      */
     @java.lang.Override
@@ -311,10 +311,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return maxBossChestNum_;
     }
 
-    public static final int IS_ALIVE_FIELD_NUMBER = 6;
+    public static final int IS_ALIVE_FIELD_NUMBER = 9;
     private boolean isAlive_;
     /**
-     * <code>bool is_alive = 6;</code>
+     * <code>bool is_alive = 9;</code>
      * @return The isAlive.
      */
     @java.lang.Override
@@ -322,10 +322,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return isAlive_;
     }
 
-    public static final int _IS_RESPAWNING_FIELD_NUMBER = 20001;
+    public static final int _IS_RESPAWNING_FIELD_NUMBER = 1;
     private boolean IsRespawning_;
     /**
-     * <code>bool _is_respawning = 20001;</code>
+     * <code>bool _is_respawning = 1;</code>
      * @return The isRespawning.
      */
     @java.lang.Override
@@ -333,10 +333,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return IsRespawning_;
     }
 
-    public static final int REFRESH_INTERVAL_FIELD_NUMBER = 11;
+    public static final int REFRESH_INTERVAL_FIELD_NUMBER = 3;
     private int refreshInterval_;
     /**
-     * <code>uint32 refresh_interval = 11;</code>
+     * <code>uint32 refresh_interval = 3;</code>
      * @return The refreshInterval.
      */
     @java.lang.Override
@@ -344,10 +344,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return refreshInterval_;
     }
 
-    public static final int RESIN_FIELD_NUMBER = 9;
+    public static final int RESIN_FIELD_NUMBER = 2;
     private int resin_;
     /**
-     * <code>uint32 resin = 9;</code>
+     * <code>uint32 resin = 2;</code>
      * @return The resin.
      */
     @java.lang.Override
@@ -355,10 +355,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return resin_;
     }
 
-    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 7;
+    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 5;
     private int nextRefreshTime_;
     /**
-     * <code>uint32 next_refresh_time = 7;</code>
+     * <code>uint32 next_refresh_time = 5;</code>
      * @return The nextRefreshTime.
      */
     @java.lang.Override
@@ -366,10 +366,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return nextRefreshTime_;
     }
 
-    public static final int BOSS_CHEST_NUM_FIELD_NUMBER = 20000;
+    public static final int BOSS_CHEST_NUM_FIELD_NUMBER = 6;
     private int bossChestNum_;
     /**
-     * <code>uint32 boss_chest_num = 20000;</code>
+     * <code>uint32 boss_chest_num = 6;</code>
      * @return The bossChestNum.
      */
     @java.lang.Override
@@ -377,10 +377,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return bossChestNum_;
     }
 
-    public static final int IS_AREA_LOCKED_FIELD_NUMBER = 20002;
+    public static final int IS_AREA_LOCKED_FIELD_NUMBER = 8;
     private boolean isAreaLocked_;
     /**
-     * <code>bool is_area_locked = 20002;</code>
+     * <code>bool is_area_locked = 8;</code>
      * @return The isAreaLocked.
      */
     @java.lang.Override
@@ -388,10 +388,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return isAreaLocked_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 5;
+    public static final int LEVEL_FIELD_NUMBER = 14;
     private int level_;
     /**
-     * <code>uint32 level = 5;</code>
+     * <code>uint32 level = 14;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -399,10 +399,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return level_;
     }
 
-    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 8;
+    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 12;
     private int MapLayerId_;
     /**
-     * <code>uint32 _map_layer_id = 8;</code>
+     * <code>uint32 _map_layer_id = 12;</code>
      * @return The mapLayerId.
      */
     @java.lang.Override
@@ -410,10 +410,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return MapLayerId_;
     }
 
-    public static final int WEEKLY_BOSS_RESIN_DISCOUNT_INFO_FIELD_NUMBER = 10;
+    public static final int WEEKLY_BOSS_RESIN_DISCOUNT_INFO_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo weeklyBossResinDiscountInfo_;
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
      * @return Whether the weeklyBossResinDiscountInfo field is set.
      */
     @java.lang.Override
@@ -421,7 +421,7 @@ public final class _InvestigationMonsterDetailOuterClass {
       return weeklyBossResinDiscountInfo_ != null;
     }
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
      * @return The weeklyBossResinDiscountInfo.
      */
     @java.lang.Override
@@ -429,7 +429,7 @@ public final class _InvestigationMonsterDetailOuterClass {
       return weeklyBossResinDiscountInfo_ == null ? emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.getDefaultInstance() : weeklyBossResinDiscountInfo_;
     }
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder getWeeklyBossResinDiscountInfoOrBuilder() {
@@ -447,10 +447,10 @@ public final class _InvestigationMonsterDetailOuterClass {
       return nextBossChestRefreshTime_;
     }
 
-    public static final int _MONSTER_CONFIG_FIELD_NUMBER = 15;
+    public static final int _MONSTER_CONFIG_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig MonsterConfig_;
     /**
-     * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+     * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
      * @return Whether the monsterConfig field is set.
      */
     @java.lang.Override
@@ -458,7 +458,7 @@ public final class _InvestigationMonsterDetailOuterClass {
       return MonsterConfig_ != null;
     }
     /**
-     * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+     * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
      * @return The monsterConfig.
      */
     @java.lang.Override
@@ -466,17 +466,17 @@ public final class _InvestigationMonsterDetailOuterClass {
       return MonsterConfig_ == null ? emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.getDefaultInstance() : MonsterConfig_;
     }
     /**
-     * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+     * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfigOrBuilder getMonsterConfigOrBuilder() {
       return getMonsterConfig();
     }
 
-    public static final int POS_FIELD_NUMBER = 12;
+    public static final int POS_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 12;</code>
+     * <code>.Vector pos = 4;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -484,7 +484,7 @@ public final class _InvestigationMonsterDetailOuterClass {
       return pos_ != null;
     }
     /**
-     * <code>.Vector pos = 12;</code>
+     * <code>.Vector pos = 4;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -492,7 +492,7 @@ public final class _InvestigationMonsterDetailOuterClass {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 12;</code>
+     * <code>.Vector pos = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
@@ -513,47 +513,47 @@ public final class _InvestigationMonsterDetailOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (level_ != 0) {
-        output.writeUInt32(5, level_);
-      }
-      if (isAlive_ != false) {
-        output.writeBool(6, isAlive_);
-      }
-      if (nextRefreshTime_ != 0) {
-        output.writeUInt32(7, nextRefreshTime_);
-      }
-      if (MapLayerId_ != 0) {
-        output.writeUInt32(8, MapLayerId_);
+      if (IsRespawning_ != false) {
+        output.writeBool(1, IsRespawning_);
       }
       if (resin_ != 0) {
-        output.writeUInt32(9, resin_);
-      }
-      if (weeklyBossResinDiscountInfo_ != null) {
-        output.writeMessage(10, getWeeklyBossResinDiscountInfo());
+        output.writeUInt32(2, resin_);
       }
       if (refreshInterval_ != 0) {
-        output.writeUInt32(11, refreshInterval_);
+        output.writeUInt32(3, refreshInterval_);
       }
       if (pos_ != null) {
-        output.writeMessage(12, getPos());
+        output.writeMessage(4, getPos());
+      }
+      if (nextRefreshTime_ != 0) {
+        output.writeUInt32(5, nextRefreshTime_);
+      }
+      if (bossChestNum_ != 0) {
+        output.writeUInt32(6, bossChestNum_);
+      }
+      if (MonsterConfig_ != null) {
+        output.writeMessage(7, getMonsterConfig());
+      }
+      if (isAreaLocked_ != false) {
+        output.writeBool(8, isAreaLocked_);
+      }
+      if (isAlive_ != false) {
+        output.writeBool(9, isAlive_);
+      }
+      if (weeklyBossResinDiscountInfo_ != null) {
+        output.writeMessage(11, getWeeklyBossResinDiscountInfo());
+      }
+      if (MapLayerId_ != 0) {
+        output.writeUInt32(12, MapLayerId_);
       }
       if (nextBossChestRefreshTime_ != 0) {
         output.writeUInt32(13, nextBossChestRefreshTime_);
       }
-      if (MonsterConfig_ != null) {
-        output.writeMessage(15, getMonsterConfig());
-      }
-      if (bossChestNum_ != 0) {
-        output.writeUInt32(20000, bossChestNum_);
-      }
-      if (IsRespawning_ != false) {
-        output.writeBool(20001, IsRespawning_);
-      }
-      if (isAreaLocked_ != false) {
-        output.writeBool(20002, isAreaLocked_);
+      if (level_ != 0) {
+        output.writeUInt32(14, level_);
       }
       if (maxBossChestNum_ != 0) {
-        output.writeUInt32(20003, maxBossChestNum_);
+        output.writeUInt32(15, maxBossChestNum_);
       }
       unknownFields.writeTo(output);
     }
@@ -564,61 +564,61 @@ public final class _InvestigationMonsterDetailOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (level_ != 0) {
+      if (IsRespawning_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, level_);
-      }
-      if (isAlive_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isAlive_);
-      }
-      if (nextRefreshTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, nextRefreshTime_);
-      }
-      if (MapLayerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, MapLayerId_);
+          .computeBoolSize(1, IsRespawning_);
       }
       if (resin_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, resin_);
-      }
-      if (weeklyBossResinDiscountInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getWeeklyBossResinDiscountInfo());
+          .computeUInt32Size(2, resin_);
       }
       if (refreshInterval_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, refreshInterval_);
+          .computeUInt32Size(3, refreshInterval_);
       }
       if (pos_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getPos());
+          .computeMessageSize(4, getPos());
+      }
+      if (nextRefreshTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, nextRefreshTime_);
+      }
+      if (bossChestNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, bossChestNum_);
+      }
+      if (MonsterConfig_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, getMonsterConfig());
+      }
+      if (isAreaLocked_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, isAreaLocked_);
+      }
+      if (isAlive_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isAlive_);
+      }
+      if (weeklyBossResinDiscountInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getWeeklyBossResinDiscountInfo());
+      }
+      if (MapLayerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, MapLayerId_);
       }
       if (nextBossChestRefreshTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, nextBossChestRefreshTime_);
       }
-      if (MonsterConfig_ != null) {
+      if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getMonsterConfig());
-      }
-      if (bossChestNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, bossChestNum_);
-      }
-      if (IsRespawning_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, IsRespawning_);
-      }
-      if (isAreaLocked_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, isAreaLocked_);
+          .computeUInt32Size(14, level_);
       }
       if (maxBossChestNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, maxBossChestNum_);
+          .computeUInt32Size(15, maxBossChestNum_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -1066,7 +1066,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private int maxBossChestNum_ ;
       /**
-       * <code>uint32 max_boss_chest_num = 20003;</code>
+       * <code>uint32 max_boss_chest_num = 15;</code>
        * @return The maxBossChestNum.
        */
       @java.lang.Override
@@ -1074,7 +1074,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return maxBossChestNum_;
       }
       /**
-       * <code>uint32 max_boss_chest_num = 20003;</code>
+       * <code>uint32 max_boss_chest_num = 15;</code>
        * @param value The maxBossChestNum to set.
        * @return This builder for chaining.
        */
@@ -1085,7 +1085,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 max_boss_chest_num = 20003;</code>
+       * <code>uint32 max_boss_chest_num = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxBossChestNum() {
@@ -1097,7 +1097,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private boolean isAlive_ ;
       /**
-       * <code>bool is_alive = 6;</code>
+       * <code>bool is_alive = 9;</code>
        * @return The isAlive.
        */
       @java.lang.Override
@@ -1105,7 +1105,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return isAlive_;
       }
       /**
-       * <code>bool is_alive = 6;</code>
+       * <code>bool is_alive = 9;</code>
        * @param value The isAlive to set.
        * @return This builder for chaining.
        */
@@ -1116,7 +1116,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>bool is_alive = 6;</code>
+       * <code>bool is_alive = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAlive() {
@@ -1128,7 +1128,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private boolean IsRespawning_ ;
       /**
-       * <code>bool _is_respawning = 20001;</code>
+       * <code>bool _is_respawning = 1;</code>
        * @return The isRespawning.
        */
       @java.lang.Override
@@ -1136,7 +1136,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return IsRespawning_;
       }
       /**
-       * <code>bool _is_respawning = 20001;</code>
+       * <code>bool _is_respawning = 1;</code>
        * @param value The isRespawning to set.
        * @return This builder for chaining.
        */
@@ -1147,7 +1147,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>bool _is_respawning = 20001;</code>
+       * <code>bool _is_respawning = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRespawning() {
@@ -1159,7 +1159,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private int refreshInterval_ ;
       /**
-       * <code>uint32 refresh_interval = 11;</code>
+       * <code>uint32 refresh_interval = 3;</code>
        * @return The refreshInterval.
        */
       @java.lang.Override
@@ -1167,7 +1167,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return refreshInterval_;
       }
       /**
-       * <code>uint32 refresh_interval = 11;</code>
+       * <code>uint32 refresh_interval = 3;</code>
        * @param value The refreshInterval to set.
        * @return This builder for chaining.
        */
@@ -1178,7 +1178,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 refresh_interval = 11;</code>
+       * <code>uint32 refresh_interval = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRefreshInterval() {
@@ -1190,7 +1190,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private int resin_ ;
       /**
-       * <code>uint32 resin = 9;</code>
+       * <code>uint32 resin = 2;</code>
        * @return The resin.
        */
       @java.lang.Override
@@ -1198,7 +1198,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return resin_;
       }
       /**
-       * <code>uint32 resin = 9;</code>
+       * <code>uint32 resin = 2;</code>
        * @param value The resin to set.
        * @return This builder for chaining.
        */
@@ -1209,7 +1209,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 resin = 9;</code>
+       * <code>uint32 resin = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearResin() {
@@ -1221,7 +1221,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private int nextRefreshTime_ ;
       /**
-       * <code>uint32 next_refresh_time = 7;</code>
+       * <code>uint32 next_refresh_time = 5;</code>
        * @return The nextRefreshTime.
        */
       @java.lang.Override
@@ -1229,7 +1229,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return nextRefreshTime_;
       }
       /**
-       * <code>uint32 next_refresh_time = 7;</code>
+       * <code>uint32 next_refresh_time = 5;</code>
        * @param value The nextRefreshTime to set.
        * @return This builder for chaining.
        */
@@ -1240,7 +1240,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 next_refresh_time = 7;</code>
+       * <code>uint32 next_refresh_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
@@ -1252,7 +1252,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private int bossChestNum_ ;
       /**
-       * <code>uint32 boss_chest_num = 20000;</code>
+       * <code>uint32 boss_chest_num = 6;</code>
        * @return The bossChestNum.
        */
       @java.lang.Override
@@ -1260,7 +1260,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return bossChestNum_;
       }
       /**
-       * <code>uint32 boss_chest_num = 20000;</code>
+       * <code>uint32 boss_chest_num = 6;</code>
        * @param value The bossChestNum to set.
        * @return This builder for chaining.
        */
@@ -1271,7 +1271,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 boss_chest_num = 20000;</code>
+       * <code>uint32 boss_chest_num = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearBossChestNum() {
@@ -1283,7 +1283,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private boolean isAreaLocked_ ;
       /**
-       * <code>bool is_area_locked = 20002;</code>
+       * <code>bool is_area_locked = 8;</code>
        * @return The isAreaLocked.
        */
       @java.lang.Override
@@ -1291,7 +1291,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return isAreaLocked_;
       }
       /**
-       * <code>bool is_area_locked = 20002;</code>
+       * <code>bool is_area_locked = 8;</code>
        * @param value The isAreaLocked to set.
        * @return This builder for chaining.
        */
@@ -1302,7 +1302,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>bool is_area_locked = 20002;</code>
+       * <code>bool is_area_locked = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAreaLocked() {
@@ -1314,7 +1314,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private int level_ ;
       /**
-       * <code>uint32 level = 5;</code>
+       * <code>uint32 level = 14;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -1322,7 +1322,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return level_;
       }
       /**
-       * <code>uint32 level = 5;</code>
+       * <code>uint32 level = 14;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -1333,7 +1333,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level = 5;</code>
+       * <code>uint32 level = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -1345,7 +1345,7 @@ public final class _InvestigationMonsterDetailOuterClass {
 
       private int MapLayerId_ ;
       /**
-       * <code>uint32 _map_layer_id = 8;</code>
+       * <code>uint32 _map_layer_id = 12;</code>
        * @return The mapLayerId.
        */
       @java.lang.Override
@@ -1353,7 +1353,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return MapLayerId_;
       }
       /**
-       * <code>uint32 _map_layer_id = 8;</code>
+       * <code>uint32 _map_layer_id = 12;</code>
        * @param value The mapLayerId to set.
        * @return This builder for chaining.
        */
@@ -1364,7 +1364,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _map_layer_id = 8;</code>
+       * <code>uint32 _map_layer_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearMapLayerId() {
@@ -1378,14 +1378,14 @@ public final class _InvestigationMonsterDetailOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder> weeklyBossResinDiscountInfoBuilder_;
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        * @return Whether the weeklyBossResinDiscountInfo field is set.
        */
       public boolean hasWeeklyBossResinDiscountInfo() {
         return weeklyBossResinDiscountInfoBuilder_ != null || weeklyBossResinDiscountInfo_ != null;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        * @return The weeklyBossResinDiscountInfo.
        */
       public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo getWeeklyBossResinDiscountInfo() {
@@ -1396,7 +1396,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         }
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        */
       public Builder setWeeklyBossResinDiscountInfo(emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo value) {
         if (weeklyBossResinDiscountInfoBuilder_ == null) {
@@ -1412,7 +1412,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        */
       public Builder setWeeklyBossResinDiscountInfo(
           emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder builderForValue) {
@@ -1426,7 +1426,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        */
       public Builder mergeWeeklyBossResinDiscountInfo(emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo value) {
         if (weeklyBossResinDiscountInfoBuilder_ == null) {
@@ -1444,7 +1444,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        */
       public Builder clearWeeklyBossResinDiscountInfo() {
         if (weeklyBossResinDiscountInfoBuilder_ == null) {
@@ -1458,7 +1458,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        */
       public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder getWeeklyBossResinDiscountInfoBuilder() {
         
@@ -1466,7 +1466,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return getWeeklyBossResinDiscountInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        */
       public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder getWeeklyBossResinDiscountInfoOrBuilder() {
         if (weeklyBossResinDiscountInfoBuilder_ != null) {
@@ -1477,7 +1477,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         }
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder> 
@@ -1528,14 +1528,14 @@ public final class _InvestigationMonsterDetailOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig, emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.Builder, emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfigOrBuilder> MonsterConfigBuilder_;
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        * @return Whether the monsterConfig field is set.
        */
       public boolean hasMonsterConfig() {
         return MonsterConfigBuilder_ != null || MonsterConfig_ != null;
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        * @return The monsterConfig.
        */
       public emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig getMonsterConfig() {
@@ -1546,7 +1546,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         }
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        */
       public Builder setMonsterConfig(emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig value) {
         if (MonsterConfigBuilder_ == null) {
@@ -1562,7 +1562,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        */
       public Builder setMonsterConfig(
           emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.Builder builderForValue) {
@@ -1576,7 +1576,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        */
       public Builder mergeMonsterConfig(emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig value) {
         if (MonsterConfigBuilder_ == null) {
@@ -1594,7 +1594,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        */
       public Builder clearMonsterConfig() {
         if (MonsterConfigBuilder_ == null) {
@@ -1608,7 +1608,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        */
       public emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.Builder getMonsterConfigBuilder() {
         
@@ -1616,7 +1616,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return getMonsterConfigFieldBuilder().getBuilder();
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        */
       public emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfigOrBuilder getMonsterConfigOrBuilder() {
         if (MonsterConfigBuilder_ != null) {
@@ -1627,7 +1627,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         }
       }
       /**
-       * <code>._InvestigationMonsterConfig _monster_config = 15;</code>
+       * <code>._InvestigationMonsterConfig _monster_config = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig, emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfig.Builder, emu.grasscutter.net.proto._InvestigationMonsterConfigOuterClass._InvestigationMonsterConfigOrBuilder> 
@@ -1647,14 +1647,14 @@ public final class _InvestigationMonsterDetailOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return posBuilder_ != null || pos_ != null;
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -1665,7 +1665,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         }
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1681,7 +1681,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1695,7 +1695,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1713,7 +1713,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder clearPos() {
         if (posBuilder_ == null) {
@@ -1727,7 +1727,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         
@@ -1735,7 +1735,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         return getPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -1746,7 +1746,7 @@ public final class _InvestigationMonsterDetailOuterClass {
         }
       }
       /**
-       * <code>.Vector pos = 12;</code>
+       * <code>.Vector pos = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1831,20 +1831,19 @@ public final class _InvestigationMonsterDetailOuterClass {
       "\n!_InvestigationMonsterDetail.proto\032\014Vec" +
       "tor.proto\032!WeeklyBossResinDiscountInfo.p" +
       "roto\032!_InvestigationMonsterConfig.proto\"" +
-      "\277\003\n\033_InvestigationMonsterDetail\022\034\n\022max_b" +
-      "oss_chest_num\030\243\234\001 \001(\r\022\020\n\010is_alive\030\006 \001(\010\022" +
-      "\030\n\016_is_respawning\030\241\234\001 \001(\010\022\030\n\020refresh_int" +
-      "erval\030\013 \001(\r\022\r\n\005resin\030\t \001(\r\022\031\n\021next_refre" +
-      "sh_time\030\007 \001(\r\022\030\n\016boss_chest_num\030\240\234\001 \001(\r\022" +
-      "\030\n\016is_area_locked\030\242\234\001 \001(\010\022\r\n\005level\030\005 \001(\r" +
-      "\022\025\n\r_map_layer_id\030\010 \001(\r\022E\n\037weekly_boss_r" +
-      "esin_discount_info\030\n \001(\0132\034.WeeklyBossRes" +
-      "inDiscountInfo\022$\n\034next_boss_chest_refres" +
-      "h_time\030\r \001(\r\0225\n\017_monster_config\030\017 \001(\0132\034." +
-      "_InvestigationMonsterConfig\022\024\n\003pos\030\014 \001(\013" +
-      "2\007.VectorBB\n\031emu.grasscutter.net.protoB%" +
-      "_InvestigationMonsterDetailOuterClassb\006p" +
-      "roto3"
+      "\267\003\n\033_InvestigationMonsterDetail\022\032\n\022max_b" +
+      "oss_chest_num\030\017 \001(\r\022\020\n\010is_alive\030\t \001(\010\022\026\n" +
+      "\016_is_respawning\030\001 \001(\010\022\030\n\020refresh_interva" +
+      "l\030\003 \001(\r\022\r\n\005resin\030\002 \001(\r\022\031\n\021next_refresh_t" +
+      "ime\030\005 \001(\r\022\026\n\016boss_chest_num\030\006 \001(\r\022\026\n\016is_" +
+      "area_locked\030\010 \001(\010\022\r\n\005level\030\016 \001(\r\022\025\n\r_map" +
+      "_layer_id\030\014 \001(\r\022E\n\037weekly_boss_resin_dis" +
+      "count_info\030\013 \001(\0132\034.WeeklyBossResinDiscou" +
+      "ntInfo\022$\n\034next_boss_chest_refresh_time\030\r" +
+      " \001(\r\0225\n\017_monster_config\030\007 \001(\0132\034._Investi" +
+      "gationMonsterConfig\022\024\n\003pos\030\004 \001(\0132\007.Vecto" +
+      "rBB\n\031emu.grasscutter.net.protoB%_Investi" +
+      "gationMonsterDetailOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

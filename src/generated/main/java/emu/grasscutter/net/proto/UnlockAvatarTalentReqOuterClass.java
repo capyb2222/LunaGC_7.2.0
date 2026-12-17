@@ -19,13 +19,13 @@ public final class UnlockAvatarTalentReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 12;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 talent_id = 7;</code>
+     * <code>uint32 talent_id = 2;</code>
      * @return The talentId.
      */
     int getTalentId();
@@ -75,14 +75,14 @@ public final class UnlockAvatarTalentReqOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
-
-              avatarGuid_ = input.readUInt64();
-              break;
-            }
-            case 56: {
+            case 16: {
 
               talentId_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              avatarGuid_ = input.readUInt64();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class UnlockAvatarTalentReqOuterClass {
               emu.grasscutter.net.proto.UnlockAvatarTalentReqOuterClass.UnlockAvatarTalentReq.class, emu.grasscutter.net.proto.UnlockAvatarTalentReqOuterClass.UnlockAvatarTalentReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 12;
     private long avatarGuid_;
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 12;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class UnlockAvatarTalentReqOuterClass {
       return avatarGuid_;
     }
 
-    public static final int TALENT_ID_FIELD_NUMBER = 7;
+    public static final int TALENT_ID_FIELD_NUMBER = 2;
     private int talentId_;
     /**
-     * <code>uint32 talent_id = 7;</code>
+     * <code>uint32 talent_id = 2;</code>
      * @return The talentId.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class UnlockAvatarTalentReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(5, avatarGuid_);
-      }
       if (talentId_ != 0) {
-        output.writeUInt32(7, talentId_);
+        output.writeUInt32(2, talentId_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(12, avatarGuid_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class UnlockAvatarTalentReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, avatarGuid_);
-      }
       if (talentId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, talentId_);
+          .computeUInt32Size(2, talentId_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(12, avatarGuid_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -461,7 +461,7 @@ public final class UnlockAvatarTalentReqOuterClass {
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 12;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -469,7 +469,7 @@ public final class UnlockAvatarTalentReqOuterClass {
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 12;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class UnlockAvatarTalentReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -492,7 +492,7 @@ public final class UnlockAvatarTalentReqOuterClass {
 
       private int talentId_ ;
       /**
-       * <code>uint32 talent_id = 7;</code>
+       * <code>uint32 talent_id = 2;</code>
        * @return The talentId.
        */
       @java.lang.Override
@@ -500,7 +500,7 @@ public final class UnlockAvatarTalentReqOuterClass {
         return talentId_;
       }
       /**
-       * <code>uint32 talent_id = 7;</code>
+       * <code>uint32 talent_id = 2;</code>
        * @param value The talentId to set.
        * @return This builder for chaining.
        */
@@ -511,7 +511,7 @@ public final class UnlockAvatarTalentReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 talent_id = 7;</code>
+       * <code>uint32 talent_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTalentId() {
@@ -588,8 +588,8 @@ public final class UnlockAvatarTalentReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\033UnlockAvatarTalentReq.proto\"?\n\025UnlockA" +
-      "vatarTalentReq\022\023\n\013avatar_guid\030\005 \001(\004\022\021\n\tt" +
-      "alent_id\030\007 \001(\rB<\n\031emu.grasscutter.net.pr" +
+      "vatarTalentReq\022\023\n\013avatar_guid\030\014 \001(\004\022\021\n\tt" +
+      "alent_id\030\002 \001(\rB<\n\031emu.grasscutter.net.pr" +
       "otoB\037UnlockAvatarTalentReqOuterClassb\006pr" +
       "oto3"
     };

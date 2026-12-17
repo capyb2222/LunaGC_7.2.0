@@ -19,66 +19,66 @@ public final class SceneGalleryInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gallery_id = 1;</code>
+     * <code>uint32 gallery_id = 15;</code>
      * @return The galleryId.
      */
     int getGalleryId();
 
     /**
-     * <code>uint32 pre_start_end_time = 7;</code>
+     * <code>uint32 pre_start_end_time = 6;</code>
      * @return The preStartEndTime.
      */
     int getPreStartEndTime();
 
     /**
-     * <code>.GalleryStageType stage = 8;</code>
+     * <code>.GalleryStageType stage = 4;</code>
      * @return The enum numeric value on the wire for stage.
      */
     int getStageValue();
     /**
-     * <code>.GalleryStageType stage = 8;</code>
+     * <code>.GalleryStageType stage = 4;</code>
      * @return The stage.
      */
     emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType getStage();
 
     /**
-     * <code>uint32 end_time = 9;</code>
+     * <code>uint32 end_time = 8;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> 
         getProgressInfoListList();
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo getProgressInfoList(int index);
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     int getProgressInfoListCount();
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfoOrBuilder> 
         getProgressInfoListOrBuilderList();
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfoOrBuilder getProgressInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 owner_uid = 12;</code>
+     * <code>uint32 owner_uid = 3;</code>
      * @return The ownerUid.
      */
     int getOwnerUid();
 
     /**
-     * <code>uint32 player_count = 13;</code>
+     * <code>uint32 player_count = 12;</code>
      * @return The playerCount.
      */
     int getPlayerCount();
@@ -90,17 +90,17 @@ public final class SceneGalleryInfoOuterClass {
     int getStartTime();
 
     /**
-     * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+     * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
      * @return Whether the customGalleryInfo field is set.
      */
     boolean hasCustomGalleryInfo();
     /**
-     * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+     * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
      * @return The customGalleryInfo.
      */
     emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo getCustomGalleryInfo();
     /**
-     * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+     * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfoOrBuilder getCustomGalleryInfoOrBuilder();
 
@@ -167,28 +167,7 @@ public final class SceneGalleryInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              galleryId_ = input.readUInt32();
-              break;
-            }
-            case 56: {
-
-              preStartEndTime_ = input.readUInt32();
-              break;
-            }
-            case 64: {
-              int rawValue = input.readEnum();
-
-              stage_ = rawValue;
-              break;
-            }
-            case 72: {
-
-              endTime_ = input.readUInt32();
-              break;
-            }
-            case 90: {
+            case 10: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 progressInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo>();
                 mutable_bitField0_ |= 0x00000001;
@@ -197,22 +176,33 @@ public final class SceneGalleryInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.parser(), extensionRegistry));
               break;
             }
-            case 96: {
+            case 24: {
 
               ownerUid_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 32: {
+              int rawValue = input.readEnum();
+
+              stage_ = rawValue;
+              break;
+            }
+            case 48: {
+
+              preStartEndTime_ = input.readUInt32();
+              break;
+            }
+            case 64: {
+
+              endTime_ = input.readUInt32();
+              break;
+            }
+            case 96: {
 
               playerCount_ = input.readUInt32();
               break;
             }
-            case 112: {
-
-              startTime_ = input.readUInt32();
-              break;
-            }
-            case 122: {
+            case 106: {
               emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.Builder subBuilder = null;
               if (customGalleryInfo_ != null) {
                 subBuilder = customGalleryInfo_.toBuilder();
@@ -223,6 +213,16 @@ public final class SceneGalleryInfoOuterClass {
                 customGalleryInfo_ = subBuilder.buildPartial();
               }
 
+              break;
+            }
+            case 112: {
+
+              startTime_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              galleryId_ = input.readUInt32();
               break;
             }
             case 14482: {
@@ -273,10 +273,10 @@ public final class SceneGalleryInfoOuterClass {
               emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo.class, emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo.Builder.class);
     }
 
-    public static final int GALLERY_ID_FIELD_NUMBER = 1;
+    public static final int GALLERY_ID_FIELD_NUMBER = 15;
     private int galleryId_;
     /**
-     * <code>uint32 gallery_id = 1;</code>
+     * <code>uint32 gallery_id = 15;</code>
      * @return The galleryId.
      */
     @java.lang.Override
@@ -284,10 +284,10 @@ public final class SceneGalleryInfoOuterClass {
       return galleryId_;
     }
 
-    public static final int PRE_START_END_TIME_FIELD_NUMBER = 7;
+    public static final int PRE_START_END_TIME_FIELD_NUMBER = 6;
     private int preStartEndTime_;
     /**
-     * <code>uint32 pre_start_end_time = 7;</code>
+     * <code>uint32 pre_start_end_time = 6;</code>
      * @return The preStartEndTime.
      */
     @java.lang.Override
@@ -295,17 +295,17 @@ public final class SceneGalleryInfoOuterClass {
       return preStartEndTime_;
     }
 
-    public static final int STAGE_FIELD_NUMBER = 8;
+    public static final int STAGE_FIELD_NUMBER = 4;
     private int stage_;
     /**
-     * <code>.GalleryStageType stage = 8;</code>
+     * <code>.GalleryStageType stage = 4;</code>
      * @return The enum numeric value on the wire for stage.
      */
     @java.lang.Override public int getStageValue() {
       return stage_;
     }
     /**
-     * <code>.GalleryStageType stage = 8;</code>
+     * <code>.GalleryStageType stage = 4;</code>
      * @return The stage.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType getStage() {
@@ -314,10 +314,10 @@ public final class SceneGalleryInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType.UNRECOGNIZED : result;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 9;
+    public static final int END_TIME_FIELD_NUMBER = 8;
     private int endTime_;
     /**
-     * <code>uint32 end_time = 9;</code>
+     * <code>uint32 end_time = 8;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -325,17 +325,17 @@ public final class SceneGalleryInfoOuterClass {
       return endTime_;
     }
 
-    public static final int PROGRESS_INFO_LIST_FIELD_NUMBER = 11;
+    public static final int PROGRESS_INFO_LIST_FIELD_NUMBER = 1;
     private java.util.List<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> progressInfoList_;
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> getProgressInfoListList() {
       return progressInfoList_;
     }
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfoOrBuilder> 
@@ -343,21 +343,21 @@ public final class SceneGalleryInfoOuterClass {
       return progressInfoList_;
     }
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     @java.lang.Override
     public int getProgressInfoListCount() {
       return progressInfoList_.size();
     }
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo getProgressInfoList(int index) {
       return progressInfoList_.get(index);
     }
     /**
-     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+     * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfoOrBuilder getProgressInfoListOrBuilder(
@@ -365,10 +365,10 @@ public final class SceneGalleryInfoOuterClass {
       return progressInfoList_.get(index);
     }
 
-    public static final int OWNER_UID_FIELD_NUMBER = 12;
+    public static final int OWNER_UID_FIELD_NUMBER = 3;
     private int ownerUid_;
     /**
-     * <code>uint32 owner_uid = 12;</code>
+     * <code>uint32 owner_uid = 3;</code>
      * @return The ownerUid.
      */
     @java.lang.Override
@@ -376,10 +376,10 @@ public final class SceneGalleryInfoOuterClass {
       return ownerUid_;
     }
 
-    public static final int PLAYER_COUNT_FIELD_NUMBER = 13;
+    public static final int PLAYER_COUNT_FIELD_NUMBER = 12;
     private int playerCount_;
     /**
-     * <code>uint32 player_count = 13;</code>
+     * <code>uint32 player_count = 12;</code>
      * @return The playerCount.
      */
     @java.lang.Override
@@ -398,10 +398,10 @@ public final class SceneGalleryInfoOuterClass {
       return startTime_;
     }
 
-    public static final int CUSTOM_GALLERY_INFO_FIELD_NUMBER = 15;
+    public static final int CUSTOM_GALLERY_INFO_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo customGalleryInfo_;
     /**
-     * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+     * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
      * @return Whether the customGalleryInfo field is set.
      */
     @java.lang.Override
@@ -409,7 +409,7 @@ public final class SceneGalleryInfoOuterClass {
       return customGalleryInfo_ != null;
     }
     /**
-     * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+     * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
      * @return The customGalleryInfo.
      */
     @java.lang.Override
@@ -417,7 +417,7 @@ public final class SceneGalleryInfoOuterClass {
       return customGalleryInfo_ == null ? emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.getDefaultInstance() : customGalleryInfo_;
     }
     /**
-     * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+     * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfoOrBuilder getCustomGalleryInfoOrBuilder() {
@@ -464,32 +464,32 @@ public final class SceneGalleryInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (galleryId_ != 0) {
-        output.writeUInt32(1, galleryId_);
-      }
-      if (preStartEndTime_ != 0) {
-        output.writeUInt32(7, preStartEndTime_);
-      }
-      if (stage_ != emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType.GalleryStageType_GALLERY_NONE.getNumber()) {
-        output.writeEnum(8, stage_);
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(9, endTime_);
-      }
       for (int i = 0; i < progressInfoList_.size(); i++) {
-        output.writeMessage(11, progressInfoList_.get(i));
+        output.writeMessage(1, progressInfoList_.get(i));
       }
       if (ownerUid_ != 0) {
-        output.writeUInt32(12, ownerUid_);
+        output.writeUInt32(3, ownerUid_);
+      }
+      if (stage_ != emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType.GalleryStageType_GALLERY_NONE.getNumber()) {
+        output.writeEnum(4, stage_);
+      }
+      if (preStartEndTime_ != 0) {
+        output.writeUInt32(6, preStartEndTime_);
+      }
+      if (endTime_ != 0) {
+        output.writeUInt32(8, endTime_);
       }
       if (playerCount_ != 0) {
-        output.writeUInt32(13, playerCount_);
+        output.writeUInt32(12, playerCount_);
+      }
+      if (customGalleryInfo_ != null) {
+        output.writeMessage(13, getCustomGalleryInfo());
       }
       if (startTime_ != 0) {
         output.writeUInt32(14, startTime_);
       }
-      if (customGalleryInfo_ != null) {
-        output.writeMessage(15, getCustomGalleryInfo());
+      if (galleryId_ != 0) {
+        output.writeUInt32(15, galleryId_);
       }
       if (cFDNBBDBCHO_ != null) {
         output.writeMessage(1810, getCFDNBBDBCHO());
@@ -503,41 +503,41 @@ public final class SceneGalleryInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (galleryId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, galleryId_);
-      }
-      if (preStartEndTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, preStartEndTime_);
-      }
-      if (stage_ != emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType.GalleryStageType_GALLERY_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(8, stage_);
-      }
-      if (endTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, endTime_);
-      }
       for (int i = 0; i < progressInfoList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, progressInfoList_.get(i));
+          .computeMessageSize(1, progressInfoList_.get(i));
       }
       if (ownerUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, ownerUid_);
+          .computeUInt32Size(3, ownerUid_);
+      }
+      if (stage_ != emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType.GalleryStageType_GALLERY_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(4, stage_);
+      }
+      if (preStartEndTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, preStartEndTime_);
+      }
+      if (endTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, endTime_);
       }
       if (playerCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, playerCount_);
+          .computeUInt32Size(12, playerCount_);
+      }
+      if (customGalleryInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getCustomGalleryInfo());
       }
       if (startTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(14, startTime_);
       }
-      if (customGalleryInfo_ != null) {
+      if (galleryId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getCustomGalleryInfo());
+          .computeUInt32Size(15, galleryId_);
       }
       if (cFDNBBDBCHO_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -972,7 +972,7 @@ public final class SceneGalleryInfoOuterClass {
 
       private int galleryId_ ;
       /**
-       * <code>uint32 gallery_id = 1;</code>
+       * <code>uint32 gallery_id = 15;</code>
        * @return The galleryId.
        */
       @java.lang.Override
@@ -980,7 +980,7 @@ public final class SceneGalleryInfoOuterClass {
         return galleryId_;
       }
       /**
-       * <code>uint32 gallery_id = 1;</code>
+       * <code>uint32 gallery_id = 15;</code>
        * @param value The galleryId to set.
        * @return This builder for chaining.
        */
@@ -991,7 +991,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gallery_id = 1;</code>
+       * <code>uint32 gallery_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGalleryId() {
@@ -1003,7 +1003,7 @@ public final class SceneGalleryInfoOuterClass {
 
       private int preStartEndTime_ ;
       /**
-       * <code>uint32 pre_start_end_time = 7;</code>
+       * <code>uint32 pre_start_end_time = 6;</code>
        * @return The preStartEndTime.
        */
       @java.lang.Override
@@ -1011,7 +1011,7 @@ public final class SceneGalleryInfoOuterClass {
         return preStartEndTime_;
       }
       /**
-       * <code>uint32 pre_start_end_time = 7;</code>
+       * <code>uint32 pre_start_end_time = 6;</code>
        * @param value The preStartEndTime to set.
        * @return This builder for chaining.
        */
@@ -1022,7 +1022,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 pre_start_end_time = 7;</code>
+       * <code>uint32 pre_start_end_time = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPreStartEndTime() {
@@ -1034,14 +1034,14 @@ public final class SceneGalleryInfoOuterClass {
 
       private int stage_ = 0;
       /**
-       * <code>.GalleryStageType stage = 8;</code>
+       * <code>.GalleryStageType stage = 4;</code>
        * @return The enum numeric value on the wire for stage.
        */
       @java.lang.Override public int getStageValue() {
         return stage_;
       }
       /**
-       * <code>.GalleryStageType stage = 8;</code>
+       * <code>.GalleryStageType stage = 4;</code>
        * @param value The enum numeric value on the wire for stage to set.
        * @return This builder for chaining.
        */
@@ -1052,7 +1052,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryStageType stage = 8;</code>
+       * <code>.GalleryStageType stage = 4;</code>
        * @return The stage.
        */
       @java.lang.Override
@@ -1062,7 +1062,7 @@ public final class SceneGalleryInfoOuterClass {
         return result == null ? emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GalleryStageType stage = 8;</code>
+       * <code>.GalleryStageType stage = 4;</code>
        * @param value The stage to set.
        * @return This builder for chaining.
        */
@@ -1076,7 +1076,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryStageType stage = 8;</code>
+       * <code>.GalleryStageType stage = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearStage() {
@@ -1088,7 +1088,7 @@ public final class SceneGalleryInfoOuterClass {
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 9;</code>
+       * <code>uint32 end_time = 8;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -1096,7 +1096,7 @@ public final class SceneGalleryInfoOuterClass {
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 9;</code>
+       * <code>uint32 end_time = 8;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -1107,7 +1107,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 end_time = 9;</code>
+       * <code>uint32 end_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -1130,7 +1130,7 @@ public final class SceneGalleryInfoOuterClass {
           emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo, emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder, emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfoOrBuilder> progressInfoListBuilder_;
 
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> getProgressInfoListList() {
         if (progressInfoListBuilder_ == null) {
@@ -1140,7 +1140,7 @@ public final class SceneGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public int getProgressInfoListCount() {
         if (progressInfoListBuilder_ == null) {
@@ -1150,7 +1150,7 @@ public final class SceneGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo getProgressInfoList(int index) {
         if (progressInfoListBuilder_ == null) {
@@ -1160,7 +1160,7 @@ public final class SceneGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder setProgressInfoList(
           int index, emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo value) {
@@ -1177,7 +1177,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder setProgressInfoList(
           int index, emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder builderForValue) {
@@ -1191,7 +1191,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder addProgressInfoList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo value) {
         if (progressInfoListBuilder_ == null) {
@@ -1207,7 +1207,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder addProgressInfoList(
           int index, emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo value) {
@@ -1224,7 +1224,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder addProgressInfoList(
           emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder builderForValue) {
@@ -1238,7 +1238,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder addProgressInfoList(
           int index, emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder builderForValue) {
@@ -1252,7 +1252,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder addAllProgressInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> values) {
@@ -1267,7 +1267,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder clearProgressInfoList() {
         if (progressInfoListBuilder_ == null) {
@@ -1280,7 +1280,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public Builder removeProgressInfoList(int index) {
         if (progressInfoListBuilder_ == null) {
@@ -1293,14 +1293,14 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder getProgressInfoListBuilder(
           int index) {
         return getProgressInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfoOrBuilder getProgressInfoListOrBuilder(
           int index) {
@@ -1310,7 +1310,7 @@ public final class SceneGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfoOrBuilder> 
            getProgressInfoListOrBuilderList() {
@@ -1321,14 +1321,14 @@ public final class SceneGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder addProgressInfoListBuilder() {
         return getProgressInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder addProgressInfoListBuilder(
           int index) {
@@ -1336,7 +1336,7 @@ public final class SceneGalleryInfoOuterClass {
             index, emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 11;</code>
+       * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.Builder> 
            getProgressInfoListBuilderList() {
@@ -1359,7 +1359,7 @@ public final class SceneGalleryInfoOuterClass {
 
       private int ownerUid_ ;
       /**
-       * <code>uint32 owner_uid = 12;</code>
+       * <code>uint32 owner_uid = 3;</code>
        * @return The ownerUid.
        */
       @java.lang.Override
@@ -1367,7 +1367,7 @@ public final class SceneGalleryInfoOuterClass {
         return ownerUid_;
       }
       /**
-       * <code>uint32 owner_uid = 12;</code>
+       * <code>uint32 owner_uid = 3;</code>
        * @param value The ownerUid to set.
        * @return This builder for chaining.
        */
@@ -1378,7 +1378,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 owner_uid = 12;</code>
+       * <code>uint32 owner_uid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOwnerUid() {
@@ -1390,7 +1390,7 @@ public final class SceneGalleryInfoOuterClass {
 
       private int playerCount_ ;
       /**
-       * <code>uint32 player_count = 13;</code>
+       * <code>uint32 player_count = 12;</code>
        * @return The playerCount.
        */
       @java.lang.Override
@@ -1398,7 +1398,7 @@ public final class SceneGalleryInfoOuterClass {
         return playerCount_;
       }
       /**
-       * <code>uint32 player_count = 13;</code>
+       * <code>uint32 player_count = 12;</code>
        * @param value The playerCount to set.
        * @return This builder for chaining.
        */
@@ -1409,7 +1409,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 player_count = 13;</code>
+       * <code>uint32 player_count = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerCount() {
@@ -1454,14 +1454,14 @@ public final class SceneGalleryInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo, emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.Builder, emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfoOrBuilder> customGalleryInfoBuilder_;
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        * @return Whether the customGalleryInfo field is set.
        */
       public boolean hasCustomGalleryInfo() {
         return customGalleryInfoBuilder_ != null || customGalleryInfo_ != null;
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        * @return The customGalleryInfo.
        */
       public emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo getCustomGalleryInfo() {
@@ -1472,7 +1472,7 @@ public final class SceneGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        */
       public Builder setCustomGalleryInfo(emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo value) {
         if (customGalleryInfoBuilder_ == null) {
@@ -1488,7 +1488,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        */
       public Builder setCustomGalleryInfo(
           emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.Builder builderForValue) {
@@ -1502,7 +1502,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        */
       public Builder mergeCustomGalleryInfo(emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo value) {
         if (customGalleryInfoBuilder_ == null) {
@@ -1520,7 +1520,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        */
       public Builder clearCustomGalleryInfo() {
         if (customGalleryInfoBuilder_ == null) {
@@ -1534,7 +1534,7 @@ public final class SceneGalleryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.Builder getCustomGalleryInfoBuilder() {
         
@@ -1542,7 +1542,7 @@ public final class SceneGalleryInfoOuterClass {
         return getCustomGalleryInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfoOrBuilder getCustomGalleryInfoOrBuilder() {
         if (customGalleryInfoBuilder_ != null) {
@@ -1553,7 +1553,7 @@ public final class SceneGalleryInfoOuterClass {
         }
       }
       /**
-       * <code>.CustomGalleryInfo custom_gallery_info = 15;</code>
+       * <code>.CustomGalleryInfo custom_gallery_info = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo, emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfo.Builder, emu.grasscutter.net.proto.CustomGalleryInfoOuterClass.CustomGalleryInfoOrBuilder> 
@@ -1758,12 +1758,12 @@ public final class SceneGalleryInfoOuterClass {
       "pe.proto\032\027CustomGalleryInfo.proto\032\036Scene" +
       "GalleryProgressInfo.proto\032\021EPNFKBKGIAL.p" +
       "roto\"\277\002\n\020SceneGalleryInfo\022\022\n\ngallery_id\030" +
-      "\001 \001(\r\022\032\n\022pre_start_end_time\030\007 \001(\r\022 \n\005sta" +
-      "ge\030\010 \001(\0162\021.GalleryStageType\022\020\n\010end_time\030" +
-      "\t \001(\r\0225\n\022progress_info_list\030\013 \003(\0132\031.Scen" +
-      "eGalleryProgressInfo\022\021\n\towner_uid\030\014 \001(\r\022" +
-      "\024\n\014player_count\030\r \001(\r\022\022\n\nstart_time\030\016 \001(" +
-      "\r\022/\n\023custom_gallery_info\030\017 \001(\0132\022.CustomG" +
+      "\017 \001(\r\022\032\n\022pre_start_end_time\030\006 \001(\r\022 \n\005sta" +
+      "ge\030\004 \001(\0162\021.GalleryStageType\022\020\n\010end_time\030" +
+      "\010 \001(\r\0225\n\022progress_info_list\030\001 \003(\0132\031.Scen" +
+      "eGalleryProgressInfo\022\021\n\towner_uid\030\003 \001(\r\022" +
+      "\024\n\014player_count\030\014 \001(\r\022\022\n\nstart_time\030\016 \001(" +
+      "\r\022/\n\023custom_gallery_info\030\r \001(\0132\022.CustomG" +
       "alleryInfo\022\"\n\013CFDNBBDBCHO\030\222\016 \001(\0132\014.EPNFK" +
       "BKGIALB7\n\031emu.grasscutter.net.protoB\032Sce" +
       "neGalleryInfoOuterClassb\006proto3"

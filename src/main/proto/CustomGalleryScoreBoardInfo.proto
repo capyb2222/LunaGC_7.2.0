@@ -9,14 +9,14 @@ import "CustomGalleryCountdownScoreBoard.proto";
 import "CustomGalleryTimerScoreBoard.proto";
 
 message CustomGalleryScoreBoardInfo {
-	uint32 target_score = 2;
-	CustomGalleryScoreBoardType type = 10;
-	uint32 current_score = 11;
-	repeated uint32 progress_id_list = 12;
-	string name = 14;
+	uint32 target_score = 14;
+	CustomGalleryScoreBoardType type = 4;
+	uint32 current_score = 6;
+	repeated uint32 progress_id_list = 2;
+	string name = 9;
 	oneof detail {
-		CustomGalleryTimerScoreBoard timer = 212;
-		CustomGalleryNormalScoreBoard normal = 1327;
-		CustomGalleryCountdownScoreBoard countdown = 1725;
+		CustomGalleryTimerScoreBoard timer = 40;
+		CustomGalleryNormalScoreBoard normal = 1296;
+		CustomGalleryCountdownScoreBoard countdown = 1955;
 	}
 }

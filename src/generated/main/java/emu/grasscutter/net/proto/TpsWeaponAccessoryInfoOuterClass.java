@@ -19,7 +19,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 ammunition_type = 6;</code>
+     * <code>uint32 ammunition_type = 5;</code>
      * @return The ammunitionType.
      */
     int getAmmunitionType();
@@ -37,7 +37,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
     int getWeaponEntityId();
 
     /**
-     * <code>uint32 current_ammunition = 14;</code>
+     * <code>uint32 current_ammunition = 8;</code>
      * @return The currentAmmunition.
      */
     int getCurrentAmmunition();
@@ -87,19 +87,19 @@ public final class TpsWeaponAccessoryInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 48: {
+            case 40: {
 
               ammunitionType_ = input.readUInt32();
+              break;
+            }
+            case 64: {
+
+              currentAmmunition_ = input.readUInt32();
               break;
             }
             case 96: {
 
               weaponEntityId_ = input.readUInt32();
-              break;
-            }
-            case 112: {
-
-              currentAmmunition_ = input.readUInt32();
               break;
             }
             case 160008: {
@@ -139,10 +139,10 @@ public final class TpsWeaponAccessoryInfoOuterClass {
               emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class, emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.Builder.class);
     }
 
-    public static final int AMMUNITION_TYPE_FIELD_NUMBER = 6;
+    public static final int AMMUNITION_TYPE_FIELD_NUMBER = 5;
     private int ammunitionType_;
     /**
-     * <code>uint32 ammunition_type = 6;</code>
+     * <code>uint32 ammunition_type = 5;</code>
      * @return The ammunitionType.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class TpsWeaponAccessoryInfoOuterClass {
       return weaponEntityId_;
     }
 
-    public static final int CURRENT_AMMUNITION_FIELD_NUMBER = 14;
+    public static final int CURRENT_AMMUNITION_FIELD_NUMBER = 8;
     private int currentAmmunition_;
     /**
-     * <code>uint32 current_ammunition = 14;</code>
+     * <code>uint32 current_ammunition = 8;</code>
      * @return The currentAmmunition.
      */
     @java.lang.Override
@@ -198,13 +198,13 @@ public final class TpsWeaponAccessoryInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (ammunitionType_ != 0) {
-        output.writeUInt32(6, ammunitionType_);
+        output.writeUInt32(5, ammunitionType_);
+      }
+      if (currentAmmunition_ != 0) {
+        output.writeUInt32(8, currentAmmunition_);
       }
       if (weaponEntityId_ != 0) {
         output.writeUInt32(12, weaponEntityId_);
-      }
-      if (currentAmmunition_ != 0) {
-        output.writeUInt32(14, currentAmmunition_);
       }
       if (ammunitionConfigId_ != 0) {
         output.writeUInt32(20001, ammunitionConfigId_);
@@ -220,15 +220,15 @@ public final class TpsWeaponAccessoryInfoOuterClass {
       size = 0;
       if (ammunitionType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, ammunitionType_);
+          .computeUInt32Size(5, ammunitionType_);
+      }
+      if (currentAmmunition_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, currentAmmunition_);
       }
       if (weaponEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, weaponEntityId_);
-      }
-      if (currentAmmunition_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, currentAmmunition_);
       }
       if (ammunitionConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -538,7 +538,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
 
       private int ammunitionType_ ;
       /**
-       * <code>uint32 ammunition_type = 6;</code>
+       * <code>uint32 ammunition_type = 5;</code>
        * @return The ammunitionType.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
         return ammunitionType_;
       }
       /**
-       * <code>uint32 ammunition_type = 6;</code>
+       * <code>uint32 ammunition_type = 5;</code>
        * @param value The ammunitionType to set.
        * @return This builder for chaining.
        */
@@ -557,7 +557,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 ammunition_type = 6;</code>
+       * <code>uint32 ammunition_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAmmunitionType() {
@@ -631,7 +631,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
 
       private int currentAmmunition_ ;
       /**
-       * <code>uint32 current_ammunition = 14;</code>
+       * <code>uint32 current_ammunition = 8;</code>
        * @return The currentAmmunition.
        */
       @java.lang.Override
@@ -639,7 +639,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
         return currentAmmunition_;
       }
       /**
-       * <code>uint32 current_ammunition = 14;</code>
+       * <code>uint32 current_ammunition = 8;</code>
        * @param value The currentAmmunition to set.
        * @return This builder for chaining.
        */
@@ -650,7 +650,7 @@ public final class TpsWeaponAccessoryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 current_ammunition = 14;</code>
+       * <code>uint32 current_ammunition = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurrentAmmunition() {
@@ -727,10 +727,10 @@ public final class TpsWeaponAccessoryInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\034TpsWeaponAccessoryInfo.proto\"\207\001\n\026TpsWe" +
-      "aponAccessoryInfo\022\027\n\017ammunition_type\030\006 \001" +
+      "aponAccessoryInfo\022\027\n\017ammunition_type\030\005 \001" +
       "(\r\022\036\n\024ammunition_config_id\030\241\234\001 \001(\r\022\030\n\020we" +
       "apon_entity_id\030\014 \001(\r\022\032\n\022current_ammuniti" +
-      "on\030\016 \001(\rB=\n\031emu.grasscutter.net.protoB T" +
+      "on\030\010 \001(\rB=\n\031emu.grasscutter.net.protoB T" +
       "psWeaponAccessoryInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

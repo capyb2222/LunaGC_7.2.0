@@ -25,13 +25,13 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
     int getCardStarNum();
 
     /**
-     * <code>uint32 card_id = 13;</code>
+     * <code>uint32 card_id = 14;</code>
      * @return The cardId.
      */
     int getCardId();
 
     /**
-     * <code>uint32 extra_level = 2;</code>
+     * <code>uint32 extra_level = 15;</code>
      * @return The extraLevel.
      */
     int getExtraLevel();
@@ -81,19 +81,19 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-
-              extraLevel_ = input.readUInt32();
-              break;
-            }
             case 32: {
 
               CardStarNum_ = input.readUInt32();
               break;
             }
-            case 104: {
+            case 112: {
 
               cardId_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              extraLevel_ = input.readUInt32();
               break;
             }
             default: {
@@ -139,10 +139,10 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
       return CardStarNum_;
     }
 
-    public static final int CARD_ID_FIELD_NUMBER = 13;
+    public static final int CARD_ID_FIELD_NUMBER = 14;
     private int cardId_;
     /**
-     * <code>uint32 card_id = 13;</code>
+     * <code>uint32 card_id = 14;</code>
      * @return The cardId.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
       return cardId_;
     }
 
-    public static final int EXTRA_LEVEL_FIELD_NUMBER = 2;
+    public static final int EXTRA_LEVEL_FIELD_NUMBER = 15;
     private int extraLevel_;
     /**
-     * <code>uint32 extra_level = 2;</code>
+     * <code>uint32 extra_level = 15;</code>
      * @return The extraLevel.
      */
     @java.lang.Override
@@ -175,14 +175,14 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (extraLevel_ != 0) {
-        output.writeUInt32(2, extraLevel_);
-      }
       if (CardStarNum_ != 0) {
         output.writeUInt32(4, CardStarNum_);
       }
       if (cardId_ != 0) {
-        output.writeUInt32(13, cardId_);
+        output.writeUInt32(14, cardId_);
+      }
+      if (extraLevel_ != 0) {
+        output.writeUInt32(15, extraLevel_);
       }
       unknownFields.writeTo(output);
     }
@@ -193,17 +193,17 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (extraLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, extraLevel_);
-      }
       if (CardStarNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, CardStarNum_);
       }
       if (cardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, cardId_);
+          .computeUInt32Size(14, cardId_);
+      }
+      if (extraLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, extraLevel_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -530,7 +530,7 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
 
       private int cardId_ ;
       /**
-       * <code>uint32 card_id = 13;</code>
+       * <code>uint32 card_id = 14;</code>
        * @return The cardId.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
         return cardId_;
       }
       /**
-       * <code>uint32 card_id = 13;</code>
+       * <code>uint32 card_id = 14;</code>
        * @param value The cardId to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 card_id = 13;</code>
+       * <code>uint32 card_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardId() {
@@ -561,7 +561,7 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
 
       private int extraLevel_ ;
       /**
-       * <code>uint32 extra_level = 2;</code>
+       * <code>uint32 extra_level = 15;</code>
        * @return The extraLevel.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
         return extraLevel_;
       }
       /**
-       * <code>uint32 extra_level = 2;</code>
+       * <code>uint32 extra_level = 15;</code>
        * @param value The extraLevel to set.
        * @return This builder for chaining.
        */
@@ -580,7 +580,7 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
         return this;
       }
       /**
-       * <code>uint32 extra_level = 2;</code>
+       * <code>uint32 extra_level = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearExtraLevel() {
@@ -658,8 +658,8 @@ public final class _MonsterChessV2RecordCardDetailOuterClass {
     java.lang.String[] descriptorData = {
       "\n%_MonsterChessV2RecordCardDetail.proto\"" +
       "_\n\037_MonsterChessV2RecordCardDetail\022\026\n\016_c" +
-      "ard_star_num\030\004 \001(\r\022\017\n\007card_id\030\r \001(\r\022\023\n\013e" +
-      "xtra_level\030\002 \001(\rBF\n\031emu.grasscutter.net." +
+      "ard_star_num\030\004 \001(\r\022\017\n\007card_id\030\016 \001(\r\022\023\n\013e" +
+      "xtra_level\030\017 \001(\rBF\n\031emu.grasscutter.net." +
       "protoB)_MonsterChessV2RecordCardDetailOu" +
       "terClassb\006proto3"
     };

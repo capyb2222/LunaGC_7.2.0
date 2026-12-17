@@ -19,47 +19,47 @@ public final class GalleryStartNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 owner_uid = 3;</code>
+     * <code>uint32 owner_uid = 8;</code>
      * @return The ownerUid.
      */
     int getOwnerUid();
 
     /**
-     * <code>uint32 gallery_id = 4;</code>
+     * <code>uint32 gallery_id = 2;</code>
      * @return The galleryId.
      */
     int getGalleryId();
 
     /**
-     * <code>uint32 end_time = 10;</code>
+     * <code>uint32 end_time = 13;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>uint32 start_time = 12;</code>
+     * <code>uint32 start_time = 1;</code>
      * @return The startTime.
      */
     int getStartTime();
 
     /**
-     * <code>uint32 player_count = 14;</code>
+     * <code>uint32 player_count = 10;</code>
      * @return The playerCount.
      */
     int getPlayerCount();
 
     /**
-     * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+     * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
      * @return Whether the flowerStartParam field is set.
      */
     boolean hasFlowerStartParam();
     /**
-     * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+     * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
      * @return The flowerStartParam.
      */
     emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam getFlowerStartParam();
     /**
-     * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+     * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
      */
     emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParamOrBuilder getFlowerStartParamOrBuilder();
   }
@@ -108,32 +108,17 @@ public final class GalleryStartNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
-
-              ownerUid_ = input.readUInt32();
-              break;
-            }
-            case 32: {
-
-              galleryId_ = input.readUInt32();
-              break;
-            }
-            case 80: {
-
-              endTime_ = input.readUInt32();
-              break;
-            }
-            case 96: {
+            case 8: {
 
               startTime_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 16: {
 
-              playerCount_ = input.readUInt32();
+              galleryId_ = input.readUInt32();
               break;
             }
-            case 122: {
+            case 26: {
               emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam.Builder subBuilder = null;
               if (flowerStartParam_ != null) {
                 subBuilder = flowerStartParam_.toBuilder();
@@ -144,6 +129,21 @@ public final class GalleryStartNotifyOuterClass {
                 flowerStartParam_ = subBuilder.buildPartial();
               }
 
+              break;
+            }
+            case 64: {
+
+              ownerUid_ = input.readUInt32();
+              break;
+            }
+            case 80: {
+
+              playerCount_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              endTime_ = input.readUInt32();
               break;
             }
             default: {
@@ -178,10 +178,10 @@ public final class GalleryStartNotifyOuterClass {
               emu.grasscutter.net.proto.GalleryStartNotifyOuterClass.GalleryStartNotify.class, emu.grasscutter.net.proto.GalleryStartNotifyOuterClass.GalleryStartNotify.Builder.class);
     }
 
-    public static final int OWNER_UID_FIELD_NUMBER = 3;
+    public static final int OWNER_UID_FIELD_NUMBER = 8;
     private int ownerUid_;
     /**
-     * <code>uint32 owner_uid = 3;</code>
+     * <code>uint32 owner_uid = 8;</code>
      * @return The ownerUid.
      */
     @java.lang.Override
@@ -189,10 +189,10 @@ public final class GalleryStartNotifyOuterClass {
       return ownerUid_;
     }
 
-    public static final int GALLERY_ID_FIELD_NUMBER = 4;
+    public static final int GALLERY_ID_FIELD_NUMBER = 2;
     private int galleryId_;
     /**
-     * <code>uint32 gallery_id = 4;</code>
+     * <code>uint32 gallery_id = 2;</code>
      * @return The galleryId.
      */
     @java.lang.Override
@@ -200,10 +200,10 @@ public final class GalleryStartNotifyOuterClass {
       return galleryId_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 10;
+    public static final int END_TIME_FIELD_NUMBER = 13;
     private int endTime_;
     /**
-     * <code>uint32 end_time = 10;</code>
+     * <code>uint32 end_time = 13;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -211,10 +211,10 @@ public final class GalleryStartNotifyOuterClass {
       return endTime_;
     }
 
-    public static final int START_TIME_FIELD_NUMBER = 12;
+    public static final int START_TIME_FIELD_NUMBER = 1;
     private int startTime_;
     /**
-     * <code>uint32 start_time = 12;</code>
+     * <code>uint32 start_time = 1;</code>
      * @return The startTime.
      */
     @java.lang.Override
@@ -222,10 +222,10 @@ public final class GalleryStartNotifyOuterClass {
       return startTime_;
     }
 
-    public static final int PLAYER_COUNT_FIELD_NUMBER = 14;
+    public static final int PLAYER_COUNT_FIELD_NUMBER = 10;
     private int playerCount_;
     /**
-     * <code>uint32 player_count = 14;</code>
+     * <code>uint32 player_count = 10;</code>
      * @return The playerCount.
      */
     @java.lang.Override
@@ -233,10 +233,10 @@ public final class GalleryStartNotifyOuterClass {
       return playerCount_;
     }
 
-    public static final int FLOWER_START_PARAM_FIELD_NUMBER = 15;
+    public static final int FLOWER_START_PARAM_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam flowerStartParam_;
     /**
-     * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+     * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
      * @return Whether the flowerStartParam field is set.
      */
     @java.lang.Override
@@ -244,7 +244,7 @@ public final class GalleryStartNotifyOuterClass {
       return flowerStartParam_ != null;
     }
     /**
-     * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+     * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
      * @return The flowerStartParam.
      */
     @java.lang.Override
@@ -252,7 +252,7 @@ public final class GalleryStartNotifyOuterClass {
       return flowerStartParam_ == null ? emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam.getDefaultInstance() : flowerStartParam_;
     }
     /**
-     * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+     * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParamOrBuilder getFlowerStartParamOrBuilder() {
@@ -273,23 +273,23 @@ public final class GalleryStartNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (ownerUid_ != 0) {
-        output.writeUInt32(3, ownerUid_);
+      if (startTime_ != 0) {
+        output.writeUInt32(1, startTime_);
       }
       if (galleryId_ != 0) {
-        output.writeUInt32(4, galleryId_);
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(10, endTime_);
-      }
-      if (startTime_ != 0) {
-        output.writeUInt32(12, startTime_);
-      }
-      if (playerCount_ != 0) {
-        output.writeUInt32(14, playerCount_);
+        output.writeUInt32(2, galleryId_);
       }
       if (flowerStartParam_ != null) {
-        output.writeMessage(15, getFlowerStartParam());
+        output.writeMessage(3, getFlowerStartParam());
+      }
+      if (ownerUid_ != 0) {
+        output.writeUInt32(8, ownerUid_);
+      }
+      if (playerCount_ != 0) {
+        output.writeUInt32(10, playerCount_);
+      }
+      if (endTime_ != 0) {
+        output.writeUInt32(13, endTime_);
       }
       unknownFields.writeTo(output);
     }
@@ -300,29 +300,29 @@ public final class GalleryStartNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (ownerUid_ != 0) {
+      if (startTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, ownerUid_);
+          .computeUInt32Size(1, startTime_);
       }
       if (galleryId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, galleryId_);
-      }
-      if (endTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, endTime_);
-      }
-      if (startTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, startTime_);
-      }
-      if (playerCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, playerCount_);
+          .computeUInt32Size(2, galleryId_);
       }
       if (flowerStartParam_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getFlowerStartParam());
+          .computeMessageSize(3, getFlowerStartParam());
+      }
+      if (ownerUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, ownerUid_);
+      }
+      if (playerCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, playerCount_);
+      }
+      if (endTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, endTime_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -661,7 +661,7 @@ public final class GalleryStartNotifyOuterClass {
 
       private int ownerUid_ ;
       /**
-       * <code>uint32 owner_uid = 3;</code>
+       * <code>uint32 owner_uid = 8;</code>
        * @return The ownerUid.
        */
       @java.lang.Override
@@ -669,7 +669,7 @@ public final class GalleryStartNotifyOuterClass {
         return ownerUid_;
       }
       /**
-       * <code>uint32 owner_uid = 3;</code>
+       * <code>uint32 owner_uid = 8;</code>
        * @param value The ownerUid to set.
        * @return This builder for chaining.
        */
@@ -680,7 +680,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 owner_uid = 3;</code>
+       * <code>uint32 owner_uid = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearOwnerUid() {
@@ -692,7 +692,7 @@ public final class GalleryStartNotifyOuterClass {
 
       private int galleryId_ ;
       /**
-       * <code>uint32 gallery_id = 4;</code>
+       * <code>uint32 gallery_id = 2;</code>
        * @return The galleryId.
        */
       @java.lang.Override
@@ -700,7 +700,7 @@ public final class GalleryStartNotifyOuterClass {
         return galleryId_;
       }
       /**
-       * <code>uint32 gallery_id = 4;</code>
+       * <code>uint32 gallery_id = 2;</code>
        * @param value The galleryId to set.
        * @return This builder for chaining.
        */
@@ -711,7 +711,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gallery_id = 4;</code>
+       * <code>uint32 gallery_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGalleryId() {
@@ -723,7 +723,7 @@ public final class GalleryStartNotifyOuterClass {
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 10;</code>
+       * <code>uint32 end_time = 13;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -731,7 +731,7 @@ public final class GalleryStartNotifyOuterClass {
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 10;</code>
+       * <code>uint32 end_time = 13;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -742,7 +742,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 end_time = 10;</code>
+       * <code>uint32 end_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -754,7 +754,7 @@ public final class GalleryStartNotifyOuterClass {
 
       private int startTime_ ;
       /**
-       * <code>uint32 start_time = 12;</code>
+       * <code>uint32 start_time = 1;</code>
        * @return The startTime.
        */
       @java.lang.Override
@@ -762,7 +762,7 @@ public final class GalleryStartNotifyOuterClass {
         return startTime_;
       }
       /**
-       * <code>uint32 start_time = 12;</code>
+       * <code>uint32 start_time = 1;</code>
        * @param value The startTime to set.
        * @return This builder for chaining.
        */
@@ -773,7 +773,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 start_time = 12;</code>
+       * <code>uint32 start_time = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearStartTime() {
@@ -785,7 +785,7 @@ public final class GalleryStartNotifyOuterClass {
 
       private int playerCount_ ;
       /**
-       * <code>uint32 player_count = 14;</code>
+       * <code>uint32 player_count = 10;</code>
        * @return The playerCount.
        */
       @java.lang.Override
@@ -793,7 +793,7 @@ public final class GalleryStartNotifyOuterClass {
         return playerCount_;
       }
       /**
-       * <code>uint32 player_count = 14;</code>
+       * <code>uint32 player_count = 10;</code>
        * @param value The playerCount to set.
        * @return This builder for chaining.
        */
@@ -804,7 +804,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 player_count = 14;</code>
+       * <code>uint32 player_count = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerCount() {
@@ -818,14 +818,14 @@ public final class GalleryStartNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam, emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam.Builder, emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParamOrBuilder> flowerStartParamBuilder_;
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        * @return Whether the flowerStartParam field is set.
        */
       public boolean hasFlowerStartParam() {
         return flowerStartParamBuilder_ != null || flowerStartParam_ != null;
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        * @return The flowerStartParam.
        */
       public emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam getFlowerStartParam() {
@@ -836,7 +836,7 @@ public final class GalleryStartNotifyOuterClass {
         }
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        */
       public Builder setFlowerStartParam(emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam value) {
         if (flowerStartParamBuilder_ == null) {
@@ -852,7 +852,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        */
       public Builder setFlowerStartParam(
           emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam.Builder builderForValue) {
@@ -866,7 +866,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        */
       public Builder mergeFlowerStartParam(emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam value) {
         if (flowerStartParamBuilder_ == null) {
@@ -884,7 +884,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        */
       public Builder clearFlowerStartParam() {
         if (flowerStartParamBuilder_ == null) {
@@ -898,7 +898,7 @@ public final class GalleryStartNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        */
       public emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam.Builder getFlowerStartParamBuilder() {
         
@@ -906,7 +906,7 @@ public final class GalleryStartNotifyOuterClass {
         return getFlowerStartParamFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        */
       public emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParamOrBuilder getFlowerStartParamOrBuilder() {
         if (flowerStartParamBuilder_ != null) {
@@ -917,7 +917,7 @@ public final class GalleryStartNotifyOuterClass {
         }
       }
       /**
-       * <code>.GalleryFlowerStartParam flower_start_param = 15;</code>
+       * <code>.GalleryFlowerStartParam flower_start_param = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam, emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParam.Builder, emu.grasscutter.net.proto.GalleryFlowerStartParamOuterClass.GalleryFlowerStartParamOrBuilder> 
@@ -1001,10 +1001,10 @@ public final class GalleryStartNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n\030GalleryStartNotify.proto\032\035GalleryFlowe" +
       "rStartParam.proto\"\255\001\n\022GalleryStartNotify" +
-      "\022\021\n\towner_uid\030\003 \001(\r\022\022\n\ngallery_id\030\004 \001(\r\022" +
-      "\020\n\010end_time\030\n \001(\r\022\022\n\nstart_time\030\014 \001(\r\022\024\n" +
-      "\014player_count\030\016 \001(\r\0224\n\022flower_start_para" +
-      "m\030\017 \001(\0132\030.GalleryFlowerStartParamB9\n\031emu" +
+      "\022\021\n\towner_uid\030\010 \001(\r\022\022\n\ngallery_id\030\002 \001(\r\022" +
+      "\020\n\010end_time\030\r \001(\r\022\022\n\nstart_time\030\001 \001(\r\022\024\n" +
+      "\014player_count\030\n \001(\r\0224\n\022flower_start_para" +
+      "m\030\003 \001(\0132\030.GalleryFlowerStartParamB9\n\031emu" +
       ".grasscutter.net.protoB\034GalleryStartNoti" +
       "fyOuterClassb\006proto3"
     };

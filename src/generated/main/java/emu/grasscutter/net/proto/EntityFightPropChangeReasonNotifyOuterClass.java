@@ -19,18 +19,18 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+     * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
      * @return The enum numeric value on the wire for changeEnergyReson.
      */
     int getChangeEnergyResonValue();
     /**
-     * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+     * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
      * @return The changeEnergyReson.
      */
     emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason getChangeEnergyReson();
 
     /**
-     * <code>uint32 EFIBMPKIJJH = 3;</code>
+     * <code>uint32 EFIBMPKIJJH = 4;</code>
      * @return The eFIBMPKIJJH.
      */
     int getEFIBMPKIJJH();
@@ -47,79 +47,79 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
     emu.grasscutter.net.proto.ChangeHpReasonOuterClass.ChangeHpReason getChangeHpReason();
 
     /**
-     * <code>uint32 entity_id = 8;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>.JMPGPKCBGKP detail_info = 5;</code>
+     * <code>.JMPGPKCBGKP detail_info = 8;</code>
      * @return Whether the detailInfo field is set.
      */
     boolean hasDetailInfo();
     /**
-     * <code>.JMPGPKCBGKP detail_info = 5;</code>
+     * <code>.JMPGPKCBGKP detail_info = 8;</code>
      * @return The detailInfo.
      */
     emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP getDetailInfo();
     /**
-     * <code>.JMPGPKCBGKP detail_info = 5;</code>
+     * <code>.JMPGPKCBGKP detail_info = 8;</code>
      */
     emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKPOrBuilder getDetailInfoOrBuilder();
 
     /**
-     * <code>float prop_delta = 10;</code>
+     * <code>float prop_delta = 6;</code>
      * @return The propDelta.
      */
     float getPropDelta();
 
     /**
-     * <code>float _paid_hp_debts = 14;</code>
+     * <code>float _paid_hp_debts = 3;</code>
      * @return The paidHpDebts.
      */
     float getPaidHpDebts();
 
     /**
-     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
      * @return The enum numeric value on the wire for changeHpDebtsReason.
      */
     int getChangeHpDebtsReasonValue();
     /**
-     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
      * @return The changeHpDebtsReason.
      */
     emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason getChangeHpDebtsReason();
 
     /**
-     * <code>uint32 prop_type = 15;</code>
+     * <code>uint32 prop_type = 1;</code>
      * @return The propType.
      */
     int getPropType();
 
     /**
-     * <code>repeated uint32 param_list = 9;</code>
+     * <code>repeated uint32 param_list = 15;</code>
      * @return A list containing the paramList.
      */
     java.util.List<java.lang.Integer> getParamListList();
     /**
-     * <code>repeated uint32 param_list = 9;</code>
+     * <code>repeated uint32 param_list = 15;</code>
      * @return The count of paramList.
      */
     int getParamListCount();
     /**
-     * <code>repeated uint32 param_list = 9;</code>
+     * <code>repeated uint32 param_list = 15;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
     int getParamList(int index);
 
     /**
-     * <code>.PropChangeReason reason = 1;</code>
+     * <code>.PropChangeReason reason = 11;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.PropChangeReason reason = 1;</code>
+     * <code>.PropChangeReason reason = 11;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason getReason();
@@ -176,9 +176,8 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
               done = true;
               break;
             case 8: {
-              int rawValue = input.readEnum();
 
-              reason_ = rawValue;
+              propType_ = input.readUInt32();
               break;
             }
             case 16: {
@@ -187,12 +186,22 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
               changeHpReason_ = rawValue;
               break;
             }
-            case 24: {
+            case 29: {
+
+              PaidHpDebts_ = input.readFloat();
+              break;
+            }
+            case 32: {
 
               eFIBMPKIJJH_ = input.readUInt32();
               break;
             }
-            case 42: {
+            case 53: {
+
+              propDelta_ = input.readFloat();
+              break;
+            }
+            case 66: {
               emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP.Builder subBuilder = null;
               if (detailInfo_ != null) {
                 subBuilder = detailInfo_.toBuilder();
@@ -205,12 +214,30 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
               break;
             }
-            case 64: {
+            case 72: {
+              int rawValue = input.readEnum();
+
+              changeEnergyReson_ = rawValue;
+              break;
+            }
+            case 80: {
 
               entityId_ = input.readUInt32();
               break;
             }
-            case 72: {
+            case 88: {
+              int rawValue = input.readEnum();
+
+              reason_ = rawValue;
+              break;
+            }
+            case 104: {
+              int rawValue = input.readEnum();
+
+              ChangeHpDebtsReason_ = rawValue;
+              break;
+            }
+            case 120: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 paramList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -218,7 +245,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
               paramList_.addInt(input.readUInt32());
               break;
             }
-            case 74: {
+            case 122: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -229,33 +256,6 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
                 paramList_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
-              break;
-            }
-            case 85: {
-
-              propDelta_ = input.readFloat();
-              break;
-            }
-            case 88: {
-              int rawValue = input.readEnum();
-
-              ChangeHpDebtsReason_ = rawValue;
-              break;
-            }
-            case 104: {
-              int rawValue = input.readEnum();
-
-              changeEnergyReson_ = rawValue;
-              break;
-            }
-            case 117: {
-
-              PaidHpDebts_ = input.readFloat();
-              break;
-            }
-            case 120: {
-
-              propType_ = input.readUInt32();
               break;
             }
             default: {
@@ -293,17 +293,17 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
               emu.grasscutter.net.proto.EntityFightPropChangeReasonNotifyOuterClass.EntityFightPropChangeReasonNotify.class, emu.grasscutter.net.proto.EntityFightPropChangeReasonNotifyOuterClass.EntityFightPropChangeReasonNotify.Builder.class);
     }
 
-    public static final int CHANGE_ENERGY_RESON_FIELD_NUMBER = 13;
+    public static final int CHANGE_ENERGY_RESON_FIELD_NUMBER = 9;
     private int changeEnergyReson_;
     /**
-     * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+     * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
      * @return The enum numeric value on the wire for changeEnergyReson.
      */
     @java.lang.Override public int getChangeEnergyResonValue() {
       return changeEnergyReson_;
     }
     /**
-     * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+     * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
      * @return The changeEnergyReson.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason getChangeEnergyReson() {
@@ -312,10 +312,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason.UNRECOGNIZED : result;
     }
 
-    public static final int EFIBMPKIJJH_FIELD_NUMBER = 3;
+    public static final int EFIBMPKIJJH_FIELD_NUMBER = 4;
     private int eFIBMPKIJJH_;
     /**
-     * <code>uint32 EFIBMPKIJJH = 3;</code>
+     * <code>uint32 EFIBMPKIJJH = 4;</code>
      * @return The eFIBMPKIJJH.
      */
     @java.lang.Override
@@ -342,10 +342,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.ChangeHpReasonOuterClass.ChangeHpReason.UNRECOGNIZED : result;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 8;
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_;
     /**
-     * <code>uint32 entity_id = 8;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -353,10 +353,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return entityId_;
     }
 
-    public static final int DETAIL_INFO_FIELD_NUMBER = 5;
+    public static final int DETAIL_INFO_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP detailInfo_;
     /**
-     * <code>.JMPGPKCBGKP detail_info = 5;</code>
+     * <code>.JMPGPKCBGKP detail_info = 8;</code>
      * @return Whether the detailInfo field is set.
      */
     @java.lang.Override
@@ -364,7 +364,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return detailInfo_ != null;
     }
     /**
-     * <code>.JMPGPKCBGKP detail_info = 5;</code>
+     * <code>.JMPGPKCBGKP detail_info = 8;</code>
      * @return The detailInfo.
      */
     @java.lang.Override
@@ -372,17 +372,17 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return detailInfo_ == null ? emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP.getDefaultInstance() : detailInfo_;
     }
     /**
-     * <code>.JMPGPKCBGKP detail_info = 5;</code>
+     * <code>.JMPGPKCBGKP detail_info = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKPOrBuilder getDetailInfoOrBuilder() {
       return getDetailInfo();
     }
 
-    public static final int PROP_DELTA_FIELD_NUMBER = 10;
+    public static final int PROP_DELTA_FIELD_NUMBER = 6;
     private float propDelta_;
     /**
-     * <code>float prop_delta = 10;</code>
+     * <code>float prop_delta = 6;</code>
      * @return The propDelta.
      */
     @java.lang.Override
@@ -390,10 +390,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return propDelta_;
     }
 
-    public static final int _PAID_HP_DEBTS_FIELD_NUMBER = 14;
+    public static final int _PAID_HP_DEBTS_FIELD_NUMBER = 3;
     private float PaidHpDebts_;
     /**
-     * <code>float _paid_hp_debts = 14;</code>
+     * <code>float _paid_hp_debts = 3;</code>
      * @return The paidHpDebts.
      */
     @java.lang.Override
@@ -401,17 +401,17 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return PaidHpDebts_;
     }
 
-    public static final int _CHANGE_HP_DEBTS_REASON_FIELD_NUMBER = 11;
+    public static final int _CHANGE_HP_DEBTS_REASON_FIELD_NUMBER = 13;
     private int ChangeHpDebtsReason_;
     /**
-     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
      * @return The enum numeric value on the wire for changeHpDebtsReason.
      */
     @java.lang.Override public int getChangeHpDebtsReasonValue() {
       return ChangeHpDebtsReason_;
     }
     /**
-     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+     * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
      * @return The changeHpDebtsReason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason getChangeHpDebtsReason() {
@@ -420,10 +420,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason.UNRECOGNIZED : result;
     }
 
-    public static final int PROP_TYPE_FIELD_NUMBER = 15;
+    public static final int PROP_TYPE_FIELD_NUMBER = 1;
     private int propType_;
     /**
-     * <code>uint32 prop_type = 15;</code>
+     * <code>uint32 prop_type = 1;</code>
      * @return The propType.
      */
     @java.lang.Override
@@ -431,10 +431,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return propType_;
     }
 
-    public static final int PARAM_LIST_FIELD_NUMBER = 9;
+    public static final int PARAM_LIST_FIELD_NUMBER = 15;
     private com.google.protobuf.Internal.IntList paramList_;
     /**
-     * <code>repeated uint32 param_list = 9;</code>
+     * <code>repeated uint32 param_list = 15;</code>
      * @return A list containing the paramList.
      */
     @java.lang.Override
@@ -443,14 +443,14 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       return paramList_;
     }
     /**
-     * <code>repeated uint32 param_list = 9;</code>
+     * <code>repeated uint32 param_list = 15;</code>
      * @return The count of paramList.
      */
     public int getParamListCount() {
       return paramList_.size();
     }
     /**
-     * <code>repeated uint32 param_list = 9;</code>
+     * <code>repeated uint32 param_list = 15;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
@@ -459,17 +459,17 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
     }
     private int paramListMemoizedSerializedSize = -1;
 
-    public static final int REASON_FIELD_NUMBER = 1;
+    public static final int REASON_FIELD_NUMBER = 11;
     private int reason_;
     /**
-     * <code>.PropChangeReason reason = 1;</code>
+     * <code>.PropChangeReason reason = 11;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.PropChangeReason reason = 1;</code>
+     * <code>.PropChangeReason reason = 11;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason getReason() {
@@ -493,42 +493,42 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (reason_ != emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.PropChangeReason_PROP_CHANGE_NONE.getNumber()) {
-        output.writeEnum(1, reason_);
+      if (propType_ != 0) {
+        output.writeUInt32(1, propType_);
       }
       if (changeHpReason_ != emu.grasscutter.net.proto.ChangeHpReasonOuterClass.ChangeHpReason.ChangeHpReason_CHANGE_HP_NONE.getNumber()) {
         output.writeEnum(2, changeHpReason_);
       }
+      if (PaidHpDebts_ != 0F) {
+        output.writeFloat(3, PaidHpDebts_);
+      }
       if (eFIBMPKIJJH_ != 0) {
-        output.writeUInt32(3, eFIBMPKIJJH_);
+        output.writeUInt32(4, eFIBMPKIJJH_);
+      }
+      if (propDelta_ != 0F) {
+        output.writeFloat(6, propDelta_);
       }
       if (detailInfo_ != null) {
-        output.writeMessage(5, getDetailInfo());
+        output.writeMessage(8, getDetailInfo());
+      }
+      if (changeEnergyReson_ != emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason.ChangeEnergyReason_CHANGE_ENERGY_NONE.getNumber()) {
+        output.writeEnum(9, changeEnergyReson_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(8, entityId_);
+        output.writeUInt32(10, entityId_);
+      }
+      if (reason_ != emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.PropChangeReason_PROP_CHANGE_NONE.getNumber()) {
+        output.writeEnum(11, reason_);
+      }
+      if (ChangeHpDebtsReason_ != emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason.CHANGE_HP_DEBTS_REASON_CHANGE_HP_DEBTS_NONE.getNumber()) {
+        output.writeEnum(13, ChangeHpDebtsReason_);
       }
       if (getParamListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(paramListMemoizedSerializedSize);
       }
       for (int i = 0; i < paramList_.size(); i++) {
         output.writeUInt32NoTag(paramList_.getInt(i));
-      }
-      if (propDelta_ != 0F) {
-        output.writeFloat(10, propDelta_);
-      }
-      if (ChangeHpDebtsReason_ != emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason.CHANGE_HP_DEBTS_REASON_CHANGE_HP_DEBTS_NONE.getNumber()) {
-        output.writeEnum(11, ChangeHpDebtsReason_);
-      }
-      if (changeEnergyReson_ != emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason.ChangeEnergyReason_CHANGE_ENERGY_NONE.getNumber()) {
-        output.writeEnum(13, changeEnergyReson_);
-      }
-      if (PaidHpDebts_ != 0F) {
-        output.writeFloat(14, PaidHpDebts_);
-      }
-      if (propType_ != 0) {
-        output.writeUInt32(15, propType_);
       }
       unknownFields.writeTo(output);
     }
@@ -539,25 +539,45 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (reason_ != emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.PropChangeReason_PROP_CHANGE_NONE.getNumber()) {
+      if (propType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, reason_);
+          .computeUInt32Size(1, propType_);
       }
       if (changeHpReason_ != emu.grasscutter.net.proto.ChangeHpReasonOuterClass.ChangeHpReason.ChangeHpReason_CHANGE_HP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, changeHpReason_);
       }
+      if (PaidHpDebts_ != 0F) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, PaidHpDebts_);
+      }
       if (eFIBMPKIJJH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, eFIBMPKIJJH_);
+          .computeUInt32Size(4, eFIBMPKIJJH_);
+      }
+      if (propDelta_ != 0F) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(6, propDelta_);
       }
       if (detailInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getDetailInfo());
+          .computeMessageSize(8, getDetailInfo());
+      }
+      if (changeEnergyReson_ != emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason.ChangeEnergyReason_CHANGE_ENERGY_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, changeEnergyReson_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, entityId_);
+          .computeUInt32Size(10, entityId_);
+      }
+      if (reason_ != emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.PropChangeReason_PROP_CHANGE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(11, reason_);
+      }
+      if (ChangeHpDebtsReason_ != emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason.CHANGE_HP_DEBTS_REASON_CHANGE_HP_DEBTS_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(13, ChangeHpDebtsReason_);
       }
       {
         int dataSize = 0;
@@ -572,26 +592,6 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         paramListMemoizedSerializedSize = dataSize;
-      }
-      if (propDelta_ != 0F) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(10, propDelta_);
-      }
-      if (ChangeHpDebtsReason_ != emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason.CHANGE_HP_DEBTS_REASON_CHANGE_HP_DEBTS_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, ChangeHpDebtsReason_);
-      }
-      if (changeEnergyReson_ != emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason.ChangeEnergyReason_CHANGE_ENERGY_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, changeEnergyReson_);
-      }
-      if (PaidHpDebts_ != 0F) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(14, PaidHpDebts_);
-      }
-      if (propType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, propType_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -995,14 +995,14 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private int changeEnergyReson_ = 0;
       /**
-       * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+       * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
        * @return The enum numeric value on the wire for changeEnergyReson.
        */
       @java.lang.Override public int getChangeEnergyResonValue() {
         return changeEnergyReson_;
       }
       /**
-       * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+       * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
        * @param value The enum numeric value on the wire for changeEnergyReson to set.
        * @return This builder for chaining.
        */
@@ -1013,7 +1013,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+       * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
        * @return The changeEnergyReson.
        */
       @java.lang.Override
@@ -1023,7 +1023,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+       * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
        * @param value The changeEnergyReson to set.
        * @return This builder for chaining.
        */
@@ -1037,7 +1037,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ChangeEnergyReason change_energy_reson = 13;</code>
+       * <code>.ChangeEnergyReason change_energy_reson = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearChangeEnergyReson() {
@@ -1049,7 +1049,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private int eFIBMPKIJJH_ ;
       /**
-       * <code>uint32 EFIBMPKIJJH = 3;</code>
+       * <code>uint32 EFIBMPKIJJH = 4;</code>
        * @return The eFIBMPKIJJH.
        */
       @java.lang.Override
@@ -1057,7 +1057,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return eFIBMPKIJJH_;
       }
       /**
-       * <code>uint32 EFIBMPKIJJH = 3;</code>
+       * <code>uint32 EFIBMPKIJJH = 4;</code>
        * @param value The eFIBMPKIJJH to set.
        * @return This builder for chaining.
        */
@@ -1068,7 +1068,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 EFIBMPKIJJH = 3;</code>
+       * <code>uint32 EFIBMPKIJJH = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearEFIBMPKIJJH() {
@@ -1134,7 +1134,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 8;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -1142,7 +1142,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 8;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -1153,7 +1153,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 entity_id = 8;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -1167,14 +1167,14 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP, emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP.Builder, emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKPOrBuilder> detailInfoBuilder_;
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        * @return Whether the detailInfo field is set.
        */
       public boolean hasDetailInfo() {
         return detailInfoBuilder_ != null || detailInfo_ != null;
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        * @return The detailInfo.
        */
       public emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP getDetailInfo() {
@@ -1185,7 +1185,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         }
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        */
       public Builder setDetailInfo(emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP value) {
         if (detailInfoBuilder_ == null) {
@@ -1201,7 +1201,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        */
       public Builder setDetailInfo(
           emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP.Builder builderForValue) {
@@ -1215,7 +1215,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        */
       public Builder mergeDetailInfo(emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP value) {
         if (detailInfoBuilder_ == null) {
@@ -1233,7 +1233,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        */
       public Builder clearDetailInfo() {
         if (detailInfoBuilder_ == null) {
@@ -1247,7 +1247,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        */
       public emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP.Builder getDetailInfoBuilder() {
         
@@ -1255,7 +1255,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return getDetailInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        */
       public emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKPOrBuilder getDetailInfoOrBuilder() {
         if (detailInfoBuilder_ != null) {
@@ -1266,7 +1266,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         }
       }
       /**
-       * <code>.JMPGPKCBGKP detail_info = 5;</code>
+       * <code>.JMPGPKCBGKP detail_info = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP, emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKP.Builder, emu.grasscutter.net.proto.JMPGPKCBGKPOuterClass.JMPGPKCBGKPOrBuilder> 
@@ -1284,7 +1284,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private float propDelta_ ;
       /**
-       * <code>float prop_delta = 10;</code>
+       * <code>float prop_delta = 6;</code>
        * @return The propDelta.
        */
       @java.lang.Override
@@ -1292,7 +1292,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return propDelta_;
       }
       /**
-       * <code>float prop_delta = 10;</code>
+       * <code>float prop_delta = 6;</code>
        * @param value The propDelta to set.
        * @return This builder for chaining.
        */
@@ -1303,7 +1303,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>float prop_delta = 10;</code>
+       * <code>float prop_delta = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPropDelta() {
@@ -1315,7 +1315,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private float PaidHpDebts_ ;
       /**
-       * <code>float _paid_hp_debts = 14;</code>
+       * <code>float _paid_hp_debts = 3;</code>
        * @return The paidHpDebts.
        */
       @java.lang.Override
@@ -1323,7 +1323,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return PaidHpDebts_;
       }
       /**
-       * <code>float _paid_hp_debts = 14;</code>
+       * <code>float _paid_hp_debts = 3;</code>
        * @param value The paidHpDebts to set.
        * @return This builder for chaining.
        */
@@ -1334,7 +1334,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>float _paid_hp_debts = 14;</code>
+       * <code>float _paid_hp_debts = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPaidHpDebts() {
@@ -1346,14 +1346,14 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private int ChangeHpDebtsReason_ = 0;
       /**
-       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
        * @return The enum numeric value on the wire for changeHpDebtsReason.
        */
       @java.lang.Override public int getChangeHpDebtsReasonValue() {
         return ChangeHpDebtsReason_;
       }
       /**
-       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
        * @param value The enum numeric value on the wire for changeHpDebtsReason to set.
        * @return This builder for chaining.
        */
@@ -1364,7 +1364,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
        * @return The changeHpDebtsReason.
        */
       @java.lang.Override
@@ -1374,7 +1374,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.ChangeHpDebtsReasonOuterClass.ChangeHpDebtsReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
        * @param value The changeHpDebtsReason to set.
        * @return This builder for chaining.
        */
@@ -1388,7 +1388,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 11;</code>
+       * <code>.ChangeHpDebtsReason _change_hp_debts_reason = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearChangeHpDebtsReason() {
@@ -1400,7 +1400,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private int propType_ ;
       /**
-       * <code>uint32 prop_type = 15;</code>
+       * <code>uint32 prop_type = 1;</code>
        * @return The propType.
        */
       @java.lang.Override
@@ -1408,7 +1408,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return propType_;
       }
       /**
-       * <code>uint32 prop_type = 15;</code>
+       * <code>uint32 prop_type = 1;</code>
        * @param value The propType to set.
        * @return This builder for chaining.
        */
@@ -1419,7 +1419,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 prop_type = 15;</code>
+       * <code>uint32 prop_type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPropType() {
@@ -1437,7 +1437,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 param_list = 9;</code>
+       * <code>repeated uint32 param_list = 15;</code>
        * @return A list containing the paramList.
        */
       public java.util.List<java.lang.Integer>
@@ -1446,14 +1446,14 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
                  java.util.Collections.unmodifiableList(paramList_) : paramList_;
       }
       /**
-       * <code>repeated uint32 param_list = 9;</code>
+       * <code>repeated uint32 param_list = 15;</code>
        * @return The count of paramList.
        */
       public int getParamListCount() {
         return paramList_.size();
       }
       /**
-       * <code>repeated uint32 param_list = 9;</code>
+       * <code>repeated uint32 param_list = 15;</code>
        * @param index The index of the element to return.
        * @return The paramList at the given index.
        */
@@ -1461,7 +1461,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return paramList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 param_list = 9;</code>
+       * <code>repeated uint32 param_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The paramList to set.
        * @return This builder for chaining.
@@ -1474,7 +1474,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 9;</code>
+       * <code>repeated uint32 param_list = 15;</code>
        * @param value The paramList to add.
        * @return This builder for chaining.
        */
@@ -1485,7 +1485,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 9;</code>
+       * <code>repeated uint32 param_list = 15;</code>
        * @param values The paramList to add.
        * @return This builder for chaining.
        */
@@ -1498,7 +1498,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 9;</code>
+       * <code>repeated uint32 param_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
@@ -1510,14 +1510,14 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
 
       private int reason_ = 0;
       /**
-       * <code>.PropChangeReason reason = 1;</code>
+       * <code>.PropChangeReason reason = 11;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.PropChangeReason reason = 1;</code>
+       * <code>.PropChangeReason reason = 11;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -1528,7 +1528,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PropChangeReason reason = 1;</code>
+       * <code>.PropChangeReason reason = 11;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -1538,7 +1538,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PropChangeReason reason = 1;</code>
+       * <code>.PropChangeReason reason = 11;</code>
        * @param value The reason to set.
        * @return This builder for chaining.
        */
@@ -1552,7 +1552,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.PropChangeReason reason = 1;</code>
+       * <code>.PropChangeReason reason = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -1633,14 +1633,14 @@ public final class EntityFightPropChangeReasonNotifyOuterClass {
       "tsReason.proto\032\024ChangeHpReason.proto\032\021JM" +
       "PGPKCBGKP.proto\032\026PropChangeReason.proto\"" +
       "\370\002\n!EntityFightPropChangeReasonNotify\0220\n" +
-      "\023change_energy_reson\030\r \001(\0162\023.ChangeEnerg" +
-      "yReason\022\023\n\013EFIBMPKIJJH\030\003 \001(\r\022)\n\020change_h" +
+      "\023change_energy_reson\030\t \001(\0162\023.ChangeEnerg" +
+      "yReason\022\023\n\013EFIBMPKIJJH\030\004 \001(\r\022)\n\020change_h" +
       "p_reason\030\002 \001(\0162\017.ChangeHpReason\022\021\n\tentit" +
-      "y_id\030\010 \001(\r\022!\n\013detail_info\030\005 \001(\0132\014.JMPGPK" +
-      "CBGKP\022\022\n\nprop_delta\030\n \001(\002\022\026\n\016_paid_hp_de" +
-      "bts\030\016 \001(\002\0225\n\027_change_hp_debts_reason\030\013 \001" +
-      "(\0162\024.ChangeHpDebtsReason\022\021\n\tprop_type\030\017 " +
-      "\001(\r\022\022\n\nparam_list\030\t \003(\r\022!\n\006reason\030\001 \001(\0162" +
+      "y_id\030\n \001(\r\022!\n\013detail_info\030\010 \001(\0132\014.JMPGPK" +
+      "CBGKP\022\022\n\nprop_delta\030\006 \001(\002\022\026\n\016_paid_hp_de" +
+      "bts\030\003 \001(\002\0225\n\027_change_hp_debts_reason\030\r \001" +
+      "(\0162\024.ChangeHpDebtsReason\022\021\n\tprop_type\030\001 " +
+      "\001(\r\022\022\n\nparam_list\030\017 \003(\r\022!\n\006reason\030\013 \001(\0162" +
       "\021.PropChangeReasonBH\n\031emu.grasscutter.ne" +
       "t.protoB+EntityFightPropChangeReasonNoti" +
       "fyOuterClassb\006proto3"

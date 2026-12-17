@@ -9,6 +9,6 @@ import "PBNLFGAMIGI.proto";
 message _NatlanDragonPartySettleInfo {
 	repeated PBNLFGAMIGI PPENJHKDFHJ = 14;
 	repeated uint32 winner_uid_list = 9;
-	uint32 level_id = 8;
-	repeated ExhibitionDisplayInfo JANGDIMHCAC = 2;
+	uint32 level_id = 1;
+	repeated ExhibitionDisplayInfo JANGDIMHCAC = 11;
 }

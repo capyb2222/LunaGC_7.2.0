@@ -6,7 +6,7 @@ option java_outer_classname = "EvtAvatarLockChairReqOuterClass";
 import "Vector.proto";
 
 message EvtAvatarLockChairReq {
-	Vector position = 7;
-	int32 direction = 11;
-	uint64 chair_id = 13;
+	Vector position = 15;
+	int32 direction = 8;
+	uint64 chair_id = 12;
 }

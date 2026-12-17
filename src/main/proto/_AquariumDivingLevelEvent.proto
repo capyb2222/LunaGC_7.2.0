@@ -7,6 +7,6 @@ import "_AquariumDivingLevelEventType.proto";
 
 message _AquariumDivingLevelEvent {
 	uint32 level_id = 7;
-	repeated uint32 _event_param_list = 15;
-	_AquariumDivingLevelEventType event_type = 14;
+	repeated uint32 _event_param_list = 6;
+	_AquariumDivingLevelEventType event_type = 12;
 }

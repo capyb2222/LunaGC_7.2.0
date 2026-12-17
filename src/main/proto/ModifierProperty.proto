@@ -6,6 +6,6 @@ option java_outer_classname = "ModifierPropertyOuterClass";
 import "AbilityString.proto";
 
 message ModifierProperty {
-	float value = 13;
-	AbilityString key = 11;
+	float value = 1;
+	AbilityString key = 9;
 }

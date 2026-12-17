@@ -34,7 +34,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
     emu.grasscutter.net.proto.CustomGalleryProgressInfoOuterClass.CustomGalleryProgressInfoOrBuilder getProgressOrBuilder();
 
     /**
-     * <code>uint32 gallery_id = 15;</code>
+     * <code>uint32 gallery_id = 5;</code>
      * @return The galleryId.
      */
     int getGalleryId();
@@ -97,7 +97,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
 
               break;
             }
-            case 120: {
+            case 40: {
 
               galleryId_ = input.readUInt32();
               break;
@@ -160,10 +160,10 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
       return getProgress();
     }
 
-    public static final int GALLERY_ID_FIELD_NUMBER = 15;
+    public static final int GALLERY_ID_FIELD_NUMBER = 5;
     private int galleryId_;
     /**
-     * <code>uint32 gallery_id = 15;</code>
+     * <code>uint32 gallery_id = 5;</code>
      * @return The galleryId.
      */
     @java.lang.Override
@@ -189,7 +189,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
         output.writeMessage(4, getProgress());
       }
       if (galleryId_ != 0) {
-        output.writeUInt32(15, galleryId_);
+        output.writeUInt32(5, galleryId_);
       }
       unknownFields.writeTo(output);
     }
@@ -206,7 +206,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
       }
       if (galleryId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, galleryId_);
+          .computeUInt32Size(5, galleryId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -624,7 +624,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
 
       private int galleryId_ ;
       /**
-       * <code>uint32 gallery_id = 15;</code>
+       * <code>uint32 gallery_id = 5;</code>
        * @return The galleryId.
        */
       @java.lang.Override
@@ -632,7 +632,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
         return galleryId_;
       }
       /**
-       * <code>uint32 gallery_id = 15;</code>
+       * <code>uint32 gallery_id = 5;</code>
        * @param value The galleryId to set.
        * @return This builder for chaining.
        */
@@ -643,7 +643,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gallery_id = 15;</code>
+       * <code>uint32 gallery_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearGalleryId() {
@@ -723,7 +723,7 @@ public final class CustomGalleryProgressUpdateNotifyOuterClass {
       "o\032\037CustomGalleryProgressInfo.proto\"e\n!Cu" +
       "stomGalleryProgressUpdateNotify\022,\n\010progr" +
       "ess\030\004 \001(\0132\032.CustomGalleryProgressInfo\022\022\n" +
-      "\ngallery_id\030\017 \001(\rBH\n\031emu.grasscutter.net" +
+      "\ngallery_id\030\005 \001(\rBH\n\031emu.grasscutter.net" +
       ".protoB+CustomGalleryProgressUpdateNotif" +
       "yOuterClassb\006proto3"
     };

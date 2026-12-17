@@ -31,24 +31,24 @@ public final class CustomGalleryProgressInfoOuterClass {
     int getKOLABFPMCNO();
 
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @return A list containing the scoreBoardList.
      */
     java.util.List<java.lang.String>
         getScoreBoardListList();
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @return The count of scoreBoardList.
      */
     int getScoreBoardListCount();
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @param index The index of the element to return.
      * @return The scoreBoardList at the given index.
      */
     java.lang.String getScoreBoardList(int index);
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @param index The index of the value to return.
      * @return The bytes of the scoreBoardList at the given index.
      */
@@ -56,17 +56,17 @@ public final class CustomGalleryProgressInfoOuterClass {
         getScoreBoardListBytes(int index);
 
     /**
-     * <code>repeated uint32 uid_list = 13;</code>
+     * <code>repeated uint32 uid_list = 11;</code>
      * @return A list containing the uidList.
      */
     java.util.List<java.lang.Integer> getUidListList();
     /**
-     * <code>repeated uint32 uid_list = 13;</code>
+     * <code>repeated uint32 uid_list = 11;</code>
      * @return The count of uidList.
      */
     int getUidListCount();
     /**
-     * <code>repeated uint32 uid_list = 13;</code>
+     * <code>repeated uint32 uid_list = 11;</code>
      * @param index The index of the element to return.
      * @return The uidList at the given index.
      */
@@ -131,12 +131,7 @@ public final class CustomGalleryProgressInfoOuterClass {
               pOHMPCFECBK_ = input.readUInt32();
               break;
             }
-            case 32: {
-
-              kOLABFPMCNO_ = input.readUInt32();
-              break;
-            }
-            case 50: {
+            case 26: {
               java.lang.String s = input.readStringRequireUtf8();
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 scoreBoardList_ = new com.google.protobuf.LazyStringArrayList();
@@ -145,7 +140,12 @@ public final class CustomGalleryProgressInfoOuterClass {
               scoreBoardList_.add(s);
               break;
             }
-            case 104: {
+            case 32: {
+
+              kOLABFPMCNO_ = input.readUInt32();
+              break;
+            }
+            case 88: {
               if (!((mutable_bitField0_ & 0x00000002) != 0)) {
                 uidList_ = newIntList();
                 mutable_bitField0_ |= 0x00000002;
@@ -153,7 +153,7 @@ public final class CustomGalleryProgressInfoOuterClass {
               uidList_.addInt(input.readUInt32());
               break;
             }
-            case 106: {
+            case 90: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000002) != 0) && input.getBytesUntilLimit() > 0) {
@@ -231,10 +231,10 @@ public final class CustomGalleryProgressInfoOuterClass {
       return kOLABFPMCNO_;
     }
 
-    public static final int SCORE_BOARD_LIST_FIELD_NUMBER = 6;
+    public static final int SCORE_BOARD_LIST_FIELD_NUMBER = 3;
     private com.google.protobuf.LazyStringList scoreBoardList_;
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @return A list containing the scoreBoardList.
      */
     public com.google.protobuf.ProtocolStringList
@@ -242,14 +242,14 @@ public final class CustomGalleryProgressInfoOuterClass {
       return scoreBoardList_;
     }
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @return The count of scoreBoardList.
      */
     public int getScoreBoardListCount() {
       return scoreBoardList_.size();
     }
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @param index The index of the element to return.
      * @return The scoreBoardList at the given index.
      */
@@ -257,7 +257,7 @@ public final class CustomGalleryProgressInfoOuterClass {
       return scoreBoardList_.get(index);
     }
     /**
-     * <code>repeated string score_board_list = 6;</code>
+     * <code>repeated string score_board_list = 3;</code>
      * @param index The index of the value to return.
      * @return The bytes of the scoreBoardList at the given index.
      */
@@ -266,10 +266,10 @@ public final class CustomGalleryProgressInfoOuterClass {
       return scoreBoardList_.getByteString(index);
     }
 
-    public static final int UID_LIST_FIELD_NUMBER = 13;
+    public static final int UID_LIST_FIELD_NUMBER = 11;
     private com.google.protobuf.Internal.IntList uidList_;
     /**
-     * <code>repeated uint32 uid_list = 13;</code>
+     * <code>repeated uint32 uid_list = 11;</code>
      * @return A list containing the uidList.
      */
     @java.lang.Override
@@ -278,14 +278,14 @@ public final class CustomGalleryProgressInfoOuterClass {
       return uidList_;
     }
     /**
-     * <code>repeated uint32 uid_list = 13;</code>
+     * <code>repeated uint32 uid_list = 11;</code>
      * @return The count of uidList.
      */
     public int getUidListCount() {
       return uidList_.size();
     }
     /**
-     * <code>repeated uint32 uid_list = 13;</code>
+     * <code>repeated uint32 uid_list = 11;</code>
      * @param index The index of the element to return.
      * @return The uidList at the given index.
      */
@@ -323,14 +323,14 @@ public final class CustomGalleryProgressInfoOuterClass {
       if (pOHMPCFECBK_ != 0) {
         output.writeUInt32(1, pOHMPCFECBK_);
       }
+      for (int i = 0; i < scoreBoardList_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, scoreBoardList_.getRaw(i));
+      }
       if (kOLABFPMCNO_ != 0) {
         output.writeUInt32(4, kOLABFPMCNO_);
       }
-      for (int i = 0; i < scoreBoardList_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, scoreBoardList_.getRaw(i));
-      }
       if (getUidListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(uidListMemoizedSerializedSize);
       }
       for (int i = 0; i < uidList_.size(); i++) {
@@ -352,10 +352,6 @@ public final class CustomGalleryProgressInfoOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, pOHMPCFECBK_);
       }
-      if (kOLABFPMCNO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, kOLABFPMCNO_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < scoreBoardList_.size(); i++) {
@@ -363,6 +359,10 @@ public final class CustomGalleryProgressInfoOuterClass {
         }
         size += dataSize;
         size += 1 * getScoreBoardListList().size();
+      }
+      if (kOLABFPMCNO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, kOLABFPMCNO_);
       }
       {
         int dataSize = 0;
@@ -792,7 +792,7 @@ public final class CustomGalleryProgressInfoOuterClass {
          }
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @return A list containing the scoreBoardList.
        */
       public com.google.protobuf.ProtocolStringList
@@ -800,14 +800,14 @@ public final class CustomGalleryProgressInfoOuterClass {
         return scoreBoardList_.getUnmodifiableView();
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @return The count of scoreBoardList.
        */
       public int getScoreBoardListCount() {
         return scoreBoardList_.size();
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @param index The index of the element to return.
        * @return The scoreBoardList at the given index.
        */
@@ -815,7 +815,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return scoreBoardList_.get(index);
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @param index The index of the value to return.
        * @return The bytes of the scoreBoardList at the given index.
        */
@@ -824,7 +824,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return scoreBoardList_.getByteString(index);
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The scoreBoardList to set.
        * @return This builder for chaining.
@@ -840,7 +840,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @param value The scoreBoardList to add.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @param values The scoreBoardList to add.
        * @return This builder for chaining.
        */
@@ -868,7 +868,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScoreBoardList() {
@@ -878,7 +878,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated string score_board_list = 6;</code>
+       * <code>repeated string score_board_list = 3;</code>
        * @param value The bytes of the scoreBoardList to add.
        * @return This builder for chaining.
        */
@@ -902,7 +902,7 @@ public final class CustomGalleryProgressInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 uid_list = 13;</code>
+       * <code>repeated uint32 uid_list = 11;</code>
        * @return A list containing the uidList.
        */
       public java.util.List<java.lang.Integer>
@@ -911,14 +911,14 @@ public final class CustomGalleryProgressInfoOuterClass {
                  java.util.Collections.unmodifiableList(uidList_) : uidList_;
       }
       /**
-       * <code>repeated uint32 uid_list = 13;</code>
+       * <code>repeated uint32 uid_list = 11;</code>
        * @return The count of uidList.
        */
       public int getUidListCount() {
         return uidList_.size();
       }
       /**
-       * <code>repeated uint32 uid_list = 13;</code>
+       * <code>repeated uint32 uid_list = 11;</code>
        * @param index The index of the element to return.
        * @return The uidList at the given index.
        */
@@ -926,7 +926,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return uidList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 uid_list = 13;</code>
+       * <code>repeated uint32 uid_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The uidList to set.
        * @return This builder for chaining.
@@ -939,7 +939,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 13;</code>
+       * <code>repeated uint32 uid_list = 11;</code>
        * @param value The uidList to add.
        * @return This builder for chaining.
        */
@@ -950,7 +950,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 13;</code>
+       * <code>repeated uint32 uid_list = 11;</code>
        * @param values The uidList to add.
        * @return This builder for chaining.
        */
@@ -963,7 +963,7 @@ public final class CustomGalleryProgressInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 13;</code>
+       * <code>repeated uint32 uid_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
@@ -1073,7 +1073,7 @@ public final class CustomGalleryProgressInfoOuterClass {
       "\n\037CustomGalleryProgressInfo.proto\"\206\001\n\031Cu" +
       "stomGalleryProgressInfo\022\023\n\013POHMPCFECBK\030\001" +
       " \001(\r\022\023\n\013KOLABFPMCNO\030\004 \001(\r\022\030\n\020score_board" +
-      "_list\030\006 \003(\t\022\020\n\010uid_list\030\r \003(\r\022\023\n\013GMGPOJI" +
+      "_list\030\003 \003(\t\022\020\n\010uid_list\030\013 \003(\r\022\023\n\013GMGPOJI" +
       "GPAK\030\016 \001(\rB@\n\031emu.grasscutter.net.protoB" +
       "#CustomGalleryProgressInfoOuterClassb\006pr" +
       "oto3"

@@ -6,7 +6,7 @@ option java_outer_classname = "CalcWeaponUpgradeReturnItemsRspOuterClass";
 import "ItemParam.proto";
 
 message CalcWeaponUpgradeReturnItemsRsp {
-	uint64 target_weapon_guid = 5;
-	repeated ItemParam item_param_list = 2;
+	uint64 target_weapon_guid = 3;
+	repeated ItemParam item_param_list = 4;
 	int32 retcode = 14;
 }

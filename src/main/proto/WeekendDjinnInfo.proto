@@ -6,6 +6,6 @@ option java_outer_classname = "WeekendDjinnInfoOuterClass";
 import "Vector.proto";
 
 message WeekendDjinnInfo {
-	Vector pos = 14;
-	Vector rot = 5;
+	Vector pos = 11;
+	Vector rot = 3;
 }

@@ -19,7 +19,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param = 1;</code>
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     int getParam();
@@ -31,13 +31,13 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
     boolean getIsAgreed();
 
     /**
-     * <code>uint32 apply_uid = 11;</code>
+     * <code>uint32 apply_uid = 4;</code>
      * @return The applyUid.
      */
     int getApplyUid();
 
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -87,9 +87,9 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 32: {
 
-              param_ = input.readUInt32();
+              applyUid_ = input.readUInt32();
               break;
             }
             case 48: {
@@ -97,12 +97,12 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
               isAgreed_ = input.readBool();
               break;
             }
-            case 88: {
+            case 64: {
 
-              applyUid_ = input.readUInt32();
+              param_ = input.readUInt32();
               break;
             }
-            case 120: {
+            case 104: {
 
               retcode_ = input.readInt32();
               break;
@@ -139,10 +139,10 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
               emu.grasscutter.net.proto.PlayerApplyEnterMpResultRspOuterClass.PlayerApplyEnterMpResultRsp.class, emu.grasscutter.net.proto.PlayerApplyEnterMpResultRspOuterClass.PlayerApplyEnterMpResultRsp.Builder.class);
     }
 
-    public static final int PARAM_FIELD_NUMBER = 1;
+    public static final int PARAM_FIELD_NUMBER = 8;
     private int param_;
     /**
-     * <code>uint32 param = 1;</code>
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
       return isAgreed_;
     }
 
-    public static final int APPLY_UID_FIELD_NUMBER = 11;
+    public static final int APPLY_UID_FIELD_NUMBER = 4;
     private int applyUid_;
     /**
-     * <code>uint32 apply_uid = 11;</code>
+     * <code>uint32 apply_uid = 4;</code>
      * @return The applyUid.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
       return applyUid_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 15;
+    public static final int RETCODE_FIELD_NUMBER = 13;
     private int retcode_;
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -197,17 +197,17 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (param_ != 0) {
-        output.writeUInt32(1, param_);
+      if (applyUid_ != 0) {
+        output.writeUInt32(4, applyUid_);
       }
       if (isAgreed_ != false) {
         output.writeBool(6, isAgreed_);
       }
-      if (applyUid_ != 0) {
-        output.writeUInt32(11, applyUid_);
+      if (param_ != 0) {
+        output.writeUInt32(8, param_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(15, retcode_);
+        output.writeInt32(13, retcode_);
       }
       unknownFields.writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (param_ != 0) {
+      if (applyUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, param_);
+          .computeUInt32Size(4, applyUid_);
       }
       if (isAgreed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isAgreed_);
       }
-      if (applyUid_ != 0) {
+      if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, applyUid_);
+          .computeUInt32Size(8, param_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(15, retcode_);
+          .computeInt32Size(13, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -539,7 +539,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
 
       private int param_ ;
       /**
-       * <code>uint32 param = 1;</code>
+       * <code>uint32 param = 8;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
         return param_;
       }
       /**
-       * <code>uint32 param = 1;</code>
+       * <code>uint32 param = 8;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 param = 1;</code>
+       * <code>uint32 param = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -601,7 +601,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
 
       private int applyUid_ ;
       /**
-       * <code>uint32 apply_uid = 11;</code>
+       * <code>uint32 apply_uid = 4;</code>
        * @return The applyUid.
        */
       @java.lang.Override
@@ -609,7 +609,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
         return applyUid_;
       }
       /**
-       * <code>uint32 apply_uid = 11;</code>
+       * <code>uint32 apply_uid = 4;</code>
        * @param value The applyUid to set.
        * @return This builder for chaining.
        */
@@ -620,7 +620,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 apply_uid = 11;</code>
+       * <code>uint32 apply_uid = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyUid() {
@@ -632,7 +632,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 13;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -640,7 +640,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 13;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -651,7 +651,7 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -728,9 +728,9 @@ public final class PlayerApplyEnterMpResultRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n!PlayerApplyEnterMpResultRsp.proto\"c\n\033P" +
-      "layerApplyEnterMpResultRsp\022\r\n\005param\030\001 \001(" +
-      "\r\022\021\n\tis_agreed\030\006 \001(\010\022\021\n\tapply_uid\030\013 \001(\r\022" +
-      "\017\n\007retcode\030\017 \001(\005BB\n\031emu.grasscutter.net." +
+      "layerApplyEnterMpResultRsp\022\r\n\005param\030\010 \001(" +
+      "\r\022\021\n\tis_agreed\030\006 \001(\010\022\021\n\tapply_uid\030\004 \001(\r\022" +
+      "\017\n\007retcode\030\r \001(\005BB\n\031emu.grasscutter.net." +
       "protoB%PlayerApplyEnterMpResultRspOuterC" +
       "lassb\006proto3"
     };

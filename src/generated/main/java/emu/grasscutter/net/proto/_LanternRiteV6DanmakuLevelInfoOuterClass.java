@@ -19,7 +19,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _round_num = 4;</code>
+     * <code>uint32 _round_num = 2;</code>
      * @return The roundNum.
      */
     int getRoundNum();
@@ -37,13 +37,13 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
     int getPLAPMAGJCCA();
 
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_succ = 5;</code>
+     * <code>bool is_succ = 11;</code>
      * @return The isSucc.
      */
     boolean getIsSucc();
@@ -111,19 +111,19 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
-
-              levelId_ = input.readUInt32();
-              break;
-            }
-            case 32: {
+            case 16: {
 
               RoundNum_ = input.readUInt32();
               break;
             }
-            case 40: {
+            case 88: {
 
               isSucc_ = input.readBool();
+              break;
+            }
+            case 96: {
+
+              levelId_ = input.readUInt32();
               break;
             }
             case 160000: {
@@ -183,10 +183,10 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
               emu.grasscutter.net.proto._LanternRiteV6DanmakuLevelInfoOuterClass._LanternRiteV6DanmakuLevelInfo.class, emu.grasscutter.net.proto._LanternRiteV6DanmakuLevelInfoOuterClass._LanternRiteV6DanmakuLevelInfo.Builder.class);
     }
 
-    public static final int _ROUND_NUM_FIELD_NUMBER = 4;
+    public static final int _ROUND_NUM_FIELD_NUMBER = 2;
     private int RoundNum_;
     /**
-     * <code>uint32 _round_num = 4;</code>
+     * <code>uint32 _round_num = 2;</code>
      * @return The roundNum.
      */
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
       return pLAPMAGJCCA_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 3;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -227,10 +227,10 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
       return levelId_;
     }
 
-    public static final int IS_SUCC_FIELD_NUMBER = 5;
+    public static final int IS_SUCC_FIELD_NUMBER = 11;
     private boolean isSucc_;
     /**
-     * <code>bool is_succ = 5;</code>
+     * <code>bool is_succ = 11;</code>
      * @return The isSucc.
      */
     @java.lang.Override
@@ -285,14 +285,14 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(3, levelId_);
-      }
       if (RoundNum_ != 0) {
-        output.writeUInt32(4, RoundNum_);
+        output.writeUInt32(2, RoundNum_);
       }
       if (isSucc_ != false) {
-        output.writeBool(5, isSucc_);
+        output.writeBool(11, isSucc_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(12, levelId_);
       }
       if (iJGJCFGFPFE_ != 0) {
         output.writeUInt32(20000, iJGJCFGFPFE_);
@@ -318,17 +318,17 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, levelId_);
-      }
       if (RoundNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, RoundNum_);
+          .computeUInt32Size(2, RoundNum_);
       }
       if (isSucc_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isSucc_);
+          .computeBoolSize(11, isSucc_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, levelId_);
       }
       if (iJGJCFGFPFE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -695,7 +695,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
 
       private int RoundNum_ ;
       /**
-       * <code>uint32 _round_num = 4;</code>
+       * <code>uint32 _round_num = 2;</code>
        * @return The roundNum.
        */
       @java.lang.Override
@@ -703,7 +703,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
         return RoundNum_;
       }
       /**
-       * <code>uint32 _round_num = 4;</code>
+       * <code>uint32 _round_num = 2;</code>
        * @param value The roundNum to set.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _round_num = 4;</code>
+       * <code>uint32 _round_num = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRoundNum() {
@@ -788,7 +788,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -796,7 +796,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 12;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -807,7 +807,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -819,7 +819,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
 
       private boolean isSucc_ ;
       /**
-       * <code>bool is_succ = 5;</code>
+       * <code>bool is_succ = 11;</code>
        * @return The isSucc.
        */
       @java.lang.Override
@@ -827,7 +827,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
         return isSucc_;
       }
       /**
-       * <code>bool is_succ = 5;</code>
+       * <code>bool is_succ = 11;</code>
        * @param value The isSucc to set.
        * @return This builder for chaining.
        */
@@ -838,7 +838,7 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_succ = 5;</code>
+       * <code>bool is_succ = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSucc() {
@@ -1009,9 +1009,9 @@ public final class _LanternRiteV6DanmakuLevelInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n$_LanternRiteV6DanmakuLevelInfo.proto\"\312" +
       "\001\n\036_LanternRiteV6DanmakuLevelInfo\022\022\n\n_ro" +
-      "und_num\030\004 \001(\r\022\025\n\013IJGJCFGFPFE\030\240\234\001 \001(\r\022\025\n\013" +
-      "PLAPMAGJCCA\030\241\234\001 \001(\r\022\020\n\010level_id\030\003 \001(\r\022\017\n" +
-      "\007is_succ\030\005 \001(\010\022\025\n\013FAMHJPHJKPE\030\242\234\001 \001(\r\022\025\n" +
+      "und_num\030\002 \001(\r\022\025\n\013IJGJCFGFPFE\030\240\234\001 \001(\r\022\025\n\013" +
+      "PLAPMAGJCCA\030\241\234\001 \001(\r\022\020\n\010level_id\030\014 \001(\r\022\017\n" +
+      "\007is_succ\030\013 \001(\010\022\025\n\013FAMHJPHJKPE\030\242\234\001 \001(\r\022\025\n" +
       "\013BGFHONDHLIF\030\244\234\001 \001(\r\022\025\n\013KOJLBGECDGJ\030\243\234\001 " +
       "\001(\rBE\n\031emu.grasscutter.net.protoB(_Lante" +
       "rnRiteV6DanmakuLevelInfoOuterClassb\006prot" +

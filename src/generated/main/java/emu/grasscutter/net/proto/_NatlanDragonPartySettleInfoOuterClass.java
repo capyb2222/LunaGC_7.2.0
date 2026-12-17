@@ -60,31 +60,31 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
     int getWinnerUidList(int index);
 
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> 
         getJANGDIMHCACList();
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getJANGDIMHCAC(int index);
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     int getJANGDIMHCACCount();
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
         getJANGDIMHCACOrBuilderList();
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getJANGDIMHCACOrBuilder(
         int index);
@@ -138,16 +138,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 18: {
-              if (!((mutable_bitField0_ & 0x00000004) != 0)) {
-                jANGDIMHCAC_ = new java.util.ArrayList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo>();
-                mutable_bitField0_ |= 0x00000004;
-              }
-              jANGDIMHCAC_.add(
-                  input.readMessage(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.parser(), extensionRegistry));
-              break;
-            }
-            case 64: {
+            case 8: {
 
               levelId_ = input.readUInt32();
               break;
@@ -171,6 +162,15 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
                 winnerUidList_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
+              break;
+            }
+            case 90: {
+              if (!((mutable_bitField0_ & 0x00000004) != 0)) {
+                jANGDIMHCAC_ = new java.util.ArrayList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo>();
+                mutable_bitField0_ |= 0x00000004;
+              }
+              jANGDIMHCAC_.add(
+                  input.readMessage(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.parser(), extensionRegistry));
               break;
             }
             case 114: {
@@ -197,11 +197,11 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000004) != 0)) {
-          jANGDIMHCAC_ = java.util.Collections.unmodifiableList(jANGDIMHCAC_);
-        }
         if (((mutable_bitField0_ & 0x00000002) != 0)) {
           winnerUidList_.makeImmutable(); // C
+        }
+        if (((mutable_bitField0_ & 0x00000004) != 0)) {
+          jANGDIMHCAC_ = java.util.Collections.unmodifiableList(jANGDIMHCAC_);
         }
         if (((mutable_bitField0_ & 0x00000001) != 0)) {
           pPENJHKDFHJ_ = java.util.Collections.unmodifiableList(pPENJHKDFHJ_);
@@ -291,10 +291,10 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
     }
     private int winnerUidListMemoizedSerializedSize = -1;
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -302,17 +302,17 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
       return levelId_;
     }
 
-    public static final int JANGDIMHCAC_FIELD_NUMBER = 2;
+    public static final int JANGDIMHCAC_FIELD_NUMBER = 11;
     private java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> jANGDIMHCAC_;
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getJANGDIMHCACList() {
       return jANGDIMHCAC_;
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
@@ -320,21 +320,21 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
       return jANGDIMHCAC_;
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     @java.lang.Override
     public int getJANGDIMHCACCount() {
       return jANGDIMHCAC_.size();
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getJANGDIMHCAC(int index) {
       return jANGDIMHCAC_.get(index);
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+     * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getJANGDIMHCACOrBuilder(
@@ -357,11 +357,8 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < jANGDIMHCAC_.size(); i++) {
-        output.writeMessage(2, jANGDIMHCAC_.get(i));
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
+        output.writeUInt32(1, levelId_);
       }
       if (getWinnerUidListList().size() > 0) {
         output.writeUInt32NoTag(74);
@@ -369,6 +366,9 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
       }
       for (int i = 0; i < winnerUidList_.size(); i++) {
         output.writeUInt32NoTag(winnerUidList_.getInt(i));
+      }
+      for (int i = 0; i < jANGDIMHCAC_.size(); i++) {
+        output.writeMessage(11, jANGDIMHCAC_.get(i));
       }
       for (int i = 0; i < pPENJHKDFHJ_.size(); i++) {
         output.writeMessage(14, pPENJHKDFHJ_.get(i));
@@ -382,13 +382,9 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < jANGDIMHCAC_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, jANGDIMHCAC_.get(i));
-      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
+          .computeUInt32Size(1, levelId_);
       }
       {
         int dataSize = 0;
@@ -403,6 +399,10 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         winnerUidListMemoizedSerializedSize = dataSize;
+      }
+      for (int i = 0; i < jANGDIMHCAC_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, jANGDIMHCAC_.get(i));
       }
       for (int i = 0; i < pPENJHKDFHJ_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -1122,7 +1122,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1130,7 +1130,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 1;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1141,7 +1141,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1164,7 +1164,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> jANGDIMHCACBuilder_;
 
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getJANGDIMHCACList() {
         if (jANGDIMHCACBuilder_ == null) {
@@ -1174,7 +1174,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public int getJANGDIMHCACCount() {
         if (jANGDIMHCACBuilder_ == null) {
@@ -1184,7 +1184,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getJANGDIMHCAC(int index) {
         if (jANGDIMHCACBuilder_ == null) {
@@ -1194,7 +1194,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder setJANGDIMHCAC(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
@@ -1211,7 +1211,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder setJANGDIMHCAC(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -1225,7 +1225,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder addJANGDIMHCAC(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
         if (jANGDIMHCACBuilder_ == null) {
@@ -1241,7 +1241,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder addJANGDIMHCAC(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
@@ -1258,7 +1258,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder addJANGDIMHCAC(
           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -1272,7 +1272,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder addJANGDIMHCAC(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -1286,7 +1286,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder addAllJANGDIMHCAC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
@@ -1301,7 +1301,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder clearJANGDIMHCAC() {
         if (jANGDIMHCACBuilder_ == null) {
@@ -1314,7 +1314,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public Builder removeJANGDIMHCAC(int index) {
         if (jANGDIMHCACBuilder_ == null) {
@@ -1327,14 +1327,14 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder getJANGDIMHCACBuilder(
           int index) {
         return getJANGDIMHCACFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getJANGDIMHCACOrBuilder(
           int index) {
@@ -1344,7 +1344,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
            getJANGDIMHCACOrBuilderList() {
@@ -1355,14 +1355,14 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addJANGDIMHCACBuilder() {
         return getJANGDIMHCACFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addJANGDIMHCACBuilder(
           int index) {
@@ -1370,7 +1370,7 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
             index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 2;</code>
+       * <code>repeated .ExhibitionDisplayInfo JANGDIMHCAC = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder> 
            getJANGDIMHCACBuilderList() {
@@ -1461,8 +1461,8 @@ public final class _NatlanDragonPartySettleInfoOuterClass {
       "hibitionDisplayInfo.proto\032\021PBNLFGAMIGI.p" +
       "roto\"\231\001\n\034_NatlanDragonPartySettleInfo\022!\n" +
       "\013PPENJHKDFHJ\030\016 \003(\0132\014.PBNLFGAMIGI\022\027\n\017winn" +
-      "er_uid_list\030\t \003(\r\022\020\n\010level_id\030\010 \001(\r\022+\n\013J" +
-      "ANGDIMHCAC\030\002 \003(\0132\026.ExhibitionDisplayInfo" +
+      "er_uid_list\030\t \003(\r\022\020\n\010level_id\030\001 \001(\r\022+\n\013J" +
+      "ANGDIMHCAC\030\013 \003(\0132\026.ExhibitionDisplayInfo" +
       "BC\n\031emu.grasscutter.net.protoB&_NatlanDr" +
       "agonPartySettleInfoOuterClassb\006proto3"
     };

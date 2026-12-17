@@ -4,8 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "CardProductRewardNotifyOuterClass";
 
 message CardProductRewardNotify {
-	uint32 hcoin = 14;
-	bool OABOKBGPEHG = 8;
-	uint32 remain_days = 4;
-	string product_id = 7;
+	uint32 hcoin = 5;
+	bool OABOKBGPEHG = 3;
+	uint32 remain_days = 1;
+	string product_id = 10;
 }

@@ -19,18 +19,18 @@ public final class GalleryStopNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gallery_id = 9;</code>
+     * <code>uint32 gallery_id = 8;</code>
      * @return The galleryId.
      */
     int getGalleryId();
 
     /**
-     * <code>.GalleryStopReason reason = 14;</code>
+     * <code>.GalleryStopReason reason = 3;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.GalleryStopReason reason = 14;</code>
+     * <code>.GalleryStopReason reason = 3;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
@@ -81,15 +81,15 @@ public final class GalleryStopNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 72: {
-
-              galleryId_ = input.readUInt32();
-              break;
-            }
-            case 112: {
+            case 24: {
               int rawValue = input.readEnum();
 
               reason_ = rawValue;
+              break;
+            }
+            case 64: {
+
+              galleryId_ = input.readUInt32();
               break;
             }
             default: {
@@ -124,10 +124,10 @@ public final class GalleryStopNotifyOuterClass {
               emu.grasscutter.net.proto.GalleryStopNotifyOuterClass.GalleryStopNotify.class, emu.grasscutter.net.proto.GalleryStopNotifyOuterClass.GalleryStopNotify.Builder.class);
     }
 
-    public static final int GALLERY_ID_FIELD_NUMBER = 9;
+    public static final int GALLERY_ID_FIELD_NUMBER = 8;
     private int galleryId_;
     /**
-     * <code>uint32 gallery_id = 9;</code>
+     * <code>uint32 gallery_id = 8;</code>
      * @return The galleryId.
      */
     @java.lang.Override
@@ -135,17 +135,17 @@ public final class GalleryStopNotifyOuterClass {
       return galleryId_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 14;
+    public static final int REASON_FIELD_NUMBER = 3;
     private int reason_;
     /**
-     * <code>.GalleryStopReason reason = 14;</code>
+     * <code>.GalleryStopReason reason = 3;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.GalleryStopReason reason = 14;</code>
+     * <code>.GalleryStopReason reason = 3;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
@@ -168,11 +168,11 @@ public final class GalleryStopNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (galleryId_ != 0) {
-        output.writeUInt32(9, galleryId_);
-      }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        output.writeEnum(14, reason_);
+        output.writeEnum(3, reason_);
+      }
+      if (galleryId_ != 0) {
+        output.writeUInt32(8, galleryId_);
       }
       unknownFields.writeTo(output);
     }
@@ -183,13 +183,13 @@ public final class GalleryStopNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (galleryId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, galleryId_);
-      }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, reason_);
+          .computeEnumSize(3, reason_);
+      }
+      if (galleryId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, galleryId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -474,7 +474,7 @@ public final class GalleryStopNotifyOuterClass {
 
       private int galleryId_ ;
       /**
-       * <code>uint32 gallery_id = 9;</code>
+       * <code>uint32 gallery_id = 8;</code>
        * @return The galleryId.
        */
       @java.lang.Override
@@ -482,7 +482,7 @@ public final class GalleryStopNotifyOuterClass {
         return galleryId_;
       }
       /**
-       * <code>uint32 gallery_id = 9;</code>
+       * <code>uint32 gallery_id = 8;</code>
        * @param value The galleryId to set.
        * @return This builder for chaining.
        */
@@ -493,7 +493,7 @@ public final class GalleryStopNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gallery_id = 9;</code>
+       * <code>uint32 gallery_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearGalleryId() {
@@ -505,14 +505,14 @@ public final class GalleryStopNotifyOuterClass {
 
       private int reason_ = 0;
       /**
-       * <code>.GalleryStopReason reason = 14;</code>
+       * <code>.GalleryStopReason reason = 3;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.GalleryStopReason reason = 14;</code>
+       * <code>.GalleryStopReason reason = 3;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -523,7 +523,7 @@ public final class GalleryStopNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 14;</code>
+       * <code>.GalleryStopReason reason = 3;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -533,7 +533,7 @@ public final class GalleryStopNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GalleryStopReason reason = 14;</code>
+       * <code>.GalleryStopReason reason = 3;</code>
        * @param value The reason to set.
        * @return This builder for chaining.
        */
@@ -547,7 +547,7 @@ public final class GalleryStopNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 14;</code>
+       * <code>.GalleryStopReason reason = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -625,7 +625,7 @@ public final class GalleryStopNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n\027GalleryStopNotify.proto\032\027GalleryStopRe" +
       "ason.proto\"K\n\021GalleryStopNotify\022\022\n\ngalle" +
-      "ry_id\030\t \001(\r\022\"\n\006reason\030\016 \001(\0162\022.GallerySto" +
+      "ry_id\030\010 \001(\r\022\"\n\006reason\030\003 \001(\0162\022.GallerySto" +
       "pReasonB8\n\031emu.grasscutter.net.protoB\033Ga" +
       "lleryStopNotifyOuterClassb\006proto3"
     };

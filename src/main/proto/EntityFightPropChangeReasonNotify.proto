@@ -10,15 +10,15 @@ import "JMPGPKCBGKP.proto";
 import "PropChangeReason.proto";
 
 message EntityFightPropChangeReasonNotify {
-	ChangeEnergyReason change_energy_reson = 13;
-	uint32 EFIBMPKIJJH = 3;
+	ChangeEnergyReason change_energy_reson = 9;
+	uint32 EFIBMPKIJJH = 4;
 	ChangeHpReason change_hp_reason = 2;
-	uint32 entity_id = 8;
-	JMPGPKCBGKP detail_info = 5;
-	float prop_delta = 10;
-	float _paid_hp_debts = 14;
-	ChangeHpDebtsReason _change_hp_debts_reason = 11;
-	uint32 prop_type = 15;
-	repeated uint32 param_list = 9;
-	PropChangeReason reason = 1;
+	uint32 entity_id = 10;
+	JMPGPKCBGKP detail_info = 8;
+	float prop_delta = 6;
+	float _paid_hp_debts = 3;
+	ChangeHpDebtsReason _change_hp_debts_reason = 13;
+	uint32 prop_type = 1;
+	repeated uint32 param_list = 15;
+	PropChangeReason reason = 11;
 }

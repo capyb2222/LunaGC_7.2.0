@@ -49,17 +49,17 @@ public final class NatlanTourDetailInfoOuterClass {
     emu.grasscutter.net.proto.OOHHKGLNCINOuterClass.OOHHKGLNCINOrBuilder getJKJHPFMHOGJOrBuilder();
 
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return Whether the exploreInfo field is set.
      */
     boolean hasExploreInfo();
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return The exploreInfo.
      */
     emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG getExploreInfo();
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      */
     emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder getExploreInfoOrBuilder();
   }
@@ -108,7 +108,7 @@ public final class NatlanTourDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 122: {
+            case 58: {
               emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder subBuilder = null;
               if (exploreInfo_ != null) {
                 subBuilder = exploreInfo_.toBuilder();
@@ -231,10 +231,10 @@ public final class NatlanTourDetailInfoOuterClass {
       return getJKJHPFMHOGJ();
     }
 
-    public static final int EXPLORE_INFO_FIELD_NUMBER = 15;
+    public static final int EXPLORE_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG exploreInfo_;
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return Whether the exploreInfo field is set.
      */
     @java.lang.Override
@@ -242,7 +242,7 @@ public final class NatlanTourDetailInfoOuterClass {
       return exploreInfo_ != null;
     }
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return The exploreInfo.
      */
     @java.lang.Override
@@ -250,7 +250,7 @@ public final class NatlanTourDetailInfoOuterClass {
       return exploreInfo_ == null ? emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.getDefaultInstance() : exploreInfo_;
     }
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder getExploreInfoOrBuilder() {
@@ -272,7 +272,7 @@ public final class NatlanTourDetailInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (exploreInfo_ != null) {
-        output.writeMessage(15, getExploreInfo());
+        output.writeMessage(7, getExploreInfo());
       }
       if (dJIOGHINDGP_ != null) {
         output.writeMessage(50000, getDJIOGHINDGP());
@@ -291,7 +291,7 @@ public final class NatlanTourDetailInfoOuterClass {
       size = 0;
       if (exploreInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getExploreInfo());
+          .computeMessageSize(7, getExploreInfo());
       }
       if (dJIOGHINDGP_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -874,14 +874,14 @@ public final class NatlanTourDetailInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder> exploreInfoBuilder_;
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        * @return Whether the exploreInfo field is set.
        */
       public boolean hasExploreInfo() {
         return exploreInfoBuilder_ != null || exploreInfo_ != null;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        * @return The exploreInfo.
        */
       public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG getExploreInfo() {
@@ -892,7 +892,7 @@ public final class NatlanTourDetailInfoOuterClass {
         }
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder setExploreInfo(emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG value) {
         if (exploreInfoBuilder_ == null) {
@@ -908,7 +908,7 @@ public final class NatlanTourDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder setExploreInfo(
           emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder builderForValue) {
@@ -922,7 +922,7 @@ public final class NatlanTourDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder mergeExploreInfo(emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG value) {
         if (exploreInfoBuilder_ == null) {
@@ -940,7 +940,7 @@ public final class NatlanTourDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder clearExploreInfo() {
         if (exploreInfoBuilder_ == null) {
@@ -954,7 +954,7 @@ public final class NatlanTourDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder getExploreInfoBuilder() {
         
@@ -962,7 +962,7 @@ public final class NatlanTourDetailInfoOuterClass {
         return getExploreInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder getExploreInfoOrBuilder() {
         if (exploreInfoBuilder_ != null) {
@@ -973,7 +973,7 @@ public final class NatlanTourDetailInfoOuterClass {
         }
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder> 
@@ -1060,7 +1060,7 @@ public final class NatlanTourDetailInfoOuterClass {
       "proto\"\204\001\n\024NatlanTourDetailInfo\022#\n\013DJIOGH" +
       "INDGP\030\320\206\003 \001(\0132\014.MJDAGPDBODL\022#\n\013JKJHPFMHO" +
       "GJ\030\321\206\003 \001(\0132\014.OOHHKGLNCIN\022\"\n\014explore_info" +
-      "\030\017 \001(\0132\014.HPKLMGOJCBGB;\n\031emu.grasscutter." +
+      "\030\007 \001(\0132\014.HPKLMGOJCBGB;\n\031emu.grasscutter." +
       "net.protoB\036NatlanTourDetailInfoOuterClas" +
       "sb\006proto3"
     };

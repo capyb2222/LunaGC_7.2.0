@@ -4,8 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "EvtAvatarStandUpNotifyOuterClass";
 
 message EvtAvatarStandUpNotify {
-	int32 performID = 3;
-	uint32 entity_id = 8;
-	uint64 chair_id = 14;
-	int32 direction = 9;
+	int32 performID = 12;
+	uint32 entity_id = 7;
+	uint64 chair_id = 3;
+	int32 direction = 5;
 }

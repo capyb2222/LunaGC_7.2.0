@@ -10,5 +10,5 @@ import "OOHHKGLNCIN.proto";
 message NatlanTourDetailInfo {
 	MJDAGPDBODL DJIOGHINDGP = 50000;
 	OOHHKGLNCIN JKJHPFMHOGJ = 50001;
-	HPKLMGOJCBG explore_info = 15;
+	HPKLMGOJCBG explore_info = 7;
 }

@@ -6,8 +6,8 @@ option java_outer_classname = "EvtAvatarSitDownNotifyOuterClass";
 import "Vector.proto";
 
 message EvtAvatarSitDownNotify {
-	uint64 chair_id = 6;
-	int32 direction = 7;
-	Vector position = 5;
-	uint32 entity_id = 3;
+	uint64 chair_id = 14;
+	int32 direction = 5;
+	Vector position = 8;
+	uint32 entity_id = 15;
 }

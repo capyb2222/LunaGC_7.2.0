@@ -19,13 +19,13 @@ public final class QuestDestroyEntityReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 9;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     int getQuestId();
@@ -86,14 +86,14 @@ public final class QuestDestroyEntityReqOuterClass {
               entityId_ = input.readUInt32();
               break;
             }
-            case 72: {
-
-              sceneId_ = input.readUInt32();
-              break;
-            }
-            case 120: {
+            case 48: {
 
               questId_ = input.readUInt32();
+              break;
+            }
+            case 88: {
+
+              sceneId_ = input.readUInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class QuestDestroyEntityReqOuterClass {
               emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq.class, emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 9;
+    public static final int SCENE_ID_FIELD_NUMBER = 11;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 9;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class QuestDestroyEntityReqOuterClass {
       return sceneId_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 15;
+    public static final int QUEST_ID_FIELD_NUMBER = 6;
     private int questId_;
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -178,11 +178,11 @@ public final class QuestDestroyEntityReqOuterClass {
       if (entityId_ != 0) {
         output.writeUInt32(3, entityId_);
       }
-      if (sceneId_ != 0) {
-        output.writeUInt32(9, sceneId_);
-      }
       if (questId_ != 0) {
-        output.writeUInt32(15, questId_);
+        output.writeUInt32(6, questId_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(11, sceneId_);
       }
       unknownFields.writeTo(output);
     }
@@ -197,13 +197,13 @@ public final class QuestDestroyEntityReqOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, entityId_);
       }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, sceneId_);
-      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, questId_);
+          .computeUInt32Size(6, questId_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, sceneId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -499,7 +499,7 @@ public final class QuestDestroyEntityReqOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class QuestDestroyEntityReqOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class QuestDestroyEntityReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -530,7 +530,7 @@ public final class QuestDestroyEntityReqOuterClass {
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class QuestDestroyEntityReqOuterClass {
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class QuestDestroyEntityReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -657,8 +657,8 @@ public final class QuestDestroyEntityReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\033QuestDestroyEntityReq.proto\"N\n\025QuestDe" +
-      "stroyEntityReq\022\020\n\010scene_id\030\t \001(\r\022\020\n\010ques" +
-      "t_id\030\017 \001(\r\022\021\n\tentity_id\030\003 \001(\rB<\n\031emu.gra" +
+      "stroyEntityReq\022\020\n\010scene_id\030\013 \001(\r\022\020\n\010ques" +
+      "t_id\030\006 \001(\r\022\021\n\tentity_id\030\003 \001(\rB<\n\031emu.gra" +
       "sscutter.net.protoB\037QuestDestroyEntityRe" +
       "qOuterClassb\006proto3"
     };

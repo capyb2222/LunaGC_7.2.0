@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "SetBattlePassViewedRspOuterClass";
 
 message SetBattlePassViewedRsp {
-	int32 retcode = 2;
-	uint32 schedule_id = 10;
+	int32 retcode = 11;
+	uint32 schedule_id = 3;
 }

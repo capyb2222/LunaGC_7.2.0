@@ -15,7 +15,7 @@ message ChapterStateNotify {
 		uint32 AGMLNDOMFNC = 14;
 	}
 	EFFIIMIDMPP EHKKFCAGELK = 20001;
-	uint32 chapter_id = 5;
-	ChapterState chapter_state = 1;
+	uint32 chapter_id = 6;
+	ChapterState chapter_state = 8;
 	MDKJMILIFBA MLBMNAKEEOM = 20000;
 }

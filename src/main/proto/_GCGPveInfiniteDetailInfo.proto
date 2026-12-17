@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "_GCGPveInfiniteDetailInfoOuterClass";
 
 message _GCGPveInfiniteDetailInfo {
-	map<uint32, uint32> ELGGPGHLKIH = 4;
-	bool LFAFBLMLCKG = 13;
+	map<uint32, uint32> ELGGPGHLKIH = 9;
+	bool LFAFBLMLCKG = 15;
 }

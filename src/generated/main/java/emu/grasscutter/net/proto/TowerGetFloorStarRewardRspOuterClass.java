@@ -19,13 +19,13 @@ public final class TowerGetFloorStarRewardRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 floor_id = 12;</code>
+     * <code>uint32 floor_id = 9;</code>
      * @return The floorId.
      */
     int getFloorId();
@@ -75,14 +75,14 @@ public final class TowerGetFloorStarRewardRspOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
-
-              retcode_ = input.readInt32();
-              break;
-            }
-            case 96: {
+            case 72: {
 
               floorId_ = input.readUInt32();
+              break;
+            }
+            case 88: {
+
+              retcode_ = input.readInt32();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class TowerGetFloorStarRewardRspOuterClass {
               emu.grasscutter.net.proto.TowerGetFloorStarRewardRspOuterClass.TowerGetFloorStarRewardRsp.class, emu.grasscutter.net.proto.TowerGetFloorStarRewardRspOuterClass.TowerGetFloorStarRewardRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_;
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class TowerGetFloorStarRewardRspOuterClass {
       return retcode_;
     }
 
-    public static final int FLOOR_ID_FIELD_NUMBER = 12;
+    public static final int FLOOR_ID_FIELD_NUMBER = 9;
     private int floorId_;
     /**
-     * <code>uint32 floor_id = 12;</code>
+     * <code>uint32 floor_id = 9;</code>
      * @return The floorId.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class TowerGetFloorStarRewardRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
-      }
       if (floorId_ != 0) {
-        output.writeUInt32(12, floorId_);
+        output.writeUInt32(9, floorId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class TowerGetFloorStarRewardRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
-      }
       if (floorId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, floorId_);
+          .computeUInt32Size(9, floorId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class TowerGetFloorStarRewardRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class TowerGetFloorStarRewardRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class TowerGetFloorStarRewardRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -491,7 +491,7 @@ public final class TowerGetFloorStarRewardRspOuterClass {
 
       private int floorId_ ;
       /**
-       * <code>uint32 floor_id = 12;</code>
+       * <code>uint32 floor_id = 9;</code>
        * @return The floorId.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class TowerGetFloorStarRewardRspOuterClass {
         return floorId_;
       }
       /**
-       * <code>uint32 floor_id = 12;</code>
+       * <code>uint32 floor_id = 9;</code>
        * @param value The floorId to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class TowerGetFloorStarRewardRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 floor_id = 12;</code>
+       * <code>uint32 floor_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFloorId() {
@@ -587,8 +587,8 @@ public final class TowerGetFloorStarRewardRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n TowerGetFloorStarRewardRsp.proto\"?\n\032To" +
-      "werGetFloorStarRewardRsp\022\017\n\007retcode\030\005 \001(" +
-      "\005\022\020\n\010floor_id\030\014 \001(\rBA\n\031emu.grasscutter.n" +
+      "werGetFloorStarRewardRsp\022\017\n\007retcode\030\013 \001(" +
+      "\005\022\020\n\010floor_id\030\t \001(\rBA\n\031emu.grasscutter.n" +
       "et.protoB$TowerGetFloorStarRewardRspOute" +
       "rClassb\006proto3"
     };

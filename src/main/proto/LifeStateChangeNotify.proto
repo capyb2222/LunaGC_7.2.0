@@ -7,15 +7,15 @@ import "PlayerDieType.proto";
 import "ServerBuff.proto";
 
 message LifeStateChangeNotify {
-	string attack_tag = 11;
-	repeated string jodaadbmkka = 14;
-	uint32 AFPBFDHCDNK = 8;
-	uint32 source_entity_id = 7;
-	uint32 entity_id = 10;
-	uint32 life_state = 13;
-	uint32 move_reliable_seq = 2;
-	repeated ServerBuff server_buff_list = 1;
-	uint32 LDAODDFLPGB = 15;
-	uint32 client_sequence_id = 4;
-	PlayerDieType die_type = 9;
+	string attack_tag = 3;
+	repeated string jodaadbmkka = 5;
+	uint32 AFPBFDHCDNK = 50024;
+	uint32 source_entity_id = 15;
+	uint32 entity_id = 4;
+	uint32 life_state = 6;
+	uint32 move_reliable_seq = 1;
+	repeated ServerBuff server_buff_list = 10;
+	uint32 LDAODDFLPGB = 50025;
+	uint32 client_sequence_id = 9;
+	PlayerDieType die_type = 8;
 }

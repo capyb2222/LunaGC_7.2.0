@@ -19,23 +19,23 @@ public final class AvatarWearFlycloakReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 flycloak_id = 10;</code>
+     * <code>uint32 flycloak_id = 1;</code>
      * @return The flycloakId.
      */
     int getFlycloakId();
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -88,12 +88,12 @@ public final class AvatarWearFlycloakReqOuterClass {
             case 0:
               done = true;
               break;
-            case 80: {
+            case 8: {
 
               flycloakId_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 56: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 avatarGuidList_ = newLongList();
                 mutable_bitField0_ |= 0x00000001;
@@ -101,7 +101,7 @@ public final class AvatarWearFlycloakReqOuterClass {
               avatarGuidList_.addLong(input.readUInt64());
               break;
             }
-            case 114: {
+            case 58: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -149,10 +149,10 @@ public final class AvatarWearFlycloakReqOuterClass {
               emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq.class, emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq.Builder.class);
     }
 
-    public static final int FLYCLOAK_ID_FIELD_NUMBER = 10;
+    public static final int FLYCLOAK_ID_FIELD_NUMBER = 1;
     private int flycloakId_;
     /**
-     * <code>uint32 flycloak_id = 10;</code>
+     * <code>uint32 flycloak_id = 1;</code>
      * @return The flycloakId.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class AvatarWearFlycloakReqOuterClass {
       return flycloakId_;
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 14;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 7;
     private com.google.protobuf.Internal.LongList avatarGuidList_;
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -172,14 +172,14 @@ public final class AvatarWearFlycloakReqOuterClass {
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -204,10 +204,10 @@ public final class AvatarWearFlycloakReqOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (flycloakId_ != 0) {
-        output.writeUInt32(10, flycloakId_);
+        output.writeUInt32(1, flycloakId_);
       }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -224,7 +224,7 @@ public final class AvatarWearFlycloakReqOuterClass {
       size = 0;
       if (flycloakId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, flycloakId_);
+          .computeUInt32Size(1, flycloakId_);
       }
       {
         int dataSize = 0;
@@ -539,7 +539,7 @@ public final class AvatarWearFlycloakReqOuterClass {
 
       private int flycloakId_ ;
       /**
-       * <code>uint32 flycloak_id = 10;</code>
+       * <code>uint32 flycloak_id = 1;</code>
        * @return The flycloakId.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class AvatarWearFlycloakReqOuterClass {
         return flycloakId_;
       }
       /**
-       * <code>uint32 flycloak_id = 10;</code>
+       * <code>uint32 flycloak_id = 1;</code>
        * @param value The flycloakId to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class AvatarWearFlycloakReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 flycloak_id = 10;</code>
+       * <code>uint32 flycloak_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearFlycloakId() {
@@ -576,7 +576,7 @@ public final class AvatarWearFlycloakReqOuterClass {
          }
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -585,14 +585,14 @@ public final class AvatarWearFlycloakReqOuterClass {
                  java.util.Collections.unmodifiableList(avatarGuidList_) : avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -600,7 +600,7 @@ public final class AvatarWearFlycloakReqOuterClass {
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -613,7 +613,7 @@ public final class AvatarWearFlycloakReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class AvatarWearFlycloakReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -637,7 +637,7 @@ public final class AvatarWearFlycloakReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -714,8 +714,8 @@ public final class AvatarWearFlycloakReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\033AvatarWearFlycloakReq.proto\"F\n\025AvatarW" +
-      "earFlycloakReq\022\023\n\013flycloak_id\030\n \001(\r\022\030\n\020a" +
-      "vatar_guid_list\030\016 \003(\004B<\n\031emu.grasscutter" +
+      "earFlycloakReq\022\023\n\013flycloak_id\030\001 \001(\r\022\030\n\020a" +
+      "vatar_guid_list\030\007 \003(\004B<\n\031emu.grasscutter" +
       ".net.protoB\037AvatarWearFlycloakReqOuterCl" +
       "assb\006proto3"
     };

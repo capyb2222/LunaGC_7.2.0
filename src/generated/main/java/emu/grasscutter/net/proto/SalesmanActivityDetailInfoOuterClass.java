@@ -25,22 +25,22 @@ public final class SalesmanActivityDetailInfoOuterClass {
     boolean getCCIDPKHDGLB();
 
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
+     * <code>.SalesmanStatusType status = 1;</code>
      * @return The enum numeric value on the wire for status.
      */
     int getStatusValue();
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
+     * <code>.SalesmanStatusType status = 1;</code>
      * @return The status.
      */
     emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus();
 
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     int getSelectedRewardIdMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     boolean containsSelectedRewardIdMap(
         int key);
@@ -51,19 +51,19 @@ public final class SalesmanActivityDetailInfoOuterClass {
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSelectedRewardIdMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSelectedRewardIdMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
 
     int getSelectedRewardIdMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
 
     int getSelectedRewardIdMapOrThrow(
@@ -106,7 +106,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
     int getKFEIFMLHHGM();
 
     /**
-     * <code>uint32 day_index = 11;</code>
+     * <code>uint32 day_index = 8;</code>
      * @return The dayIndex.
      */
     int getDayIndex();
@@ -158,18 +158,13 @@ public final class SalesmanActivityDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
+            case 8: {
               int rawValue = input.readEnum();
 
               status_ = rawValue;
               break;
             }
-            case 88: {
-
-              dayIndex_ = input.readUInt32();
-              break;
-            }
-            case 106: {
+            case 58: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 selectedRewardIdMap_ = com.google.protobuf.MapField.newMapField(
                     SelectedRewardIdMapDefaultEntryHolder.defaultEntry);
@@ -180,6 +175,11 @@ public final class SalesmanActivityDetailInfoOuterClass {
                   SelectedRewardIdMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
               selectedRewardIdMap_.getMutableMap().put(
                   selectedRewardIdMap__.getKey(), selectedRewardIdMap__.getValue());
+              break;
+            }
+            case 64: {
+
+              dayIndex_ = input.readUInt32();
               break;
             }
             case 160000: {
@@ -246,7 +246,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
     protected com.google.protobuf.MapField internalGetMapField(
         int number) {
       switch (number) {
-        case 13:
+        case 7:
           return internalGetSelectedRewardIdMap();
         default:
           throw new RuntimeException(
@@ -272,17 +272,17 @@ public final class SalesmanActivityDetailInfoOuterClass {
       return cCIDPKHDGLB_;
     }
 
-    public static final int STATUS_FIELD_NUMBER = 2;
+    public static final int STATUS_FIELD_NUMBER = 1;
     private int status_;
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
+     * <code>.SalesmanStatusType status = 1;</code>
      * @return The enum numeric value on the wire for status.
      */
     @java.lang.Override public int getStatusValue() {
       return status_;
     }
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
+     * <code>.SalesmanStatusType status = 1;</code>
      * @return The status.
      */
     @java.lang.Override public emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus() {
@@ -291,7 +291,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.UNRECOGNIZED : result;
     }
 
-    public static final int SELECTED_REWARD_ID_MAP_FIELD_NUMBER = 13;
+    public static final int SELECTED_REWARD_ID_MAP_FIELD_NUMBER = 7;
     private static final class SelectedRewardIdMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -318,7 +318,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       return internalGetSelectedRewardIdMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
 
     @java.lang.Override
@@ -336,7 +336,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       return getSelectedRewardIdMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     @java.lang.Override
 
@@ -344,7 +344,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       return internalGetSelectedRewardIdMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     @java.lang.Override
 
@@ -357,7 +357,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     @java.lang.Override
 
@@ -438,10 +438,10 @@ public final class SalesmanActivityDetailInfoOuterClass {
       return kFEIFMLHHGM_;
     }
 
-    public static final int DAY_INDEX_FIELD_NUMBER = 11;
+    public static final int DAY_INDEX_FIELD_NUMBER = 8;
     private int dayIndex_;
     /**
-     * <code>uint32 day_index = 11;</code>
+     * <code>uint32 day_index = 8;</code>
      * @return The dayIndex.
      */
     @java.lang.Override
@@ -464,17 +464,17 @@ public final class SalesmanActivityDetailInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (status_ != emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.SALESMAN_STATUS_NONE.getNumber()) {
-        output.writeEnum(2, status_);
-      }
-      if (dayIndex_ != 0) {
-        output.writeUInt32(11, dayIndex_);
+        output.writeEnum(1, status_);
       }
       com.google.protobuf.GeneratedMessageV3
         .serializeIntegerMapTo(
           output,
           internalGetSelectedRewardIdMap(),
           SelectedRewardIdMapDefaultEntryHolder.defaultEntry,
-          13);
+          7);
+      if (dayIndex_ != 0) {
+        output.writeUInt32(8, dayIndex_);
+      }
       if (kMKFHBKGBOH_ != 0) {
         output.writeUInt32(20000, kMKFHBKGBOH_);
       }
@@ -507,11 +507,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       size = 0;
       if (status_ != emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.SALESMAN_STATUS_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, status_);
-      }
-      if (dayIndex_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, dayIndex_);
+          .computeEnumSize(1, status_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetSelectedRewardIdMap().getMap().entrySet()) {
@@ -521,7 +517,11 @@ public final class SalesmanActivityDetailInfoOuterClass {
             .setValue(entry.getValue())
             .build();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(13, selectedRewardIdMap__);
+            .computeMessageSize(7, selectedRewardIdMap__);
+      }
+      if (dayIndex_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, dayIndex_);
       }
       if (kMKFHBKGBOH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -731,7 +731,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       protected com.google.protobuf.MapField internalGetMapField(
           int number) {
         switch (number) {
-          case 13:
+          case 7:
             return internalGetSelectedRewardIdMap();
           default:
             throw new RuntimeException(
@@ -742,7 +742,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
       protected com.google.protobuf.MapField internalGetMutableMapField(
           int number) {
         switch (number) {
-          case 13:
+          case 7:
             return internalGetMutableSelectedRewardIdMap();
           default:
             throw new RuntimeException(
@@ -972,14 +972,14 @@ public final class SalesmanActivityDetailInfoOuterClass {
 
       private int status_ = 0;
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
+       * <code>.SalesmanStatusType status = 1;</code>
        * @return The enum numeric value on the wire for status.
        */
       @java.lang.Override public int getStatusValue() {
         return status_;
       }
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
+       * <code>.SalesmanStatusType status = 1;</code>
        * @param value The enum numeric value on the wire for status to set.
        * @return This builder for chaining.
        */
@@ -990,7 +990,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
+       * <code>.SalesmanStatusType status = 1;</code>
        * @return The status.
        */
       @java.lang.Override
@@ -1000,7 +1000,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return result == null ? emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
+       * <code>.SalesmanStatusType status = 1;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
@@ -1014,7 +1014,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
+       * <code>.SalesmanStatusType status = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
@@ -1051,7 +1051,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return internalGetSelectedRewardIdMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
 
       @java.lang.Override
@@ -1069,7 +1069,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return getSelectedRewardIdMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       @java.lang.Override
 
@@ -1077,7 +1077,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return internalGetSelectedRewardIdMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       @java.lang.Override
 
@@ -1090,7 +1090,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       @java.lang.Override
 
@@ -1111,7 +1111,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
 
       public Builder removeSelectedRewardIdMap(
@@ -1130,7 +1130,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return internalGetMutableSelectedRewardIdMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       public Builder putSelectedRewardIdMap(
           int key,
@@ -1142,7 +1142,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
 
       public Builder putAllSelectedRewardIdMap(
@@ -1340,7 +1340,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
 
       private int dayIndex_ ;
       /**
-       * <code>uint32 day_index = 11;</code>
+       * <code>uint32 day_index = 8;</code>
        * @return The dayIndex.
        */
       @java.lang.Override
@@ -1348,7 +1348,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return dayIndex_;
       }
       /**
-       * <code>uint32 day_index = 11;</code>
+       * <code>uint32 day_index = 8;</code>
        * @param value The dayIndex to set.
        * @return This builder for chaining.
        */
@@ -1359,7 +1359,7 @@ public final class SalesmanActivityDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 day_index = 11;</code>
+       * <code>uint32 day_index = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDayIndex() {
@@ -1443,13 +1443,13 @@ public final class SalesmanActivityDetailInfoOuterClass {
       "\n SalesmanActivityDetailInfo.proto\032\030Sale" +
       "smanStatusType.proto\"\207\003\n\032SalesmanActivit" +
       "yDetailInfo\022\025\n\013CCIDPKHDGLB\030\242\234\001 \001(\010\022#\n\006st" +
-      "atus\030\002 \001(\0162\023.SalesmanStatusType\022T\n\026selec" +
-      "ted_reward_id_map\030\r \003(\01324.SalesmanActivi" +
+      "atus\030\001 \001(\0162\023.SalesmanStatusType\022T\n\026selec" +
+      "ted_reward_id_map\030\007 \003(\01324.SalesmanActivi" +
       "tyDetailInfo.SelectedRewardIdMapEntry\022\025\n" +
       "\013FNPCMPBIIMP\030\245\234\001 \001(\r\022\025\n\013LOCIIDPOHAH\030\241\234\001 " +
       "\001(\010\022\025\n\013KMKFHBKGBOH\030\240\234\001 \001(\r\022\025\n\013IKCLPCPHAJ" +
       "F\030\246\234\001 \001(\r\022\025\n\013DILMJEONOCC\030\243\234\001 \001(\r\022\025\n\013KFEI" +
-      "FMLHHGM\030\244\234\001 \001(\r\022\021\n\tday_index\030\013 \001(\r\032:\n\030Se" +
+      "FMLHHGM\030\244\234\001 \001(\r\022\021\n\tday_index\030\010 \001(\r\032:\n\030Se" +
       "lectedRewardIdMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005v" +
       "alue\030\002 \001(\r:\0028\001BA\n\031emu.grasscutter.net.pr" +
       "otoB$SalesmanActivityDetailInfoOuterClas" +

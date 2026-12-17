@@ -25,19 +25,19 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
     int getLIAGEGINEPH();
 
     /**
-     * <code>uint32 _moon_phase_level = 50001;</code>
+     * <code>uint32 _moon_phase_level = 10;</code>
      * @return The moonPhaseLevel.
      */
     int getMoonPhaseLevel();
 
     /**
-     * <code>bool _is_activate_damselette_free_moon_phase = 6;</code>
+     * <code>bool _is_activate_damselette_free_moon_phase = 13;</code>
      * @return The isActivateDamseletteFreeMoonPhase.
      */
     boolean getIsActivateDamseletteFreeMoonPhase();
 
     /**
-     * <code>uint32 _moon_phase_type = 50002;</code>
+     * <code>uint32 _moon_phase_type = 2;</code>
      * @return The moonPhaseType.
      */
     int getMoonPhaseType();
@@ -93,9 +93,9 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 48: {
+            case 16: {
 
-              IsActivateDamseletteFreeMoonPhase_ = input.readBool();
+              MoonPhaseType_ = input.readUInt32();
               break;
             }
             case 72: {
@@ -103,19 +103,19 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
               lHLFHFACGNL_ = input.readUInt64();
               break;
             }
-            case 400000: {
-
-              lIAGEGINEPH_ = input.readUInt32();
-              break;
-            }
-            case 400008: {
+            case 80: {
 
               MoonPhaseLevel_ = input.readUInt32();
               break;
             }
-            case 400016: {
+            case 104: {
 
-              MoonPhaseType_ = input.readUInt32();
+              IsActivateDamseletteFreeMoonPhase_ = input.readBool();
+              break;
+            }
+            case 400000: {
+
+              lIAGEGINEPH_ = input.readUInt32();
               break;
             }
             default: {
@@ -161,10 +161,10 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
       return lIAGEGINEPH_;
     }
 
-    public static final int _MOON_PHASE_LEVEL_FIELD_NUMBER = 50001;
+    public static final int _MOON_PHASE_LEVEL_FIELD_NUMBER = 10;
     private int MoonPhaseLevel_;
     /**
-     * <code>uint32 _moon_phase_level = 50001;</code>
+     * <code>uint32 _moon_phase_level = 10;</code>
      * @return The moonPhaseLevel.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
       return MoonPhaseLevel_;
     }
 
-    public static final int _IS_ACTIVATE_DAMSELETTE_FREE_MOON_PHASE_FIELD_NUMBER = 6;
+    public static final int _IS_ACTIVATE_DAMSELETTE_FREE_MOON_PHASE_FIELD_NUMBER = 13;
     private boolean IsActivateDamseletteFreeMoonPhase_;
     /**
-     * <code>bool _is_activate_damselette_free_moon_phase = 6;</code>
+     * <code>bool _is_activate_damselette_free_moon_phase = 13;</code>
      * @return The isActivateDamseletteFreeMoonPhase.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
       return IsActivateDamseletteFreeMoonPhase_;
     }
 
-    public static final int _MOON_PHASE_TYPE_FIELD_NUMBER = 50002;
+    public static final int _MOON_PHASE_TYPE_FIELD_NUMBER = 2;
     private int MoonPhaseType_;
     /**
-     * <code>uint32 _moon_phase_type = 50002;</code>
+     * <code>uint32 _moon_phase_type = 2;</code>
      * @return The moonPhaseType.
      */
     @java.lang.Override
@@ -219,20 +219,20 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (IsActivateDamseletteFreeMoonPhase_ != false) {
-        output.writeBool(6, IsActivateDamseletteFreeMoonPhase_);
+      if (MoonPhaseType_ != 0) {
+        output.writeUInt32(2, MoonPhaseType_);
       }
       if (lHLFHFACGNL_ != 0L) {
         output.writeUInt64(9, lHLFHFACGNL_);
       }
+      if (MoonPhaseLevel_ != 0) {
+        output.writeUInt32(10, MoonPhaseLevel_);
+      }
+      if (IsActivateDamseletteFreeMoonPhase_ != false) {
+        output.writeBool(13, IsActivateDamseletteFreeMoonPhase_);
+      }
       if (lIAGEGINEPH_ != 0) {
         output.writeUInt32(50000, lIAGEGINEPH_);
-      }
-      if (MoonPhaseLevel_ != 0) {
-        output.writeUInt32(50001, MoonPhaseLevel_);
-      }
-      if (MoonPhaseType_ != 0) {
-        output.writeUInt32(50002, MoonPhaseType_);
       }
       unknownFields.writeTo(output);
     }
@@ -243,25 +243,25 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (IsActivateDamseletteFreeMoonPhase_ != false) {
+      if (MoonPhaseType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, IsActivateDamseletteFreeMoonPhase_);
+          .computeUInt32Size(2, MoonPhaseType_);
       }
       if (lHLFHFACGNL_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(9, lHLFHFACGNL_);
       }
+      if (MoonPhaseLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, MoonPhaseLevel_);
+      }
+      if (IsActivateDamseletteFreeMoonPhase_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, IsActivateDamseletteFreeMoonPhase_);
+      }
       if (lIAGEGINEPH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(50000, lIAGEGINEPH_);
-      }
-      if (MoonPhaseLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(50001, MoonPhaseLevel_);
-      }
-      if (MoonPhaseType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(50002, MoonPhaseType_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -610,7 +610,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
 
       private int MoonPhaseLevel_ ;
       /**
-       * <code>uint32 _moon_phase_level = 50001;</code>
+       * <code>uint32 _moon_phase_level = 10;</code>
        * @return The moonPhaseLevel.
        */
       @java.lang.Override
@@ -618,7 +618,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
         return MoonPhaseLevel_;
       }
       /**
-       * <code>uint32 _moon_phase_level = 50001;</code>
+       * <code>uint32 _moon_phase_level = 10;</code>
        * @param value The moonPhaseLevel to set.
        * @return This builder for chaining.
        */
@@ -629,7 +629,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _moon_phase_level = 50001;</code>
+       * <code>uint32 _moon_phase_level = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearMoonPhaseLevel() {
@@ -641,7 +641,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
 
       private boolean IsActivateDamseletteFreeMoonPhase_ ;
       /**
-       * <code>bool _is_activate_damselette_free_moon_phase = 6;</code>
+       * <code>bool _is_activate_damselette_free_moon_phase = 13;</code>
        * @return The isActivateDamseletteFreeMoonPhase.
        */
       @java.lang.Override
@@ -649,7 +649,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
         return IsActivateDamseletteFreeMoonPhase_;
       }
       /**
-       * <code>bool _is_activate_damselette_free_moon_phase = 6;</code>
+       * <code>bool _is_activate_damselette_free_moon_phase = 13;</code>
        * @param value The isActivateDamseletteFreeMoonPhase to set.
        * @return This builder for chaining.
        */
@@ -660,7 +660,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool _is_activate_damselette_free_moon_phase = 6;</code>
+       * <code>bool _is_activate_damselette_free_moon_phase = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsActivateDamseletteFreeMoonPhase() {
@@ -672,7 +672,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
 
       private int MoonPhaseType_ ;
       /**
-       * <code>uint32 _moon_phase_type = 50002;</code>
+       * <code>uint32 _moon_phase_type = 2;</code>
        * @return The moonPhaseType.
        */
       @java.lang.Override
@@ -680,7 +680,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
         return MoonPhaseType_;
       }
       /**
-       * <code>uint32 _moon_phase_type = 50002;</code>
+       * <code>uint32 _moon_phase_type = 2;</code>
        * @param value The moonPhaseType to set.
        * @return This builder for chaining.
        */
@@ -691,7 +691,7 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _moon_phase_type = 50002;</code>
+       * <code>uint32 _moon_phase_type = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMoonPhaseType() {
@@ -798,14 +798,14 @@ public final class TeamMoonPhaseChangeNotifyOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037TeamMoonPhaseChangeNotify.proto\"\261\001\n\031Te" +
+      "\n\037TeamMoonPhaseChangeNotify.proto\"\255\001\n\031Te" +
       "amMoonPhaseChangeNotify\022\025\n\013LIAGEGINEPH\030\320" +
-      "\206\003 \001(\r\022\033\n\021_moon_phase_level\030\321\206\003 \001(\r\022/\n\'_" +
-      "is_activate_damselette_free_moon_phase\030\006" +
-      " \001(\010\022\032\n\020_moon_phase_type\030\322\206\003 \001(\r\022\023\n\013LHLF" +
-      "HFACGNL\030\t \001(\004B@\n\031emu.grasscutter.net.pro" +
-      "toB#TeamMoonPhaseChangeNotifyOuterClassb" +
-      "\006proto3"
+      "\206\003 \001(\r\022\031\n\021_moon_phase_level\030\n \001(\r\022/\n\'_is" +
+      "_activate_damselette_free_moon_phase\030\r \001" +
+      "(\010\022\030\n\020_moon_phase_type\030\002 \001(\r\022\023\n\013LHLFHFAC" +
+      "GNL\030\t \001(\004B@\n\031emu.grasscutter.net.protoB#" +
+      "TeamMoonPhaseChangeNotifyOuterClassb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

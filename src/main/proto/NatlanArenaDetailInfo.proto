@@ -7,5 +7,5 @@ import "DHPCNLIFCNJ.proto";
 
 message NatlanArenaDetailInfo {
 	uint32 icmhjlaaeoi = 7;
-	repeated DHPCNLIFCNJ level_info_list = 2;
+	repeated DHPCNLIFCNJ level_info_list = 15;
 }

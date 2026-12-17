@@ -19,7 +19,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 4;</code>
+     * <code>uint32 target_uid = 15;</code>
      * @return The targetUid.
      */
     int getTargetUid();
@@ -36,18 +36,18 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
     emu.grasscutter.net.proto.PlayerApplyEnterMpResultNotifyOuterClass.PlayerApplyEnterMpResultNotify.Reason getReason();
 
     /**
-     * <code>bool is_agreed = 3;</code>
+     * <code>bool is_agreed = 9;</code>
      * @return The isAgreed.
      */
     boolean getIsAgreed();
 
     /**
-     * <code>string target_nickname = 14;</code>
+     * <code>string target_nickname = 1;</code>
      * @return The targetNickname.
      */
     java.lang.String getTargetNickname();
     /**
-     * <code>string target_nickname = 14;</code>
+     * <code>string target_nickname = 1;</code>
      * @return The bytes for targetNickname.
      */
     com.google.protobuf.ByteString
@@ -100,14 +100,10 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
 
-              isAgreed_ = input.readBool();
-              break;
-            }
-            case 32: {
-
-              targetUid_ = input.readUInt32();
+              targetNickname_ = s;
               break;
             }
             case 64: {
@@ -116,10 +112,14 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
               reason_ = rawValue;
               break;
             }
-            case 114: {
-              java.lang.String s = input.readStringRequireUtf8();
+            case 72: {
 
-              targetNickname_ = s;
+              isAgreed_ = input.readBool();
+              break;
+            }
+            case 120: {
+
+              targetUid_ = input.readUInt32();
               break;
             }
             default: {
@@ -415,10 +415,10 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
       // @@protoc_insertion_point(enum_scope:PlayerApplyEnterMpResultNotify.Reason)
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 4;
+    public static final int TARGET_UID_FIELD_NUMBER = 15;
     private int targetUid_;
     /**
-     * <code>uint32 target_uid = 4;</code>
+     * <code>uint32 target_uid = 15;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -445,10 +445,10 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.PlayerApplyEnterMpResultNotifyOuterClass.PlayerApplyEnterMpResultNotify.Reason.UNRECOGNIZED : result;
     }
 
-    public static final int IS_AGREED_FIELD_NUMBER = 3;
+    public static final int IS_AGREED_FIELD_NUMBER = 9;
     private boolean isAgreed_;
     /**
-     * <code>bool is_agreed = 3;</code>
+     * <code>bool is_agreed = 9;</code>
      * @return The isAgreed.
      */
     @java.lang.Override
@@ -456,10 +456,10 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
       return isAgreed_;
     }
 
-    public static final int TARGET_NICKNAME_FIELD_NUMBER = 14;
+    public static final int TARGET_NICKNAME_FIELD_NUMBER = 1;
     private volatile java.lang.Object targetNickname_;
     /**
-     * <code>string target_nickname = 14;</code>
+     * <code>string target_nickname = 1;</code>
      * @return The targetNickname.
      */
     @java.lang.Override
@@ -476,7 +476,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
       }
     }
     /**
-     * <code>string target_nickname = 14;</code>
+     * <code>string target_nickname = 1;</code>
      * @return The bytes for targetNickname.
      */
     @java.lang.Override
@@ -508,17 +508,17 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isAgreed_ != false) {
-        output.writeBool(3, isAgreed_);
-      }
-      if (targetUid_ != 0) {
-        output.writeUInt32(4, targetUid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(targetNickname_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, targetNickname_);
       }
       if (reason_ != emu.grasscutter.net.proto.PlayerApplyEnterMpResultNotifyOuterClass.PlayerApplyEnterMpResultNotify.Reason.Reason_PLAYER_JUDGE.getNumber()) {
         output.writeEnum(8, reason_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(targetNickname_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, targetNickname_);
+      if (isAgreed_ != false) {
+        output.writeBool(9, isAgreed_);
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(15, targetUid_);
       }
       unknownFields.writeTo(output);
     }
@@ -529,20 +529,20 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (isAgreed_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isAgreed_);
-      }
-      if (targetUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, targetUid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(targetNickname_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, targetNickname_);
       }
       if (reason_ != emu.grasscutter.net.proto.PlayerApplyEnterMpResultNotifyOuterClass.PlayerApplyEnterMpResultNotify.Reason.Reason_PLAYER_JUDGE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(8, reason_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(targetNickname_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, targetNickname_);
+      if (isAgreed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isAgreed_);
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, targetUid_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -849,7 +849,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 4;</code>
+       * <code>uint32 target_uid = 15;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -857,7 +857,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 4;</code>
+       * <code>uint32 target_uid = 15;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -868,7 +868,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 target_uid = 4;</code>
+       * <code>uint32 target_uid = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -934,7 +934,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
 
       private boolean isAgreed_ ;
       /**
-       * <code>bool is_agreed = 3;</code>
+       * <code>bool is_agreed = 9;</code>
        * @return The isAgreed.
        */
       @java.lang.Override
@@ -942,7 +942,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         return isAgreed_;
       }
       /**
-       * <code>bool is_agreed = 3;</code>
+       * <code>bool is_agreed = 9;</code>
        * @param value The isAgreed to set.
        * @return This builder for chaining.
        */
@@ -953,7 +953,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool is_agreed = 3;</code>
+       * <code>bool is_agreed = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAgreed() {
@@ -965,7 +965,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
 
       private java.lang.Object targetNickname_ = "";
       /**
-       * <code>string target_nickname = 14;</code>
+       * <code>string target_nickname = 1;</code>
        * @return The targetNickname.
        */
       public java.lang.String getTargetNickname() {
@@ -981,7 +981,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         }
       }
       /**
-       * <code>string target_nickname = 14;</code>
+       * <code>string target_nickname = 1;</code>
        * @return The bytes for targetNickname.
        */
       public com.google.protobuf.ByteString
@@ -998,7 +998,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         }
       }
       /**
-       * <code>string target_nickname = 14;</code>
+       * <code>string target_nickname = 1;</code>
        * @param value The targetNickname to set.
        * @return This builder for chaining.
        */
@@ -1013,7 +1013,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         return this;
       }
       /**
-       * <code>string target_nickname = 14;</code>
+       * <code>string target_nickname = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetNickname() {
@@ -1023,7 +1023,7 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
         return this;
       }
       /**
-       * <code>string target_nickname = 14;</code>
+       * <code>string target_nickname = 1;</code>
        * @param value The bytes for targetNickname to set.
        * @return This builder for chaining.
        */
@@ -1107,9 +1107,9 @@ public final class PlayerApplyEnterMpResultNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n$PlayerApplyEnterMpResultNotify.proto\"\225" +
       "\006\n\036PlayerApplyEnterMpResultNotify\022\022\n\ntar" +
-      "get_uid\030\004 \001(\r\0226\n\006reason\030\010 \001(\0162&.PlayerAp" +
+      "get_uid\030\017 \001(\r\0226\n\006reason\030\010 \001(\0162&.PlayerAp" +
       "plyEnterMpResultNotify.Reason\022\021\n\tis_agre" +
-      "ed\030\003 \001(\010\022\027\n\017target_nickname\030\016 \001(\t\"\372\004\n\006Re" +
+      "ed\030\t \001(\010\022\027\n\017target_nickname\030\001 \001(\t\"\372\004\n\006Re" +
       "ason\022\027\n\023Reason_PLAYER_JUDGE\020\000\022\035\n\031Reason_" +
       "SCENE_CANNOT_ENTER\020\001\022!\n\035Reason_PLAYER_CA" +
       "NNOT_ENTER_MP\020\002\022\027\n\023Reason_SYSTEM_JUDGE\020\003" +

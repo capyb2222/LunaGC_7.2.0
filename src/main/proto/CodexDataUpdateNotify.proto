@@ -6,8 +6,8 @@ option java_outer_classname = "CodexDataUpdateNotifyOuterClass";
 import "CodexType.proto";
 
 message CodexDataUpdateNotify {
-	CodexType type = 9;
-	bool OBEHJKBNDJG = 20000;
-	uint32 weapon_max_promote_level = 6;
-	uint32 id = 10;
+	CodexType type = 6;
+	bool OBEHJKBNDJG = 9;
+	uint32 weapon_max_promote_level = 4;
+	uint32 id = 5;
 }

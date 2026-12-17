@@ -19,19 +19,19 @@ public final class ClientCollectorDataOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 max_points = 2;</code>
+     * <code>uint32 max_points = 8;</code>
      * @return The maxPoints.
      */
     int getMaxPoints();
 
     /**
-     * <code>uint32 material_id = 7;</code>
+     * <code>uint32 material_id = 6;</code>
      * @return The materialId.
      */
     int getMaterialId();
 
     /**
-     * <code>uint32 curr_points = 4;</code>
+     * <code>uint32 curr_points = 12;</code>
      * @return The currPoints.
      */
     int getCurrPoints();
@@ -81,19 +81,19 @@ public final class ClientCollectorDataOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
+            case 48: {
+
+              materialId_ = input.readUInt32();
+              break;
+            }
+            case 64: {
 
               maxPoints_ = input.readUInt32();
               break;
             }
-            case 32: {
+            case 96: {
 
               currPoints_ = input.readUInt32();
-              break;
-            }
-            case 56: {
-
-              materialId_ = input.readUInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class ClientCollectorDataOuterClass {
               emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder.class);
     }
 
-    public static final int MAX_POINTS_FIELD_NUMBER = 2;
+    public static final int MAX_POINTS_FIELD_NUMBER = 8;
     private int maxPoints_;
     /**
-     * <code>uint32 max_points = 2;</code>
+     * <code>uint32 max_points = 8;</code>
      * @return The maxPoints.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class ClientCollectorDataOuterClass {
       return maxPoints_;
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 7;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 6;
     private int materialId_;
     /**
-     * <code>uint32 material_id = 7;</code>
+     * <code>uint32 material_id = 6;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class ClientCollectorDataOuterClass {
       return materialId_;
     }
 
-    public static final int CURR_POINTS_FIELD_NUMBER = 4;
+    public static final int CURR_POINTS_FIELD_NUMBER = 12;
     private int currPoints_;
     /**
-     * <code>uint32 curr_points = 4;</code>
+     * <code>uint32 curr_points = 12;</code>
      * @return The currPoints.
      */
     @java.lang.Override
@@ -175,14 +175,14 @@ public final class ClientCollectorDataOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (materialId_ != 0) {
+        output.writeUInt32(6, materialId_);
+      }
       if (maxPoints_ != 0) {
-        output.writeUInt32(2, maxPoints_);
+        output.writeUInt32(8, maxPoints_);
       }
       if (currPoints_ != 0) {
-        output.writeUInt32(4, currPoints_);
-      }
-      if (materialId_ != 0) {
-        output.writeUInt32(7, materialId_);
+        output.writeUInt32(12, currPoints_);
       }
       unknownFields.writeTo(output);
     }
@@ -193,17 +193,17 @@ public final class ClientCollectorDataOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (materialId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, materialId_);
+      }
       if (maxPoints_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, maxPoints_);
+          .computeUInt32Size(8, maxPoints_);
       }
       if (currPoints_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, currPoints_);
-      }
-      if (materialId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, materialId_);
+          .computeUInt32Size(12, currPoints_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -499,7 +499,7 @@ public final class ClientCollectorDataOuterClass {
 
       private int maxPoints_ ;
       /**
-       * <code>uint32 max_points = 2;</code>
+       * <code>uint32 max_points = 8;</code>
        * @return The maxPoints.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class ClientCollectorDataOuterClass {
         return maxPoints_;
       }
       /**
-       * <code>uint32 max_points = 2;</code>
+       * <code>uint32 max_points = 8;</code>
        * @param value The maxPoints to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class ClientCollectorDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 max_points = 2;</code>
+       * <code>uint32 max_points = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxPoints() {
@@ -530,7 +530,7 @@ public final class ClientCollectorDataOuterClass {
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 7;</code>
+       * <code>uint32 material_id = 6;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class ClientCollectorDataOuterClass {
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 7;</code>
+       * <code>uint32 material_id = 6;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class ClientCollectorDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 material_id = 7;</code>
+       * <code>uint32 material_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -561,7 +561,7 @@ public final class ClientCollectorDataOuterClass {
 
       private int currPoints_ ;
       /**
-       * <code>uint32 curr_points = 4;</code>
+       * <code>uint32 curr_points = 12;</code>
        * @return The currPoints.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class ClientCollectorDataOuterClass {
         return currPoints_;
       }
       /**
-       * <code>uint32 curr_points = 4;</code>
+       * <code>uint32 curr_points = 12;</code>
        * @param value The currPoints to set.
        * @return This builder for chaining.
        */
@@ -580,7 +580,7 @@ public final class ClientCollectorDataOuterClass {
         return this;
       }
       /**
-       * <code>uint32 curr_points = 4;</code>
+       * <code>uint32 curr_points = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurrPoints() {
@@ -657,8 +657,8 @@ public final class ClientCollectorDataOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\031ClientCollectorData.proto\"S\n\023ClientCol" +
-      "lectorData\022\022\n\nmax_points\030\002 \001(\r\022\023\n\013materi" +
-      "al_id\030\007 \001(\r\022\023\n\013curr_points\030\004 \001(\rB:\n\031emu." +
+      "lectorData\022\022\n\nmax_points\030\010 \001(\r\022\023\n\013materi" +
+      "al_id\030\006 \001(\r\022\023\n\013curr_points\030\014 \001(\rB:\n\031emu." +
       "grasscutter.net.protoB\035ClientCollectorDa" +
       "taOuterClassb\006proto3"
     };

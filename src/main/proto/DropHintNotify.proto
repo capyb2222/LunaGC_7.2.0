@@ -6,9 +6,9 @@ option java_outer_classname = "DropHintNotifyOuterClass";
 import "Vector.proto";
 
 message DropHintNotify {
-	repeated uint32 item_id_list = 5;
+	repeated uint32 item_id_list = 7;
 	bool AJDBEGMCGKD = 15;
-	Vector position = 7;
-	Vector rotation = 12;
-	uint32 entity_id = 14;
+	Vector position = 12;
+	Vector rotation = 11;
+	uint32 entity_id = 2;
 }

@@ -19,25 +19,25 @@ public final class NpcTalkRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cur_talk_id = 9;</code>
+     * <code>uint32 cur_talk_id = 5;</code>
      * @return The curTalkId.
      */
     int getCurTalkId();
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 npc_entity_id = 14;</code>
+     * <code>uint32 npc_entity_id = 11;</code>
      * @return The npcEntityId.
      */
     int getNpcEntityId();
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -87,22 +87,22 @@ public final class NpcTalkRspOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
-
-              entityId_ = input.readUInt32();
-              break;
-            }
-            case 72: {
-
-              curTalkId_ = input.readUInt32();
-              break;
-            }
-            case 80: {
+            case 8: {
 
               retcode_ = input.readInt32();
               break;
             }
-            case 112: {
+            case 40: {
+
+              curTalkId_ = input.readUInt32();
+              break;
+            }
+            case 48: {
+
+              entityId_ = input.readUInt32();
+              break;
+            }
+            case 88: {
 
               npcEntityId_ = input.readUInt32();
               break;
@@ -139,10 +139,10 @@ public final class NpcTalkRspOuterClass {
               emu.grasscutter.net.proto.NpcTalkRspOuterClass.NpcTalkRsp.class, emu.grasscutter.net.proto.NpcTalkRspOuterClass.NpcTalkRsp.Builder.class);
     }
 
-    public static final int CUR_TALK_ID_FIELD_NUMBER = 9;
+    public static final int CUR_TALK_ID_FIELD_NUMBER = 5;
     private int curTalkId_;
     /**
-     * <code>uint32 cur_talk_id = 9;</code>
+     * <code>uint32 cur_talk_id = 5;</code>
      * @return The curTalkId.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class NpcTalkRspOuterClass {
       return curTalkId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class NpcTalkRspOuterClass {
       return retcode_;
     }
 
-    public static final int NPC_ENTITY_ID_FIELD_NUMBER = 14;
+    public static final int NPC_ENTITY_ID_FIELD_NUMBER = 11;
     private int npcEntityId_;
     /**
-     * <code>uint32 npc_entity_id = 14;</code>
+     * <code>uint32 npc_entity_id = 11;</code>
      * @return The npcEntityId.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class NpcTalkRspOuterClass {
       return npcEntityId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 6;
     private int entityId_;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -197,17 +197,17 @@ public final class NpcTalkRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
+      if (retcode_ != 0) {
+        output.writeInt32(1, retcode_);
       }
       if (curTalkId_ != 0) {
-        output.writeUInt32(9, curTalkId_);
+        output.writeUInt32(5, curTalkId_);
       }
-      if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+      if (entityId_ != 0) {
+        output.writeUInt32(6, entityId_);
       }
       if (npcEntityId_ != 0) {
-        output.writeUInt32(14, npcEntityId_);
+        output.writeUInt32(11, npcEntityId_);
       }
       unknownFields.writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class NpcTalkRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (entityId_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
+          .computeInt32Size(1, retcode_);
       }
       if (curTalkId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, curTalkId_);
+          .computeUInt32Size(5, curTalkId_);
       }
-      if (retcode_ != 0) {
+      if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
+          .computeUInt32Size(6, entityId_);
       }
       if (npcEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, npcEntityId_);
+          .computeUInt32Size(11, npcEntityId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -538,7 +538,7 @@ public final class NpcTalkRspOuterClass {
 
       private int curTalkId_ ;
       /**
-       * <code>uint32 cur_talk_id = 9;</code>
+       * <code>uint32 cur_talk_id = 5;</code>
        * @return The curTalkId.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class NpcTalkRspOuterClass {
         return curTalkId_;
       }
       /**
-       * <code>uint32 cur_talk_id = 9;</code>
+       * <code>uint32 cur_talk_id = 5;</code>
        * @param value The curTalkId to set.
        * @return This builder for chaining.
        */
@@ -557,7 +557,7 @@ public final class NpcTalkRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 cur_talk_id = 9;</code>
+       * <code>uint32 cur_talk_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurTalkId() {
@@ -569,7 +569,7 @@ public final class NpcTalkRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -577,7 +577,7 @@ public final class NpcTalkRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -588,7 +588,7 @@ public final class NpcTalkRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -600,7 +600,7 @@ public final class NpcTalkRspOuterClass {
 
       private int npcEntityId_ ;
       /**
-       * <code>uint32 npc_entity_id = 14;</code>
+       * <code>uint32 npc_entity_id = 11;</code>
        * @return The npcEntityId.
        */
       @java.lang.Override
@@ -608,7 +608,7 @@ public final class NpcTalkRspOuterClass {
         return npcEntityId_;
       }
       /**
-       * <code>uint32 npc_entity_id = 14;</code>
+       * <code>uint32 npc_entity_id = 11;</code>
        * @param value The npcEntityId to set.
        * @return This builder for chaining.
        */
@@ -619,7 +619,7 @@ public final class NpcTalkRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 npc_entity_id = 14;</code>
+       * <code>uint32 npc_entity_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearNpcEntityId() {
@@ -631,7 +631,7 @@ public final class NpcTalkRspOuterClass {
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -639,7 +639,7 @@ public final class NpcTalkRspOuterClass {
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -650,7 +650,7 @@ public final class NpcTalkRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -727,8 +727,8 @@ public final class NpcTalkRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\020NpcTalkRsp.proto\"\\\n\nNpcTalkRsp\022\023\n\013cur_" +
-      "talk_id\030\t \001(\r\022\017\n\007retcode\030\n \001(\005\022\025\n\rnpc_en" +
-      "tity_id\030\016 \001(\r\022\021\n\tentity_id\030\005 \001(\rB1\n\031emu." +
+      "talk_id\030\005 \001(\r\022\017\n\007retcode\030\001 \001(\005\022\025\n\rnpc_en" +
+      "tity_id\030\013 \001(\r\022\021\n\tentity_id\030\006 \001(\rB1\n\031emu." +
       "grasscutter.net.protoB\024NpcTalkRspOuterCl" +
       "assb\006proto3"
     };

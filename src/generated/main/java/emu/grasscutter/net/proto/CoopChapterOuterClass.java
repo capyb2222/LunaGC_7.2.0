@@ -70,30 +70,30 @@ public final class CoopChapterOuterClass {
     int getODECGJCJBAB(int index);
 
     /**
-     * <code>uint32 total_end_count = 15;</code>
+     * <code>uint32 total_end_count = 3;</code>
      * @return The totalEndCount.
      */
     int getTotalEndCount();
 
     /**
-     * <code>.CoopChapter.State state = 2;</code>
+     * <code>.CoopChapter.State state = 6;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.CoopChapter.State state = 2;</code>
+     * <code>.CoopChapter.State state = 6;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State getState();
 
     /**
-     * <code>uint32 finished_end_count = 8;</code>
+     * <code>uint32 finished_end_count = 11;</code>
      * @return The finishedEndCount.
      */
     int getFinishedEndCount();
 
     /**
-     * <code>uint32 id = 6;</code>
+     * <code>uint32 id = 15;</code>
      * @return The id.
      */
     int getId();
@@ -116,17 +116,17 @@ public final class CoopChapterOuterClass {
     int getJKAGGEGDKOH(int index);
 
     /**
-     * <code>repeated uint32 lock_reason_list = 20002;</code>
+     * <code>repeated uint32 lock_reason_list = 12;</code>
      * @return A list containing the lockReasonList.
      */
     java.util.List<java.lang.Integer> getLockReasonListList();
     /**
-     * <code>repeated uint32 lock_reason_list = 20002;</code>
+     * <code>repeated uint32 lock_reason_list = 12;</code>
      * @return The count of lockReasonList.
      */
     int getLockReasonListCount();
     /**
-     * <code>repeated uint32 lock_reason_list = 20002;</code>
+     * <code>repeated uint32 lock_reason_list = 12;</code>
      * @param index The index of the element to return.
      * @return The lockReasonList at the given index.
      */
@@ -157,49 +157,49 @@ public final class CoopChapterOuterClass {
         int index);
 
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> 
         getCoopCgListList();
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg getCoopCgList(int index);
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     int getCoopCgListCount();
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CoopCgOuterClass.CoopCgOrBuilder> 
         getCoopCgListOrBuilderList();
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     emu.grasscutter.net.proto.CoopCgOuterClass.CoopCgOrBuilder getCoopCgListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> 
         getCoopRewardListList();
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward getCoopRewardList(int index);
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     int getCoopRewardListCount();
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CoopRewardOuterClass.CoopRewardOrBuilder> 
         getCoopRewardListOrBuilderList();
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     emu.grasscutter.net.proto.CoopRewardOuterClass.CoopRewardOrBuilder getCoopRewardListOrBuilder(
         int index);
@@ -257,10 +257,9 @@ public final class CoopChapterOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-              int rawValue = input.readEnum();
+            case 24: {
 
-              state_ = rawValue;
+              totalEndCount_ = input.readUInt32();
               break;
             }
             case 34: {
@@ -273,11 +272,21 @@ public final class CoopChapterOuterClass {
               break;
             }
             case 48: {
+              int rawValue = input.readEnum();
 
-              id_ = input.readUInt32();
+              state_ = rawValue;
               break;
             }
             case 58: {
+              if (!((mutable_bitField0_ & 0x00000040) != 0)) {
+                coopRewardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward>();
+                mutable_bitField0_ |= 0x00000040;
+              }
+              coopRewardList_.add(
+                  input.readMessage(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.parser(), extensionRegistry));
+              break;
+            }
+            case 82: {
               if (!((mutable_bitField0_ & 0x00000020) != 0)) {
                 coopCgList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg>();
                 mutable_bitField0_ |= 0x00000020;
@@ -286,18 +295,30 @@ public final class CoopChapterOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.parser(), extensionRegistry));
               break;
             }
-            case 64: {
+            case 88: {
 
               finishedEndCount_ = input.readUInt32();
               break;
             }
-            case 74: {
-              if (!((mutable_bitField0_ & 0x00000040) != 0)) {
-                coopRewardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward>();
-                mutable_bitField0_ |= 0x00000040;
+            case 96: {
+              if (!((mutable_bitField0_ & 0x00000008) != 0)) {
+                lockReasonList_ = newIntList();
+                mutable_bitField0_ |= 0x00000008;
               }
-              coopRewardList_.add(
-                  input.readMessage(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.parser(), extensionRegistry));
+              lockReasonList_.addInt(input.readUInt32());
+              break;
+            }
+            case 98: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000008) != 0) && input.getBytesUntilLimit() > 0) {
+                lockReasonList_ = newIntList();
+                mutable_bitField0_ |= 0x00000008;
+              }
+              while (input.getBytesUntilLimit() > 0) {
+                lockReasonList_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
               break;
             }
             case 106: {
@@ -315,7 +336,7 @@ public final class CoopChapterOuterClass {
             }
             case 120: {
 
-              totalEndCount_ = input.readUInt32();
+              id_ = input.readUInt32();
               break;
             }
             case 160000: {
@@ -360,27 +381,6 @@ public final class CoopChapterOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 160016: {
-              if (!((mutable_bitField0_ & 0x00000008) != 0)) {
-                lockReasonList_ = newIntList();
-                mutable_bitField0_ |= 0x00000008;
-              }
-              lockReasonList_.addInt(input.readUInt32());
-              break;
-            }
-            case 160018: {
-              int length = input.readRawVarint32();
-              int limit = input.pushLimit(length);
-              if (!((mutable_bitField0_ & 0x00000008) != 0) && input.getBytesUntilLimit() > 0) {
-                lockReasonList_ = newIntList();
-                mutable_bitField0_ |= 0x00000008;
-              }
-              while (input.getBytesUntilLimit() > 0) {
-                lockReasonList_.addInt(input.readUInt32());
-              }
-              input.popLimit(limit);
-              break;
-            }
             default: {
               if (!parseUnknownField(
                   input, unknownFields, extensionRegistry, tag)) {
@@ -399,20 +399,20 @@ public final class CoopChapterOuterClass {
         if (((mutable_bitField0_ & 0x00000010) != 0)) {
           coopPointList_ = java.util.Collections.unmodifiableList(coopPointList_);
         }
+        if (((mutable_bitField0_ & 0x00000040) != 0)) {
+          coopRewardList_ = java.util.Collections.unmodifiableList(coopRewardList_);
+        }
         if (((mutable_bitField0_ & 0x00000020) != 0)) {
           coopCgList_ = java.util.Collections.unmodifiableList(coopCgList_);
         }
-        if (((mutable_bitField0_ & 0x00000040) != 0)) {
-          coopRewardList_ = java.util.Collections.unmodifiableList(coopRewardList_);
+        if (((mutable_bitField0_ & 0x00000008) != 0)) {
+          lockReasonList_.makeImmutable(); // C
         }
         if (((mutable_bitField0_ & 0x00000002) != 0)) {
           oDECGJCJBAB_.makeImmutable(); // C
         }
         if (((mutable_bitField0_ & 0x00000004) != 0)) {
           jKAGGEGDKOH_.makeImmutable(); // C
-        }
-        if (((mutable_bitField0_ & 0x00000008) != 0)) {
-          lockReasonList_.makeImmutable(); // C
         }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
@@ -678,10 +678,10 @@ public final class CoopChapterOuterClass {
     }
     private int oDECGJCJBABMemoizedSerializedSize = -1;
 
-    public static final int TOTAL_END_COUNT_FIELD_NUMBER = 15;
+    public static final int TOTAL_END_COUNT_FIELD_NUMBER = 3;
     private int totalEndCount_;
     /**
-     * <code>uint32 total_end_count = 15;</code>
+     * <code>uint32 total_end_count = 3;</code>
      * @return The totalEndCount.
      */
     @java.lang.Override
@@ -689,17 +689,17 @@ public final class CoopChapterOuterClass {
       return totalEndCount_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 2;
+    public static final int STATE_FIELD_NUMBER = 6;
     private int state_;
     /**
-     * <code>.CoopChapter.State state = 2;</code>
+     * <code>.CoopChapter.State state = 6;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.CoopChapter.State state = 2;</code>
+     * <code>.CoopChapter.State state = 6;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State getState() {
@@ -708,10 +708,10 @@ public final class CoopChapterOuterClass {
       return result == null ? emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State.UNRECOGNIZED : result;
     }
 
-    public static final int FINISHED_END_COUNT_FIELD_NUMBER = 8;
+    public static final int FINISHED_END_COUNT_FIELD_NUMBER = 11;
     private int finishedEndCount_;
     /**
-     * <code>uint32 finished_end_count = 8;</code>
+     * <code>uint32 finished_end_count = 11;</code>
      * @return The finishedEndCount.
      */
     @java.lang.Override
@@ -719,10 +719,10 @@ public final class CoopChapterOuterClass {
       return finishedEndCount_;
     }
 
-    public static final int ID_FIELD_NUMBER = 6;
+    public static final int ID_FIELD_NUMBER = 15;
     private int id_;
     /**
-     * <code>uint32 id = 6;</code>
+     * <code>uint32 id = 15;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -758,10 +758,10 @@ public final class CoopChapterOuterClass {
     }
     private int jKAGGEGDKOHMemoizedSerializedSize = -1;
 
-    public static final int LOCK_REASON_LIST_FIELD_NUMBER = 20002;
+    public static final int LOCK_REASON_LIST_FIELD_NUMBER = 12;
     private com.google.protobuf.Internal.IntList lockReasonList_;
     /**
-     * <code>repeated uint32 lock_reason_list = 20002;</code>
+     * <code>repeated uint32 lock_reason_list = 12;</code>
      * @return A list containing the lockReasonList.
      */
     @java.lang.Override
@@ -770,14 +770,14 @@ public final class CoopChapterOuterClass {
       return lockReasonList_;
     }
     /**
-     * <code>repeated uint32 lock_reason_list = 20002;</code>
+     * <code>repeated uint32 lock_reason_list = 12;</code>
      * @return The count of lockReasonList.
      */
     public int getLockReasonListCount() {
       return lockReasonList_.size();
     }
     /**
-     * <code>repeated uint32 lock_reason_list = 20002;</code>
+     * <code>repeated uint32 lock_reason_list = 12;</code>
      * @param index The index of the element to return.
      * @return The lockReasonList at the given index.
      */
@@ -826,17 +826,17 @@ public final class CoopChapterOuterClass {
       return coopPointList_.get(index);
     }
 
-    public static final int COOP_CG_LIST_FIELD_NUMBER = 7;
+    public static final int COOP_CG_LIST_FIELD_NUMBER = 10;
     private java.util.List<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> coopCgList_;
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> getCoopCgListList() {
       return coopCgList_;
     }
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CoopCgOuterClass.CoopCgOrBuilder> 
@@ -844,21 +844,21 @@ public final class CoopChapterOuterClass {
       return coopCgList_;
     }
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     @java.lang.Override
     public int getCoopCgListCount() {
       return coopCgList_.size();
     }
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg getCoopCgList(int index) {
       return coopCgList_.get(index);
     }
     /**
-     * <code>repeated .CoopCg coop_cg_list = 7;</code>
+     * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CoopCgOuterClass.CoopCgOrBuilder getCoopCgListOrBuilder(
@@ -866,17 +866,17 @@ public final class CoopChapterOuterClass {
       return coopCgList_.get(index);
     }
 
-    public static final int COOP_REWARD_LIST_FIELD_NUMBER = 9;
+    public static final int COOP_REWARD_LIST_FIELD_NUMBER = 7;
     private java.util.List<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> coopRewardList_;
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> getCoopRewardListList() {
       return coopRewardList_;
     }
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CoopRewardOuterClass.CoopRewardOrBuilder> 
@@ -884,21 +884,21 @@ public final class CoopChapterOuterClass {
       return coopRewardList_;
     }
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     @java.lang.Override
     public int getCoopRewardListCount() {
       return coopRewardList_.size();
     }
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward getCoopRewardList(int index) {
       return coopRewardList_.get(index);
     }
     /**
-     * <code>repeated .CoopReward coop_reward_list = 9;</code>
+     * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopRewardOrBuilder getCoopRewardListOrBuilder(
@@ -921,23 +921,30 @@ public final class CoopChapterOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (state_ != emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State.STATE_CLOSE.getNumber()) {
-        output.writeEnum(2, state_);
+      if (totalEndCount_ != 0) {
+        output.writeUInt32(3, totalEndCount_);
       }
       for (int i = 0; i < coopPointList_.size(); i++) {
         output.writeMessage(4, coopPointList_.get(i));
       }
-      if (id_ != 0) {
-        output.writeUInt32(6, id_);
-      }
-      for (int i = 0; i < coopCgList_.size(); i++) {
-        output.writeMessage(7, coopCgList_.get(i));
-      }
-      if (finishedEndCount_ != 0) {
-        output.writeUInt32(8, finishedEndCount_);
+      if (state_ != emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State.STATE_CLOSE.getNumber()) {
+        output.writeEnum(6, state_);
       }
       for (int i = 0; i < coopRewardList_.size(); i++) {
-        output.writeMessage(9, coopRewardList_.get(i));
+        output.writeMessage(7, coopRewardList_.get(i));
+      }
+      for (int i = 0; i < coopCgList_.size(); i++) {
+        output.writeMessage(10, coopCgList_.get(i));
+      }
+      if (finishedEndCount_ != 0) {
+        output.writeUInt32(11, finishedEndCount_);
+      }
+      if (getLockReasonListList().size() > 0) {
+        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(lockReasonListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < lockReasonList_.size(); i++) {
+        output.writeUInt32NoTag(lockReasonList_.getInt(i));
       }
       com.google.protobuf.GeneratedMessageV3
         .serializeIntegerMapTo(
@@ -945,8 +952,8 @@ public final class CoopChapterOuterClass {
           internalGetSeenEndingMap(),
           SeenEndingMapDefaultEntryHolder.defaultEntry,
           13);
-      if (totalEndCount_ != 0) {
-        output.writeUInt32(15, totalEndCount_);
+      if (id_ != 0) {
+        output.writeUInt32(15, id_);
       }
       if (getODECGJCJBABList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -962,13 +969,6 @@ public final class CoopChapterOuterClass {
       for (int i = 0; i < jKAGGEGDKOH_.size(); i++) {
         output.writeUInt32NoTag(jKAGGEGDKOH_.getInt(i));
       }
-      if (getLockReasonListList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(lockReasonListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < lockReasonList_.size(); i++) {
-        output.writeUInt32NoTag(lockReasonList_.getInt(i));
-      }
       unknownFields.writeTo(output);
     }
 
@@ -978,29 +978,43 @@ public final class CoopChapterOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (state_ != emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State.STATE_CLOSE.getNumber()) {
+      if (totalEndCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, state_);
+          .computeUInt32Size(3, totalEndCount_);
       }
       for (int i = 0; i < coopPointList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, coopPointList_.get(i));
       }
-      if (id_ != 0) {
+      if (state_ != emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State.STATE_CLOSE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, id_);
-      }
-      for (int i = 0; i < coopCgList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, coopCgList_.get(i));
-      }
-      if (finishedEndCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, finishedEndCount_);
+          .computeEnumSize(6, state_);
       }
       for (int i = 0; i < coopRewardList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, coopRewardList_.get(i));
+          .computeMessageSize(7, coopRewardList_.get(i));
+      }
+      for (int i = 0; i < coopCgList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, coopCgList_.get(i));
+      }
+      if (finishedEndCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, finishedEndCount_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < lockReasonList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(lockReasonList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getLockReasonListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        lockReasonListMemoizedSerializedSize = dataSize;
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetSeenEndingMap().getMap().entrySet()) {
@@ -1012,9 +1026,9 @@ public final class CoopChapterOuterClass {
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(13, seenEndingMap__);
       }
-      if (totalEndCount_ != 0) {
+      if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, totalEndCount_);
+          .computeUInt32Size(15, id_);
       }
       {
         int dataSize = 0;
@@ -1043,20 +1057,6 @@ public final class CoopChapterOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         jKAGGEGDKOHMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < lockReasonList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lockReasonList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getLockReasonListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        lockReasonListMemoizedSerializedSize = dataSize;
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -1816,7 +1816,7 @@ public final class CoopChapterOuterClass {
 
       private int totalEndCount_ ;
       /**
-       * <code>uint32 total_end_count = 15;</code>
+       * <code>uint32 total_end_count = 3;</code>
        * @return The totalEndCount.
        */
       @java.lang.Override
@@ -1824,7 +1824,7 @@ public final class CoopChapterOuterClass {
         return totalEndCount_;
       }
       /**
-       * <code>uint32 total_end_count = 15;</code>
+       * <code>uint32 total_end_count = 3;</code>
        * @param value The totalEndCount to set.
        * @return This builder for chaining.
        */
@@ -1835,7 +1835,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>uint32 total_end_count = 15;</code>
+       * <code>uint32 total_end_count = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalEndCount() {
@@ -1847,14 +1847,14 @@ public final class CoopChapterOuterClass {
 
       private int state_ = 0;
       /**
-       * <code>.CoopChapter.State state = 2;</code>
+       * <code>.CoopChapter.State state = 6;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.CoopChapter.State state = 2;</code>
+       * <code>.CoopChapter.State state = 6;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -1865,7 +1865,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>.CoopChapter.State state = 2;</code>
+       * <code>.CoopChapter.State state = 6;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -1875,7 +1875,7 @@ public final class CoopChapterOuterClass {
         return result == null ? emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.State.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CoopChapter.State state = 2;</code>
+       * <code>.CoopChapter.State state = 6;</code>
        * @param value The state to set.
        * @return This builder for chaining.
        */
@@ -1889,7 +1889,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>.CoopChapter.State state = 2;</code>
+       * <code>.CoopChapter.State state = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -1901,7 +1901,7 @@ public final class CoopChapterOuterClass {
 
       private int finishedEndCount_ ;
       /**
-       * <code>uint32 finished_end_count = 8;</code>
+       * <code>uint32 finished_end_count = 11;</code>
        * @return The finishedEndCount.
        */
       @java.lang.Override
@@ -1909,7 +1909,7 @@ public final class CoopChapterOuterClass {
         return finishedEndCount_;
       }
       /**
-       * <code>uint32 finished_end_count = 8;</code>
+       * <code>uint32 finished_end_count = 11;</code>
        * @param value The finishedEndCount to set.
        * @return This builder for chaining.
        */
@@ -1920,7 +1920,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>uint32 finished_end_count = 8;</code>
+       * <code>uint32 finished_end_count = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishedEndCount() {
@@ -1932,7 +1932,7 @@ public final class CoopChapterOuterClass {
 
       private int id_ ;
       /**
-       * <code>uint32 id = 6;</code>
+       * <code>uint32 id = 15;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -1940,7 +1940,7 @@ public final class CoopChapterOuterClass {
         return id_;
       }
       /**
-       * <code>uint32 id = 6;</code>
+       * <code>uint32 id = 15;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -1951,7 +1951,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>uint32 id = 6;</code>
+       * <code>uint32 id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -2048,7 +2048,7 @@ public final class CoopChapterOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 lock_reason_list = 20002;</code>
+       * <code>repeated uint32 lock_reason_list = 12;</code>
        * @return A list containing the lockReasonList.
        */
       public java.util.List<java.lang.Integer>
@@ -2057,14 +2057,14 @@ public final class CoopChapterOuterClass {
                  java.util.Collections.unmodifiableList(lockReasonList_) : lockReasonList_;
       }
       /**
-       * <code>repeated uint32 lock_reason_list = 20002;</code>
+       * <code>repeated uint32 lock_reason_list = 12;</code>
        * @return The count of lockReasonList.
        */
       public int getLockReasonListCount() {
         return lockReasonList_.size();
       }
       /**
-       * <code>repeated uint32 lock_reason_list = 20002;</code>
+       * <code>repeated uint32 lock_reason_list = 12;</code>
        * @param index The index of the element to return.
        * @return The lockReasonList at the given index.
        */
@@ -2072,7 +2072,7 @@ public final class CoopChapterOuterClass {
         return lockReasonList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 lock_reason_list = 20002;</code>
+       * <code>repeated uint32 lock_reason_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The lockReasonList to set.
        * @return This builder for chaining.
@@ -2085,7 +2085,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 lock_reason_list = 20002;</code>
+       * <code>repeated uint32 lock_reason_list = 12;</code>
        * @param value The lockReasonList to add.
        * @return This builder for chaining.
        */
@@ -2096,7 +2096,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 lock_reason_list = 20002;</code>
+       * <code>repeated uint32 lock_reason_list = 12;</code>
        * @param values The lockReasonList to add.
        * @return This builder for chaining.
        */
@@ -2109,7 +2109,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 lock_reason_list = 20002;</code>
+       * <code>repeated uint32 lock_reason_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLockReasonList() {
@@ -2372,7 +2372,7 @@ public final class CoopChapterOuterClass {
           emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg, emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder, emu.grasscutter.net.proto.CoopCgOuterClass.CoopCgOrBuilder> coopCgListBuilder_;
 
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> getCoopCgListList() {
         if (coopCgListBuilder_ == null) {
@@ -2382,7 +2382,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public int getCoopCgListCount() {
         if (coopCgListBuilder_ == null) {
@@ -2392,7 +2392,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg getCoopCgList(int index) {
         if (coopCgListBuilder_ == null) {
@@ -2402,7 +2402,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder setCoopCgList(
           int index, emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg value) {
@@ -2419,7 +2419,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder setCoopCgList(
           int index, emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder builderForValue) {
@@ -2433,7 +2433,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder addCoopCgList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg value) {
         if (coopCgListBuilder_ == null) {
@@ -2449,7 +2449,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder addCoopCgList(
           int index, emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg value) {
@@ -2466,7 +2466,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder addCoopCgList(
           emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder builderForValue) {
@@ -2480,7 +2480,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder addCoopCgList(
           int index, emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder builderForValue) {
@@ -2494,7 +2494,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder addAllCoopCgList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> values) {
@@ -2509,7 +2509,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder clearCoopCgList() {
         if (coopCgListBuilder_ == null) {
@@ -2522,7 +2522,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public Builder removeCoopCgList(int index) {
         if (coopCgListBuilder_ == null) {
@@ -2535,14 +2535,14 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder getCoopCgListBuilder(
           int index) {
         return getCoopCgListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public emu.grasscutter.net.proto.CoopCgOuterClass.CoopCgOrBuilder getCoopCgListOrBuilder(
           int index) {
@@ -2552,7 +2552,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CoopCgOuterClass.CoopCgOrBuilder> 
            getCoopCgListOrBuilderList() {
@@ -2563,14 +2563,14 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder addCoopCgListBuilder() {
         return getCoopCgListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.getDefaultInstance());
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder addCoopCgListBuilder(
           int index) {
@@ -2578,7 +2578,7 @@ public final class CoopChapterOuterClass {
             index, emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.getDefaultInstance());
       }
       /**
-       * <code>repeated .CoopCg coop_cg_list = 7;</code>
+       * <code>repeated .CoopCg coop_cg_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.Builder> 
            getCoopCgListBuilderList() {
@@ -2612,7 +2612,7 @@ public final class CoopChapterOuterClass {
           emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward, emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder, emu.grasscutter.net.proto.CoopRewardOuterClass.CoopRewardOrBuilder> coopRewardListBuilder_;
 
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> getCoopRewardListList() {
         if (coopRewardListBuilder_ == null) {
@@ -2622,7 +2622,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public int getCoopRewardListCount() {
         if (coopRewardListBuilder_ == null) {
@@ -2632,7 +2632,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward getCoopRewardList(int index) {
         if (coopRewardListBuilder_ == null) {
@@ -2642,7 +2642,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder setCoopRewardList(
           int index, emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward value) {
@@ -2659,7 +2659,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder setCoopRewardList(
           int index, emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder builderForValue) {
@@ -2673,7 +2673,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder addCoopRewardList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward value) {
         if (coopRewardListBuilder_ == null) {
@@ -2689,7 +2689,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder addCoopRewardList(
           int index, emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward value) {
@@ -2706,7 +2706,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder addCoopRewardList(
           emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder builderForValue) {
@@ -2720,7 +2720,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder addCoopRewardList(
           int index, emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder builderForValue) {
@@ -2734,7 +2734,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder addAllCoopRewardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> values) {
@@ -2749,7 +2749,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder clearCoopRewardList() {
         if (coopRewardListBuilder_ == null) {
@@ -2762,7 +2762,7 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public Builder removeCoopRewardList(int index) {
         if (coopRewardListBuilder_ == null) {
@@ -2775,14 +2775,14 @@ public final class CoopChapterOuterClass {
         return this;
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder getCoopRewardListBuilder(
           int index) {
         return getCoopRewardListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopRewardOrBuilder getCoopRewardListOrBuilder(
           int index) {
@@ -2792,7 +2792,7 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CoopRewardOuterClass.CoopRewardOrBuilder> 
            getCoopRewardListOrBuilderList() {
@@ -2803,14 +2803,14 @@ public final class CoopChapterOuterClass {
         }
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder addCoopRewardListBuilder() {
         return getCoopRewardListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.getDefaultInstance());
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder addCoopRewardListBuilder(
           int index) {
@@ -2818,7 +2818,7 @@ public final class CoopChapterOuterClass {
             index, emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.getDefaultInstance());
       }
       /**
-       * <code>repeated .CoopReward coop_reward_list = 9;</code>
+       * <code>repeated .CoopReward coop_reward_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.Builder> 
            getCoopRewardListBuilderList() {
@@ -2911,21 +2911,21 @@ public final class CoopChapterOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\021CoopChapter.proto\032\014CoopCg.proto\032\017CoopP" +
-      "oint.proto\032\020CoopReward.proto\"\360\003\n\013CoopCha" +
+      "oint.proto\032\020CoopReward.proto\"\356\003\n\013CoopCha" +
       "pter\0228\n\017seen_ending_map\030\r \003(\0132\037.CoopChap" +
       "ter.SeenEndingMapEntry\022\025\n\013ODECGJCJBAB\030\240\234" +
-      "\001 \003(\r\022\027\n\017total_end_count\030\017 \001(\r\022!\n\005state\030" +
-      "\002 \001(\0162\022.CoopChapter.State\022\032\n\022finished_en" +
-      "d_count\030\010 \001(\r\022\n\n\002id\030\006 \001(\r\022\025\n\013JKAGGEGDKOH" +
-      "\030\241\234\001 \003(\r\022\032\n\020lock_reason_list\030\242\234\001 \003(\r\022#\n\017" +
-      "coop_point_list\030\004 \003(\0132\n.CoopPoint\022\035\n\014coo" +
-      "p_cg_list\030\007 \003(\0132\007.CoopCg\022%\n\020coop_reward_" +
-      "list\030\t \003(\0132\013.CoopReward\0324\n\022SeenEndingMap" +
-      "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\"X\n" +
-      "\005State\022\017\n\013STATE_CLOSE\020\000\022\027\n\023STATE_COND_NO" +
-      "T_MEET\020\001\022\023\n\017STATE_COND_MEET\020\002\022\020\n\014STATE_A" +
-      "CCEPT\020\003B2\n\031emu.grasscutter.net.protoB\025Co" +
-      "opChapterOuterClassb\006proto3"
+      "\001 \003(\r\022\027\n\017total_end_count\030\003 \001(\r\022!\n\005state\030" +
+      "\006 \001(\0162\022.CoopChapter.State\022\032\n\022finished_en" +
+      "d_count\030\013 \001(\r\022\n\n\002id\030\017 \001(\r\022\025\n\013JKAGGEGDKOH" +
+      "\030\241\234\001 \003(\r\022\030\n\020lock_reason_list\030\014 \003(\r\022#\n\017co" +
+      "op_point_list\030\004 \003(\0132\n.CoopPoint\022\035\n\014coop_" +
+      "cg_list\030\n \003(\0132\007.CoopCg\022%\n\020coop_reward_li" +
+      "st\030\007 \003(\0132\013.CoopReward\0324\n\022SeenEndingMapEn" +
+      "try\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\"X\n\005S" +
+      "tate\022\017\n\013STATE_CLOSE\020\000\022\027\n\023STATE_COND_NOT_" +
+      "MEET\020\001\022\023\n\017STATE_COND_MEET\020\002\022\020\n\014STATE_ACC" +
+      "EPT\020\003B2\n\031emu.grasscutter.net.protoB\025Coop" +
+      "ChapterOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -19,19 +19,19 @@ public final class HomeResourceOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 store_value = 7;</code>
+     * <code>uint32 store_value = 11;</code>
      * @return The storeValue.
      */
     int getStoreValue();
 
     /**
-     * <code>uint32 store_limit = 1;</code>
+     * <code>uint32 store_limit = 7;</code>
      * @return The storeLimit.
      */
     int getStoreLimit();
 
     /**
-     * <code>fixed32 next_refresh_time = 15;</code>
+     * <code>fixed32 next_refresh_time = 2;</code>
      * @return The nextRefreshTime.
      */
     int getNextRefreshTime();
@@ -81,19 +81,19 @@ public final class HomeResourceOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 21: {
 
-              storeLimit_ = input.readUInt32();
+              nextRefreshTime_ = input.readFixed32();
               break;
             }
             case 56: {
 
-              storeValue_ = input.readUInt32();
+              storeLimit_ = input.readUInt32();
               break;
             }
-            case 125: {
+            case 88: {
 
-              nextRefreshTime_ = input.readFixed32();
+              storeValue_ = input.readUInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class HomeResourceOuterClass {
               emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.class, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder.class);
     }
 
-    public static final int STORE_VALUE_FIELD_NUMBER = 7;
+    public static final int STORE_VALUE_FIELD_NUMBER = 11;
     private int storeValue_;
     /**
-     * <code>uint32 store_value = 7;</code>
+     * <code>uint32 store_value = 11;</code>
      * @return The storeValue.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class HomeResourceOuterClass {
       return storeValue_;
     }
 
-    public static final int STORE_LIMIT_FIELD_NUMBER = 1;
+    public static final int STORE_LIMIT_FIELD_NUMBER = 7;
     private int storeLimit_;
     /**
-     * <code>uint32 store_limit = 1;</code>
+     * <code>uint32 store_limit = 7;</code>
      * @return The storeLimit.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class HomeResourceOuterClass {
       return storeLimit_;
     }
 
-    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 15;
+    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 2;
     private int nextRefreshTime_;
     /**
-     * <code>fixed32 next_refresh_time = 15;</code>
+     * <code>fixed32 next_refresh_time = 2;</code>
      * @return The nextRefreshTime.
      */
     @java.lang.Override
@@ -175,14 +175,14 @@ public final class HomeResourceOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (nextRefreshTime_ != 0) {
+        output.writeFixed32(2, nextRefreshTime_);
+      }
       if (storeLimit_ != 0) {
-        output.writeUInt32(1, storeLimit_);
+        output.writeUInt32(7, storeLimit_);
       }
       if (storeValue_ != 0) {
-        output.writeUInt32(7, storeValue_);
-      }
-      if (nextRefreshTime_ != 0) {
-        output.writeFixed32(15, nextRefreshTime_);
+        output.writeUInt32(11, storeValue_);
       }
       unknownFields.writeTo(output);
     }
@@ -193,17 +193,17 @@ public final class HomeResourceOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (nextRefreshTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFixed32Size(2, nextRefreshTime_);
+      }
       if (storeLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, storeLimit_);
+          .computeUInt32Size(7, storeLimit_);
       }
       if (storeValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, storeValue_);
-      }
-      if (nextRefreshTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(15, nextRefreshTime_);
+          .computeUInt32Size(11, storeValue_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -499,7 +499,7 @@ public final class HomeResourceOuterClass {
 
       private int storeValue_ ;
       /**
-       * <code>uint32 store_value = 7;</code>
+       * <code>uint32 store_value = 11;</code>
        * @return The storeValue.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class HomeResourceOuterClass {
         return storeValue_;
       }
       /**
-       * <code>uint32 store_value = 7;</code>
+       * <code>uint32 store_value = 11;</code>
        * @param value The storeValue to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class HomeResourceOuterClass {
         return this;
       }
       /**
-       * <code>uint32 store_value = 7;</code>
+       * <code>uint32 store_value = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearStoreValue() {
@@ -530,7 +530,7 @@ public final class HomeResourceOuterClass {
 
       private int storeLimit_ ;
       /**
-       * <code>uint32 store_limit = 1;</code>
+       * <code>uint32 store_limit = 7;</code>
        * @return The storeLimit.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class HomeResourceOuterClass {
         return storeLimit_;
       }
       /**
-       * <code>uint32 store_limit = 1;</code>
+       * <code>uint32 store_limit = 7;</code>
        * @param value The storeLimit to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class HomeResourceOuterClass {
         return this;
       }
       /**
-       * <code>uint32 store_limit = 1;</code>
+       * <code>uint32 store_limit = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearStoreLimit() {
@@ -561,7 +561,7 @@ public final class HomeResourceOuterClass {
 
       private int nextRefreshTime_ ;
       /**
-       * <code>fixed32 next_refresh_time = 15;</code>
+       * <code>fixed32 next_refresh_time = 2;</code>
        * @return The nextRefreshTime.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class HomeResourceOuterClass {
         return nextRefreshTime_;
       }
       /**
-       * <code>fixed32 next_refresh_time = 15;</code>
+       * <code>fixed32 next_refresh_time = 2;</code>
        * @param value The nextRefreshTime to set.
        * @return This builder for chaining.
        */
@@ -580,7 +580,7 @@ public final class HomeResourceOuterClass {
         return this;
       }
       /**
-       * <code>fixed32 next_refresh_time = 15;</code>
+       * <code>fixed32 next_refresh_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
@@ -657,8 +657,8 @@ public final class HomeResourceOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\022HomeResource.proto\"S\n\014HomeResource\022\023\n\013" +
-      "store_value\030\007 \001(\r\022\023\n\013store_limit\030\001 \001(\r\022\031" +
-      "\n\021next_refresh_time\030\017 \001(\007B3\n\031emu.grasscu" +
+      "store_value\030\013 \001(\r\022\023\n\013store_limit\030\007 \001(\r\022\031" +
+      "\n\021next_refresh_time\030\002 \001(\007B3\n\031emu.grasscu" +
       "tter.net.protoB\026HomeResourceOuterClassb\006" +
       "proto3"
     };

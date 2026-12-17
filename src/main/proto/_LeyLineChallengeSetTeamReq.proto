@@ -6,6 +6,6 @@ option java_outer_classname = "_LeyLineChallengeSetTeamReqOuterClass";
 import "_LeyLineChallengeTeam.proto";
 
 message _LeyLineChallengeSetTeamReq {
-	uint32 difficulty = 2;
-	repeated _LeyLineChallengeTeam team_list = 12;
+	uint32 difficulty = 9;
+	repeated _LeyLineChallengeTeam team_list = 10;
 }

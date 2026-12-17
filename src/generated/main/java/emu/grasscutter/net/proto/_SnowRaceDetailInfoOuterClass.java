@@ -19,7 +19,7 @@ public final class _SnowRaceDetailInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 EHDNIFLECDH = 3;</code>
+     * <code>uint32 EHDNIFLECDH = 2;</code>
      * @return The eHDNIFLECDH.
      */
     int getEHDNIFLECDH();
@@ -84,7 +84,7 @@ public final class _SnowRaceDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 16: {
 
               eHDNIFLECDH_ = input.readUInt32();
               break;
@@ -134,10 +134,10 @@ public final class _SnowRaceDetailInfoOuterClass {
               emu.grasscutter.net.proto._SnowRaceDetailInfoOuterClass._SnowRaceDetailInfo.class, emu.grasscutter.net.proto._SnowRaceDetailInfoOuterClass._SnowRaceDetailInfo.Builder.class);
     }
 
-    public static final int EHDNIFLECDH_FIELD_NUMBER = 3;
+    public static final int EHDNIFLECDH_FIELD_NUMBER = 2;
     private int eHDNIFLECDH_;
     /**
-     * <code>uint32 EHDNIFLECDH = 3;</code>
+     * <code>uint32 EHDNIFLECDH = 2;</code>
      * @return The eHDNIFLECDH.
      */
     @java.lang.Override
@@ -186,7 +186,7 @@ public final class _SnowRaceDetailInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (eHDNIFLECDH_ != 0) {
-        output.writeUInt32(3, eHDNIFLECDH_);
+        output.writeUInt32(2, eHDNIFLECDH_);
       }
       if (nFFJFIEHDLH_ != null) {
         output.writeMessage(20000, getNFFJFIEHDLH());
@@ -202,7 +202,7 @@ public final class _SnowRaceDetailInfoOuterClass {
       size = 0;
       if (eHDNIFLECDH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, eHDNIFLECDH_);
+          .computeUInt32Size(2, eHDNIFLECDH_);
       }
       if (nFFJFIEHDLH_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -505,7 +505,7 @@ public final class _SnowRaceDetailInfoOuterClass {
 
       private int eHDNIFLECDH_ ;
       /**
-       * <code>uint32 EHDNIFLECDH = 3;</code>
+       * <code>uint32 EHDNIFLECDH = 2;</code>
        * @return The eHDNIFLECDH.
        */
       @java.lang.Override
@@ -513,7 +513,7 @@ public final class _SnowRaceDetailInfoOuterClass {
         return eHDNIFLECDH_;
       }
       /**
-       * <code>uint32 EHDNIFLECDH = 3;</code>
+       * <code>uint32 EHDNIFLECDH = 2;</code>
        * @param value The eHDNIFLECDH to set.
        * @return This builder for chaining.
        */
@@ -524,7 +524,7 @@ public final class _SnowRaceDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 EHDNIFLECDH = 3;</code>
+       * <code>uint32 EHDNIFLECDH = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearEHDNIFLECDH() {
@@ -721,7 +721,7 @@ public final class _SnowRaceDetailInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\031_SnowRaceDetailInfo.proto\032\021LKEKPAMJHDK" +
       ".proto\"O\n\023_SnowRaceDetailInfo\022\023\n\013EHDNIFL" +
-      "ECDH\030\003 \001(\r\022#\n\013NFFJFIEHDLH\030\240\234\001 \001(\0132\014.LKEK" +
+      "ECDH\030\002 \001(\r\022#\n\013NFFJFIEHDLH\030\240\234\001 \001(\0132\014.LKEK" +
       "PAMJHDKB:\n\031emu.grasscutter.net.protoB\035_S" +
       "nowRaceDetailInfoOuterClassb\006proto3"
     };

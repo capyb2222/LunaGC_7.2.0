@@ -19,19 +19,19 @@ public final class ChangeGameTimeReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 extra_days = 8;</code>
+     * <code>uint32 extra_days = 3;</code>
      * @return The extraDays.
      */
     int getExtraDays();
 
     /**
-     * <code>bool is_force_set = 14;</code>
+     * <code>bool is_force_set = 9;</code>
      * @return The isForceSet.
      */
     boolean getIsForceSet();
 
     /**
-     * <code>uint32 game_time = 7;</code>
+     * <code>uint32 game_time = 2;</code>
      * @return The gameTime.
      */
     int getGameTime();
@@ -81,17 +81,17 @@ public final class ChangeGameTimeReqOuterClass {
             case 0:
               done = true;
               break;
-            case 56: {
+            case 16: {
 
               gameTime_ = input.readUInt32();
               break;
             }
-            case 64: {
+            case 24: {
 
               extraDays_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 72: {
 
               isForceSet_ = input.readBool();
               break;
@@ -128,10 +128,10 @@ public final class ChangeGameTimeReqOuterClass {
               emu.grasscutter.net.proto.ChangeGameTimeReqOuterClass.ChangeGameTimeReq.class, emu.grasscutter.net.proto.ChangeGameTimeReqOuterClass.ChangeGameTimeReq.Builder.class);
     }
 
-    public static final int EXTRA_DAYS_FIELD_NUMBER = 8;
+    public static final int EXTRA_DAYS_FIELD_NUMBER = 3;
     private int extraDays_;
     /**
-     * <code>uint32 extra_days = 8;</code>
+     * <code>uint32 extra_days = 3;</code>
      * @return The extraDays.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class ChangeGameTimeReqOuterClass {
       return extraDays_;
     }
 
-    public static final int IS_FORCE_SET_FIELD_NUMBER = 14;
+    public static final int IS_FORCE_SET_FIELD_NUMBER = 9;
     private boolean isForceSet_;
     /**
-     * <code>bool is_force_set = 14;</code>
+     * <code>bool is_force_set = 9;</code>
      * @return The isForceSet.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class ChangeGameTimeReqOuterClass {
       return isForceSet_;
     }
 
-    public static final int GAME_TIME_FIELD_NUMBER = 7;
+    public static final int GAME_TIME_FIELD_NUMBER = 2;
     private int gameTime_;
     /**
-     * <code>uint32 game_time = 7;</code>
+     * <code>uint32 game_time = 2;</code>
      * @return The gameTime.
      */
     @java.lang.Override
@@ -176,13 +176,13 @@ public final class ChangeGameTimeReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (gameTime_ != 0) {
-        output.writeUInt32(7, gameTime_);
+        output.writeUInt32(2, gameTime_);
       }
       if (extraDays_ != 0) {
-        output.writeUInt32(8, extraDays_);
+        output.writeUInt32(3, extraDays_);
       }
       if (isForceSet_ != false) {
-        output.writeBool(14, isForceSet_);
+        output.writeBool(9, isForceSet_);
       }
       unknownFields.writeTo(output);
     }
@@ -195,15 +195,15 @@ public final class ChangeGameTimeReqOuterClass {
       size = 0;
       if (gameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, gameTime_);
+          .computeUInt32Size(2, gameTime_);
       }
       if (extraDays_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, extraDays_);
+          .computeUInt32Size(3, extraDays_);
       }
       if (isForceSet_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isForceSet_);
+          .computeBoolSize(9, isForceSet_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -500,7 +500,7 @@ public final class ChangeGameTimeReqOuterClass {
 
       private int extraDays_ ;
       /**
-       * <code>uint32 extra_days = 8;</code>
+       * <code>uint32 extra_days = 3;</code>
        * @return The extraDays.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class ChangeGameTimeReqOuterClass {
         return extraDays_;
       }
       /**
-       * <code>uint32 extra_days = 8;</code>
+       * <code>uint32 extra_days = 3;</code>
        * @param value The extraDays to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class ChangeGameTimeReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 extra_days = 8;</code>
+       * <code>uint32 extra_days = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearExtraDays() {
@@ -531,7 +531,7 @@ public final class ChangeGameTimeReqOuterClass {
 
       private boolean isForceSet_ ;
       /**
-       * <code>bool is_force_set = 14;</code>
+       * <code>bool is_force_set = 9;</code>
        * @return The isForceSet.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class ChangeGameTimeReqOuterClass {
         return isForceSet_;
       }
       /**
-       * <code>bool is_force_set = 14;</code>
+       * <code>bool is_force_set = 9;</code>
        * @param value The isForceSet to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class ChangeGameTimeReqOuterClass {
         return this;
       }
       /**
-       * <code>bool is_force_set = 14;</code>
+       * <code>bool is_force_set = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsForceSet() {
@@ -562,7 +562,7 @@ public final class ChangeGameTimeReqOuterClass {
 
       private int gameTime_ ;
       /**
-       * <code>uint32 game_time = 7;</code>
+       * <code>uint32 game_time = 2;</code>
        * @return The gameTime.
        */
       @java.lang.Override
@@ -570,7 +570,7 @@ public final class ChangeGameTimeReqOuterClass {
         return gameTime_;
       }
       /**
-       * <code>uint32 game_time = 7;</code>
+       * <code>uint32 game_time = 2;</code>
        * @param value The gameTime to set.
        * @return This builder for chaining.
        */
@@ -581,7 +581,7 @@ public final class ChangeGameTimeReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 game_time = 7;</code>
+       * <code>uint32 game_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameTime() {
@@ -658,8 +658,8 @@ public final class ChangeGameTimeReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027ChangeGameTimeReq.proto\"P\n\021ChangeGameT" +
-      "imeReq\022\022\n\nextra_days\030\010 \001(\r\022\024\n\014is_force_s" +
-      "et\030\016 \001(\010\022\021\n\tgame_time\030\007 \001(\rB8\n\031emu.grass" +
+      "imeReq\022\022\n\nextra_days\030\003 \001(\r\022\024\n\014is_force_s" +
+      "et\030\t \001(\010\022\021\n\tgame_time\030\002 \001(\rB8\n\031emu.grass" +
       "cutter.net.protoB\033ChangeGameTimeReqOuter" +
       "Classb\006proto3"
     };

@@ -19,19 +19,19 @@ public final class SetOpenStateRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 key = 6;</code>
+     * <code>uint32 key = 2;</code>
      * @return The key.
      */
     int getKey();
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 value = 11;</code>
+     * <code>uint32 value = 7;</code>
      * @return The value.
      */
     int getValue();
@@ -81,19 +81,19 @@ public final class SetOpenStateRspOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              retcode_ = input.readInt32();
-              break;
-            }
-            case 48: {
+            case 16: {
 
               key_ = input.readUInt32();
               break;
             }
-            case 88: {
+            case 56: {
 
               value_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              retcode_ = input.readInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class SetOpenStateRspOuterClass {
               emu.grasscutter.net.proto.SetOpenStateRspOuterClass.SetOpenStateRsp.class, emu.grasscutter.net.proto.SetOpenStateRspOuterClass.SetOpenStateRsp.Builder.class);
     }
 
-    public static final int KEY_FIELD_NUMBER = 6;
+    public static final int KEY_FIELD_NUMBER = 2;
     private int key_;
     /**
-     * <code>uint32 key = 6;</code>
+     * <code>uint32 key = 2;</code>
      * @return The key.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class SetOpenStateRspOuterClass {
       return key_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 13;
     private int retcode_;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class SetOpenStateRspOuterClass {
       return retcode_;
     }
 
-    public static final int VALUE_FIELD_NUMBER = 11;
+    public static final int VALUE_FIELD_NUMBER = 7;
     private int value_;
     /**
-     * <code>uint32 value = 11;</code>
+     * <code>uint32 value = 7;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -175,14 +175,14 @@ public final class SetOpenStateRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       if (key_ != 0) {
-        output.writeUInt32(6, key_);
+        output.writeUInt32(2, key_);
       }
       if (value_ != 0) {
-        output.writeUInt32(11, value_);
+        output.writeUInt32(7, value_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(13, retcode_);
       }
       unknownFields.writeTo(output);
     }
@@ -193,17 +193,17 @@ public final class SetOpenStateRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
       if (key_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, key_);
+          .computeUInt32Size(2, key_);
       }
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, value_);
+          .computeUInt32Size(7, value_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(13, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -499,7 +499,7 @@ public final class SetOpenStateRspOuterClass {
 
       private int key_ ;
       /**
-       * <code>uint32 key = 6;</code>
+       * <code>uint32 key = 2;</code>
        * @return The key.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class SetOpenStateRspOuterClass {
         return key_;
       }
       /**
-       * <code>uint32 key = 6;</code>
+       * <code>uint32 key = 2;</code>
        * @param value The key to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class SetOpenStateRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 key = 6;</code>
+       * <code>uint32 key = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearKey() {
@@ -530,7 +530,7 @@ public final class SetOpenStateRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 13;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class SetOpenStateRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 13;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class SetOpenStateRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -561,7 +561,7 @@ public final class SetOpenStateRspOuterClass {
 
       private int value_ ;
       /**
-       * <code>uint32 value = 11;</code>
+       * <code>uint32 value = 7;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class SetOpenStateRspOuterClass {
         return value_;
       }
       /**
-       * <code>uint32 value = 11;</code>
+       * <code>uint32 value = 7;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -580,7 +580,7 @@ public final class SetOpenStateRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 value = 11;</code>
+       * <code>uint32 value = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -657,8 +657,8 @@ public final class SetOpenStateRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025SetOpenStateRsp.proto\">\n\017SetOpenStateR" +
-      "sp\022\013\n\003key\030\006 \001(\r\022\017\n\007retcode\030\001 \001(\005\022\r\n\005valu" +
-      "e\030\013 \001(\rB6\n\031emu.grasscutter.net.protoB\031Se" +
+      "sp\022\013\n\003key\030\002 \001(\r\022\017\n\007retcode\030\r \001(\005\022\r\n\005valu" +
+      "e\030\007 \001(\rB6\n\031emu.grasscutter.net.protoB\031Se" +
       "tOpenStateRspOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

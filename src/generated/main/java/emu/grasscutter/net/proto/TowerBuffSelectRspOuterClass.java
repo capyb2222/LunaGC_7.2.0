@@ -19,13 +19,13 @@ public final class TowerBuffSelectRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 tower_buff_id = 12;</code>
+     * <code>uint32 tower_buff_id = 3;</code>
      * @return The towerBuffId.
      */
     int getTowerBuffId();
 
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -75,12 +75,12 @@ public final class TowerBuffSelectRspOuterClass {
             case 0:
               done = true;
               break;
-            case 96: {
+            case 24: {
 
               towerBuffId_ = input.readUInt32();
               break;
             }
-            case 120: {
+            case 72: {
 
               retcode_ = input.readInt32();
               break;
@@ -117,10 +117,10 @@ public final class TowerBuffSelectRspOuterClass {
               emu.grasscutter.net.proto.TowerBuffSelectRspOuterClass.TowerBuffSelectRsp.class, emu.grasscutter.net.proto.TowerBuffSelectRspOuterClass.TowerBuffSelectRsp.Builder.class);
     }
 
-    public static final int TOWER_BUFF_ID_FIELD_NUMBER = 12;
+    public static final int TOWER_BUFF_ID_FIELD_NUMBER = 3;
     private int towerBuffId_;
     /**
-     * <code>uint32 tower_buff_id = 12;</code>
+     * <code>uint32 tower_buff_id = 3;</code>
      * @return The towerBuffId.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class TowerBuffSelectRspOuterClass {
       return towerBuffId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 15;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_;
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class TowerBuffSelectRspOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (towerBuffId_ != 0) {
-        output.writeUInt32(12, towerBuffId_);
+        output.writeUInt32(3, towerBuffId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(15, retcode_);
+        output.writeInt32(9, retcode_);
       }
       unknownFields.writeTo(output);
     }
@@ -170,11 +170,11 @@ public final class TowerBuffSelectRspOuterClass {
       size = 0;
       if (towerBuffId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, towerBuffId_);
+          .computeUInt32Size(3, towerBuffId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(15, retcode_);
+          .computeInt32Size(9, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class TowerBuffSelectRspOuterClass {
 
       private int towerBuffId_ ;
       /**
-       * <code>uint32 tower_buff_id = 12;</code>
+       * <code>uint32 tower_buff_id = 3;</code>
        * @return The towerBuffId.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class TowerBuffSelectRspOuterClass {
         return towerBuffId_;
       }
       /**
-       * <code>uint32 tower_buff_id = 12;</code>
+       * <code>uint32 tower_buff_id = 3;</code>
        * @param value The towerBuffId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class TowerBuffSelectRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 tower_buff_id = 12;</code>
+       * <code>uint32 tower_buff_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTowerBuffId() {
@@ -491,7 +491,7 @@ public final class TowerBuffSelectRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 9;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class TowerBuffSelectRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 9;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class TowerBuffSelectRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -587,8 +587,8 @@ public final class TowerBuffSelectRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\030TowerBuffSelectRsp.proto\"<\n\022TowerBuffS" +
-      "electRsp\022\025\n\rtower_buff_id\030\014 \001(\r\022\017\n\007retco" +
-      "de\030\017 \001(\005B9\n\031emu.grasscutter.net.protoB\034T" +
+      "electRsp\022\025\n\rtower_buff_id\030\003 \001(\r\022\017\n\007retco" +
+      "de\030\t \001(\005B9\n\031emu.grasscutter.net.protoB\034T" +
       "owerBuffSelectRspOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

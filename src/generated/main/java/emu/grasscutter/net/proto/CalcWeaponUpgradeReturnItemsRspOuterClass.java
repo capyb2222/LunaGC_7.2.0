@@ -19,31 +19,31 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 target_weapon_guid = 5;</code>
+     * <code>uint64 target_weapon_guid = 3;</code>
      * @return The targetWeaponGuid.
      */
     long getTargetWeaponGuid();
 
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemParamListList();
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index);
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     int getItemParamListCount();
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemParamListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
         int index);
@@ -101,18 +101,18 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
             case 0:
               done = true;
               break;
-            case 18: {
+            case 24: {
+
+              targetWeaponGuid_ = input.readUInt64();
+              break;
+            }
+            case 34: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 itemParamList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>();
                 mutable_bitField0_ |= 0x00000001;
               }
               itemParamList_.add(
                   input.readMessage(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(), extensionRegistry));
-              break;
-            }
-            case 40: {
-
-              targetWeaponGuid_ = input.readUInt64();
               break;
             }
             case 112: {
@@ -155,10 +155,10 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
               emu.grasscutter.net.proto.CalcWeaponUpgradeReturnItemsRspOuterClass.CalcWeaponUpgradeReturnItemsRsp.class, emu.grasscutter.net.proto.CalcWeaponUpgradeReturnItemsRspOuterClass.CalcWeaponUpgradeReturnItemsRsp.Builder.class);
     }
 
-    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 5;
+    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 3;
     private long targetWeaponGuid_;
     /**
-     * <code>uint64 target_weapon_guid = 5;</code>
+     * <code>uint64 target_weapon_guid = 3;</code>
      * @return The targetWeaponGuid.
      */
     @java.lang.Override
@@ -166,17 +166,17 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
       return targetWeaponGuid_;
     }
 
-    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 2;
+    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 4;
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_;
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
       return itemParamList_;
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -184,21 +184,21 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
       return itemParamList_;
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     @java.lang.Override
     public int getItemParamListCount() {
       return itemParamList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
       return itemParamList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 2;</code>
+     * <code>repeated .ItemParam item_param_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
@@ -231,11 +231,11 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < itemParamList_.size(); i++) {
-        output.writeMessage(2, itemParamList_.get(i));
-      }
       if (targetWeaponGuid_ != 0L) {
-        output.writeUInt64(5, targetWeaponGuid_);
+        output.writeUInt64(3, targetWeaponGuid_);
+      }
+      for (int i = 0; i < itemParamList_.size(); i++) {
+        output.writeMessage(4, itemParamList_.get(i));
       }
       if (retcode_ != 0) {
         output.writeInt32(14, retcode_);
@@ -249,13 +249,13 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < itemParamList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, itemParamList_.get(i));
-      }
       if (targetWeaponGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, targetWeaponGuid_);
+          .computeUInt64Size(3, targetWeaponGuid_);
+      }
+      for (int i = 0; i < itemParamList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, itemParamList_.get(i));
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -596,7 +596,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
 
       private long targetWeaponGuid_ ;
       /**
-       * <code>uint64 target_weapon_guid = 5;</code>
+       * <code>uint64 target_weapon_guid = 3;</code>
        * @return The targetWeaponGuid.
        */
       @java.lang.Override
@@ -604,7 +604,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return targetWeaponGuid_;
       }
       /**
-       * <code>uint64 target_weapon_guid = 5;</code>
+       * <code>uint64 target_weapon_guid = 3;</code>
        * @param value The targetWeaponGuid to set.
        * @return This builder for chaining.
        */
@@ -615,7 +615,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>uint64 target_weapon_guid = 5;</code>
+       * <code>uint64 target_weapon_guid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetWeaponGuid() {
@@ -638,7 +638,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
         if (itemParamListBuilder_ == null) {
@@ -648,7 +648,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public int getItemParamListCount() {
         if (itemParamListBuilder_ == null) {
@@ -658,7 +658,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -668,7 +668,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -685,7 +685,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -699,7 +699,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder addItemParamList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamListBuilder_ == null) {
@@ -715,7 +715,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -732,7 +732,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder addItemParamList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -746,7 +746,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -760,7 +760,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -775,7 +775,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
@@ -788,7 +788,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public Builder removeItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -801,14 +801,14 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamListBuilder(
           int index) {
         return getItemParamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
           int index) {
@@ -818,7 +818,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemParamListOrBuilderList() {
@@ -829,14 +829,14 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder() {
         return getItemParamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder(
           int index) {
@@ -844,7 +844,7 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 2;</code>
+       * <code>repeated .ItemParam item_param_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemParamListBuilderList() {
@@ -964,8 +964,8 @@ public final class CalcWeaponUpgradeReturnItemsRspOuterClass {
     java.lang.String[] descriptorData = {
       "\n%CalcWeaponUpgradeReturnItemsRsp.proto\032" +
       "\017ItemParam.proto\"s\n\037CalcWeaponUpgradeRet" +
-      "urnItemsRsp\022\032\n\022target_weapon_guid\030\005 \001(\004\022" +
-      "#\n\017item_param_list\030\002 \003(\0132\n.ItemParam\022\017\n\007" +
+      "urnItemsRsp\022\032\n\022target_weapon_guid\030\003 \001(\004\022" +
+      "#\n\017item_param_list\030\004 \003(\0132\n.ItemParam\022\017\n\007" +
       "retcode\030\016 \001(\005BF\n\031emu.grasscutter.net.pro" +
       "toB)CalcWeaponUpgradeReturnItemsRspOuter" +
       "Classb\006proto3"

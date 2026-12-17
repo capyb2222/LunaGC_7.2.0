@@ -19,30 +19,30 @@ public final class PlayerEnterSceneNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
      * @return A list containing the sceneTagIdList.
      */
     java.util.List<java.lang.Integer> getSceneTagIdListList();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
      * @return The count of sceneTagIdList.
      */
     int getSceneTagIdListCount();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
      * @param index The index of the element to return.
      * @return The sceneTagIdList at the given index.
      */
     int getSceneTagIdList(int index);
 
     /**
-     * <code>uint32 scene_id = 7;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 world_level = 2;</code>
+     * <code>uint32 world_level = 5;</code>
      * @return The worldLevel.
      */
     int getWorldLevel();
@@ -63,33 +63,33 @@ public final class PlayerEnterSceneNotifyOuterClass {
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPrevPosOrBuilder();
 
     /**
-     * <code>uint32 prev_scene_id = 941;</code>
+     * <code>uint32 prev_scene_id = 1;</code>
      * @return The prevSceneId.
      */
     int getPrevSceneId();
 
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 2;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 2;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 2;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>.EnterType type = 8;</code>
+     * <code>.EnterType type = 9;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>.EnterType type = 8;</code>
+     * <code>.EnterType type = 9;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType();
@@ -101,13 +101,13 @@ public final class PlayerEnterSceneNotifyOuterClass {
     int getEnterSceneToken();
 
     /**
-     * <code>uint64 scene_begin_time = 6;</code>
+     * <code>uint64 scene_begin_time = 13;</code>
      * @return The sceneBeginTime.
      */
     long getSceneBeginTime();
 
     /**
-     * <code>uint32 target_uid = 11;</code>
+     * <code>uint32 target_uid = 6;</code>
      * @return The targetUid.
      */
     int getTargetUid();
@@ -119,58 +119,58 @@ public final class PlayerEnterSceneNotifyOuterClass {
     boolean getDGILMKBJBMH();
 
     /**
-     * <code>uint32 dungeon_id = 1;</code>
+     * <code>uint32 dungeon_id = 3;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
 
     /**
-     * <code>uint32 _template_loading_id = 2008;</code>
+     * <code>uint32 _template_loading_id = 848;</code>
      * @return The templateLoadingId.
      */
     int getTemplateLoadingId();
 
     /**
-     * <code>uint32 enter_reason = 1583;</code>
+     * <code>uint32 enter_reason = 2039;</code>
      * @return The enterReason.
      */
     int getEnterReason();
 
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      * @return Whether the limitedRegionInfo field is set.
      */
     boolean hasLimitedRegionInfo();
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      * @return The limitedRegionInfo.
      */
     emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo getLimitedRegionInfo();
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      */
     emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder();
 
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>string scene_transaction = 332;</code>
      * @return The sceneTransaction.
      */
     java.lang.String getSceneTransaction();
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>string scene_transaction = 332;</code>
      * @return The bytes for sceneTransaction.
      */
     com.google.protobuf.ByteString
         getSceneTransactionBytes();
 
     /**
-     * <code>uint32 _dungeon_difficulty_type = 5;</code>
+     * <code>uint32 _dungeon_difficulty_type = 1524;</code>
      * @return The dungeonDifficultyType.
      */
     int getDungeonDifficultyType();
 
     /**
-     * <code>uint32 BGICEPHCGEO = 20003;</code>
+     * <code>uint32 BGICEPHCGEO = 376;</code>
      * @return The bGICEPHCGEO.
      */
     int getBGICEPHCGEO();
@@ -206,52 +206,52 @@ public final class PlayerEnterSceneNotifyOuterClass {
     emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder getHBCAHGNHINMOrBuilder();
 
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
      * @return Whether the mirrorWorldSceneDetail field is set.
      */
     boolean hasMirrorWorldSceneDetail();
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
      * @return The mirrorWorldSceneDetail.
      */
     emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail getMirrorWorldSceneDetail();
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
      */
     emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder();
 
     /**
-     * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>.MapLayerInfo _map_layer_info = 601;</code>
      * @return Whether the mapLayerInfo field is set.
      */
     boolean hasMapLayerInfo();
     /**
-     * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>.MapLayerInfo _map_layer_info = 601;</code>
      * @return The mapLayerInfo.
      */
     emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo getMapLayerInfo();
     /**
-     * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>.MapLayerInfo _map_layer_info = 601;</code>
      */
     emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfoOrBuilder getMapLayerInfoOrBuilder();
 
     /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
+     * <code>.Vector ALLIIBMKFLN = 1563;</code>
      * @return Whether the aLLIIBMKFLN field is set.
      */
     boolean hasALLIIBMKFLN();
     /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
+     * <code>.Vector ALLIIBMKFLN = 1563;</code>
      * @return The aLLIIBMKFLN.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getALLIIBMKFLN();
     /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
+     * <code>.Vector ALLIIBMKFLN = 1563;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getALLIIBMKFLNOrBuilder();
 
     /**
-     * <code>uint32 create_player_uid = 957;</code>
+     * <code>uint32 create_player_uid = 73;</code>
      * @return The createPlayerUid.
      */
     int getCreatePlayerUid();
@@ -263,7 +263,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
     boolean getFKICGIHNPOI();
 
     /**
-     * <code>uint32 world_type = 157;</code>
+     * <code>uint32 world_type = 894;</code>
      * @return The worldType.
      */
     int getWorldType();
@@ -319,72 +319,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
               break;
             case 8: {
 
-              dungeonId_ = input.readUInt32();
+              prevSceneId_ = input.readUInt32();
               break;
             }
-            case 16: {
-
-              worldLevel_ = input.readUInt32();
-              break;
-            }
-            case 40: {
-
-              DungeonDifficultyType_ = input.readUInt32();
-              break;
-            }
-            case 48: {
-
-              sceneBeginTime_ = input.readUInt64();
-              break;
-            }
-            case 56: {
-
-              sceneId_ = input.readUInt32();
-              break;
-            }
-            case 64: {
-              int rawValue = input.readEnum();
-
-              type_ = rawValue;
-              break;
-            }
-            case 80: {
-
-              enterSceneToken_ = input.readUInt32();
-              break;
-            }
-            case 88: {
-
-              targetUid_ = input.readUInt32();
-              break;
-            }
-            case 96: {
-
-              fKICGIHNPOI_ = input.readBool();
-              break;
-            }
-            case 104: {
-              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
-                sceneTagIdList_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              sceneTagIdList_.addInt(input.readUInt32());
-              break;
-            }
-            case 106: {
-              int length = input.readRawVarint32();
-              int limit = input.pushLimit(length);
-              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
-                sceneTagIdList_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              while (input.getBytesUntilLimit() > 0) {
-                sceneTagIdList_.addInt(input.readUInt32());
-              }
-              input.popLimit(limit);
-              break;
-            }
-            case 114: {
+            case 18: {
               emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
               if (pos_ != null) {
                 subBuilder = pos_.toBuilder();
@@ -395,6 +333,68 @@ public final class PlayerEnterSceneNotifyOuterClass {
                 pos_ = subBuilder.buildPartial();
               }
 
+              break;
+            }
+            case 24: {
+
+              dungeonId_ = input.readUInt32();
+              break;
+            }
+            case 32: {
+
+              sceneId_ = input.readUInt32();
+              break;
+            }
+            case 40: {
+
+              worldLevel_ = input.readUInt32();
+              break;
+            }
+            case 48: {
+
+              targetUid_ = input.readUInt32();
+              break;
+            }
+            case 72: {
+              int rawValue = input.readEnum();
+
+              type_ = rawValue;
+              break;
+            }
+            case 80: {
+
+              enterSceneToken_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              fKICGIHNPOI_ = input.readBool();
+              break;
+            }
+            case 104: {
+
+              sceneBeginTime_ = input.readUInt64();
+              break;
+            }
+            case 112: {
+              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
+                sceneTagIdList_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              sceneTagIdList_.addInt(input.readUInt32());
+              break;
+            }
+            case 114: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
+                sceneTagIdList_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              while (input.getBytesUntilLimit() > 0) {
+                sceneTagIdList_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
               break;
             }
             case 122: {
@@ -410,51 +410,12 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
               break;
             }
-            case 1256: {
-
-              worldType_ = input.readUInt32();
-              break;
-            }
-            case 2346: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              sceneTransaction_ = s;
-              break;
-            }
-            case 5914: {
-              emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.Builder subBuilder = null;
-              if (LimitedRegionInfo_ != null) {
-                subBuilder = LimitedRegionInfo_.toBuilder();
-              }
-              LimitedRegionInfo_ = input.readMessage(emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(LimitedRegionInfo_);
-                LimitedRegionInfo_ = subBuilder.buildPartial();
-              }
-
-              break;
-            }
-            case 7528: {
-
-              prevSceneId_ = input.readUInt32();
-              break;
-            }
-            case 7656: {
+            case 584: {
 
               createPlayerUid_ = input.readUInt32();
               break;
             }
-            case 10760: {
-
-              dGILMKBJBMH_ = input.readBool();
-              break;
-            }
-            case 12664: {
-
-              enterReason_ = input.readUInt32();
-              break;
-            }
-            case 13786: {
+            case 1282: {
               emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail.Builder subBuilder = null;
               if (MirrorWorldSceneDetail_ != null) {
                 subBuilder = MirrorWorldSceneDetail_.toBuilder();
@@ -467,7 +428,18 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
               break;
             }
-            case 15714: {
+            case 2658: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              sceneTransaction_ = s;
+              break;
+            }
+            case 3008: {
+
+              bGICEPHCGEO_ = input.readUInt32();
+              break;
+            }
+            case 4810: {
               emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo.Builder subBuilder = null;
               if (MapLayerInfo_ != null) {
                 subBuilder = MapLayerInfo_.toBuilder();
@@ -480,9 +452,55 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
               break;
             }
-            case 16064: {
+            case 6784: {
 
               TemplateLoadingId_ = input.readUInt32();
+              break;
+            }
+            case 7152: {
+
+              worldType_ = input.readUInt32();
+              break;
+            }
+            case 10760: {
+
+              dGILMKBJBMH_ = input.readBool();
+              break;
+            }
+            case 12192: {
+
+              DungeonDifficultyType_ = input.readUInt32();
+              break;
+            }
+            case 12506: {
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
+              if (aLLIIBMKFLN_ != null) {
+                subBuilder = aLLIIBMKFLN_.toBuilder();
+              }
+              aLLIIBMKFLN_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(aLLIIBMKFLN_);
+                aLLIIBMKFLN_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 12850: {
+              emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.Builder subBuilder = null;
+              if (LimitedRegionInfo_ != null) {
+                subBuilder = LimitedRegionInfo_.toBuilder();
+              }
+              LimitedRegionInfo_ = input.readMessage(emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(LimitedRegionInfo_);
+                LimitedRegionInfo_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 16312: {
+
+              enterReason_ = input.readUInt32();
               break;
             }
             case 160002: {
@@ -498,19 +516,6 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
               break;
             }
-            case 160010: {
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
-              if (aLLIIBMKFLN_ != null) {
-                subBuilder = aLLIIBMKFLN_.toBuilder();
-              }
-              aLLIIBMKFLN_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(aLLIIBMKFLN_);
-                aLLIIBMKFLN_ = subBuilder.buildPartial();
-              }
-
-              break;
-            }
             case 160018: {
               emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.Builder subBuilder = null;
               if (hBCAHGNHINM_ != null) {
@@ -522,11 +527,6 @@ public final class PlayerEnterSceneNotifyOuterClass {
                 hBCAHGNHINM_ = subBuilder.buildPartial();
               }
 
-              break;
-            }
-            case 160024: {
-
-              bGICEPHCGEO_ = input.readUInt32();
               break;
             }
             default: {
@@ -564,10 +564,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
               emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify.class, emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify.Builder.class);
     }
 
-    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 13;
+    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 14;
     private com.google.protobuf.Internal.IntList sceneTagIdList_;
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
      * @return A list containing the sceneTagIdList.
      */
     @java.lang.Override
@@ -576,14 +576,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return sceneTagIdList_;
     }
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
      * @return The count of sceneTagIdList.
      */
     public int getSceneTagIdListCount() {
       return sceneTagIdList_.size();
     }
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
      * @param index The index of the element to return.
      * @return The sceneTagIdList at the given index.
      */
@@ -592,10 +592,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
     }
     private int sceneTagIdListMemoizedSerializedSize = -1;
 
-    public static final int SCENE_ID_FIELD_NUMBER = 7;
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 7;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -603,10 +603,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return sceneId_;
     }
 
-    public static final int WORLD_LEVEL_FIELD_NUMBER = 2;
+    public static final int WORLD_LEVEL_FIELD_NUMBER = 5;
     private int worldLevel_;
     /**
-     * <code>uint32 world_level = 2;</code>
+     * <code>uint32 world_level = 5;</code>
      * @return The worldLevel.
      */
     @java.lang.Override
@@ -640,10 +640,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return getPrevPos();
     }
 
-    public static final int PREV_SCENE_ID_FIELD_NUMBER = 941;
+    public static final int PREV_SCENE_ID_FIELD_NUMBER = 1;
     private int prevSceneId_;
     /**
-     * <code>uint32 prev_scene_id = 941;</code>
+     * <code>uint32 prev_scene_id = 1;</code>
      * @return The prevSceneId.
      */
     @java.lang.Override
@@ -651,10 +651,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return prevSceneId_;
     }
 
-    public static final int POS_FIELD_NUMBER = 14;
+    public static final int POS_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 2;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -662,7 +662,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return pos_ != null;
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 2;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -670,24 +670,24 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return getPos();
     }
 
-    public static final int TYPE_FIELD_NUMBER = 8;
+    public static final int TYPE_FIELD_NUMBER = 9;
     private int type_;
     /**
-     * <code>.EnterType type = 8;</code>
+     * <code>.EnterType type = 9;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>.EnterType type = 8;</code>
+     * <code>.EnterType type = 9;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType() {
@@ -707,10 +707,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return enterSceneToken_;
     }
 
-    public static final int SCENE_BEGIN_TIME_FIELD_NUMBER = 6;
+    public static final int SCENE_BEGIN_TIME_FIELD_NUMBER = 13;
     private long sceneBeginTime_;
     /**
-     * <code>uint64 scene_begin_time = 6;</code>
+     * <code>uint64 scene_begin_time = 13;</code>
      * @return The sceneBeginTime.
      */
     @java.lang.Override
@@ -718,10 +718,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return sceneBeginTime_;
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 11;
+    public static final int TARGET_UID_FIELD_NUMBER = 6;
     private int targetUid_;
     /**
-     * <code>uint32 target_uid = 11;</code>
+     * <code>uint32 target_uid = 6;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -740,10 +740,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return dGILMKBJBMH_;
     }
 
-    public static final int DUNGEON_ID_FIELD_NUMBER = 1;
+    public static final int DUNGEON_ID_FIELD_NUMBER = 3;
     private int dungeonId_;
     /**
-     * <code>uint32 dungeon_id = 1;</code>
+     * <code>uint32 dungeon_id = 3;</code>
      * @return The dungeonId.
      */
     @java.lang.Override
@@ -751,10 +751,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return dungeonId_;
     }
 
-    public static final int _TEMPLATE_LOADING_ID_FIELD_NUMBER = 2008;
+    public static final int _TEMPLATE_LOADING_ID_FIELD_NUMBER = 848;
     private int TemplateLoadingId_;
     /**
-     * <code>uint32 _template_loading_id = 2008;</code>
+     * <code>uint32 _template_loading_id = 848;</code>
      * @return The templateLoadingId.
      */
     @java.lang.Override
@@ -762,10 +762,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return TemplateLoadingId_;
     }
 
-    public static final int ENTER_REASON_FIELD_NUMBER = 1583;
+    public static final int ENTER_REASON_FIELD_NUMBER = 2039;
     private int enterReason_;
     /**
-     * <code>uint32 enter_reason = 1583;</code>
+     * <code>uint32 enter_reason = 2039;</code>
      * @return The enterReason.
      */
     @java.lang.Override
@@ -773,10 +773,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return enterReason_;
     }
 
-    public static final int _LIMITED_REGION_INFO_FIELD_NUMBER = 739;
+    public static final int _LIMITED_REGION_INFO_FIELD_NUMBER = 1606;
     private emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo LimitedRegionInfo_;
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      * @return Whether the limitedRegionInfo field is set.
      */
     @java.lang.Override
@@ -784,7 +784,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return LimitedRegionInfo_ != null;
     }
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      * @return The limitedRegionInfo.
      */
     @java.lang.Override
@@ -792,17 +792,17 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
     }
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
       return getLimitedRegionInfo();
     }
 
-    public static final int SCENE_TRANSACTION_FIELD_NUMBER = 293;
+    public static final int SCENE_TRANSACTION_FIELD_NUMBER = 332;
     private volatile java.lang.Object sceneTransaction_;
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>string scene_transaction = 332;</code>
      * @return The sceneTransaction.
      */
     @java.lang.Override
@@ -819,7 +819,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
       }
     }
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>string scene_transaction = 332;</code>
      * @return The bytes for sceneTransaction.
      */
     @java.lang.Override
@@ -837,10 +837,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       }
     }
 
-    public static final int _DUNGEON_DIFFICULTY_TYPE_FIELD_NUMBER = 5;
+    public static final int _DUNGEON_DIFFICULTY_TYPE_FIELD_NUMBER = 1524;
     private int DungeonDifficultyType_;
     /**
-     * <code>uint32 _dungeon_difficulty_type = 5;</code>
+     * <code>uint32 _dungeon_difficulty_type = 1524;</code>
      * @return The dungeonDifficultyType.
      */
     @java.lang.Override
@@ -848,10 +848,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return DungeonDifficultyType_;
     }
 
-    public static final int BGICEPHCGEO_FIELD_NUMBER = 20003;
+    public static final int BGICEPHCGEO_FIELD_NUMBER = 376;
     private int bGICEPHCGEO_;
     /**
-     * <code>uint32 BGICEPHCGEO = 20003;</code>
+     * <code>uint32 BGICEPHCGEO = 376;</code>
      * @return The bGICEPHCGEO.
      */
     @java.lang.Override
@@ -911,10 +911,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return getHBCAHGNHINM();
     }
 
-    public static final int _MIRROR_WORLD_SCENE_DETAIL_FIELD_NUMBER = 1723;
+    public static final int _MIRROR_WORLD_SCENE_DETAIL_FIELD_NUMBER = 160;
     private emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail MirrorWorldSceneDetail_;
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
      * @return Whether the mirrorWorldSceneDetail field is set.
      */
     @java.lang.Override
@@ -922,7 +922,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return MirrorWorldSceneDetail_ != null;
     }
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
      * @return The mirrorWorldSceneDetail.
      */
     @java.lang.Override
@@ -930,17 +930,17 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return MirrorWorldSceneDetail_ == null ? emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
     }
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder() {
       return getMirrorWorldSceneDetail();
     }
 
-    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 1964;
+    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 601;
     private emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo MapLayerInfo_;
     /**
-     * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>.MapLayerInfo _map_layer_info = 601;</code>
      * @return Whether the mapLayerInfo field is set.
      */
     @java.lang.Override
@@ -948,7 +948,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return MapLayerInfo_ != null;
     }
     /**
-     * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>.MapLayerInfo _map_layer_info = 601;</code>
      * @return The mapLayerInfo.
      */
     @java.lang.Override
@@ -956,17 +956,17 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
     }
     /**
-     * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>.MapLayerInfo _map_layer_info = 601;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
       return getMapLayerInfo();
     }
 
-    public static final int ALLIIBMKFLN_FIELD_NUMBER = 20001;
+    public static final int ALLIIBMKFLN_FIELD_NUMBER = 1563;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector aLLIIBMKFLN_;
     /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
+     * <code>.Vector ALLIIBMKFLN = 1563;</code>
      * @return Whether the aLLIIBMKFLN field is set.
      */
     @java.lang.Override
@@ -974,7 +974,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return aLLIIBMKFLN_ != null;
     }
     /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
+     * <code>.Vector ALLIIBMKFLN = 1563;</code>
      * @return The aLLIIBMKFLN.
      */
     @java.lang.Override
@@ -982,17 +982,17 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return aLLIIBMKFLN_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : aLLIIBMKFLN_;
     }
     /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
+     * <code>.Vector ALLIIBMKFLN = 1563;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getALLIIBMKFLNOrBuilder() {
       return getALLIIBMKFLN();
     }
 
-    public static final int CREATE_PLAYER_UID_FIELD_NUMBER = 957;
+    public static final int CREATE_PLAYER_UID_FIELD_NUMBER = 73;
     private int createPlayerUid_;
     /**
-     * <code>uint32 create_player_uid = 957;</code>
+     * <code>uint32 create_player_uid = 73;</code>
      * @return The createPlayerUid.
      */
     @java.lang.Override
@@ -1011,10 +1011,10 @@ public final class PlayerEnterSceneNotifyOuterClass {
       return fKICGIHNPOI_;
     }
 
-    public static final int WORLD_TYPE_FIELD_NUMBER = 157;
+    public static final int WORLD_TYPE_FIELD_NUMBER = 894;
     private int worldType_;
     /**
-     * <code>uint32 world_type = 157;</code>
+     * <code>uint32 world_type = 894;</code>
      * @return The worldType.
      */
     @java.lang.Override
@@ -1037,87 +1037,87 @@ public final class PlayerEnterSceneNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (prevSceneId_ != 0) {
+        output.writeUInt32(1, prevSceneId_);
+      }
+      if (pos_ != null) {
+        output.writeMessage(2, getPos());
+      }
       if (dungeonId_ != 0) {
-        output.writeUInt32(1, dungeonId_);
-      }
-      if (worldLevel_ != 0) {
-        output.writeUInt32(2, worldLevel_);
-      }
-      if (DungeonDifficultyType_ != 0) {
-        output.writeUInt32(5, DungeonDifficultyType_);
-      }
-      if (sceneBeginTime_ != 0L) {
-        output.writeUInt64(6, sceneBeginTime_);
+        output.writeUInt32(3, dungeonId_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(7, sceneId_);
+        output.writeUInt32(4, sceneId_);
+      }
+      if (worldLevel_ != 0) {
+        output.writeUInt32(5, worldLevel_);
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(6, targetUid_);
       }
       if (type_ != emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.EnterType_ENTER_NONE.getNumber()) {
-        output.writeEnum(8, type_);
+        output.writeEnum(9, type_);
       }
       if (enterSceneToken_ != 0) {
         output.writeUInt32(10, enterSceneToken_);
       }
-      if (targetUid_ != 0) {
-        output.writeUInt32(11, targetUid_);
-      }
       if (fKICGIHNPOI_ != false) {
         output.writeBool(12, fKICGIHNPOI_);
       }
+      if (sceneBeginTime_ != 0L) {
+        output.writeUInt64(13, sceneBeginTime_);
+      }
       if (getSceneTagIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(sceneTagIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < sceneTagIdList_.size(); i++) {
         output.writeUInt32NoTag(sceneTagIdList_.getInt(i));
       }
-      if (pos_ != null) {
-        output.writeMessage(14, getPos());
-      }
       if (prevPos_ != null) {
         output.writeMessage(15, getPrevPos());
       }
-      if (worldType_ != 0) {
-        output.writeUInt32(157, worldType_);
+      if (createPlayerUid_ != 0) {
+        output.writeUInt32(73, createPlayerUid_);
+      }
+      if (MirrorWorldSceneDetail_ != null) {
+        output.writeMessage(160, getMirrorWorldSceneDetail());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sceneTransaction_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 293, sceneTransaction_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 332, sceneTransaction_);
       }
-      if (LimitedRegionInfo_ != null) {
-        output.writeMessage(739, getLimitedRegionInfo());
+      if (bGICEPHCGEO_ != 0) {
+        output.writeUInt32(376, bGICEPHCGEO_);
       }
-      if (prevSceneId_ != 0) {
-        output.writeUInt32(941, prevSceneId_);
+      if (MapLayerInfo_ != null) {
+        output.writeMessage(601, getMapLayerInfo());
       }
-      if (createPlayerUid_ != 0) {
-        output.writeUInt32(957, createPlayerUid_);
+      if (TemplateLoadingId_ != 0) {
+        output.writeUInt32(848, TemplateLoadingId_);
+      }
+      if (worldType_ != 0) {
+        output.writeUInt32(894, worldType_);
       }
       if (dGILMKBJBMH_ != false) {
         output.writeBool(1345, dGILMKBJBMH_);
       }
+      if (DungeonDifficultyType_ != 0) {
+        output.writeUInt32(1524, DungeonDifficultyType_);
+      }
+      if (aLLIIBMKFLN_ != null) {
+        output.writeMessage(1563, getALLIIBMKFLN());
+      }
+      if (LimitedRegionInfo_ != null) {
+        output.writeMessage(1606, getLimitedRegionInfo());
+      }
       if (enterReason_ != 0) {
-        output.writeUInt32(1583, enterReason_);
-      }
-      if (MirrorWorldSceneDetail_ != null) {
-        output.writeMessage(1723, getMirrorWorldSceneDetail());
-      }
-      if (MapLayerInfo_ != null) {
-        output.writeMessage(1964, getMapLayerInfo());
-      }
-      if (TemplateLoadingId_ != 0) {
-        output.writeUInt32(2008, TemplateLoadingId_);
+        output.writeUInt32(2039, enterReason_);
       }
       if (pCBFOAKLMKG_ != null) {
         output.writeMessage(20000, getPCBFOAKLMKG());
       }
-      if (aLLIIBMKFLN_ != null) {
-        output.writeMessage(20001, getALLIIBMKFLN());
-      }
       if (hBCAHGNHINM_ != null) {
         output.writeMessage(20002, getHBCAHGNHINM());
-      }
-      if (bGICEPHCGEO_ != 0) {
-        output.writeUInt32(20003, bGICEPHCGEO_);
       }
       unknownFields.writeTo(output);
     }
@@ -1128,41 +1128,45 @@ public final class PlayerEnterSceneNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (prevSceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, prevSceneId_);
+      }
+      if (pos_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getPos());
+      }
       if (dungeonId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, dungeonId_);
-      }
-      if (worldLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, worldLevel_);
-      }
-      if (DungeonDifficultyType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, DungeonDifficultyType_);
-      }
-      if (sceneBeginTime_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(6, sceneBeginTime_);
+          .computeUInt32Size(3, dungeonId_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, sceneId_);
+          .computeUInt32Size(4, sceneId_);
+      }
+      if (worldLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, worldLevel_);
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, targetUid_);
       }
       if (type_ != emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.EnterType_ENTER_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(8, type_);
+          .computeEnumSize(9, type_);
       }
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, enterSceneToken_);
       }
-      if (targetUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, targetUid_);
-      }
       if (fKICGIHNPOI_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, fKICGIHNPOI_);
+      }
+      if (sceneBeginTime_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, sceneBeginTime_);
       }
       {
         int dataSize = 0;
@@ -1178,68 +1182,64 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
         sceneTagIdListMemoizedSerializedSize = dataSize;
       }
-      if (pos_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPos());
-      }
       if (prevPos_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(15, getPrevPos());
       }
-      if (worldType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(157, worldType_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sceneTransaction_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(293, sceneTransaction_);
-      }
-      if (LimitedRegionInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(739, getLimitedRegionInfo());
-      }
-      if (prevSceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(941, prevSceneId_);
-      }
       if (createPlayerUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(957, createPlayerUid_);
+          .computeUInt32Size(73, createPlayerUid_);
+      }
+      if (MirrorWorldSceneDetail_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(160, getMirrorWorldSceneDetail());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sceneTransaction_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(332, sceneTransaction_);
+      }
+      if (bGICEPHCGEO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(376, bGICEPHCGEO_);
+      }
+      if (MapLayerInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(601, getMapLayerInfo());
+      }
+      if (TemplateLoadingId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(848, TemplateLoadingId_);
+      }
+      if (worldType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(894, worldType_);
       }
       if (dGILMKBJBMH_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1345, dGILMKBJBMH_);
       }
+      if (DungeonDifficultyType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1524, DungeonDifficultyType_);
+      }
+      if (aLLIIBMKFLN_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1563, getALLIIBMKFLN());
+      }
+      if (LimitedRegionInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1606, getLimitedRegionInfo());
+      }
       if (enterReason_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1583, enterReason_);
-      }
-      if (MirrorWorldSceneDetail_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1723, getMirrorWorldSceneDetail());
-      }
-      if (MapLayerInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1964, getMapLayerInfo());
-      }
-      if (TemplateLoadingId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2008, TemplateLoadingId_);
+          .computeUInt32Size(2039, enterReason_);
       }
       if (pCBFOAKLMKG_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, getPCBFOAKLMKG());
       }
-      if (aLLIIBMKFLN_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getALLIIBMKFLN());
-      }
       if (hBCAHGNHINM_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20002, getHBCAHGNHINM());
-      }
-      if (bGICEPHCGEO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, bGICEPHCGEO_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -1893,7 +1893,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
        * @return A list containing the sceneTagIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1902,14 +1902,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
                  java.util.Collections.unmodifiableList(sceneTagIdList_) : sceneTagIdList_;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
        * @return The count of sceneTagIdList.
        */
       public int getSceneTagIdListCount() {
         return sceneTagIdList_.size();
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
        * @param index The index of the element to return.
        * @return The sceneTagIdList at the given index.
        */
@@ -1917,7 +1917,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return sceneTagIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
        * @param index The index to set the value at.
        * @param value The sceneTagIdList to set.
        * @return This builder for chaining.
@@ -1930,7 +1930,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
        * @param value The sceneTagIdList to add.
        * @return This builder for chaining.
        */
@@ -1941,7 +1941,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
        * @param values The sceneTagIdList to add.
        * @return This builder for chaining.
        */
@@ -1954,7 +1954,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneTagIdList() {
@@ -1966,7 +1966,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -1974,7 +1974,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -1985,7 +1985,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1997,7 +1997,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int worldLevel_ ;
       /**
-       * <code>uint32 world_level = 2;</code>
+       * <code>uint32 world_level = 5;</code>
        * @return The worldLevel.
        */
       @java.lang.Override
@@ -2005,7 +2005,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return worldLevel_;
       }
       /**
-       * <code>uint32 world_level = 2;</code>
+       * <code>uint32 world_level = 5;</code>
        * @param value The worldLevel to set.
        * @return This builder for chaining.
        */
@@ -2016,7 +2016,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 world_level = 2;</code>
+       * <code>uint32 world_level = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearWorldLevel() {
@@ -2147,7 +2147,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int prevSceneId_ ;
       /**
-       * <code>uint32 prev_scene_id = 941;</code>
+       * <code>uint32 prev_scene_id = 1;</code>
        * @return The prevSceneId.
        */
       @java.lang.Override
@@ -2155,7 +2155,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return prevSceneId_;
       }
       /**
-       * <code>uint32 prev_scene_id = 941;</code>
+       * <code>uint32 prev_scene_id = 1;</code>
        * @param value The prevSceneId to set.
        * @return This builder for chaining.
        */
@@ -2166,7 +2166,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 prev_scene_id = 941;</code>
+       * <code>uint32 prev_scene_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrevSceneId() {
@@ -2180,14 +2180,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return posBuilder_ != null || pos_ != null;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -2198,7 +2198,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -2214,7 +2214,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -2228,7 +2228,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -2246,7 +2246,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        */
       public Builder clearPos() {
         if (posBuilder_ == null) {
@@ -2260,7 +2260,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         
@@ -2268,7 +2268,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return getPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -2279,7 +2279,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -2297,14 +2297,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int type_ = 0;
       /**
-       * <code>.EnterType type = 8;</code>
+       * <code>.EnterType type = 9;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>.EnterType type = 8;</code>
+       * <code>.EnterType type = 9;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
@@ -2315,7 +2315,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.EnterType type = 8;</code>
+       * <code>.EnterType type = 9;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -2325,7 +2325,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.EnterType type = 8;</code>
+       * <code>.EnterType type = 9;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -2339,7 +2339,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.EnterType type = 8;</code>
+       * <code>.EnterType type = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -2382,7 +2382,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private long sceneBeginTime_ ;
       /**
-       * <code>uint64 scene_begin_time = 6;</code>
+       * <code>uint64 scene_begin_time = 13;</code>
        * @return The sceneBeginTime.
        */
       @java.lang.Override
@@ -2390,7 +2390,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return sceneBeginTime_;
       }
       /**
-       * <code>uint64 scene_begin_time = 6;</code>
+       * <code>uint64 scene_begin_time = 13;</code>
        * @param value The sceneBeginTime to set.
        * @return This builder for chaining.
        */
@@ -2401,7 +2401,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint64 scene_begin_time = 6;</code>
+       * <code>uint64 scene_begin_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneBeginTime() {
@@ -2413,7 +2413,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 11;</code>
+       * <code>uint32 target_uid = 6;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -2421,7 +2421,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 11;</code>
+       * <code>uint32 target_uid = 6;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -2432,7 +2432,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 target_uid = 11;</code>
+       * <code>uint32 target_uid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -2475,7 +2475,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 3;</code>
        * @return The dungeonId.
        */
       @java.lang.Override
@@ -2483,7 +2483,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return dungeonId_;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 3;</code>
        * @param value The dungeonId to set.
        * @return This builder for chaining.
        */
@@ -2494,7 +2494,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
@@ -2506,7 +2506,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int TemplateLoadingId_ ;
       /**
-       * <code>uint32 _template_loading_id = 2008;</code>
+       * <code>uint32 _template_loading_id = 848;</code>
        * @return The templateLoadingId.
        */
       @java.lang.Override
@@ -2514,7 +2514,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return TemplateLoadingId_;
       }
       /**
-       * <code>uint32 _template_loading_id = 2008;</code>
+       * <code>uint32 _template_loading_id = 848;</code>
        * @param value The templateLoadingId to set.
        * @return This builder for chaining.
        */
@@ -2525,7 +2525,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _template_loading_id = 2008;</code>
+       * <code>uint32 _template_loading_id = 848;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemplateLoadingId() {
@@ -2537,7 +2537,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int enterReason_ ;
       /**
-       * <code>uint32 enter_reason = 1583;</code>
+       * <code>uint32 enter_reason = 2039;</code>
        * @return The enterReason.
        */
       @java.lang.Override
@@ -2545,7 +2545,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return enterReason_;
       }
       /**
-       * <code>uint32 enter_reason = 1583;</code>
+       * <code>uint32 enter_reason = 2039;</code>
        * @param value The enterReason to set.
        * @return This builder for chaining.
        */
@@ -2556,7 +2556,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 enter_reason = 1583;</code>
+       * <code>uint32 enter_reason = 2039;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterReason() {
@@ -2570,14 +2570,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo, emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.Builder, emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfoOrBuilder> LimitedRegionInfoBuilder_;
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        * @return Whether the limitedRegionInfo field is set.
        */
       public boolean hasLimitedRegionInfo() {
         return LimitedRegionInfoBuilder_ != null || LimitedRegionInfo_ != null;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        * @return The limitedRegionInfo.
        */
       public emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo getLimitedRegionInfo() {
@@ -2588,7 +2588,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public Builder setLimitedRegionInfo(emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo value) {
         if (LimitedRegionInfoBuilder_ == null) {
@@ -2604,7 +2604,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public Builder setLimitedRegionInfo(
           emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.Builder builderForValue) {
@@ -2618,7 +2618,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public Builder mergeLimitedRegionInfo(emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo value) {
         if (LimitedRegionInfoBuilder_ == null) {
@@ -2636,7 +2636,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public Builder clearLimitedRegionInfo() {
         if (LimitedRegionInfoBuilder_ == null) {
@@ -2650,7 +2650,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.Builder getLimitedRegionInfoBuilder() {
         
@@ -2658,7 +2658,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return getLimitedRegionInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
         if (LimitedRegionInfoBuilder_ != null) {
@@ -2669,7 +2669,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo, emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfo.Builder, emu.grasscutter.net.proto._LimitedRegionInfoOuterClass._LimitedRegionInfoOrBuilder> 
@@ -2687,7 +2687,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private java.lang.Object sceneTransaction_ = "";
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @return The sceneTransaction.
        */
       public java.lang.String getSceneTransaction() {
@@ -2703,7 +2703,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @return The bytes for sceneTransaction.
        */
       public com.google.protobuf.ByteString
@@ -2720,7 +2720,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @param value The sceneTransaction to set.
        * @return This builder for chaining.
        */
@@ -2735,7 +2735,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneTransaction() {
@@ -2745,7 +2745,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @param value The bytes for sceneTransaction to set.
        * @return This builder for chaining.
        */
@@ -2763,7 +2763,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int DungeonDifficultyType_ ;
       /**
-       * <code>uint32 _dungeon_difficulty_type = 5;</code>
+       * <code>uint32 _dungeon_difficulty_type = 1524;</code>
        * @return The dungeonDifficultyType.
        */
       @java.lang.Override
@@ -2771,7 +2771,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return DungeonDifficultyType_;
       }
       /**
-       * <code>uint32 _dungeon_difficulty_type = 5;</code>
+       * <code>uint32 _dungeon_difficulty_type = 1524;</code>
        * @param value The dungeonDifficultyType to set.
        * @return This builder for chaining.
        */
@@ -2782,7 +2782,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _dungeon_difficulty_type = 5;</code>
+       * <code>uint32 _dungeon_difficulty_type = 1524;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonDifficultyType() {
@@ -2794,7 +2794,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int bGICEPHCGEO_ ;
       /**
-       * <code>uint32 BGICEPHCGEO = 20003;</code>
+       * <code>uint32 BGICEPHCGEO = 376;</code>
        * @return The bGICEPHCGEO.
        */
       @java.lang.Override
@@ -2802,7 +2802,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return bGICEPHCGEO_;
       }
       /**
-       * <code>uint32 BGICEPHCGEO = 20003;</code>
+       * <code>uint32 BGICEPHCGEO = 376;</code>
        * @param value The bGICEPHCGEO to set.
        * @return This builder for chaining.
        */
@@ -2813,7 +2813,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 BGICEPHCGEO = 20003;</code>
+       * <code>uint32 BGICEPHCGEO = 376;</code>
        * @return This builder for chaining.
        */
       public Builder clearBGICEPHCGEO() {
@@ -3065,14 +3065,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail, emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetailOrBuilder> MirrorWorldSceneDetailBuilder_;
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        * @return Whether the mirrorWorldSceneDetail field is set.
        */
       public boolean hasMirrorWorldSceneDetail() {
         return MirrorWorldSceneDetailBuilder_ != null || MirrorWorldSceneDetail_ != null;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        * @return The mirrorWorldSceneDetail.
        */
       public emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail getMirrorWorldSceneDetail() {
@@ -3083,7 +3083,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        */
       public Builder setMirrorWorldSceneDetail(emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail value) {
         if (MirrorWorldSceneDetailBuilder_ == null) {
@@ -3099,7 +3099,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        */
       public Builder setMirrorWorldSceneDetail(
           emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail.Builder builderForValue) {
@@ -3113,7 +3113,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        */
       public Builder mergeMirrorWorldSceneDetail(emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail value) {
         if (MirrorWorldSceneDetailBuilder_ == null) {
@@ -3131,7 +3131,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        */
       public Builder clearMirrorWorldSceneDetail() {
         if (MirrorWorldSceneDetailBuilder_ == null) {
@@ -3145,7 +3145,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        */
       public emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail.Builder getMirrorWorldSceneDetailBuilder() {
         
@@ -3153,7 +3153,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return getMirrorWorldSceneDetailFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        */
       public emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder() {
         if (MirrorWorldSceneDetailBuilder_ != null) {
@@ -3164,7 +3164,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail, emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto._MirrorWorldSceneDetailOuterClass._MirrorWorldSceneDetailOrBuilder> 
@@ -3184,14 +3184,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfoOrBuilder> MapLayerInfoBuilder_;
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        * @return Whether the mapLayerInfo field is set.
        */
       public boolean hasMapLayerInfo() {
         return MapLayerInfoBuilder_ != null || MapLayerInfo_ != null;
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        * @return The mapLayerInfo.
        */
       public emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo getMapLayerInfo() {
@@ -3202,7 +3202,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder setMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
@@ -3218,7 +3218,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder setMapLayerInfo(
           emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo.Builder builderForValue) {
@@ -3232,7 +3232,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder mergeMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
@@ -3250,7 +3250,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder clearMapLayerInfo() {
         if (MapLayerInfoBuilder_ == null) {
@@ -3264,7 +3264,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo.Builder getMapLayerInfoBuilder() {
         
@@ -3272,7 +3272,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return getMapLayerInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
         if (MapLayerInfoBuilder_ != null) {
@@ -3283,7 +3283,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>.MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>.MapLayerInfo _map_layer_info = 601;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfoOuterClass.MapLayerInfoOrBuilder> 
@@ -3303,14 +3303,14 @@ public final class PlayerEnterSceneNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> aLLIIBMKFLNBuilder_;
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        * @return Whether the aLLIIBMKFLN field is set.
        */
       public boolean hasALLIIBMKFLN() {
         return aLLIIBMKFLNBuilder_ != null || aLLIIBMKFLN_ != null;
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        * @return The aLLIIBMKFLN.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getALLIIBMKFLN() {
@@ -3321,7 +3321,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        */
       public Builder setALLIIBMKFLN(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (aLLIIBMKFLNBuilder_ == null) {
@@ -3337,7 +3337,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        */
       public Builder setALLIIBMKFLN(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -3351,7 +3351,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        */
       public Builder mergeALLIIBMKFLN(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (aLLIIBMKFLNBuilder_ == null) {
@@ -3369,7 +3369,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        */
       public Builder clearALLIIBMKFLN() {
         if (aLLIIBMKFLNBuilder_ == null) {
@@ -3383,7 +3383,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getALLIIBMKFLNBuilder() {
         
@@ -3391,7 +3391,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return getALLIIBMKFLNFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getALLIIBMKFLNOrBuilder() {
         if (aLLIIBMKFLNBuilder_ != null) {
@@ -3402,7 +3402,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
+       * <code>.Vector ALLIIBMKFLN = 1563;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -3420,7 +3420,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int createPlayerUid_ ;
       /**
-       * <code>uint32 create_player_uid = 957;</code>
+       * <code>uint32 create_player_uid = 73;</code>
        * @return The createPlayerUid.
        */
       @java.lang.Override
@@ -3428,7 +3428,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return createPlayerUid_;
       }
       /**
-       * <code>uint32 create_player_uid = 957;</code>
+       * <code>uint32 create_player_uid = 73;</code>
        * @param value The createPlayerUid to set.
        * @return This builder for chaining.
        */
@@ -3439,7 +3439,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 create_player_uid = 957;</code>
+       * <code>uint32 create_player_uid = 73;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreatePlayerUid() {
@@ -3482,7 +3482,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
 
       private int worldType_ ;
       /**
-       * <code>uint32 world_type = 157;</code>
+       * <code>uint32 world_type = 894;</code>
        * @return The worldType.
        */
       @java.lang.Override
@@ -3490,7 +3490,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return worldType_;
       }
       /**
-       * <code>uint32 world_type = 157;</code>
+       * <code>uint32 world_type = 894;</code>
        * @param value The worldType to set.
        * @return This builder for chaining.
        */
@@ -3501,7 +3501,7 @@ public final class PlayerEnterSceneNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 world_type = 157;</code>
+       * <code>uint32 world_type = 894;</code>
        * @return This builder for chaining.
        */
       public Builder clearWorldType() {
@@ -3581,28 +3581,28 @@ public final class PlayerEnterSceneNotifyOuterClass {
       "e.proto\032\021MKCENPDADHA.proto\032\022MapLayerInfo" +
       ".proto\032\021PIJIEDJBGCN.proto\032\014Vector.proto\032" +
       "\030_LimitedRegionInfo.proto\032\035_MirrorWorldS" +
-      "ceneDetail.proto\"\207\006\n\026PlayerEnterSceneNot" +
-      "ify\022\031\n\021scene_tag_id_list\030\r \003(\r\022\020\n\010scene_" +
-      "id\030\007 \001(\r\022\023\n\013world_level\030\002 \001(\r\022\031\n\010prev_po" +
-      "s\030\017 \001(\0132\007.Vector\022\026\n\rprev_scene_id\030\255\007 \001(\r" +
-      "\022\024\n\003pos\030\016 \001(\0132\007.Vector\022\030\n\004type\030\010 \001(\0162\n.E" +
-      "nterType\022\031\n\021enter_scene_token\030\n \001(\r\022\030\n\020s" +
-      "cene_begin_time\030\006 \001(\004\022\022\n\ntarget_uid\030\013 \001(" +
-      "\r\022\024\n\013DGILMKBJBMH\030\301\n \001(\010\022\022\n\ndungeon_id\030\001 " +
-      "\001(\r\022\035\n\024_template_loading_id\030\330\017 \001(\r\022\025\n\014en" +
-      "ter_reason\030\257\014 \001(\r\0222\n\024_limited_region_inf" +
-      "o\030\343\005 \001(\0132\023._LimitedRegionInfo\022\032\n\021scene_t" +
-      "ransaction\030\245\002 \001(\t\022 \n\030_dungeon_difficulty" +
-      "_type\030\005 \001(\r\022\025\n\013BGICEPHCGEO\030\243\234\001 \001(\r\022#\n\013PC" +
-      "BFOAKLMKG\030\240\234\001 \001(\0132\014.PIJIEDJBGCN\022#\n\013HBCAH" +
-      "GNHINM\030\242\234\001 \001(\0132\014.MKCENPDADHA\022=\n\032_mirror_" +
-      "world_scene_detail\030\273\r \001(\0132\030._MirrorWorld" +
-      "SceneDetail\022\'\n\017_map_layer_info\030\254\017 \001(\0132\r." +
-      "MapLayerInfo\022\036\n\013ALLIIBMKFLN\030\241\234\001 \001(\0132\007.Ve" +
-      "ctor\022\032\n\021create_player_uid\030\275\007 \001(\r\022\023\n\013FKIC" +
-      "GIHNPOI\030\014 \001(\010\022\023\n\nworld_type\030\235\001 \001(\rB=\n\031em" +
-      "u.grasscutter.net.protoB PlayerEnterScen" +
-      "eNotifyOuterClassb\006proto3"
+      "ceneDetail.proto\"\204\006\n\026PlayerEnterSceneNot" +
+      "ify\022\031\n\021scene_tag_id_list\030\016 \003(\r\022\020\n\010scene_" +
+      "id\030\004 \001(\r\022\023\n\013world_level\030\005 \001(\r\022\031\n\010prev_po" +
+      "s\030\017 \001(\0132\007.Vector\022\025\n\rprev_scene_id\030\001 \001(\r\022" +
+      "\024\n\003pos\030\002 \001(\0132\007.Vector\022\030\n\004type\030\t \001(\0162\n.En" +
+      "terType\022\031\n\021enter_scene_token\030\n \001(\r\022\030\n\020sc" +
+      "ene_begin_time\030\r \001(\004\022\022\n\ntarget_uid\030\006 \001(\r" +
+      "\022\024\n\013DGILMKBJBMH\030\301\n \001(\010\022\022\n\ndungeon_id\030\003 \001" +
+      "(\r\022\035\n\024_template_loading_id\030\320\006 \001(\r\022\025\n\014ent" +
+      "er_reason\030\367\017 \001(\r\0222\n\024_limited_region_info" +
+      "\030\306\014 \001(\0132\023._LimitedRegionInfo\022\032\n\021scene_tr" +
+      "ansaction\030\314\002 \001(\t\022!\n\030_dungeon_difficulty_" +
+      "type\030\364\013 \001(\r\022\024\n\013BGICEPHCGEO\030\370\002 \001(\r\022#\n\013PCB" +
+      "FOAKLMKG\030\240\234\001 \001(\0132\014.PIJIEDJBGCN\022#\n\013HBCAHG" +
+      "NHINM\030\242\234\001 \001(\0132\014.MKCENPDADHA\022=\n\032_mirror_w" +
+      "orld_scene_detail\030\240\001 \001(\0132\030._MirrorWorldS" +
+      "ceneDetail\022\'\n\017_map_layer_info\030\331\004 \001(\0132\r.M" +
+      "apLayerInfo\022\035\n\013ALLIIBMKFLN\030\233\014 \001(\0132\007.Vect" +
+      "or\022\031\n\021create_player_uid\030I \001(\r\022\023\n\013FKICGIH" +
+      "NPOI\030\014 \001(\010\022\023\n\nworld_type\030\376\006 \001(\rB=\n\031emu.g" +
+      "rasscutter.net.protoB PlayerEnterSceneNo" +
+      "tifyOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

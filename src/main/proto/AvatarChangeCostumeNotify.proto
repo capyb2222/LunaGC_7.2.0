@@ -8,5 +8,5 @@ import "_AvatarChangeCostumeReason.proto";
 
 message AvatarChangeCostumeNotify {
 	_AvatarChangeCostumeReason _costume_change_reason = 15;
-	SceneEntityInfo entity_info = 10;
+	SceneEntityInfo entity_info = 7;
 }

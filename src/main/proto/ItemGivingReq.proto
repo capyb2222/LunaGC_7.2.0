@@ -6,7 +6,7 @@ option java_outer_classname = "ItemGivingReqOuterClass";
 import "ItemParam.proto";
 
 message ItemGivingReq {
-	repeated ItemParam item_param_list = 10;
-	map<uint64, uint32> item_guid_count_map = 7;
-	uint32 giving_id = 2;
+	repeated ItemParam item_param_list = 14;
+	map<uint64, uint32> item_guid_count_map = 2;
+	uint32 giving_id = 9;
 }

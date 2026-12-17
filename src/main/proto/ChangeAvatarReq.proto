@@ -6,9 +6,9 @@ option java_outer_classname = "ChangeAvatarReqOuterClass";
 import "Vector.proto";
 
 message ChangeAvatarReq {
-	Vector move_pos = 5;
-	uint64 guid = 7;
-	uint32 skill_id = 6;
+	Vector move_pos = 1;
+	uint64 guid = 12;
+	uint32 skill_id = 7;
 	bool FGGPBEPIJOG = 20001;
 	bool is_move = 20000;
 }

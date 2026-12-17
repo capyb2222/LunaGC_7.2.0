@@ -6,6 +6,6 @@ option java_outer_classname = "CustomGalleryScoreBoardUpdateNotifyOuterClass";
 import "CustomGalleryScoreBoardInfo.proto";
 
 message CustomGalleryScoreBoardUpdateNotify {
-	uint32 gallery_id = 8;
-	CustomGalleryScoreBoardInfo score_board = 12;
+	uint32 gallery_id = 12;
+	CustomGalleryScoreBoardInfo score_board = 1;
 }

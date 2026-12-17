@@ -12,7 +12,7 @@ message MarkMapReq {
 		OPERATION_DEL = 2;
 		OPERATION_GET = 3;
 	}
-	MapMarkPoint mark = 3;
-	MapMarkPoint old = 6;
-	Operation op = 2;
+	MapMarkPoint mark = 6;
+	MapMarkPoint old = 10;
+	Operation op = 1;
 }

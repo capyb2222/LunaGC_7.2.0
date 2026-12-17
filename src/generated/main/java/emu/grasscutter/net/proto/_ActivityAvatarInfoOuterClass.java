@@ -19,13 +19,13 @@ public final class _ActivityAvatarInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 10;</code>
+     * <code>uint32 avatar_id = 4;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>bool is_trial_avatar = 5;</code>
+     * <code>bool is_trial_avatar = 7;</code>
      * @return The isTrialAvatar.
      */
     boolean getIsTrialAvatar();
@@ -75,14 +75,14 @@ public final class _ActivityAvatarInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
-
-              isTrialAvatar_ = input.readBool();
-              break;
-            }
-            case 80: {
+            case 32: {
 
               avatarId_ = input.readUInt32();
+              break;
+            }
+            case 56: {
+
+              isTrialAvatar_ = input.readBool();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class _ActivityAvatarInfoOuterClass {
               emu.grasscutter.net.proto._ActivityAvatarInfoOuterClass._ActivityAvatarInfo.class, emu.grasscutter.net.proto._ActivityAvatarInfoOuterClass._ActivityAvatarInfo.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 10;
+    public static final int AVATAR_ID_FIELD_NUMBER = 4;
     private int avatarId_;
     /**
-     * <code>uint32 avatar_id = 10;</code>
+     * <code>uint32 avatar_id = 4;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class _ActivityAvatarInfoOuterClass {
       return avatarId_;
     }
 
-    public static final int IS_TRIAL_AVATAR_FIELD_NUMBER = 5;
+    public static final int IS_TRIAL_AVATAR_FIELD_NUMBER = 7;
     private boolean isTrialAvatar_;
     /**
-     * <code>bool is_trial_avatar = 5;</code>
+     * <code>bool is_trial_avatar = 7;</code>
      * @return The isTrialAvatar.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class _ActivityAvatarInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isTrialAvatar_ != false) {
-        output.writeBool(5, isTrialAvatar_);
-      }
       if (avatarId_ != 0) {
-        output.writeUInt32(10, avatarId_);
+        output.writeUInt32(4, avatarId_);
+      }
+      if (isTrialAvatar_ != false) {
+        output.writeBool(7, isTrialAvatar_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class _ActivityAvatarInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (isTrialAvatar_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isTrialAvatar_);
-      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, avatarId_);
+          .computeUInt32Size(4, avatarId_);
+      }
+      if (isTrialAvatar_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isTrialAvatar_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -461,7 +461,7 @@ public final class _ActivityAvatarInfoOuterClass {
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 10;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -469,7 +469,7 @@ public final class _ActivityAvatarInfoOuterClass {
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 10;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class _ActivityAvatarInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 10;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -492,7 +492,7 @@ public final class _ActivityAvatarInfoOuterClass {
 
       private boolean isTrialAvatar_ ;
       /**
-       * <code>bool is_trial_avatar = 5;</code>
+       * <code>bool is_trial_avatar = 7;</code>
        * @return The isTrialAvatar.
        */
       @java.lang.Override
@@ -500,7 +500,7 @@ public final class _ActivityAvatarInfoOuterClass {
         return isTrialAvatar_;
       }
       /**
-       * <code>bool is_trial_avatar = 5;</code>
+       * <code>bool is_trial_avatar = 7;</code>
        * @param value The isTrialAvatar to set.
        * @return This builder for chaining.
        */
@@ -511,7 +511,7 @@ public final class _ActivityAvatarInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_trial_avatar = 5;</code>
+       * <code>bool is_trial_avatar = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTrialAvatar() {
@@ -588,8 +588,8 @@ public final class _ActivityAvatarInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\031_ActivityAvatarInfo.proto\"A\n\023_Activity" +
-      "AvatarInfo\022\021\n\tavatar_id\030\n \001(\r\022\027\n\017is_tria" +
-      "l_avatar\030\005 \001(\010B:\n\031emu.grasscutter.net.pr" +
+      "AvatarInfo\022\021\n\tavatar_id\030\004 \001(\r\022\027\n\017is_tria" +
+      "l_avatar\030\007 \001(\010B:\n\031emu.grasscutter.net.pr" +
       "otoB\035_ActivityAvatarInfoOuterClassb\006prot" +
       "o3"
     };

@@ -19,7 +19,7 @@ public final class ActivityScheduleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 begin_time = 4;</code>
+     * <code>uint32 begin_time = 3;</code>
      * @return The beginTime.
      */
     int getBeginTime();
@@ -31,19 +31,19 @@ public final class ActivityScheduleInfoOuterClass {
     boolean getIsOpen();
 
     /**
-     * <code>uint32 activity_id = 5;</code>
+     * <code>uint32 activity_id = 15;</code>
      * @return The activityId.
      */
     int getActivityId();
 
     /**
-     * <code>uint32 schedule_id = 10;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>uint32 end_time = 11;</code>
+     * <code>uint32 end_time = 10;</code>
      * @return The endTime.
      */
     int getEndTime();
@@ -93,22 +93,12 @@ public final class ActivityScheduleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
+            case 24: {
 
               beginTime_ = input.readUInt32();
               break;
             }
-            case 40: {
-
-              activityId_ = input.readUInt32();
-              break;
-            }
             case 80: {
-
-              scheduleId_ = input.readUInt32();
-              break;
-            }
-            case 88: {
 
               endTime_ = input.readUInt32();
               break;
@@ -116,6 +106,16 @@ public final class ActivityScheduleInfoOuterClass {
             case 96: {
 
               isOpen_ = input.readBool();
+              break;
+            }
+            case 112: {
+
+              scheduleId_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              activityId_ = input.readUInt32();
               break;
             }
             default: {
@@ -150,10 +150,10 @@ public final class ActivityScheduleInfoOuterClass {
               emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder.class);
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 4;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 3;
     private int beginTime_;
     /**
-     * <code>uint32 begin_time = 4;</code>
+     * <code>uint32 begin_time = 3;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class ActivityScheduleInfoOuterClass {
       return isOpen_;
     }
 
-    public static final int ACTIVITY_ID_FIELD_NUMBER = 5;
+    public static final int ACTIVITY_ID_FIELD_NUMBER = 15;
     private int activityId_;
     /**
-     * <code>uint32 activity_id = 5;</code>
+     * <code>uint32 activity_id = 15;</code>
      * @return The activityId.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class ActivityScheduleInfoOuterClass {
       return activityId_;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 10;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 14;
     private int scheduleId_;
     /**
-     * <code>uint32 schedule_id = 10;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class ActivityScheduleInfoOuterClass {
       return scheduleId_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 11;
+    public static final int END_TIME_FIELD_NUMBER = 10;
     private int endTime_;
     /**
-     * <code>uint32 end_time = 11;</code>
+     * <code>uint32 end_time = 10;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -220,19 +220,19 @@ public final class ActivityScheduleInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (beginTime_ != 0) {
-        output.writeUInt32(4, beginTime_);
-      }
-      if (activityId_ != 0) {
-        output.writeUInt32(5, activityId_);
-      }
-      if (scheduleId_ != 0) {
-        output.writeUInt32(10, scheduleId_);
+        output.writeUInt32(3, beginTime_);
       }
       if (endTime_ != 0) {
-        output.writeUInt32(11, endTime_);
+        output.writeUInt32(10, endTime_);
       }
       if (isOpen_ != false) {
         output.writeBool(12, isOpen_);
+      }
+      if (scheduleId_ != 0) {
+        output.writeUInt32(14, scheduleId_);
+      }
+      if (activityId_ != 0) {
+        output.writeUInt32(15, activityId_);
       }
       unknownFields.writeTo(output);
     }
@@ -245,23 +245,23 @@ public final class ActivityScheduleInfoOuterClass {
       size = 0;
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, beginTime_);
-      }
-      if (activityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, activityId_);
-      }
-      if (scheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, scheduleId_);
+          .computeUInt32Size(3, beginTime_);
       }
       if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, endTime_);
+          .computeUInt32Size(10, endTime_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, isOpen_);
+      }
+      if (scheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, scheduleId_);
+      }
+      if (activityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, activityId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -578,7 +578,7 @@ public final class ActivityScheduleInfoOuterClass {
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 3;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class ActivityScheduleInfoOuterClass {
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 3;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -597,7 +597,7 @@ public final class ActivityScheduleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -640,7 +640,7 @@ public final class ActivityScheduleInfoOuterClass {
 
       private int activityId_ ;
       /**
-       * <code>uint32 activity_id = 5;</code>
+       * <code>uint32 activity_id = 15;</code>
        * @return The activityId.
        */
       @java.lang.Override
@@ -648,7 +648,7 @@ public final class ActivityScheduleInfoOuterClass {
         return activityId_;
       }
       /**
-       * <code>uint32 activity_id = 5;</code>
+       * <code>uint32 activity_id = 15;</code>
        * @param value The activityId to set.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class ActivityScheduleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 activity_id = 5;</code>
+       * <code>uint32 activity_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivityId() {
@@ -671,7 +671,7 @@ public final class ActivityScheduleInfoOuterClass {
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -679,7 +679,7 @@ public final class ActivityScheduleInfoOuterClass {
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class ActivityScheduleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -702,7 +702,7 @@ public final class ActivityScheduleInfoOuterClass {
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 11;</code>
+       * <code>uint32 end_time = 10;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -710,7 +710,7 @@ public final class ActivityScheduleInfoOuterClass {
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 11;</code>
+       * <code>uint32 end_time = 10;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -721,7 +721,7 @@ public final class ActivityScheduleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 end_time = 11;</code>
+       * <code>uint32 end_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -798,9 +798,9 @@ public final class ActivityScheduleInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\032ActivityScheduleInfo.proto\"w\n\024Activity" +
-      "ScheduleInfo\022\022\n\nbegin_time\030\004 \001(\r\022\017\n\007is_o" +
-      "pen\030\014 \001(\010\022\023\n\013activity_id\030\005 \001(\r\022\023\n\013schedu" +
-      "le_id\030\n \001(\r\022\020\n\010end_time\030\013 \001(\rB;\n\031emu.gra" +
+      "ScheduleInfo\022\022\n\nbegin_time\030\003 \001(\r\022\017\n\007is_o" +
+      "pen\030\014 \001(\010\022\023\n\013activity_id\030\017 \001(\r\022\023\n\013schedu" +
+      "le_id\030\016 \001(\r\022\020\n\010end_time\030\n \001(\rB;\n\031emu.gra" +
       "sscutter.net.protoB\036ActivityScheduleInfo" +
       "OuterClassb\006proto3"
     };

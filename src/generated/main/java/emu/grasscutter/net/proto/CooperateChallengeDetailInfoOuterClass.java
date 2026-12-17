@@ -19,7 +19,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 difficulty_id = 7;</code>
+     * <code>uint32 difficulty_id = 1;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
@@ -81,7 +81,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 56: {
+            case 8: {
 
               difficultyId_ = input.readUInt32();
               break;
@@ -128,10 +128,10 @@ public final class CooperateChallengeDetailInfoOuterClass {
               emu.grasscutter.net.proto.CooperateChallengeDetailInfoOuterClass.CooperateChallengeDetailInfo.class, emu.grasscutter.net.proto.CooperateChallengeDetailInfoOuterClass.CooperateChallengeDetailInfo.Builder.class);
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 7;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 1;
     private int difficultyId_;
     /**
-     * <code>uint32 difficulty_id = 7;</code>
+     * <code>uint32 difficulty_id = 1;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -176,7 +176,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (difficultyId_ != 0) {
-        output.writeUInt32(7, difficultyId_);
+        output.writeUInt32(1, difficultyId_);
       }
       if (mNGLBAEBKDA_ != false) {
         output.writeBool(50000, mNGLBAEBKDA_);
@@ -195,7 +195,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
       size = 0;
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, difficultyId_);
+          .computeUInt32Size(1, difficultyId_);
       }
       if (mNGLBAEBKDA_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -501,7 +501,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -509,7 +509,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -660,7 +660,7 @@ public final class CooperateChallengeDetailInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\"CooperateChallengeDetailInfo.proto\"c\n\034" +
       "CooperateChallengeDetailInfo\022\025\n\rdifficul" +
-      "ty_id\030\007 \001(\r\022\025\n\013MNGLBAEBKDA\030\320\206\003 \001(\010\022\025\n\013LB" +
+      "ty_id\030\001 \001(\r\022\025\n\013MNGLBAEBKDA\030\320\206\003 \001(\010\022\025\n\013LB" +
       "CGNOOJDIC\030\321\206\003 \001(\010BC\n\031emu.grasscutter.net" +
       ".protoB&CooperateChallengeDetailInfoOute" +
       "rClassb\006proto3"

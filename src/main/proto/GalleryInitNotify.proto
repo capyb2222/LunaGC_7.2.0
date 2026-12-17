@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "GalleryInitNotifyOuterClass";
 
 message GalleryInitNotify {
-	uint32 gallery_id = 5;
-	uint64 MMFADIGLADG = 15;
+	uint32 gallery_id = 9;
+	uint64 MMFADIGLADG = 10;
 }

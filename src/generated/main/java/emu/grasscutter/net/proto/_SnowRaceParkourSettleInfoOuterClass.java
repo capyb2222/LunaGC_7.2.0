@@ -19,48 +19,48 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 7;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 7;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>bool is_new_record = 5;</code>
+     * <code>bool is_new_record = 4;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 _max_collect_num = 7;</code>
+     * <code>uint32 _max_collect_num = 12;</code>
      * @return The maxCollectNum.
      */
     int getMaxCollectNum();
 
     /**
-     * <code>uint32 use_time = 8;</code>
+     * <code>uint32 use_time = 11;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>uint32 score = 9;</code>
+     * <code>uint32 score = 15;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 collect_num = 12;</code>
+     * <code>uint32 collect_num = 3;</code>
      * @return The collectNum.
      */
     int getCollectNum();
@@ -111,40 +111,40 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-              int rawValue = input.readEnum();
+            case 24: {
 
-              reason_ = rawValue;
+              collectNum_ = input.readUInt32();
               break;
             }
             case 32: {
-
-              levelId_ = input.readUInt32();
-              break;
-            }
-            case 40: {
 
               isNewRecord_ = input.readBool();
               break;
             }
             case 56: {
+              int rawValue = input.readEnum();
 
-              MaxCollectNum_ = input.readUInt32();
+              reason_ = rawValue;
               break;
             }
-            case 64: {
+            case 88: {
 
               useTime_ = input.readUInt32();
               break;
             }
-            case 72: {
-
-              score_ = input.readUInt32();
-              break;
-            }
             case 96: {
 
-              collectNum_ = input.readUInt32();
+              MaxCollectNum_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              levelId_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              score_ = input.readUInt32();
               break;
             }
             default: {
@@ -179,10 +179,10 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
               emu.grasscutter.net.proto._SnowRaceParkourSettleInfoOuterClass._SnowRaceParkourSettleInfo.class, emu.grasscutter.net.proto._SnowRaceParkourSettleInfoOuterClass._SnowRaceParkourSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 4;
+    public static final int LEVEL_ID_FIELD_NUMBER = 13;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -190,17 +190,17 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       return levelId_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 2;
+    public static final int REASON_FIELD_NUMBER = 7;
     private int reason_;
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 7;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 7;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
@@ -209,10 +209,10 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 5;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
     private boolean isNewRecord_;
     /**
-     * <code>bool is_new_record = 5;</code>
+     * <code>bool is_new_record = 4;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -220,10 +220,10 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       return isNewRecord_;
     }
 
-    public static final int _MAX_COLLECT_NUM_FIELD_NUMBER = 7;
+    public static final int _MAX_COLLECT_NUM_FIELD_NUMBER = 12;
     private int MaxCollectNum_;
     /**
-     * <code>uint32 _max_collect_num = 7;</code>
+     * <code>uint32 _max_collect_num = 12;</code>
      * @return The maxCollectNum.
      */
     @java.lang.Override
@@ -231,10 +231,10 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       return MaxCollectNum_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 8;
+    public static final int USE_TIME_FIELD_NUMBER = 11;
     private int useTime_;
     /**
-     * <code>uint32 use_time = 8;</code>
+     * <code>uint32 use_time = 11;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -242,10 +242,10 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       return useTime_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 9;
+    public static final int SCORE_FIELD_NUMBER = 15;
     private int score_;
     /**
-     * <code>uint32 score = 9;</code>
+     * <code>uint32 score = 15;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -253,10 +253,10 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       return score_;
     }
 
-    public static final int COLLECT_NUM_FIELD_NUMBER = 12;
+    public static final int COLLECT_NUM_FIELD_NUMBER = 3;
     private int collectNum_;
     /**
-     * <code>uint32 collect_num = 12;</code>
+     * <code>uint32 collect_num = 3;</code>
      * @return The collectNum.
      */
     @java.lang.Override
@@ -278,26 +278,26 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        output.writeEnum(2, reason_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
+      if (collectNum_ != 0) {
+        output.writeUInt32(3, collectNum_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(5, isNewRecord_);
+        output.writeBool(4, isNewRecord_);
       }
-      if (MaxCollectNum_ != 0) {
-        output.writeUInt32(7, MaxCollectNum_);
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+        output.writeEnum(7, reason_);
       }
       if (useTime_ != 0) {
-        output.writeUInt32(8, useTime_);
+        output.writeUInt32(11, useTime_);
+      }
+      if (MaxCollectNum_ != 0) {
+        output.writeUInt32(12, MaxCollectNum_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(13, levelId_);
       }
       if (score_ != 0) {
-        output.writeUInt32(9, score_);
-      }
-      if (collectNum_ != 0) {
-        output.writeUInt32(12, collectNum_);
+        output.writeUInt32(15, score_);
       }
       unknownFields.writeTo(output);
     }
@@ -308,33 +308,33 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+      if (collectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, reason_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
+          .computeUInt32Size(3, collectNum_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isNewRecord_);
+          .computeBoolSize(4, isNewRecord_);
       }
-      if (MaxCollectNum_ != 0) {
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, MaxCollectNum_);
+          .computeEnumSize(7, reason_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, useTime_);
+          .computeUInt32Size(11, useTime_);
+      }
+      if (MaxCollectNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, MaxCollectNum_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, levelId_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, score_);
-      }
-      if (collectNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, collectNum_);
+          .computeUInt32Size(15, score_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -670,7 +670,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -678,7 +678,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 13;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -689,7 +689,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -701,14 +701,14 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
 
       private int reason_ = 0;
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 7;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 7;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -719,7 +719,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 7;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -729,7 +729,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 7;</code>
        * @param value The reason to set.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -755,7 +755,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 5;</code>
+       * <code>bool is_new_record = 4;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -763,7 +763,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 5;</code>
+       * <code>bool is_new_record = 4;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -774,7 +774,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new_record = 5;</code>
+       * <code>bool is_new_record = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -786,7 +786,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
 
       private int MaxCollectNum_ ;
       /**
-       * <code>uint32 _max_collect_num = 7;</code>
+       * <code>uint32 _max_collect_num = 12;</code>
        * @return The maxCollectNum.
        */
       @java.lang.Override
@@ -794,7 +794,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return MaxCollectNum_;
       }
       /**
-       * <code>uint32 _max_collect_num = 7;</code>
+       * <code>uint32 _max_collect_num = 12;</code>
        * @param value The maxCollectNum to set.
        * @return This builder for chaining.
        */
@@ -805,7 +805,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _max_collect_num = 7;</code>
+       * <code>uint32 _max_collect_num = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxCollectNum() {
@@ -817,7 +817,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 8;</code>
+       * <code>uint32 use_time = 11;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -825,7 +825,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 8;</code>
+       * <code>uint32 use_time = 11;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -836,7 +836,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 use_time = 8;</code>
+       * <code>uint32 use_time = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -848,7 +848,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -856,7 +856,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return score_;
       }
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -867,7 +867,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -879,7 +879,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
 
       private int collectNum_ ;
       /**
-       * <code>uint32 collect_num = 12;</code>
+       * <code>uint32 collect_num = 3;</code>
        * @return The collectNum.
        */
       @java.lang.Override
@@ -887,7 +887,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return collectNum_;
       }
       /**
-       * <code>uint32 collect_num = 12;</code>
+       * <code>uint32 collect_num = 3;</code>
        * @param value The collectNum to set.
        * @return This builder for chaining.
        */
@@ -898,7 +898,7 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 collect_num = 12;</code>
+       * <code>uint32 collect_num = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCollectNum() {
@@ -976,11 +976,11 @@ public final class _SnowRaceParkourSettleInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n _SnowRaceParkourSettleInfo.proto\032\027Gall" +
       "eryStopReason.proto\"\271\001\n\032_SnowRaceParkour" +
-      "SettleInfo\022\020\n\010level_id\030\004 \001(\r\022\"\n\006reason\030\002" +
+      "SettleInfo\022\020\n\010level_id\030\r \001(\r\022\"\n\006reason\030\007" +
       " \001(\0162\022.GalleryStopReason\022\025\n\ris_new_recor" +
-      "d\030\005 \001(\010\022\030\n\020_max_collect_num\030\007 \001(\r\022\020\n\010use" +
-      "_time\030\010 \001(\r\022\r\n\005score\030\t \001(\r\022\023\n\013collect_nu" +
-      "m\030\014 \001(\rBA\n\031emu.grasscutter.net.protoB$_S" +
+      "d\030\004 \001(\010\022\030\n\020_max_collect_num\030\014 \001(\r\022\020\n\010use" +
+      "_time\030\013 \001(\r\022\r\n\005score\030\017 \001(\r\022\023\n\013collect_nu" +
+      "m\030\003 \001(\rBA\n\031emu.grasscutter.net.protoB$_S" +
       "nowRaceParkourSettleInfoOuterClassb\006prot" +
       "o3"
     };

@@ -6,6 +6,6 @@ option java_outer_classname = "PlayerWorldLocationInfoOuterClass";
 import "PlayerLocationInfo.proto";
 
 message PlayerWorldLocationInfo {
-	uint32 scene_id = 3;
+	uint32 scene_id = 15;
 	PlayerLocationInfo player_loc = 13;
 }

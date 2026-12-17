@@ -19,7 +19,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _cur_round_num = 1;</code>
+     * <code>uint32 _cur_round_num = 12;</code>
      * @return The curRoundNum.
      */
     int getCurRoundNum();
@@ -31,19 +31,19 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
     boolean getOKGNELDLCDK();
 
     /**
-     * <code>bool is_new_record = 3;</code>
+     * <code>bool is_new_record = 50027;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>bool FJFILEJJCPN = 4;</code>
+     * <code>bool FJFILEJJCPN = 50024;</code>
      * @return The fJFILEJJCPN.
      */
     boolean getFJFILEJJCPN();
 
     /**
-     * <code>bool is_succ = 5;</code>
+     * <code>bool is_succ = 50028;</code>
      * @return The isSucc.
      */
     boolean getIsSucc();
@@ -66,7 +66,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
     int getAGAGAOOEEIP(int index);
 
     /**
-     * <code>bool MPCBAIDONJN = 7;</code>
+     * <code>bool MPCBAIDONJN = 50025;</code>
      * @return The mPCBAIDONJN.
      */
     boolean getMPCBAIDONJN();
@@ -78,7 +78,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
     boolean getHOCNBJHDCLK();
 
     /**
-     * <code>uint32 difficulty = 12;</code>
+     * <code>uint32 difficulty = 50026;</code>
      * @return The difficulty.
      */
     int getDifficulty();
@@ -130,29 +130,9 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              CurRoundNum_ = input.readUInt32();
-              break;
-            }
             case 16: {
 
               oKGNELDLCDK_ = input.readBool();
-              break;
-            }
-            case 24: {
-
-              isNewRecord_ = input.readBool();
-              break;
-            }
-            case 32: {
-
-              fJFILEJJCPN_ = input.readBool();
-              break;
-            }
-            case 40: {
-
-              isSucc_ = input.readBool();
               break;
             }
             case 48: {
@@ -176,11 +156,6 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 56: {
-
-              mPCBAIDONJN_ = input.readBool();
-              break;
-            }
             case 64: {
 
               hOCNBJHDCLK_ = input.readBool();
@@ -188,7 +163,32 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
             }
             case 96: {
 
+              CurRoundNum_ = input.readUInt32();
+              break;
+            }
+            case 400192: {
+
+              fJFILEJJCPN_ = input.readBool();
+              break;
+            }
+            case 400200: {
+
+              mPCBAIDONJN_ = input.readBool();
+              break;
+            }
+            case 400208: {
+
               difficulty_ = input.readUInt32();
+              break;
+            }
+            case 400216: {
+
+              isNewRecord_ = input.readBool();
+              break;
+            }
+            case 400224: {
+
+              isSucc_ = input.readBool();
               break;
             }
             default: {
@@ -226,10 +226,10 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
               emu.grasscutter.net.proto._LeyLineChallengeSettleNotifyOuterClass._LeyLineChallengeSettleNotify.class, emu.grasscutter.net.proto._LeyLineChallengeSettleNotifyOuterClass._LeyLineChallengeSettleNotify.Builder.class);
     }
 
-    public static final int _CUR_ROUND_NUM_FIELD_NUMBER = 1;
+    public static final int _CUR_ROUND_NUM_FIELD_NUMBER = 12;
     private int CurRoundNum_;
     /**
-     * <code>uint32 _cur_round_num = 1;</code>
+     * <code>uint32 _cur_round_num = 12;</code>
      * @return The curRoundNum.
      */
     @java.lang.Override
@@ -248,10 +248,10 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       return oKGNELDLCDK_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 50027;
     private boolean isNewRecord_;
     /**
-     * <code>bool is_new_record = 3;</code>
+     * <code>bool is_new_record = 50027;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -259,10 +259,10 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       return isNewRecord_;
     }
 
-    public static final int FJFILEJJCPN_FIELD_NUMBER = 4;
+    public static final int FJFILEJJCPN_FIELD_NUMBER = 50024;
     private boolean fJFILEJJCPN_;
     /**
-     * <code>bool FJFILEJJCPN = 4;</code>
+     * <code>bool FJFILEJJCPN = 50024;</code>
      * @return The fJFILEJJCPN.
      */
     @java.lang.Override
@@ -270,10 +270,10 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       return fJFILEJJCPN_;
     }
 
-    public static final int IS_SUCC_FIELD_NUMBER = 5;
+    public static final int IS_SUCC_FIELD_NUMBER = 50028;
     private boolean isSucc_;
     /**
-     * <code>bool is_succ = 5;</code>
+     * <code>bool is_succ = 50028;</code>
      * @return The isSucc.
      */
     @java.lang.Override
@@ -309,10 +309,10 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
     }
     private int aGAGAOOEEIPMemoizedSerializedSize = -1;
 
-    public static final int MPCBAIDONJN_FIELD_NUMBER = 7;
+    public static final int MPCBAIDONJN_FIELD_NUMBER = 50025;
     private boolean mPCBAIDONJN_;
     /**
-     * <code>bool MPCBAIDONJN = 7;</code>
+     * <code>bool MPCBAIDONJN = 50025;</code>
      * @return The mPCBAIDONJN.
      */
     @java.lang.Override
@@ -331,10 +331,10 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       return hOCNBJHDCLK_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 12;
+    public static final int DIFFICULTY_FIELD_NUMBER = 50026;
     private int difficulty_;
     /**
-     * <code>uint32 difficulty = 12;</code>
+     * <code>uint32 difficulty = 50026;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -357,20 +357,8 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (CurRoundNum_ != 0) {
-        output.writeUInt32(1, CurRoundNum_);
-      }
       if (oKGNELDLCDK_ != false) {
         output.writeBool(2, oKGNELDLCDK_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(3, isNewRecord_);
-      }
-      if (fJFILEJJCPN_ != false) {
-        output.writeBool(4, fJFILEJJCPN_);
-      }
-      if (isSucc_ != false) {
-        output.writeBool(5, isSucc_);
       }
       if (getAGAGAOOEEIPList().size() > 0) {
         output.writeUInt32NoTag(50);
@@ -379,14 +367,26 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       for (int i = 0; i < aGAGAOOEEIP_.size(); i++) {
         output.writeUInt32NoTag(aGAGAOOEEIP_.getInt(i));
       }
-      if (mPCBAIDONJN_ != false) {
-        output.writeBool(7, mPCBAIDONJN_);
-      }
       if (hOCNBJHDCLK_ != false) {
         output.writeBool(8, hOCNBJHDCLK_);
       }
+      if (CurRoundNum_ != 0) {
+        output.writeUInt32(12, CurRoundNum_);
+      }
+      if (fJFILEJJCPN_ != false) {
+        output.writeBool(50024, fJFILEJJCPN_);
+      }
+      if (mPCBAIDONJN_ != false) {
+        output.writeBool(50025, mPCBAIDONJN_);
+      }
       if (difficulty_ != 0) {
-        output.writeUInt32(12, difficulty_);
+        output.writeUInt32(50026, difficulty_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(50027, isNewRecord_);
+      }
+      if (isSucc_ != false) {
+        output.writeBool(50028, isSucc_);
       }
       unknownFields.writeTo(output);
     }
@@ -397,25 +397,9 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (CurRoundNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, CurRoundNum_);
-      }
       if (oKGNELDLCDK_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, oKGNELDLCDK_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isNewRecord_);
-      }
-      if (fJFILEJJCPN_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, fJFILEJJCPN_);
-      }
-      if (isSucc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isSucc_);
       }
       {
         int dataSize = 0;
@@ -431,17 +415,33 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         }
         aGAGAOOEEIPMemoizedSerializedSize = dataSize;
       }
-      if (mPCBAIDONJN_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, mPCBAIDONJN_);
-      }
       if (hOCNBJHDCLK_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(8, hOCNBJHDCLK_);
       }
+      if (CurRoundNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, CurRoundNum_);
+      }
+      if (fJFILEJJCPN_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(50024, fJFILEJJCPN_);
+      }
+      if (mPCBAIDONJN_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(50025, mPCBAIDONJN_);
+      }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, difficulty_);
+          .computeUInt32Size(50026, difficulty_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(50027, isNewRecord_);
+      }
+      if (isSucc_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(50028, isSucc_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -818,7 +818,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
 
       private int CurRoundNum_ ;
       /**
-       * <code>uint32 _cur_round_num = 1;</code>
+       * <code>uint32 _cur_round_num = 12;</code>
        * @return The curRoundNum.
        */
       @java.lang.Override
@@ -826,7 +826,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return CurRoundNum_;
       }
       /**
-       * <code>uint32 _cur_round_num = 1;</code>
+       * <code>uint32 _cur_round_num = 12;</code>
        * @param value The curRoundNum to set.
        * @return This builder for chaining.
        */
@@ -837,7 +837,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _cur_round_num = 1;</code>
+       * <code>uint32 _cur_round_num = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurRoundNum() {
@@ -880,7 +880,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 50027;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -888,7 +888,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 50027;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -899,7 +899,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 50027;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -911,7 +911,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
 
       private boolean fJFILEJJCPN_ ;
       /**
-       * <code>bool FJFILEJJCPN = 4;</code>
+       * <code>bool FJFILEJJCPN = 50024;</code>
        * @return The fJFILEJJCPN.
        */
       @java.lang.Override
@@ -919,7 +919,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return fJFILEJJCPN_;
       }
       /**
-       * <code>bool FJFILEJJCPN = 4;</code>
+       * <code>bool FJFILEJJCPN = 50024;</code>
        * @param value The fJFILEJJCPN to set.
        * @return This builder for chaining.
        */
@@ -930,7 +930,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool FJFILEJJCPN = 4;</code>
+       * <code>bool FJFILEJJCPN = 50024;</code>
        * @return This builder for chaining.
        */
       public Builder clearFJFILEJJCPN() {
@@ -942,7 +942,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
 
       private boolean isSucc_ ;
       /**
-       * <code>bool is_succ = 5;</code>
+       * <code>bool is_succ = 50028;</code>
        * @return The isSucc.
        */
       @java.lang.Override
@@ -950,7 +950,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return isSucc_;
       }
       /**
-       * <code>bool is_succ = 5;</code>
+       * <code>bool is_succ = 50028;</code>
        * @param value The isSucc to set.
        * @return This builder for chaining.
        */
@@ -961,7 +961,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool is_succ = 5;</code>
+       * <code>bool is_succ = 50028;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSucc() {
@@ -1052,7 +1052,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
 
       private boolean mPCBAIDONJN_ ;
       /**
-       * <code>bool MPCBAIDONJN = 7;</code>
+       * <code>bool MPCBAIDONJN = 50025;</code>
        * @return The mPCBAIDONJN.
        */
       @java.lang.Override
@@ -1060,7 +1060,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return mPCBAIDONJN_;
       }
       /**
-       * <code>bool MPCBAIDONJN = 7;</code>
+       * <code>bool MPCBAIDONJN = 50025;</code>
        * @param value The mPCBAIDONJN to set.
        * @return This builder for chaining.
        */
@@ -1071,7 +1071,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool MPCBAIDONJN = 7;</code>
+       * <code>bool MPCBAIDONJN = 50025;</code>
        * @return This builder for chaining.
        */
       public Builder clearMPCBAIDONJN() {
@@ -1114,7 +1114,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 12;</code>
+       * <code>uint32 difficulty = 50026;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -1122,7 +1122,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 12;</code>
+       * <code>uint32 difficulty = 50026;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -1133,7 +1133,7 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty = 12;</code>
+       * <code>uint32 difficulty = 50026;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -1209,15 +1209,15 @@ public final class _LeyLineChallengeSettleNotifyOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n#_LeyLineChallengeSettleNotify.proto\"\334\001" +
+      "\n#_LeyLineChallengeSettleNotify.proto\"\346\001" +
       "\n\035_LeyLineChallengeSettleNotify\022\026\n\016_cur_" +
-      "round_num\030\001 \001(\r\022\023\n\013OKGNELDLCDK\030\002 \001(\010\022\025\n\r" +
-      "is_new_record\030\003 \001(\010\022\023\n\013FJFILEJJCPN\030\004 \001(\010" +
-      "\022\017\n\007is_succ\030\005 \001(\010\022\023\n\013AGAGAOOEEIP\030\006 \003(\r\022\023" +
-      "\n\013MPCBAIDONJN\030\007 \001(\010\022\023\n\013HOCNBJHDCLK\030\010 \001(\010" +
-      "\022\022\n\ndifficulty\030\014 \001(\rBD\n\031emu.grasscutter." +
-      "net.protoB\'_LeyLineChallengeSettleNotify" +
-      "OuterClassb\006proto3"
+      "round_num\030\014 \001(\r\022\023\n\013OKGNELDLCDK\030\002 \001(\010\022\027\n\r" +
+      "is_new_record\030\353\206\003 \001(\010\022\025\n\013FJFILEJJCPN\030\350\206\003" +
+      " \001(\010\022\021\n\007is_succ\030\354\206\003 \001(\010\022\023\n\013AGAGAOOEEIP\030\006" +
+      " \003(\r\022\025\n\013MPCBAIDONJN\030\351\206\003 \001(\010\022\023\n\013HOCNBJHDC" +
+      "LK\030\010 \001(\010\022\024\n\ndifficulty\030\352\206\003 \001(\rBD\n\031emu.gr" +
+      "asscutter.net.protoB\'_LeyLineChallengeSe" +
+      "ttleNotifyOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

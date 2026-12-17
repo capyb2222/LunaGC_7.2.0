@@ -19,34 +19,34 @@ public final class StartCoopPointRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 coop_point = 6;</code>
+     * <code>uint32 coop_point = 14;</code>
      * @return The coopPoint.
      */
     int getCoopPoint();
 
     /**
-     * <code>.MainCoop start_main_coop = 3;</code>
+     * <code>.MainCoop start_main_coop = 8;</code>
      * @return Whether the startMainCoop field is set.
      */
     boolean hasStartMainCoop();
     /**
-     * <code>.MainCoop start_main_coop = 3;</code>
+     * <code>.MainCoop start_main_coop = 8;</code>
      * @return The startMainCoop.
      */
     emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop getStartMainCoop();
     /**
-     * <code>.MainCoop start_main_coop = 3;</code>
+     * <code>.MainCoop start_main_coop = 8;</code>
      */
     emu.grasscutter.net.proto.MainCoopOuterClass.MainCoopOrBuilder getStartMainCoopOrBuilder();
 
     /**
-     * <code>bool is_start = 9;</code>
+     * <code>bool is_start = 1;</code>
      * @return The isStart.
      */
     boolean getIsStart();
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -96,7 +96,12 @@ public final class StartCoopPointRspOuterClass {
             case 0:
               done = true;
               break;
-            case 26: {
+            case 8: {
+
+              isStart_ = input.readBool();
+              break;
+            }
+            case 66: {
               emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Builder subBuilder = null;
               if (startMainCoop_ != null) {
                 subBuilder = startMainCoop_.toBuilder();
@@ -109,19 +114,14 @@ public final class StartCoopPointRspOuterClass {
 
               break;
             }
-            case 32: {
-
-              retcode_ = input.readInt32();
-              break;
-            }
-            case 48: {
+            case 112: {
 
               coopPoint_ = input.readUInt32();
               break;
             }
-            case 72: {
+            case 120: {
 
-              isStart_ = input.readBool();
+              retcode_ = input.readInt32();
               break;
             }
             default: {
@@ -156,10 +156,10 @@ public final class StartCoopPointRspOuterClass {
               emu.grasscutter.net.proto.StartCoopPointRspOuterClass.StartCoopPointRsp.class, emu.grasscutter.net.proto.StartCoopPointRspOuterClass.StartCoopPointRsp.Builder.class);
     }
 
-    public static final int COOP_POINT_FIELD_NUMBER = 6;
+    public static final int COOP_POINT_FIELD_NUMBER = 14;
     private int coopPoint_;
     /**
-     * <code>uint32 coop_point = 6;</code>
+     * <code>uint32 coop_point = 14;</code>
      * @return The coopPoint.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class StartCoopPointRspOuterClass {
       return coopPoint_;
     }
 
-    public static final int START_MAIN_COOP_FIELD_NUMBER = 3;
+    public static final int START_MAIN_COOP_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop startMainCoop_;
     /**
-     * <code>.MainCoop start_main_coop = 3;</code>
+     * <code>.MainCoop start_main_coop = 8;</code>
      * @return Whether the startMainCoop field is set.
      */
     @java.lang.Override
@@ -178,7 +178,7 @@ public final class StartCoopPointRspOuterClass {
       return startMainCoop_ != null;
     }
     /**
-     * <code>.MainCoop start_main_coop = 3;</code>
+     * <code>.MainCoop start_main_coop = 8;</code>
      * @return The startMainCoop.
      */
     @java.lang.Override
@@ -186,17 +186,17 @@ public final class StartCoopPointRspOuterClass {
       return startMainCoop_ == null ? emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.getDefaultInstance() : startMainCoop_;
     }
     /**
-     * <code>.MainCoop start_main_coop = 3;</code>
+     * <code>.MainCoop start_main_coop = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoopOrBuilder getStartMainCoopOrBuilder() {
       return getStartMainCoop();
     }
 
-    public static final int IS_START_FIELD_NUMBER = 9;
+    public static final int IS_START_FIELD_NUMBER = 1;
     private boolean isStart_;
     /**
-     * <code>bool is_start = 9;</code>
+     * <code>bool is_start = 1;</code>
      * @return The isStart.
      */
     @java.lang.Override
@@ -204,10 +204,10 @@ public final class StartCoopPointRspOuterClass {
       return isStart_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -229,17 +229,17 @@ public final class StartCoopPointRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (startMainCoop_ != null) {
-        output.writeMessage(3, getStartMainCoop());
+      if (isStart_ != false) {
+        output.writeBool(1, isStart_);
       }
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
+      if (startMainCoop_ != null) {
+        output.writeMessage(8, getStartMainCoop());
       }
       if (coopPoint_ != 0) {
-        output.writeUInt32(6, coopPoint_);
+        output.writeUInt32(14, coopPoint_);
       }
-      if (isStart_ != false) {
-        output.writeBool(9, isStart_);
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
       }
       unknownFields.writeTo(output);
     }
@@ -250,21 +250,21 @@ public final class StartCoopPointRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (isStart_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, isStart_);
+      }
       if (startMainCoop_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getStartMainCoop());
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
+          .computeMessageSize(8, getStartMainCoop());
       }
       if (coopPoint_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, coopPoint_);
+          .computeUInt32Size(14, coopPoint_);
       }
-      if (isStart_ != false) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isStart_);
+          .computeInt32Size(15, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -584,7 +584,7 @@ public final class StartCoopPointRspOuterClass {
 
       private int coopPoint_ ;
       /**
-       * <code>uint32 coop_point = 6;</code>
+       * <code>uint32 coop_point = 14;</code>
        * @return The coopPoint.
        */
       @java.lang.Override
@@ -592,7 +592,7 @@ public final class StartCoopPointRspOuterClass {
         return coopPoint_;
       }
       /**
-       * <code>uint32 coop_point = 6;</code>
+       * <code>uint32 coop_point = 14;</code>
        * @param value The coopPoint to set.
        * @return This builder for chaining.
        */
@@ -603,7 +603,7 @@ public final class StartCoopPointRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 coop_point = 6;</code>
+       * <code>uint32 coop_point = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCoopPoint() {
@@ -617,14 +617,14 @@ public final class StartCoopPointRspOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop, emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Builder, emu.grasscutter.net.proto.MainCoopOuterClass.MainCoopOrBuilder> startMainCoopBuilder_;
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        * @return Whether the startMainCoop field is set.
        */
       public boolean hasStartMainCoop() {
         return startMainCoopBuilder_ != null || startMainCoop_ != null;
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        * @return The startMainCoop.
        */
       public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop getStartMainCoop() {
@@ -635,7 +635,7 @@ public final class StartCoopPointRspOuterClass {
         }
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        */
       public Builder setStartMainCoop(emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop value) {
         if (startMainCoopBuilder_ == null) {
@@ -651,7 +651,7 @@ public final class StartCoopPointRspOuterClass {
         return this;
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        */
       public Builder setStartMainCoop(
           emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Builder builderForValue) {
@@ -665,7 +665,7 @@ public final class StartCoopPointRspOuterClass {
         return this;
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        */
       public Builder mergeStartMainCoop(emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop value) {
         if (startMainCoopBuilder_ == null) {
@@ -683,7 +683,7 @@ public final class StartCoopPointRspOuterClass {
         return this;
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        */
       public Builder clearStartMainCoop() {
         if (startMainCoopBuilder_ == null) {
@@ -697,7 +697,7 @@ public final class StartCoopPointRspOuterClass {
         return this;
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        */
       public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Builder getStartMainCoopBuilder() {
         
@@ -705,7 +705,7 @@ public final class StartCoopPointRspOuterClass {
         return getStartMainCoopFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        */
       public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoopOrBuilder getStartMainCoopOrBuilder() {
         if (startMainCoopBuilder_ != null) {
@@ -716,7 +716,7 @@ public final class StartCoopPointRspOuterClass {
         }
       }
       /**
-       * <code>.MainCoop start_main_coop = 3;</code>
+       * <code>.MainCoop start_main_coop = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop, emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Builder, emu.grasscutter.net.proto.MainCoopOuterClass.MainCoopOrBuilder> 
@@ -734,7 +734,7 @@ public final class StartCoopPointRspOuterClass {
 
       private boolean isStart_ ;
       /**
-       * <code>bool is_start = 9;</code>
+       * <code>bool is_start = 1;</code>
        * @return The isStart.
        */
       @java.lang.Override
@@ -742,7 +742,7 @@ public final class StartCoopPointRspOuterClass {
         return isStart_;
       }
       /**
-       * <code>bool is_start = 9;</code>
+       * <code>bool is_start = 1;</code>
        * @param value The isStart to set.
        * @return This builder for chaining.
        */
@@ -753,7 +753,7 @@ public final class StartCoopPointRspOuterClass {
         return this;
       }
       /**
-       * <code>bool is_start = 9;</code>
+       * <code>bool is_start = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsStart() {
@@ -765,7 +765,7 @@ public final class StartCoopPointRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -773,7 +773,7 @@ public final class StartCoopPointRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class StartCoopPointRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -861,9 +861,9 @@ public final class StartCoopPointRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027StartCoopPointRsp.proto\032\016MainCoop.prot" +
-      "o\"n\n\021StartCoopPointRsp\022\022\n\ncoop_point\030\006 \001" +
-      "(\r\022\"\n\017start_main_coop\030\003 \001(\0132\t.MainCoop\022\020" +
-      "\n\010is_start\030\t \001(\010\022\017\n\007retcode\030\004 \001(\005B8\n\031emu" +
+      "o\"n\n\021StartCoopPointRsp\022\022\n\ncoop_point\030\016 \001" +
+      "(\r\022\"\n\017start_main_coop\030\010 \001(\0132\t.MainCoop\022\020" +
+      "\n\010is_start\030\001 \001(\010\022\017\n\007retcode\030\017 \001(\005B8\n\031emu" +
       ".grasscutter.net.protoB\033StartCoopPointRs" +
       "pOuterClassb\006proto3"
     };

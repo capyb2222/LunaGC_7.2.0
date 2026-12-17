@@ -19,7 +19,7 @@ public final class PlayerLoginRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_relogin = 14;</code>
+     * <code>bool is_relogin = 6;</code>
      * @return The isRelogin.
      */
     boolean getIsRelogin();
@@ -37,17 +37,17 @@ public final class PlayerLoginRspOuterClass {
     int getOhmigaflnid();
 
     /**
-     * <code>uint64 login_rand = 5;</code>
+     * <code>uint64 login_rand = 11;</code>
      * @return The loginRand.
      */
     long getLoginRand();
 
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
     int getAbilityHashMapCount();
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
     boolean containsAbilityHashMap(
         java.lang.String key);
@@ -58,19 +58,19 @@ public final class PlayerLoginRspOuterClass {
     java.util.Map<java.lang.String, java.lang.Integer>
     getAbilityHashMap();
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
     java.util.Map<java.lang.String, java.lang.Integer>
     getAbilityHashMapMap();
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
 
     int getAbilityHashMapOrDefault(
         java.lang.String key,
         int defaultValue);
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
 
     int getAbilityHashMapOrThrow(
@@ -95,7 +95,7 @@ public final class PlayerLoginRspOuterClass {
     boolean getIsUseAbilityHash();
 
     /**
-     * <code>uint32 client_data_version = 11;</code>
+     * <code>uint32 client_data_version = 4;</code>
      * @return The clientDataVersion.
      */
     int getClientDataVersion();
@@ -107,25 +107,25 @@ public final class PlayerLoginRspOuterClass {
     int getClientSilenceDataVersion();
 
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 13;</code>
      * @return The targetUid.
      */
     int getTargetUid();
 
     /**
-     * <code>int32 ability_hash_code = 12;</code>
+     * <code>int32 ability_hash_code = 14;</code>
      * @return The abilityHashCode.
      */
     int getAbilityHashCode();
 
     /**
-     * <code>bytes player_data = 1;</code>
+     * <code>bytes player_data = 5;</code>
      * @return The playerData.
      */
     com.google.protobuf.ByteString getPlayerData();
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -137,56 +137,56 @@ public final class PlayerLoginRspOuterClass {
     boolean getGICKBBGJGCK();
 
     /**
-     * <code>bytes sc_info = 1603;</code>
+     * <code>bytes sc_info = 1828;</code>
      * @return The scInfo.
      */
     com.google.protobuf.ByteString getScInfo();
 
     /**
-     * <code>string client_version_suffix = 1792;</code>
+     * <code>string client_version_suffix = 1477;</code>
      * @return The clientVersionSuffix.
      */
     java.lang.String getClientVersionSuffix();
     /**
-     * <code>string client_version_suffix = 1792;</code>
+     * <code>string client_version_suffix = 1477;</code>
      * @return The bytes for clientVersionSuffix.
      */
     com.google.protobuf.ByteString
         getClientVersionSuffixBytes();
 
     /**
-     * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+     * <code>.ResVersionConfig next_res_version_config = 222;</code>
      * @return Whether the nextResVersionConfig field is set.
      */
     boolean hasNextResVersionConfig();
     /**
-     * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+     * <code>.ResVersionConfig next_res_version_config = 222;</code>
      * @return The nextResVersionConfig.
      */
     emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig();
     /**
-     * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+     * <code>.ResVersionConfig next_res_version_config = 222;</code>
      */
     emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder();
 
     /**
-     * <code>string birthday = 1363;</code>
+     * <code>string birthday = 1536;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
-     * <code>string birthday = 1363;</code>
+     * <code>string birthday = 1536;</code>
      * @return The bytes for birthday.
      */
     com.google.protobuf.ByteString
         getBirthdayBytes();
 
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
     int getBlockInfoMapCount();
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
     boolean containsBlockInfoMap(
         int key);
@@ -197,19 +197,19 @@ public final class PlayerLoginRspOuterClass {
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo>
     getBlockInfoMap();
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo>
     getBlockInfoMapMap();
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
 
     emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo getBlockInfoMapOrDefault(
         int key,
         emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue);
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
 
     emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo getBlockInfoMapOrThrow(
@@ -222,25 +222,25 @@ public final class PlayerLoginRspOuterClass {
     boolean getCGMBIAPFHGE();
 
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> 
         getShortAbilityHashMapList();
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair getShortAbilityHashMap(int index);
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     int getShortAbilityHashMapCount();
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPairOrBuilder> 
         getShortAbilityHashMapOrBuilderList();
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPairOrBuilder getShortAbilityHashMapOrBuilder(
         int index);
@@ -286,42 +286,42 @@ public final class PlayerLoginRspOuterClass {
     int getAMBIGCMFEIM();
 
     /**
-     * <code>.ResVersionConfig res_version_config = 61;</code>
+     * <code>.ResVersionConfig res_version_config = 936;</code>
      * @return Whether the resVersionConfig field is set.
      */
     boolean hasResVersionConfig();
     /**
-     * <code>.ResVersionConfig res_version_config = 61;</code>
+     * <code>.ResVersionConfig res_version_config = 936;</code>
      * @return The resVersionConfig.
      */
     emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getResVersionConfig();
     /**
-     * <code>.ResVersionConfig res_version_config = 61;</code>
+     * <code>.ResVersionConfig res_version_config = 936;</code>
      */
     emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder();
 
     /**
-     * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+     * <code>.StopServerInfo nfachcnjogl = 97;</code>
      * @return Whether the nfachcnjogl field is set.
      */
     boolean hasNfachcnjogl();
     /**
-     * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+     * <code>.StopServerInfo nfachcnjogl = 97;</code>
      * @return The nfachcnjogl.
      */
     emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo getNfachcnjogl();
     /**
-     * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+     * <code>.StopServerInfo nfachcnjogl = 97;</code>
      */
     emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfoOrBuilder getNfachcnjoglOrBuilder();
 
     /**
-     * <code>string client_silence_version_suffix = 744;</code>
+     * <code>string client_silence_version_suffix = 1251;</code>
      * @return The clientSilenceVersionSuffix.
      */
     java.lang.String getClientSilenceVersionSuffix();
     /**
-     * <code>string client_silence_version_suffix = 744;</code>
+     * <code>string client_silence_version_suffix = 1251;</code>
      * @return The bytes for clientSilenceVersionSuffix.
      */
     com.google.protobuf.ByteString
@@ -340,24 +340,24 @@ public final class PlayerLoginRspOuterClass {
     boolean getOEMHPIKBDMB();
 
     /**
-     * <code>string register_cps = 1805;</code>
+     * <code>string register_cps = 683;</code>
      * @return The registerCps.
      */
     java.lang.String getRegisterCps();
     /**
-     * <code>string register_cps = 1805;</code>
+     * <code>string register_cps = 683;</code>
      * @return The bytes for registerCps.
      */
     com.google.protobuf.ByteString
         getRegisterCpsBytes();
 
     /**
-     * <code>string msg = 154;</code>
+     * <code>string msg = 1817;</code>
      * @return The msg.
      */
     java.lang.String getMsg();
     /**
-     * <code>string msg = 154;</code>
+     * <code>string msg = 1817;</code>
      * @return The bytes for msg.
      */
     com.google.protobuf.ByteString
@@ -379,12 +379,12 @@ public final class PlayerLoginRspOuterClass {
     emu.grasscutter.net.proto.FNGEEAFJCDGOuterClass.FNGEEAFJCDGOrBuilder getKJEMCDAJINFOrBuilder();
 
     /**
-     * <code>string country_code = 500;</code>
+     * <code>string country_code = 1821;</code>
      * @return The countryCode.
      */
     java.lang.String getCountryCode();
     /**
-     * <code>string country_code = 500;</code>
+     * <code>string country_code = 1821;</code>
      * @return The bytes for countryCode.
      */
     com.google.protobuf.ByteString
@@ -397,24 +397,24 @@ public final class PlayerLoginRspOuterClass {
     boolean getKLKDKMBAPGA();
 
     /**
-     * <code>string next_resource_url = 831;</code>
+     * <code>string next_resource_url = 1215;</code>
      * @return The nextResourceUrl.
      */
     java.lang.String getNextResourceUrl();
     /**
-     * <code>string next_resource_url = 831;</code>
+     * <code>string next_resource_url = 1215;</code>
      * @return The bytes for nextResourceUrl.
      */
     com.google.protobuf.ByteString
         getNextResourceUrlBytes();
 
     /**
-     * <code>string client_md5 = 1255;</code>
+     * <code>string client_md5 = 952;</code>
      * @return The clientMd5.
      */
     java.lang.String getClientMd5();
     /**
-     * <code>string client_md5 = 1255;</code>
+     * <code>string client_md5 = 952;</code>
      * @return The bytes for clientMd5.
      */
     com.google.protobuf.ByteString
@@ -442,54 +442,54 @@ public final class PlayerLoginRspOuterClass {
     int getALMPHOAOJEC();
 
     /**
-     * <code>bool is_audit = 583;</code>
+     * <code>bool is_audit = 1175;</code>
      * @return The isAudit.
      */
     boolean getIsAudit();
 
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> 
         getFeatureBlockInfoListList();
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo getFeatureBlockInfoList(int index);
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     int getFeatureBlockInfoListCount();
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfoOrBuilder> 
         getFeatureBlockInfoListOrBuilderList();
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfoOrBuilder getFeatureBlockInfoListOrBuilder(
         int index);
 
     /**
-     * <code>double total_tick_time = 1852;</code>
+     * <code>double total_tick_time = 1932;</code>
      * @return The totalTickTime.
      */
     double getTotalTickTime();
 
     /**
-     * <code>uint32 platform_type = 120;</code>
+     * <code>uint32 platform_type = 422;</code>
      * @return The platformType.
      */
     int getPlatformType();
 
     /**
-     * <code>string client_silence_md5 = 437;</code>
+     * <code>string client_silence_md5 = 604;</code>
      * @return The clientSilenceMd5.
      */
     java.lang.String getClientSilenceMd5();
     /**
-     * <code>string client_silence_md5 = 437;</code>
+     * <code>string client_silence_md5 = 604;</code>
      * @return The bytes for clientSilenceMd5.
      */
     com.google.protobuf.ByteString
@@ -561,9 +561,9 @@ public final class PlayerLoginRspOuterClass {
             case 0:
               done = true;
               break;
-            case 10: {
+            case 8: {
 
-              playerData_ = input.readBytes();
+              retcode_ = input.readInt32();
               break;
             }
             case 26: {
@@ -572,7 +572,22 @@ public final class PlayerLoginRspOuterClass {
               gameBiz_ = s;
               break;
             }
-            case 34: {
+            case 32: {
+
+              clientDataVersion_ = input.readUInt32();
+              break;
+            }
+            case 42: {
+
+              playerData_ = input.readBytes();
+              break;
+            }
+            case 48: {
+
+              isRelogin_ = input.readBool();
+              break;
+            }
+            case 66: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 abilityHashMap_ = com.google.protobuf.MapField.newMapField(
                     AbilityHashMapDefaultEntryHolder.defaultEntry);
@@ -585,21 +600,6 @@ public final class PlayerLoginRspOuterClass {
                   abilityHashMap__.getKey(), abilityHashMap__.getValue());
               break;
             }
-            case 40: {
-
-              loginRand_ = input.readUInt64();
-              break;
-            }
-            case 48: {
-
-              targetUid_ = input.readUInt32();
-              break;
-            }
-            case 64: {
-
-              retcode_ = input.readInt32();
-              break;
-            }
             case 80: {
 
               clientSilenceDataVersion_ = input.readUInt32();
@@ -607,41 +607,52 @@ public final class PlayerLoginRspOuterClass {
             }
             case 88: {
 
-              clientDataVersion_ = input.readUInt32();
+              loginRand_ = input.readUInt64();
               break;
             }
-            case 96: {
+            case 104: {
 
-              abilityHashCode_ = input.readInt32();
+              targetUid_ = input.readUInt32();
               break;
             }
             case 112: {
 
-              isRelogin_ = input.readBool();
+              abilityHashCode_ = input.readInt32();
               break;
             }
-            case 490: {
-              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder subBuilder = null;
-              if (resVersionConfig_ != null) {
-                subBuilder = resVersionConfig_.toBuilder();
+            case 778: {
+              emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.Builder subBuilder = null;
+              if (nfachcnjogl_ != null) {
+                subBuilder = nfachcnjogl_.toBuilder();
               }
-              resVersionConfig_ = input.readMessage(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.parser(), extensionRegistry);
+              nfachcnjogl_ = input.readMessage(emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.parser(), extensionRegistry);
               if (subBuilder != null) {
-                subBuilder.mergeFrom(resVersionConfig_);
-                resVersionConfig_ = subBuilder.buildPartial();
+                subBuilder.mergeFrom(nfachcnjogl_);
+                nfachcnjogl_ = subBuilder.buildPartial();
               }
 
               break;
             }
-            case 960: {
-
-              platformType_ = input.readUInt32();
+            case 1114: {
+              if (!((mutable_bitField0_ & 0x00000004) != 0)) {
+                shortAbilityHashMap_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair>();
+                mutable_bitField0_ |= 0x00000004;
+              }
+              shortAbilityHashMap_.add(
+                  input.readMessage(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.parser(), extensionRegistry));
               break;
             }
-            case 1234: {
-              java.lang.String s = input.readStringRequireUtf8();
+            case 1778: {
+              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder subBuilder = null;
+              if (nextResVersionConfig_ != null) {
+                subBuilder = nextResVersionConfig_.toBuilder();
+              }
+              nextResVersionConfig_ = input.readMessage(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(nextResVersionConfig_);
+                nextResVersionConfig_ = subBuilder.buildPartial();
+              }
 
-              msg_ = s;
               break;
             }
             case 2306: {
@@ -667,10 +678,9 @@ public final class PlayerLoginRspOuterClass {
               mBPNFGLAJOG_ = input.readBool();
               break;
             }
-            case 3498: {
-              java.lang.String s = input.readStringRequireUtf8();
+            case 3376: {
 
-              clientSilenceMd5_ = s;
+              platformType_ = input.readUInt32();
               break;
             }
             case 3762: {
@@ -686,53 +696,13 @@ public final class PlayerLoginRspOuterClass {
 
               break;
             }
-            case 4002: {
+            case 4834: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              countryCode_ = s;
+              clientSilenceMd5_ = s;
               break;
             }
-            case 4466: {
-              if (!((mutable_bitField0_ & 0x00000010) != 0)) {
-                featureBlockInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo>();
-                mutable_bitField0_ |= 0x00000010;
-              }
-              featureBlockInfoList_.add(
-                  input.readMessage(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.parser(), extensionRegistry));
-              break;
-            }
-            case 4664: {
-
-              isAudit_ = input.readBool();
-              break;
-            }
-            case 5954: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              clientSilenceVersionSuffix_ = s;
-              break;
-            }
-            case 6650: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              nextResourceUrl_ = s;
-              break;
-            }
-            case 8146: {
-              if (!((mutable_bitField0_ & 0x00000004) != 0)) {
-                shortAbilityHashMap_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair>();
-                mutable_bitField0_ |= 0x00000004;
-              }
-              shortAbilityHashMap_.add(
-                  input.readMessage(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.parser(), extensionRegistry));
-              break;
-            }
-            case 8984: {
-
-              aLMPHOAOJEC_ = input.readUInt32();
-              break;
-            }
-            case 9746: {
+            case 5330: {
               if (!((mutable_bitField0_ & 0x00000002) != 0)) {
                 blockInfoMap_ = com.google.protobuf.MapField.newMapField(
                     BlockInfoMapDefaultEntryHolder.defaultEntry);
@@ -745,49 +715,92 @@ public final class PlayerLoginRspOuterClass {
                   blockInfoMap__.getKey(), blockInfoMap__.getValue());
               break;
             }
-            case 10042: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              clientMd5_ = s;
-              break;
-            }
-            case 10698: {
-              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder subBuilder = null;
-              if (nextResVersionConfig_ != null) {
-                subBuilder = nextResVersionConfig_.toBuilder();
-              }
-              nextResVersionConfig_ = input.readMessage(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(nextResVersionConfig_);
-                nextResVersionConfig_ = subBuilder.buildPartial();
-              }
-
-              break;
-            }
-            case 10906: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              birthday_ = s;
-              break;
-            }
-            case 12826: {
-
-              scInfo_ = input.readBytes();
-              break;
-            }
-            case 14338: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              clientVersionSuffix_ = s;
-              break;
-            }
-            case 14442: {
+            case 5466: {
               java.lang.String s = input.readStringRequireUtf8();
 
               registerCps_ = s;
               break;
             }
-            case 14817: {
+            case 7490: {
+              emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder subBuilder = null;
+              if (resVersionConfig_ != null) {
+                subBuilder = resVersionConfig_.toBuilder();
+              }
+              resVersionConfig_ = input.readMessage(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(resVersionConfig_);
+                resVersionConfig_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 7618: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              clientMd5_ = s;
+              break;
+            }
+            case 7930: {
+              if (!((mutable_bitField0_ & 0x00000010) != 0)) {
+                featureBlockInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo>();
+                mutable_bitField0_ |= 0x00000010;
+              }
+              featureBlockInfoList_.add(
+                  input.readMessage(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.parser(), extensionRegistry));
+              break;
+            }
+            case 8984: {
+
+              aLMPHOAOJEC_ = input.readUInt32();
+              break;
+            }
+            case 9400: {
+
+              isAudit_ = input.readBool();
+              break;
+            }
+            case 9722: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              nextResourceUrl_ = s;
+              break;
+            }
+            case 10010: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              clientSilenceVersionSuffix_ = s;
+              break;
+            }
+            case 11818: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              clientVersionSuffix_ = s;
+              break;
+            }
+            case 12290: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              birthday_ = s;
+              break;
+            }
+            case 14538: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              msg_ = s;
+              break;
+            }
+            case 14570: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              countryCode_ = s;
+              break;
+            }
+            case 14626: {
+
+              scInfo_ = input.readBytes();
+              break;
+            }
+            case 15457: {
 
               totalTickTime_ = input.readDouble();
               break;
@@ -845,19 +858,6 @@ public final class PlayerLoginRspOuterClass {
               aMBIGCMFEIM_ = input.readUInt32();
               break;
             }
-            case 400050: {
-              emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.Builder subBuilder = null;
-              if (nfachcnjogl_ != null) {
-                subBuilder = nfachcnjogl_.toBuilder();
-              }
-              nfachcnjogl_ = input.readMessage(emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(nfachcnjogl_);
-                nfachcnjogl_ = subBuilder.buildPartial();
-              }
-
-              break;
-            }
             default: {
               if (!parseUnknownField(
                   input, unknownFields, extensionRegistry, tag)) {
@@ -873,11 +873,11 @@ public final class PlayerLoginRspOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000010) != 0)) {
-          featureBlockInfoList_ = java.util.Collections.unmodifiableList(featureBlockInfoList_);
-        }
         if (((mutable_bitField0_ & 0x00000004) != 0)) {
           shortAbilityHashMap_ = java.util.Collections.unmodifiableList(shortAbilityHashMap_);
+        }
+        if (((mutable_bitField0_ & 0x00000010) != 0)) {
+          featureBlockInfoList_ = java.util.Collections.unmodifiableList(featureBlockInfoList_);
         }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
@@ -893,9 +893,9 @@ public final class PlayerLoginRspOuterClass {
     protected com.google.protobuf.MapField internalGetMapField(
         int number) {
       switch (number) {
-        case 4:
+        case 8:
           return internalGetAbilityHashMap();
-        case 1218:
+        case 666:
           return internalGetBlockInfoMap();
         case 20002:
           return internalGetKKNBKGBLHDM();
@@ -912,10 +912,10 @@ public final class PlayerLoginRspOuterClass {
               emu.grasscutter.net.proto.PlayerLoginRspOuterClass.PlayerLoginRsp.class, emu.grasscutter.net.proto.PlayerLoginRspOuterClass.PlayerLoginRsp.Builder.class);
     }
 
-    public static final int IS_RELOGIN_FIELD_NUMBER = 14;
+    public static final int IS_RELOGIN_FIELD_NUMBER = 6;
     private boolean isRelogin_;
     /**
-     * <code>bool is_relogin = 14;</code>
+     * <code>bool is_relogin = 6;</code>
      * @return The isRelogin.
      */
     @java.lang.Override
@@ -945,10 +945,10 @@ public final class PlayerLoginRspOuterClass {
       return ohmigaflnid_;
     }
 
-    public static final int LOGIN_RAND_FIELD_NUMBER = 5;
+    public static final int LOGIN_RAND_FIELD_NUMBER = 11;
     private long loginRand_;
     /**
-     * <code>uint64 login_rand = 5;</code>
+     * <code>uint64 login_rand = 11;</code>
      * @return The loginRand.
      */
     @java.lang.Override
@@ -956,7 +956,7 @@ public final class PlayerLoginRspOuterClass {
       return loginRand_;
     }
 
-    public static final int ABILITY_HASH_MAP_FIELD_NUMBER = 4;
+    public static final int ABILITY_HASH_MAP_FIELD_NUMBER = 8;
     private static final class AbilityHashMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.String, java.lang.Integer> defaultEntry =
@@ -983,7 +983,7 @@ public final class PlayerLoginRspOuterClass {
       return internalGetAbilityHashMap().getMap().size();
     }
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
 
     @java.lang.Override
@@ -1001,7 +1001,7 @@ public final class PlayerLoginRspOuterClass {
       return getAbilityHashMapMap();
     }
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
     @java.lang.Override
 
@@ -1009,7 +1009,7 @@ public final class PlayerLoginRspOuterClass {
       return internalGetAbilityHashMap().getMap();
     }
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
     @java.lang.Override
 
@@ -1022,7 +1022,7 @@ public final class PlayerLoginRspOuterClass {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+     * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
      */
     @java.lang.Override
 
@@ -1086,10 +1086,10 @@ public final class PlayerLoginRspOuterClass {
       return isUseAbilityHash_;
     }
 
-    public static final int CLIENT_DATA_VERSION_FIELD_NUMBER = 11;
+    public static final int CLIENT_DATA_VERSION_FIELD_NUMBER = 4;
     private int clientDataVersion_;
     /**
-     * <code>uint32 client_data_version = 11;</code>
+     * <code>uint32 client_data_version = 4;</code>
      * @return The clientDataVersion.
      */
     @java.lang.Override
@@ -1108,10 +1108,10 @@ public final class PlayerLoginRspOuterClass {
       return clientSilenceDataVersion_;
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 6;
+    public static final int TARGET_UID_FIELD_NUMBER = 13;
     private int targetUid_;
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 13;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -1119,10 +1119,10 @@ public final class PlayerLoginRspOuterClass {
       return targetUid_;
     }
 
-    public static final int ABILITY_HASH_CODE_FIELD_NUMBER = 12;
+    public static final int ABILITY_HASH_CODE_FIELD_NUMBER = 14;
     private int abilityHashCode_;
     /**
-     * <code>int32 ability_hash_code = 12;</code>
+     * <code>int32 ability_hash_code = 14;</code>
      * @return The abilityHashCode.
      */
     @java.lang.Override
@@ -1130,10 +1130,10 @@ public final class PlayerLoginRspOuterClass {
       return abilityHashCode_;
     }
 
-    public static final int PLAYER_DATA_FIELD_NUMBER = 1;
+    public static final int PLAYER_DATA_FIELD_NUMBER = 5;
     private com.google.protobuf.ByteString playerData_;
     /**
-     * <code>bytes player_data = 1;</code>
+     * <code>bytes player_data = 5;</code>
      * @return The playerData.
      */
     @java.lang.Override
@@ -1141,10 +1141,10 @@ public final class PlayerLoginRspOuterClass {
       return playerData_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -1163,10 +1163,10 @@ public final class PlayerLoginRspOuterClass {
       return gICKBBGJGCK_;
     }
 
-    public static final int SC_INFO_FIELD_NUMBER = 1603;
+    public static final int SC_INFO_FIELD_NUMBER = 1828;
     private com.google.protobuf.ByteString scInfo_;
     /**
-     * <code>bytes sc_info = 1603;</code>
+     * <code>bytes sc_info = 1828;</code>
      * @return The scInfo.
      */
     @java.lang.Override
@@ -1174,10 +1174,10 @@ public final class PlayerLoginRspOuterClass {
       return scInfo_;
     }
 
-    public static final int CLIENT_VERSION_SUFFIX_FIELD_NUMBER = 1792;
+    public static final int CLIENT_VERSION_SUFFIX_FIELD_NUMBER = 1477;
     private volatile java.lang.Object clientVersionSuffix_;
     /**
-     * <code>string client_version_suffix = 1792;</code>
+     * <code>string client_version_suffix = 1477;</code>
      * @return The clientVersionSuffix.
      */
     @java.lang.Override
@@ -1194,7 +1194,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string client_version_suffix = 1792;</code>
+     * <code>string client_version_suffix = 1477;</code>
      * @return The bytes for clientVersionSuffix.
      */
     @java.lang.Override
@@ -1212,10 +1212,10 @@ public final class PlayerLoginRspOuterClass {
       }
     }
 
-    public static final int NEXT_RES_VERSION_CONFIG_FIELD_NUMBER = 1337;
+    public static final int NEXT_RES_VERSION_CONFIG_FIELD_NUMBER = 222;
     private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig nextResVersionConfig_;
     /**
-     * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+     * <code>.ResVersionConfig next_res_version_config = 222;</code>
      * @return Whether the nextResVersionConfig field is set.
      */
     @java.lang.Override
@@ -1223,7 +1223,7 @@ public final class PlayerLoginRspOuterClass {
       return nextResVersionConfig_ != null;
     }
     /**
-     * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+     * <code>.ResVersionConfig next_res_version_config = 222;</code>
      * @return The nextResVersionConfig.
      */
     @java.lang.Override
@@ -1231,17 +1231,17 @@ public final class PlayerLoginRspOuterClass {
       return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
     }
     /**
-     * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+     * <code>.ResVersionConfig next_res_version_config = 222;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder() {
       return getNextResVersionConfig();
     }
 
-    public static final int BIRTHDAY_FIELD_NUMBER = 1363;
+    public static final int BIRTHDAY_FIELD_NUMBER = 1536;
     private volatile java.lang.Object birthday_;
     /**
-     * <code>string birthday = 1363;</code>
+     * <code>string birthday = 1536;</code>
      * @return The birthday.
      */
     @java.lang.Override
@@ -1258,7 +1258,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string birthday = 1363;</code>
+     * <code>string birthday = 1536;</code>
      * @return The bytes for birthday.
      */
     @java.lang.Override
@@ -1276,7 +1276,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
 
-    public static final int BLOCK_INFO_MAP_FIELD_NUMBER = 1218;
+    public static final int BLOCK_INFO_MAP_FIELD_NUMBER = 666;
     private static final class BlockInfoMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo> defaultEntry =
@@ -1303,7 +1303,7 @@ public final class PlayerLoginRspOuterClass {
       return internalGetBlockInfoMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
 
     @java.lang.Override
@@ -1321,7 +1321,7 @@ public final class PlayerLoginRspOuterClass {
       return getBlockInfoMapMap();
     }
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
     @java.lang.Override
 
@@ -1329,7 +1329,7 @@ public final class PlayerLoginRspOuterClass {
       return internalGetBlockInfoMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
     @java.lang.Override
 
@@ -1342,7 +1342,7 @@ public final class PlayerLoginRspOuterClass {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+     * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
      */
     @java.lang.Override
 
@@ -1368,17 +1368,17 @@ public final class PlayerLoginRspOuterClass {
       return cGMBIAPFHGE_;
     }
 
-    public static final int SHORT_ABILITY_HASH_MAP_FIELD_NUMBER = 1018;
+    public static final int SHORT_ABILITY_HASH_MAP_FIELD_NUMBER = 139;
     private java.util.List<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> shortAbilityHashMap_;
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> getShortAbilityHashMapList() {
       return shortAbilityHashMap_;
     }
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPairOrBuilder> 
@@ -1386,21 +1386,21 @@ public final class PlayerLoginRspOuterClass {
       return shortAbilityHashMap_;
     }
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     @java.lang.Override
     public int getShortAbilityHashMapCount() {
       return shortAbilityHashMap_.size();
     }
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair getShortAbilityHashMap(int index) {
       return shortAbilityHashMap_.get(index);
     }
     /**
-     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+     * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPairOrBuilder getShortAbilityHashMapOrBuilder(
@@ -1500,10 +1500,10 @@ public final class PlayerLoginRspOuterClass {
       return aMBIGCMFEIM_;
     }
 
-    public static final int RES_VERSION_CONFIG_FIELD_NUMBER = 61;
+    public static final int RES_VERSION_CONFIG_FIELD_NUMBER = 936;
     private emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig resVersionConfig_;
     /**
-     * <code>.ResVersionConfig res_version_config = 61;</code>
+     * <code>.ResVersionConfig res_version_config = 936;</code>
      * @return Whether the resVersionConfig field is set.
      */
     @java.lang.Override
@@ -1511,7 +1511,7 @@ public final class PlayerLoginRspOuterClass {
       return resVersionConfig_ != null;
     }
     /**
-     * <code>.ResVersionConfig res_version_config = 61;</code>
+     * <code>.ResVersionConfig res_version_config = 936;</code>
      * @return The resVersionConfig.
      */
     @java.lang.Override
@@ -1519,17 +1519,17 @@ public final class PlayerLoginRspOuterClass {
       return resVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : resVersionConfig_;
     }
     /**
-     * <code>.ResVersionConfig res_version_config = 61;</code>
+     * <code>.ResVersionConfig res_version_config = 936;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder() {
       return getResVersionConfig();
     }
 
-    public static final int NFACHCNJOGL_FIELD_NUMBER = 50006;
+    public static final int NFACHCNJOGL_FIELD_NUMBER = 97;
     private emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo nfachcnjogl_;
     /**
-     * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+     * <code>.StopServerInfo nfachcnjogl = 97;</code>
      * @return Whether the nfachcnjogl field is set.
      */
     @java.lang.Override
@@ -1537,7 +1537,7 @@ public final class PlayerLoginRspOuterClass {
       return nfachcnjogl_ != null;
     }
     /**
-     * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+     * <code>.StopServerInfo nfachcnjogl = 97;</code>
      * @return The nfachcnjogl.
      */
     @java.lang.Override
@@ -1545,17 +1545,17 @@ public final class PlayerLoginRspOuterClass {
       return nfachcnjogl_ == null ? emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.getDefaultInstance() : nfachcnjogl_;
     }
     /**
-     * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+     * <code>.StopServerInfo nfachcnjogl = 97;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfoOrBuilder getNfachcnjoglOrBuilder() {
       return getNfachcnjogl();
     }
 
-    public static final int CLIENT_SILENCE_VERSION_SUFFIX_FIELD_NUMBER = 744;
+    public static final int CLIENT_SILENCE_VERSION_SUFFIX_FIELD_NUMBER = 1251;
     private volatile java.lang.Object clientSilenceVersionSuffix_;
     /**
-     * <code>string client_silence_version_suffix = 744;</code>
+     * <code>string client_silence_version_suffix = 1251;</code>
      * @return The clientSilenceVersionSuffix.
      */
     @java.lang.Override
@@ -1572,7 +1572,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string client_silence_version_suffix = 744;</code>
+     * <code>string client_silence_version_suffix = 1251;</code>
      * @return The bytes for clientSilenceVersionSuffix.
      */
     @java.lang.Override
@@ -1612,10 +1612,10 @@ public final class PlayerLoginRspOuterClass {
       return oEMHPIKBDMB_;
     }
 
-    public static final int REGISTER_CPS_FIELD_NUMBER = 1805;
+    public static final int REGISTER_CPS_FIELD_NUMBER = 683;
     private volatile java.lang.Object registerCps_;
     /**
-     * <code>string register_cps = 1805;</code>
+     * <code>string register_cps = 683;</code>
      * @return The registerCps.
      */
     @java.lang.Override
@@ -1632,7 +1632,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string register_cps = 1805;</code>
+     * <code>string register_cps = 683;</code>
      * @return The bytes for registerCps.
      */
     @java.lang.Override
@@ -1650,10 +1650,10 @@ public final class PlayerLoginRspOuterClass {
       }
     }
 
-    public static final int MSG_FIELD_NUMBER = 154;
+    public static final int MSG_FIELD_NUMBER = 1817;
     private volatile java.lang.Object msg_;
     /**
-     * <code>string msg = 154;</code>
+     * <code>string msg = 1817;</code>
      * @return The msg.
      */
     @java.lang.Override
@@ -1670,7 +1670,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string msg = 154;</code>
+     * <code>string msg = 1817;</code>
      * @return The bytes for msg.
      */
     @java.lang.Override
@@ -1714,10 +1714,10 @@ public final class PlayerLoginRspOuterClass {
       return getKJEMCDAJINF();
     }
 
-    public static final int COUNTRY_CODE_FIELD_NUMBER = 500;
+    public static final int COUNTRY_CODE_FIELD_NUMBER = 1821;
     private volatile java.lang.Object countryCode_;
     /**
-     * <code>string country_code = 500;</code>
+     * <code>string country_code = 1821;</code>
      * @return The countryCode.
      */
     @java.lang.Override
@@ -1734,7 +1734,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string country_code = 500;</code>
+     * <code>string country_code = 1821;</code>
      * @return The bytes for countryCode.
      */
     @java.lang.Override
@@ -1763,10 +1763,10 @@ public final class PlayerLoginRspOuterClass {
       return kLKDKMBAPGA_;
     }
 
-    public static final int NEXT_RESOURCE_URL_FIELD_NUMBER = 831;
+    public static final int NEXT_RESOURCE_URL_FIELD_NUMBER = 1215;
     private volatile java.lang.Object nextResourceUrl_;
     /**
-     * <code>string next_resource_url = 831;</code>
+     * <code>string next_resource_url = 1215;</code>
      * @return The nextResourceUrl.
      */
     @java.lang.Override
@@ -1783,7 +1783,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string next_resource_url = 831;</code>
+     * <code>string next_resource_url = 1215;</code>
      * @return The bytes for nextResourceUrl.
      */
     @java.lang.Override
@@ -1801,10 +1801,10 @@ public final class PlayerLoginRspOuterClass {
       }
     }
 
-    public static final int CLIENT_MD5_FIELD_NUMBER = 1255;
+    public static final int CLIENT_MD5_FIELD_NUMBER = 952;
     private volatile java.lang.Object clientMd5_;
     /**
-     * <code>string client_md5 = 1255;</code>
+     * <code>string client_md5 = 952;</code>
      * @return The clientMd5.
      */
     @java.lang.Override
@@ -1821,7 +1821,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string client_md5 = 1255;</code>
+     * <code>string client_md5 = 952;</code>
      * @return The bytes for clientMd5.
      */
     @java.lang.Override
@@ -1876,10 +1876,10 @@ public final class PlayerLoginRspOuterClass {
       return aLMPHOAOJEC_;
     }
 
-    public static final int IS_AUDIT_FIELD_NUMBER = 583;
+    public static final int IS_AUDIT_FIELD_NUMBER = 1175;
     private boolean isAudit_;
     /**
-     * <code>bool is_audit = 583;</code>
+     * <code>bool is_audit = 1175;</code>
      * @return The isAudit.
      */
     @java.lang.Override
@@ -1887,17 +1887,17 @@ public final class PlayerLoginRspOuterClass {
       return isAudit_;
     }
 
-    public static final int FEATURE_BLOCK_INFO_LIST_FIELD_NUMBER = 558;
+    public static final int FEATURE_BLOCK_INFO_LIST_FIELD_NUMBER = 991;
     private java.util.List<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> featureBlockInfoList_;
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> getFeatureBlockInfoListList() {
       return featureBlockInfoList_;
     }
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfoOrBuilder> 
@@ -1905,21 +1905,21 @@ public final class PlayerLoginRspOuterClass {
       return featureBlockInfoList_;
     }
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     @java.lang.Override
     public int getFeatureBlockInfoListCount() {
       return featureBlockInfoList_.size();
     }
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo getFeatureBlockInfoList(int index) {
       return featureBlockInfoList_.get(index);
     }
     /**
-     * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+     * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfoOrBuilder getFeatureBlockInfoListOrBuilder(
@@ -1927,10 +1927,10 @@ public final class PlayerLoginRspOuterClass {
       return featureBlockInfoList_.get(index);
     }
 
-    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 1852;
+    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 1932;
     private double totalTickTime_;
     /**
-     * <code>double total_tick_time = 1852;</code>
+     * <code>double total_tick_time = 1932;</code>
      * @return The totalTickTime.
      */
     @java.lang.Override
@@ -1938,10 +1938,10 @@ public final class PlayerLoginRspOuterClass {
       return totalTickTime_;
     }
 
-    public static final int PLATFORM_TYPE_FIELD_NUMBER = 120;
+    public static final int PLATFORM_TYPE_FIELD_NUMBER = 422;
     private int platformType_;
     /**
-     * <code>uint32 platform_type = 120;</code>
+     * <code>uint32 platform_type = 422;</code>
      * @return The platformType.
      */
     @java.lang.Override
@@ -1949,10 +1949,10 @@ public final class PlayerLoginRspOuterClass {
       return platformType_;
     }
 
-    public static final int CLIENT_SILENCE_MD5_FIELD_NUMBER = 437;
+    public static final int CLIENT_SILENCE_MD5_FIELD_NUMBER = 604;
     private volatile java.lang.Object clientSilenceMd5_;
     /**
-     * <code>string client_silence_md5 = 437;</code>
+     * <code>string client_silence_md5 = 604;</code>
      * @return The clientSilenceMd5.
      */
     @java.lang.Override
@@ -1969,7 +1969,7 @@ public final class PlayerLoginRspOuterClass {
       }
     }
     /**
-     * <code>string client_silence_md5 = 437;</code>
+     * <code>string client_silence_md5 = 604;</code>
      * @return The bytes for clientSilenceMd5.
      */
     @java.lang.Override
@@ -2012,47 +2012,47 @@ public final class PlayerLoginRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!playerData_.isEmpty()) {
-        output.writeBytes(1, playerData_);
+      if (retcode_ != 0) {
+        output.writeInt32(1, retcode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gameBiz_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, gameBiz_);
+      }
+      if (clientDataVersion_ != 0) {
+        output.writeUInt32(4, clientDataVersion_);
+      }
+      if (!playerData_.isEmpty()) {
+        output.writeBytes(5, playerData_);
+      }
+      if (isRelogin_ != false) {
+        output.writeBool(6, isRelogin_);
       }
       com.google.protobuf.GeneratedMessageV3
         .serializeStringMapTo(
           output,
           internalGetAbilityHashMap(),
           AbilityHashMapDefaultEntryHolder.defaultEntry,
-          4);
-      if (loginRand_ != 0L) {
-        output.writeUInt64(5, loginRand_);
-      }
-      if (targetUid_ != 0) {
-        output.writeUInt32(6, targetUid_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
-      }
+          8);
       if (clientSilenceDataVersion_ != 0) {
         output.writeUInt32(10, clientSilenceDataVersion_);
       }
-      if (clientDataVersion_ != 0) {
-        output.writeUInt32(11, clientDataVersion_);
+      if (loginRand_ != 0L) {
+        output.writeUInt64(11, loginRand_);
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(13, targetUid_);
       }
       if (abilityHashCode_ != 0) {
-        output.writeInt32(12, abilityHashCode_);
+        output.writeInt32(14, abilityHashCode_);
       }
-      if (isRelogin_ != false) {
-        output.writeBool(14, isRelogin_);
+      if (nfachcnjogl_ != null) {
+        output.writeMessage(97, getNfachcnjogl());
       }
-      if (resVersionConfig_ != null) {
-        output.writeMessage(61, getResVersionConfig());
+      for (int i = 0; i < shortAbilityHashMap_.size(); i++) {
+        output.writeMessage(139, shortAbilityHashMap_.get(i));
       }
-      if (platformType_ != 0) {
-        output.writeUInt32(120, platformType_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 154, msg_);
+      if (nextResVersionConfig_ != null) {
+        output.writeMessage(222, getNextResVersionConfig());
       }
       if (lPFKKMMLFOP_ != null) {
         output.writeMessage(288, getLPFKKMMLFOP());
@@ -2063,59 +2063,62 @@ public final class PlayerLoginRspOuterClass {
       if (mBPNFGLAJOG_ != false) {
         output.writeBool(410, mBPNFGLAJOG_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceMd5_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 437, clientSilenceMd5_);
+      if (platformType_ != 0) {
+        output.writeUInt32(422, platformType_);
       }
       if (kJEMCDAJINF_ != null) {
         output.writeMessage(470, getKJEMCDAJINF());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 500, countryCode_);
-      }
-      for (int i = 0; i < featureBlockInfoList_.size(); i++) {
-        output.writeMessage(558, featureBlockInfoList_.get(i));
-      }
-      if (isAudit_ != false) {
-        output.writeBool(583, isAudit_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceVersionSuffix_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 744, clientSilenceVersionSuffix_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nextResourceUrl_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 831, nextResourceUrl_);
-      }
-      for (int i = 0; i < shortAbilityHashMap_.size(); i++) {
-        output.writeMessage(1018, shortAbilityHashMap_.get(i));
-      }
-      if (aLMPHOAOJEC_ != 0) {
-        output.writeUInt32(1123, aLMPHOAOJEC_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceMd5_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 604, clientSilenceMd5_);
       }
       com.google.protobuf.GeneratedMessageV3
         .serializeIntegerMapTo(
           output,
           internalGetBlockInfoMap(),
           BlockInfoMapDefaultEntryHolder.defaultEntry,
-          1218);
+          666);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registerCps_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 683, registerCps_);
+      }
+      if (resVersionConfig_ != null) {
+        output.writeMessage(936, getResVersionConfig());
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientMd5_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1255, clientMd5_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 952, clientMd5_);
       }
-      if (nextResVersionConfig_ != null) {
-        output.writeMessage(1337, getNextResVersionConfig());
+      for (int i = 0; i < featureBlockInfoList_.size(); i++) {
+        output.writeMessage(991, featureBlockInfoList_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1363, birthday_);
+      if (aLMPHOAOJEC_ != 0) {
+        output.writeUInt32(1123, aLMPHOAOJEC_);
       }
-      if (!scInfo_.isEmpty()) {
-        output.writeBytes(1603, scInfo_);
+      if (isAudit_ != false) {
+        output.writeBool(1175, isAudit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nextResourceUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1215, nextResourceUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceVersionSuffix_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1251, clientSilenceVersionSuffix_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientVersionSuffix_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1792, clientVersionSuffix_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1477, clientVersionSuffix_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registerCps_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1805, registerCps_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1536, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1817, msg_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1821, countryCode_);
+      }
+      if (!scInfo_.isEmpty()) {
+        output.writeBytes(1828, scInfo_);
       }
       if (totalTickTime_ != 0D) {
-        output.writeDouble(1852, totalTickTime_);
+        output.writeDouble(1932, totalTickTime_);
       }
       com.google.protobuf.GeneratedMessageV3
         .serializeLongMapTo(
@@ -2147,9 +2150,6 @@ public final class PlayerLoginRspOuterClass {
       if (aMBIGCMFEIM_ != 0) {
         output.writeUInt32(50005, aMBIGCMFEIM_);
       }
-      if (nfachcnjogl_ != null) {
-        output.writeMessage(50006, getNfachcnjogl());
-      }
       unknownFields.writeTo(output);
     }
 
@@ -2159,12 +2159,24 @@ public final class PlayerLoginRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!playerData_.isEmpty()) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(1, playerData_);
+          .computeInt32Size(1, retcode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gameBiz_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, gameBiz_);
+      }
+      if (clientDataVersion_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, clientDataVersion_);
+      }
+      if (!playerData_.isEmpty()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(5, playerData_);
+      }
+      if (isRelogin_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(6, isRelogin_);
       }
       for (java.util.Map.Entry<java.lang.String, java.lang.Integer> entry
            : internalGetAbilityHashMap().getMap().entrySet()) {
@@ -2174,46 +2186,35 @@ public final class PlayerLoginRspOuterClass {
             .setValue(entry.getValue())
             .build();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(4, abilityHashMap__);
-      }
-      if (loginRand_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, loginRand_);
-      }
-      if (targetUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, targetUid_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
+            .computeMessageSize(8, abilityHashMap__);
       }
       if (clientSilenceDataVersion_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, clientSilenceDataVersion_);
       }
-      if (clientDataVersion_ != 0) {
+      if (loginRand_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, clientDataVersion_);
+          .computeUInt64Size(11, loginRand_);
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, targetUid_);
       }
       if (abilityHashCode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, abilityHashCode_);
+          .computeInt32Size(14, abilityHashCode_);
       }
-      if (isRelogin_ != false) {
+      if (nfachcnjogl_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isRelogin_);
+          .computeMessageSize(97, getNfachcnjogl());
       }
-      if (resVersionConfig_ != null) {
+      for (int i = 0; i < shortAbilityHashMap_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(61, getResVersionConfig());
+          .computeMessageSize(139, shortAbilityHashMap_.get(i));
       }
-      if (platformType_ != 0) {
+      if (nextResVersionConfig_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(120, platformType_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(154, msg_);
+          .computeMessageSize(222, getNextResVersionConfig());
       }
       if (lPFKKMMLFOP_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -2227,37 +2228,16 @@ public final class PlayerLoginRspOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(410, mBPNFGLAJOG_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceMd5_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(437, clientSilenceMd5_);
+      if (platformType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(422, platformType_);
       }
       if (kJEMCDAJINF_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(470, getKJEMCDAJINF());
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(500, countryCode_);
-      }
-      for (int i = 0; i < featureBlockInfoList_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(558, featureBlockInfoList_.get(i));
-      }
-      if (isAudit_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(583, isAudit_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceVersionSuffix_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(744, clientSilenceVersionSuffix_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nextResourceUrl_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(831, nextResourceUrl_);
-      }
-      for (int i = 0; i < shortAbilityHashMap_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1018, shortAbilityHashMap_.get(i));
-      }
-      if (aLMPHOAOJEC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1123, aLMPHOAOJEC_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceMd5_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(604, clientSilenceMd5_);
       }
       for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo> entry
            : internalGetBlockInfoMap().getMap().entrySet()) {
@@ -2267,31 +2247,55 @@ public final class PlayerLoginRspOuterClass {
             .setValue(entry.getValue())
             .build();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(1218, blockInfoMap__);
+            .computeMessageSize(666, blockInfoMap__);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registerCps_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(683, registerCps_);
+      }
+      if (resVersionConfig_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(936, getResVersionConfig());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientMd5_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1255, clientMd5_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(952, clientMd5_);
       }
-      if (nextResVersionConfig_ != null) {
+      for (int i = 0; i < featureBlockInfoList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1337, getNextResVersionConfig());
+          .computeMessageSize(991, featureBlockInfoList_.get(i));
+      }
+      if (aLMPHOAOJEC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1123, aLMPHOAOJEC_);
+      }
+      if (isAudit_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1175, isAudit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nextResourceUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1215, nextResourceUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientSilenceVersionSuffix_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1251, clientSilenceVersionSuffix_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientVersionSuffix_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1477, clientVersionSuffix_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1363, birthday_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1536, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1817, msg_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countryCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1821, countryCode_);
       }
       if (!scInfo_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(1603, scInfo_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clientVersionSuffix_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1792, clientVersionSuffix_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registerCps_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1805, registerCps_);
+          .computeBytesSize(1828, scInfo_);
       }
       if (totalTickTime_ != 0D) {
         size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(1852, totalTickTime_);
+          .computeDoubleSize(1932, totalTickTime_);
       }
       for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG> entry
            : internalGetKKNBKGBLHDM().getMap().entrySet()) {
@@ -2334,10 +2338,6 @@ public final class PlayerLoginRspOuterClass {
       if (aMBIGCMFEIM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(50005, aMBIGCMFEIM_);
-      }
-      if (nfachcnjogl_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(50006, getNfachcnjogl());
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -2696,9 +2696,9 @@ public final class PlayerLoginRspOuterClass {
       protected com.google.protobuf.MapField internalGetMapField(
           int number) {
         switch (number) {
-          case 4:
+          case 8:
             return internalGetAbilityHashMap();
-          case 1218:
+          case 666:
             return internalGetBlockInfoMap();
           case 20002:
             return internalGetKKNBKGBLHDM();
@@ -2711,9 +2711,9 @@ public final class PlayerLoginRspOuterClass {
       protected com.google.protobuf.MapField internalGetMutableMapField(
           int number) {
         switch (number) {
-          case 4:
+          case 8:
             return internalGetMutableAbilityHashMap();
-          case 1218:
+          case 666:
             return internalGetMutableBlockInfoMap();
           case 20002:
             return internalGetMutableKKNBKGBLHDM();
@@ -3232,7 +3232,7 @@ public final class PlayerLoginRspOuterClass {
 
       private boolean isRelogin_ ;
       /**
-       * <code>bool is_relogin = 14;</code>
+       * <code>bool is_relogin = 6;</code>
        * @return The isRelogin.
        */
       @java.lang.Override
@@ -3240,7 +3240,7 @@ public final class PlayerLoginRspOuterClass {
         return isRelogin_;
       }
       /**
-       * <code>bool is_relogin = 14;</code>
+       * <code>bool is_relogin = 6;</code>
        * @param value The isRelogin to set.
        * @return This builder for chaining.
        */
@@ -3251,7 +3251,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>bool is_relogin = 14;</code>
+       * <code>bool is_relogin = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRelogin() {
@@ -3325,7 +3325,7 @@ public final class PlayerLoginRspOuterClass {
 
       private long loginRand_ ;
       /**
-       * <code>uint64 login_rand = 5;</code>
+       * <code>uint64 login_rand = 11;</code>
        * @return The loginRand.
        */
       @java.lang.Override
@@ -3333,7 +3333,7 @@ public final class PlayerLoginRspOuterClass {
         return loginRand_;
       }
       /**
-       * <code>uint64 login_rand = 5;</code>
+       * <code>uint64 login_rand = 11;</code>
        * @param value The loginRand to set.
        * @return This builder for chaining.
        */
@@ -3344,7 +3344,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>uint64 login_rand = 5;</code>
+       * <code>uint64 login_rand = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearLoginRand() {
@@ -3381,7 +3381,7 @@ public final class PlayerLoginRspOuterClass {
         return internalGetAbilityHashMap().getMap().size();
       }
       /**
-       * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+       * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
        */
 
       @java.lang.Override
@@ -3399,7 +3399,7 @@ public final class PlayerLoginRspOuterClass {
         return getAbilityHashMapMap();
       }
       /**
-       * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+       * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
        */
       @java.lang.Override
 
@@ -3407,7 +3407,7 @@ public final class PlayerLoginRspOuterClass {
         return internalGetAbilityHashMap().getMap();
       }
       /**
-       * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+       * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
        */
       @java.lang.Override
 
@@ -3420,7 +3420,7 @@ public final class PlayerLoginRspOuterClass {
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+       * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
        */
       @java.lang.Override
 
@@ -3441,7 +3441,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+       * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
        */
 
       public Builder removeAbilityHashMap(
@@ -3460,7 +3460,7 @@ public final class PlayerLoginRspOuterClass {
         return internalGetMutableAbilityHashMap().getMutableMap();
       }
       /**
-       * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+       * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
        */
       public Builder putAbilityHashMap(
           java.lang.String key,
@@ -3472,7 +3472,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;string, int32&gt; ability_hash_map = 4;</code>
+       * <code>map&lt;string, int32&gt; ability_hash_map = 8;</code>
        */
 
       public Builder putAllAbilityHashMap(
@@ -3591,7 +3591,7 @@ public final class PlayerLoginRspOuterClass {
 
       private int clientDataVersion_ ;
       /**
-       * <code>uint32 client_data_version = 11;</code>
+       * <code>uint32 client_data_version = 4;</code>
        * @return The clientDataVersion.
        */
       @java.lang.Override
@@ -3599,7 +3599,7 @@ public final class PlayerLoginRspOuterClass {
         return clientDataVersion_;
       }
       /**
-       * <code>uint32 client_data_version = 11;</code>
+       * <code>uint32 client_data_version = 4;</code>
        * @param value The clientDataVersion to set.
        * @return This builder for chaining.
        */
@@ -3610,7 +3610,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 client_data_version = 11;</code>
+       * <code>uint32 client_data_version = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientDataVersion() {
@@ -3653,7 +3653,7 @@ public final class PlayerLoginRspOuterClass {
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 13;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -3661,7 +3661,7 @@ public final class PlayerLoginRspOuterClass {
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 13;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -3672,7 +3672,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -3684,7 +3684,7 @@ public final class PlayerLoginRspOuterClass {
 
       private int abilityHashCode_ ;
       /**
-       * <code>int32 ability_hash_code = 12;</code>
+       * <code>int32 ability_hash_code = 14;</code>
        * @return The abilityHashCode.
        */
       @java.lang.Override
@@ -3692,7 +3692,7 @@ public final class PlayerLoginRspOuterClass {
         return abilityHashCode_;
       }
       /**
-       * <code>int32 ability_hash_code = 12;</code>
+       * <code>int32 ability_hash_code = 14;</code>
        * @param value The abilityHashCode to set.
        * @return This builder for chaining.
        */
@@ -3703,7 +3703,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 ability_hash_code = 12;</code>
+       * <code>int32 ability_hash_code = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAbilityHashCode() {
@@ -3715,7 +3715,7 @@ public final class PlayerLoginRspOuterClass {
 
       private com.google.protobuf.ByteString playerData_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes player_data = 1;</code>
+       * <code>bytes player_data = 5;</code>
        * @return The playerData.
        */
       @java.lang.Override
@@ -3723,7 +3723,7 @@ public final class PlayerLoginRspOuterClass {
         return playerData_;
       }
       /**
-       * <code>bytes player_data = 1;</code>
+       * <code>bytes player_data = 5;</code>
        * @param value The playerData to set.
        * @return This builder for chaining.
        */
@@ -3737,7 +3737,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>bytes player_data = 1;</code>
+       * <code>bytes player_data = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerData() {
@@ -3749,7 +3749,7 @@ public final class PlayerLoginRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -3757,7 +3757,7 @@ public final class PlayerLoginRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -3768,7 +3768,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -3811,7 +3811,7 @@ public final class PlayerLoginRspOuterClass {
 
       private com.google.protobuf.ByteString scInfo_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes sc_info = 1603;</code>
+       * <code>bytes sc_info = 1828;</code>
        * @return The scInfo.
        */
       @java.lang.Override
@@ -3819,7 +3819,7 @@ public final class PlayerLoginRspOuterClass {
         return scInfo_;
       }
       /**
-       * <code>bytes sc_info = 1603;</code>
+       * <code>bytes sc_info = 1828;</code>
        * @param value The scInfo to set.
        * @return This builder for chaining.
        */
@@ -3833,7 +3833,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>bytes sc_info = 1603;</code>
+       * <code>bytes sc_info = 1828;</code>
        * @return This builder for chaining.
        */
       public Builder clearScInfo() {
@@ -3845,7 +3845,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object clientVersionSuffix_ = "";
       /**
-       * <code>string client_version_suffix = 1792;</code>
+       * <code>string client_version_suffix = 1477;</code>
        * @return The clientVersionSuffix.
        */
       public java.lang.String getClientVersionSuffix() {
@@ -3861,7 +3861,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_version_suffix = 1792;</code>
+       * <code>string client_version_suffix = 1477;</code>
        * @return The bytes for clientVersionSuffix.
        */
       public com.google.protobuf.ByteString
@@ -3878,7 +3878,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_version_suffix = 1792;</code>
+       * <code>string client_version_suffix = 1477;</code>
        * @param value The clientVersionSuffix to set.
        * @return This builder for chaining.
        */
@@ -3893,7 +3893,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_version_suffix = 1792;</code>
+       * <code>string client_version_suffix = 1477;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientVersionSuffix() {
@@ -3903,7 +3903,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_version_suffix = 1792;</code>
+       * <code>string client_version_suffix = 1477;</code>
        * @param value The bytes for clientVersionSuffix to set.
        * @return This builder for chaining.
        */
@@ -3923,14 +3923,14 @@ public final class PlayerLoginRspOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> nextResVersionConfigBuilder_;
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        * @return Whether the nextResVersionConfig field is set.
        */
       public boolean hasNextResVersionConfig() {
         return nextResVersionConfigBuilder_ != null || nextResVersionConfig_ != null;
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        * @return The nextResVersionConfig.
        */
       public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getNextResVersionConfig() {
@@ -3941,7 +3941,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        */
       public Builder setNextResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
         if (nextResVersionConfigBuilder_ == null) {
@@ -3957,7 +3957,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        */
       public Builder setNextResVersionConfig(
           emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder builderForValue) {
@@ -3971,7 +3971,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        */
       public Builder mergeNextResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
         if (nextResVersionConfigBuilder_ == null) {
@@ -3989,7 +3989,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        */
       public Builder clearNextResVersionConfig() {
         if (nextResVersionConfigBuilder_ == null) {
@@ -4003,7 +4003,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        */
       public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder getNextResVersionConfigBuilder() {
         
@@ -4011,7 +4011,7 @@ public final class PlayerLoginRspOuterClass {
         return getNextResVersionConfigFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        */
       public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder() {
         if (nextResVersionConfigBuilder_ != null) {
@@ -4022,7 +4022,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>.ResVersionConfig next_res_version_config = 1337;</code>
+       * <code>.ResVersionConfig next_res_version_config = 222;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> 
@@ -4040,7 +4040,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object birthday_ = "";
       /**
-       * <code>string birthday = 1363;</code>
+       * <code>string birthday = 1536;</code>
        * @return The birthday.
        */
       public java.lang.String getBirthday() {
@@ -4056,7 +4056,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string birthday = 1363;</code>
+       * <code>string birthday = 1536;</code>
        * @return The bytes for birthday.
        */
       public com.google.protobuf.ByteString
@@ -4073,7 +4073,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string birthday = 1363;</code>
+       * <code>string birthday = 1536;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
        */
@@ -4088,7 +4088,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string birthday = 1363;</code>
+       * <code>string birthday = 1536;</code>
        * @return This builder for chaining.
        */
       public Builder clearBirthday() {
@@ -4098,7 +4098,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string birthday = 1363;</code>
+       * <code>string birthday = 1536;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
        */
@@ -4141,7 +4141,7 @@ public final class PlayerLoginRspOuterClass {
         return internalGetBlockInfoMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
        */
 
       @java.lang.Override
@@ -4159,7 +4159,7 @@ public final class PlayerLoginRspOuterClass {
         return getBlockInfoMapMap();
       }
       /**
-       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
        */
       @java.lang.Override
 
@@ -4167,7 +4167,7 @@ public final class PlayerLoginRspOuterClass {
         return internalGetBlockInfoMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
        */
       @java.lang.Override
 
@@ -4180,7 +4180,7 @@ public final class PlayerLoginRspOuterClass {
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
        */
       @java.lang.Override
 
@@ -4201,7 +4201,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
        */
 
       public Builder removeBlockInfoMap(
@@ -4220,7 +4220,7 @@ public final class PlayerLoginRspOuterClass {
         return internalGetMutableBlockInfoMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
        */
       public Builder putBlockInfoMap(
           int key,
@@ -4232,7 +4232,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 1218;</code>
+       * <code>map&lt;uint32, .BlockInfo&gt; block_info_map = 666;</code>
        */
 
       public Builder putAllBlockInfoMap(
@@ -4286,7 +4286,7 @@ public final class PlayerLoginRspOuterClass {
           emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPairOrBuilder> shortAbilityHashMapBuilder_;
 
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> getShortAbilityHashMapList() {
         if (shortAbilityHashMapBuilder_ == null) {
@@ -4296,7 +4296,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public int getShortAbilityHashMapCount() {
         if (shortAbilityHashMapBuilder_ == null) {
@@ -4306,7 +4306,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair getShortAbilityHashMap(int index) {
         if (shortAbilityHashMapBuilder_ == null) {
@@ -4316,7 +4316,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder setShortAbilityHashMap(
           int index, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair value) {
@@ -4333,7 +4333,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder setShortAbilityHashMap(
           int index, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder builderForValue) {
@@ -4347,7 +4347,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder addShortAbilityHashMap(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair value) {
         if (shortAbilityHashMapBuilder_ == null) {
@@ -4363,7 +4363,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder addShortAbilityHashMap(
           int index, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair value) {
@@ -4380,7 +4380,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder addShortAbilityHashMap(
           emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder builderForValue) {
@@ -4394,7 +4394,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder addShortAbilityHashMap(
           int index, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder builderForValue) {
@@ -4408,7 +4408,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder addAllShortAbilityHashMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> values) {
@@ -4423,7 +4423,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder clearShortAbilityHashMap() {
         if (shortAbilityHashMapBuilder_ == null) {
@@ -4436,7 +4436,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public Builder removeShortAbilityHashMap(int index) {
         if (shortAbilityHashMapBuilder_ == null) {
@@ -4449,14 +4449,14 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder getShortAbilityHashMapBuilder(
           int index) {
         return getShortAbilityHashMapFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPairOrBuilder getShortAbilityHashMapOrBuilder(
           int index) {
@@ -4466,7 +4466,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPairOrBuilder> 
            getShortAbilityHashMapOrBuilderList() {
@@ -4477,14 +4477,14 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder addShortAbilityHashMapBuilder() {
         return getShortAbilityHashMapFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder addShortAbilityHashMapBuilder(
           int index) {
@@ -4492,7 +4492,7 @@ public final class PlayerLoginRspOuterClass {
             index, emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 1018;</code>
+       * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.Builder> 
            getShortAbilityHashMapBuilderList() {
@@ -4676,14 +4676,14 @@ public final class PlayerLoginRspOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> resVersionConfigBuilder_;
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        * @return Whether the resVersionConfig field is set.
        */
       public boolean hasResVersionConfig() {
         return resVersionConfigBuilder_ != null || resVersionConfig_ != null;
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        * @return The resVersionConfig.
        */
       public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig getResVersionConfig() {
@@ -4694,7 +4694,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        */
       public Builder setResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
         if (resVersionConfigBuilder_ == null) {
@@ -4710,7 +4710,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        */
       public Builder setResVersionConfig(
           emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder builderForValue) {
@@ -4724,7 +4724,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        */
       public Builder mergeResVersionConfig(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig value) {
         if (resVersionConfigBuilder_ == null) {
@@ -4742,7 +4742,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        */
       public Builder clearResVersionConfig() {
         if (resVersionConfigBuilder_ == null) {
@@ -4756,7 +4756,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        */
       public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder getResVersionConfigBuilder() {
         
@@ -4764,7 +4764,7 @@ public final class PlayerLoginRspOuterClass {
         return getResVersionConfigFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        */
       public emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getResVersionConfigOrBuilder() {
         if (resVersionConfigBuilder_ != null) {
@@ -4775,7 +4775,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>.ResVersionConfig res_version_config = 61;</code>
+       * <code>.ResVersionConfig res_version_config = 936;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder> 
@@ -4795,14 +4795,14 @@ public final class PlayerLoginRspOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo, emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.Builder, emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfoOrBuilder> nfachcnjoglBuilder_;
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        * @return Whether the nfachcnjogl field is set.
        */
       public boolean hasNfachcnjogl() {
         return nfachcnjoglBuilder_ != null || nfachcnjogl_ != null;
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        * @return The nfachcnjogl.
        */
       public emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo getNfachcnjogl() {
@@ -4813,7 +4813,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        */
       public Builder setNfachcnjogl(emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo value) {
         if (nfachcnjoglBuilder_ == null) {
@@ -4829,7 +4829,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        */
       public Builder setNfachcnjogl(
           emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.Builder builderForValue) {
@@ -4843,7 +4843,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        */
       public Builder mergeNfachcnjogl(emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo value) {
         if (nfachcnjoglBuilder_ == null) {
@@ -4861,7 +4861,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        */
       public Builder clearNfachcnjogl() {
         if (nfachcnjoglBuilder_ == null) {
@@ -4875,7 +4875,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        */
       public emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.Builder getNfachcnjoglBuilder() {
         
@@ -4883,7 +4883,7 @@ public final class PlayerLoginRspOuterClass {
         return getNfachcnjoglFieldBuilder().getBuilder();
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        */
       public emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfoOrBuilder getNfachcnjoglOrBuilder() {
         if (nfachcnjoglBuilder_ != null) {
@@ -4894,7 +4894,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>.StopServerInfo nfachcnjogl = 50006;</code>
+       * <code>.StopServerInfo nfachcnjogl = 97;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo, emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.Builder, emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfoOrBuilder> 
@@ -4912,7 +4912,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object clientSilenceVersionSuffix_ = "";
       /**
-       * <code>string client_silence_version_suffix = 744;</code>
+       * <code>string client_silence_version_suffix = 1251;</code>
        * @return The clientSilenceVersionSuffix.
        */
       public java.lang.String getClientSilenceVersionSuffix() {
@@ -4928,7 +4928,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_silence_version_suffix = 744;</code>
+       * <code>string client_silence_version_suffix = 1251;</code>
        * @return The bytes for clientSilenceVersionSuffix.
        */
       public com.google.protobuf.ByteString
@@ -4945,7 +4945,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_silence_version_suffix = 744;</code>
+       * <code>string client_silence_version_suffix = 1251;</code>
        * @param value The clientSilenceVersionSuffix to set.
        * @return This builder for chaining.
        */
@@ -4960,7 +4960,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_silence_version_suffix = 744;</code>
+       * <code>string client_silence_version_suffix = 1251;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientSilenceVersionSuffix() {
@@ -4970,7 +4970,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_silence_version_suffix = 744;</code>
+       * <code>string client_silence_version_suffix = 1251;</code>
        * @param value The bytes for clientSilenceVersionSuffix to set.
        * @return This builder for chaining.
        */
@@ -5050,7 +5050,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object registerCps_ = "";
       /**
-       * <code>string register_cps = 1805;</code>
+       * <code>string register_cps = 683;</code>
        * @return The registerCps.
        */
       public java.lang.String getRegisterCps() {
@@ -5066,7 +5066,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string register_cps = 1805;</code>
+       * <code>string register_cps = 683;</code>
        * @return The bytes for registerCps.
        */
       public com.google.protobuf.ByteString
@@ -5083,7 +5083,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string register_cps = 1805;</code>
+       * <code>string register_cps = 683;</code>
        * @param value The registerCps to set.
        * @return This builder for chaining.
        */
@@ -5098,7 +5098,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string register_cps = 1805;</code>
+       * <code>string register_cps = 683;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegisterCps() {
@@ -5108,7 +5108,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string register_cps = 1805;</code>
+       * <code>string register_cps = 683;</code>
        * @param value The bytes for registerCps to set.
        * @return This builder for chaining.
        */
@@ -5126,7 +5126,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object msg_ = "";
       /**
-       * <code>string msg = 154;</code>
+       * <code>string msg = 1817;</code>
        * @return The msg.
        */
       public java.lang.String getMsg() {
@@ -5142,7 +5142,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string msg = 154;</code>
+       * <code>string msg = 1817;</code>
        * @return The bytes for msg.
        */
       public com.google.protobuf.ByteString
@@ -5159,7 +5159,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string msg = 154;</code>
+       * <code>string msg = 1817;</code>
        * @param value The msg to set.
        * @return This builder for chaining.
        */
@@ -5174,7 +5174,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string msg = 154;</code>
+       * <code>string msg = 1817;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsg() {
@@ -5184,7 +5184,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string msg = 154;</code>
+       * <code>string msg = 1817;</code>
        * @param value The bytes for msg to set.
        * @return This builder for chaining.
        */
@@ -5321,7 +5321,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object countryCode_ = "";
       /**
-       * <code>string country_code = 500;</code>
+       * <code>string country_code = 1821;</code>
        * @return The countryCode.
        */
       public java.lang.String getCountryCode() {
@@ -5337,7 +5337,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string country_code = 500;</code>
+       * <code>string country_code = 1821;</code>
        * @return The bytes for countryCode.
        */
       public com.google.protobuf.ByteString
@@ -5354,7 +5354,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string country_code = 500;</code>
+       * <code>string country_code = 1821;</code>
        * @param value The countryCode to set.
        * @return This builder for chaining.
        */
@@ -5369,7 +5369,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string country_code = 500;</code>
+       * <code>string country_code = 1821;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountryCode() {
@@ -5379,7 +5379,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string country_code = 500;</code>
+       * <code>string country_code = 1821;</code>
        * @param value The bytes for countryCode to set.
        * @return This builder for chaining.
        */
@@ -5428,7 +5428,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object nextResourceUrl_ = "";
       /**
-       * <code>string next_resource_url = 831;</code>
+       * <code>string next_resource_url = 1215;</code>
        * @return The nextResourceUrl.
        */
       public java.lang.String getNextResourceUrl() {
@@ -5444,7 +5444,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string next_resource_url = 831;</code>
+       * <code>string next_resource_url = 1215;</code>
        * @return The bytes for nextResourceUrl.
        */
       public com.google.protobuf.ByteString
@@ -5461,7 +5461,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string next_resource_url = 831;</code>
+       * <code>string next_resource_url = 1215;</code>
        * @param value The nextResourceUrl to set.
        * @return This builder for chaining.
        */
@@ -5476,7 +5476,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string next_resource_url = 831;</code>
+       * <code>string next_resource_url = 1215;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextResourceUrl() {
@@ -5486,7 +5486,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string next_resource_url = 831;</code>
+       * <code>string next_resource_url = 1215;</code>
        * @param value The bytes for nextResourceUrl to set.
        * @return This builder for chaining.
        */
@@ -5504,7 +5504,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object clientMd5_ = "";
       /**
-       * <code>string client_md5 = 1255;</code>
+       * <code>string client_md5 = 952;</code>
        * @return The clientMd5.
        */
       public java.lang.String getClientMd5() {
@@ -5520,7 +5520,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_md5 = 1255;</code>
+       * <code>string client_md5 = 952;</code>
        * @return The bytes for clientMd5.
        */
       public com.google.protobuf.ByteString
@@ -5537,7 +5537,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_md5 = 1255;</code>
+       * <code>string client_md5 = 952;</code>
        * @param value The clientMd5 to set.
        * @return This builder for chaining.
        */
@@ -5552,7 +5552,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_md5 = 1255;</code>
+       * <code>string client_md5 = 952;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientMd5() {
@@ -5562,7 +5562,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_md5 = 1255;</code>
+       * <code>string client_md5 = 952;</code>
        * @param value The bytes for clientMd5 to set.
        * @return This builder for chaining.
        */
@@ -5730,7 +5730,7 @@ public final class PlayerLoginRspOuterClass {
 
       private boolean isAudit_ ;
       /**
-       * <code>bool is_audit = 583;</code>
+       * <code>bool is_audit = 1175;</code>
        * @return The isAudit.
        */
       @java.lang.Override
@@ -5738,7 +5738,7 @@ public final class PlayerLoginRspOuterClass {
         return isAudit_;
       }
       /**
-       * <code>bool is_audit = 583;</code>
+       * <code>bool is_audit = 1175;</code>
        * @param value The isAudit to set.
        * @return This builder for chaining.
        */
@@ -5749,7 +5749,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>bool is_audit = 583;</code>
+       * <code>bool is_audit = 1175;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAudit() {
@@ -5772,7 +5772,7 @@ public final class PlayerLoginRspOuterClass {
           emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfoOrBuilder> featureBlockInfoListBuilder_;
 
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> getFeatureBlockInfoListList() {
         if (featureBlockInfoListBuilder_ == null) {
@@ -5782,7 +5782,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public int getFeatureBlockInfoListCount() {
         if (featureBlockInfoListBuilder_ == null) {
@@ -5792,7 +5792,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo getFeatureBlockInfoList(int index) {
         if (featureBlockInfoListBuilder_ == null) {
@@ -5802,7 +5802,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder setFeatureBlockInfoList(
           int index, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo value) {
@@ -5819,7 +5819,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder setFeatureBlockInfoList(
           int index, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder builderForValue) {
@@ -5833,7 +5833,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder addFeatureBlockInfoList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo value) {
         if (featureBlockInfoListBuilder_ == null) {
@@ -5849,7 +5849,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder addFeatureBlockInfoList(
           int index, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo value) {
@@ -5866,7 +5866,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder addFeatureBlockInfoList(
           emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder builderForValue) {
@@ -5880,7 +5880,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder addFeatureBlockInfoList(
           int index, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder builderForValue) {
@@ -5894,7 +5894,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder addAllFeatureBlockInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> values) {
@@ -5909,7 +5909,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder clearFeatureBlockInfoList() {
         if (featureBlockInfoListBuilder_ == null) {
@@ -5922,7 +5922,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public Builder removeFeatureBlockInfoList(int index) {
         if (featureBlockInfoListBuilder_ == null) {
@@ -5935,14 +5935,14 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder getFeatureBlockInfoListBuilder(
           int index) {
         return getFeatureBlockInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfoOrBuilder getFeatureBlockInfoListOrBuilder(
           int index) {
@@ -5952,7 +5952,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfoOrBuilder> 
            getFeatureBlockInfoListOrBuilderList() {
@@ -5963,14 +5963,14 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder addFeatureBlockInfoListBuilder() {
         return getFeatureBlockInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder addFeatureBlockInfoListBuilder(
           int index) {
@@ -5978,7 +5978,7 @@ public final class PlayerLoginRspOuterClass {
             index, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .FeatureBlockInfo feature_block_info_list = 558;</code>
+       * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder> 
            getFeatureBlockInfoListBuilderList() {
@@ -6001,7 +6001,7 @@ public final class PlayerLoginRspOuterClass {
 
       private double totalTickTime_ ;
       /**
-       * <code>double total_tick_time = 1852;</code>
+       * <code>double total_tick_time = 1932;</code>
        * @return The totalTickTime.
        */
       @java.lang.Override
@@ -6009,7 +6009,7 @@ public final class PlayerLoginRspOuterClass {
         return totalTickTime_;
       }
       /**
-       * <code>double total_tick_time = 1852;</code>
+       * <code>double total_tick_time = 1932;</code>
        * @param value The totalTickTime to set.
        * @return This builder for chaining.
        */
@@ -6020,7 +6020,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>double total_tick_time = 1852;</code>
+       * <code>double total_tick_time = 1932;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalTickTime() {
@@ -6032,7 +6032,7 @@ public final class PlayerLoginRspOuterClass {
 
       private int platformType_ ;
       /**
-       * <code>uint32 platform_type = 120;</code>
+       * <code>uint32 platform_type = 422;</code>
        * @return The platformType.
        */
       @java.lang.Override
@@ -6040,7 +6040,7 @@ public final class PlayerLoginRspOuterClass {
         return platformType_;
       }
       /**
-       * <code>uint32 platform_type = 120;</code>
+       * <code>uint32 platform_type = 422;</code>
        * @param value The platformType to set.
        * @return This builder for chaining.
        */
@@ -6051,7 +6051,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 platform_type = 120;</code>
+       * <code>uint32 platform_type = 422;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlatformType() {
@@ -6063,7 +6063,7 @@ public final class PlayerLoginRspOuterClass {
 
       private java.lang.Object clientSilenceMd5_ = "";
       /**
-       * <code>string client_silence_md5 = 437;</code>
+       * <code>string client_silence_md5 = 604;</code>
        * @return The clientSilenceMd5.
        */
       public java.lang.String getClientSilenceMd5() {
@@ -6079,7 +6079,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_silence_md5 = 437;</code>
+       * <code>string client_silence_md5 = 604;</code>
        * @return The bytes for clientSilenceMd5.
        */
       public com.google.protobuf.ByteString
@@ -6096,7 +6096,7 @@ public final class PlayerLoginRspOuterClass {
         }
       }
       /**
-       * <code>string client_silence_md5 = 437;</code>
+       * <code>string client_silence_md5 = 604;</code>
        * @param value The clientSilenceMd5 to set.
        * @return This builder for chaining.
        */
@@ -6111,7 +6111,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_silence_md5 = 437;</code>
+       * <code>string client_silence_md5 = 604;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientSilenceMd5() {
@@ -6121,7 +6121,7 @@ public final class PlayerLoginRspOuterClass {
         return this;
       }
       /**
-       * <code>string client_silence_md5 = 437;</code>
+       * <code>string client_silence_md5 = 604;</code>
        * @param value The bytes for clientSilenceMd5 to set.
        * @return This builder for chaining.
        */
@@ -6254,38 +6254,38 @@ public final class PlayerLoginRspOuterClass {
       "to\032\021MPGPEKAFHJG.proto\032\021NGKOPBGLDJM.proto" +
       "\032\026ResVersionConfig.proto\032\032ShortAbilityHa" +
       "shPair.proto\032\024StopServerInfo.proto\"\314\013\n\016P" +
-      "layerLoginRsp\022\022\n\nis_relogin\030\016 \001(\010\022\025\n\013GHA" +
+      "layerLoginRsp\022\022\n\nis_relogin\030\006 \001(\010\022\025\n\013GHA" +
       "JDNKLEDA\030\254\234\001 \001(\010\022\025\n\013ohmigaflnid\030\321\206\003 \001(\r\022" +
-      "\022\n\nlogin_rand\030\005 \001(\004\022=\n\020ability_hash_map\030" +
-      "\004 \003(\0132#.PlayerLoginRsp.AbilityHashMapEnt" +
+      "\022\n\nlogin_rand\030\013 \001(\004\022=\n\020ability_hash_map\030" +
+      "\010 \003(\0132#.PlayerLoginRsp.AbilityHashMapEnt" +
       "ry\022\020\n\010game_biz\030\003 \001(\t\022\035\n\023is_use_ability_h" +
-      "ash\030\247\234\001 \001(\010\022\033\n\023client_data_version\030\013 \001(\r" +
+      "ash\030\247\234\001 \001(\010\022\033\n\023client_data_version\030\004 \001(\r" +
       "\022#\n\033client_silence_data_version\030\n \001(\r\022\022\n" +
-      "\ntarget_uid\030\006 \001(\r\022\031\n\021ability_hash_code\030\014" +
-      " \001(\005\022\023\n\013player_data\030\001 \001(\014\022\017\n\007retcode\030\010 \001" +
-      "(\005\022\025\n\013GICKBBGJGCK\030\250\234\001 \001(\010\022\020\n\007sc_info\030\303\014 " +
-      "\001(\014\022\036\n\025client_version_suffix\030\200\016 \001(\t\0223\n\027n" +
-      "ext_res_version_config\030\271\n \001(\0132\021.ResVersi" +
-      "onConfig\022\021\n\010birthday\030\323\n \001(\t\022:\n\016block_inf" +
-      "o_map\030\302\t \003(\0132!.PlayerLoginRsp.BlockInfoM" +
+      "\ntarget_uid\030\r \001(\r\022\031\n\021ability_hash_code\030\016" +
+      " \001(\005\022\023\n\013player_data\030\005 \001(\014\022\017\n\007retcode\030\001 \001" +
+      "(\005\022\025\n\013GICKBBGJGCK\030\250\234\001 \001(\010\022\020\n\007sc_info\030\244\016 " +
+      "\001(\014\022\036\n\025client_version_suffix\030\305\013 \001(\t\0223\n\027n" +
+      "ext_res_version_config\030\336\001 \001(\0132\021.ResVersi" +
+      "onConfig\022\021\n\010birthday\030\200\014 \001(\t\022:\n\016block_inf" +
+      "o_map\030\232\005 \003(\0132!.PlayerLoginRsp.BlockInfoM" +
       "apEntry\022\024\n\013CGMBIAPFHGE\030\205\003 \001(\010\0226\n\026short_a" +
-      "bility_hash_map\030\372\007 \003(\0132\025.ShortAbilityHas" +
+      "bility_hash_map\030\213\001 \003(\0132\025.ShortAbilityHas" +
       "hPair\0227\n\013KKNBKGBLHDM\030\242\234\001 \003(\0132 .PlayerLog" +
       "inRsp.KKNBKGBLHDMEntry\022\025\n\013AMBIGCMFEIM\030\325\206" +
-      "\003 \001(\r\022-\n\022res_version_config\030= \001(\0132\021.ResV" +
-      "ersionConfig\022&\n\013nfachcnjogl\030\326\206\003 \001(\0132\017.St" +
-      "opServerInfo\022&\n\035client_silence_version_s" +
-      "uffix\030\350\005 \001(\t\022\024\n\nis_sc_open\030\245\234\001 \001(\010\022\025\n\013OE" +
-      "MHPIKBDMB\030\256\234\001 \001(\010\022\025\n\014register_cps\030\215\016 \001(\t" +
-      "\022\014\n\003msg\030\232\001 \001(\t\022\"\n\013KJEMCDAJINF\030\326\003 \001(\0132\014.F" +
-      "NGEEAFJCDG\022\025\n\014country_code\030\364\003 \001(\t\022\025\n\013KLK" +
-      "DKMBAPGA\030\253\234\001 \001(\010\022\032\n\021next_resource_url\030\277\006" +
-      " \001(\t\022\023\n\nclient_md5\030\347\t \001(\t\022\"\n\013LPFKKMMLFOP" +
-      "\030\240\002 \001(\0132\014.NGKOPBGLDJM\022\024\n\013ALMPHOAOJEC\030\343\010 " +
-      "\001(\r\022\021\n\010is_audit\030\307\004 \001(\010\0223\n\027feature_block_" +
-      "info_list\030\256\004 \003(\0132\021.FeatureBlockInfo\022\030\n\017t" +
-      "otal_tick_time\030\274\016 \001(\001\022\025\n\rplatform_type\030x" +
-      " \001(\r\022\033\n\022client_silence_md5\030\265\003 \001(\t\022\024\n\013MBP" +
+      "\003 \001(\r\022.\n\022res_version_config\030\250\007 \001(\0132\021.Res" +
+      "VersionConfig\022$\n\013nfachcnjogl\030a \001(\0132\017.Sto" +
+      "pServerInfo\022&\n\035client_silence_version_su" +
+      "ffix\030\343\t \001(\t\022\024\n\nis_sc_open\030\245\234\001 \001(\010\022\025\n\013OEM" +
+      "HPIKBDMB\030\256\234\001 \001(\010\022\025\n\014register_cps\030\253\005 \001(\t\022" +
+      "\014\n\003msg\030\231\016 \001(\t\022\"\n\013KJEMCDAJINF\030\326\003 \001(\0132\014.FN" +
+      "GEEAFJCDG\022\025\n\014country_code\030\235\016 \001(\t\022\025\n\013KLKD" +
+      "KMBAPGA\030\253\234\001 \001(\010\022\032\n\021next_resource_url\030\277\t " +
+      "\001(\t\022\023\n\nclient_md5\030\270\007 \001(\t\022\"\n\013LPFKKMMLFOP\030" +
+      "\240\002 \001(\0132\014.NGKOPBGLDJM\022\024\n\013ALMPHOAOJEC\030\343\010 \001" +
+      "(\r\022\021\n\010is_audit\030\227\t \001(\010\0223\n\027feature_block_i" +
+      "nfo_list\030\337\007 \003(\0132\021.FeatureBlockInfo\022\030\n\017to" +
+      "tal_tick_time\030\214\017 \001(\001\022\026\n\rplatform_type\030\246\003" +
+      " \001(\r\022\033\n\022client_silence_md5\030\334\004 \001(\t\022\024\n\013MBP" +
       "NFGLAJOG\030\232\003 \001(\010\0325\n\023AbilityHashMapEntry\022\013" +
       "\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\005:\0028\001\032?\n\021BlockI" +
       "nfoMapEntry\022\013\n\003key\030\001 \001(\r\022\031\n\005value\030\002 \001(\0132" +

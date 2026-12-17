@@ -5,12 +5,12 @@ option java_outer_classname = "PrivateChatReqOuterClass";
 
 message PrivateChatReq {
 	message _BeyondCostumeShareCode {
-		bytes FEPAFANMNLK = 7;
+		bytes FEPAFANMNLK = 8;
 	}
 	oneof content {
-		_BeyondCostumeShareCode beyond_costume_share_code = 13;
-		uint32 icon = 7;
-		string text = 5;
+		_BeyondCostumeShareCode beyond_costume_share_code = 5;
+		uint32 icon = 13;
+		string text = 4;
 	}
-	uint32 target_uid = 6;
+	uint32 target_uid = 3;
 }

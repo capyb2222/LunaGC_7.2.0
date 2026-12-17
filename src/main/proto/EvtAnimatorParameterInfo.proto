@@ -6,8 +6,8 @@ option java_outer_classname = "EvtAnimatorParameterInfoOuterClass";
 import "AnimatorParameterValueInfo.proto";
 
 message EvtAnimatorParameterInfo {
-	bool is_server_cache = 10;
-	int32 name_id = 2;
-	AnimatorParameterValueInfo value = 9;
-	uint32 entity_id = 7;
+	bool is_server_cache = 13;
+	int32 name_id = 12;
+	AnimatorParameterValueInfo value = 15;
+	uint32 entity_id = 6;
 }

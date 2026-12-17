@@ -6,6 +6,6 @@ option java_outer_classname = "WidgetCreateLocationInfoOuterClass";
 import "Vector.proto";
 
 message WidgetCreateLocationInfo {
-	Vector rot = 15;
-	Vector pos = 13;
+	Vector rot = 9;
+	Vector pos = 7;
 }

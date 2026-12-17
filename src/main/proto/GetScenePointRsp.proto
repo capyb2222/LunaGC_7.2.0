@@ -4,17 +4,17 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "GetScenePointRspOuterClass";
 
 message GetScenePointRsp {
-	bool is_relogin = 12;
-	repeated uint32 unlocked_point_list = 1;
-	int32 retcode = 15;
+	bool is_relogin = 9;
+	repeated uint32 unlocked_point_list = 15;
+	int32 retcode = 6;
 	repeated uint32 JHHBKAOPBAH = 20000;
-	repeated uint32 unlock_area_list = 11;
+	repeated uint32 unlock_area_list = 12;
 	repeated uint32 IEMCNADNPED = 20001;
-	repeated uint32 unhide_point_list = 14;
+	repeated uint32 unhide_point_list = 7;
 	repeated uint32 group_unlimit_point_list = 2;
 	repeated uint32 OLEEDBKCAAN = 20002;
-	uint32 scene_id = 13;
-	uint32 belong_uid = 6;
+	uint32 scene_id = 14;
+	uint32 belong_uid = 13;
 	repeated uint32 hide_point_list = 4;
-	repeated uint32 locked_point_list = 50005;
+	repeated uint32 locked_point_list = 3;
 }

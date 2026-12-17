@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "WindSeedType1NotifyOuterClass";
 
 message WindSeedType1Notify {
-	uint32 config_id = 10;
-	bytes _payload = 15;
+	uint32 config_id = 11;
+	bytes _payload = 4;
 }

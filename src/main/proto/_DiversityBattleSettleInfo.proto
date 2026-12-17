@@ -5,7 +5,7 @@ option java_outer_classname = "_DiversityBattleSettleInfoOuterClass";
 
 message _DiversityBattleSettleInfo {
 	uint32 difficulty_id = 4;
-	repeated uint32 score_list = 8;
-	bool is_new_record = 14;
-	uint32 level_id = 5;
+	repeated uint32 score_list = 10;
+	bool is_new_record = 7;
+	uint32 level_id = 2;
 }

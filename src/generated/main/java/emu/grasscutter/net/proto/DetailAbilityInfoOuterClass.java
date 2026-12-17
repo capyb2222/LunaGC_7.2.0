@@ -19,46 +19,46 @@ public final class DetailAbilityInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 instanced_modifier_id = 3;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     int getInstancedModifierId();
 
     /**
-     * <code>int32 modifier_local_id = 12;</code>
+     * <code>int32 modifier_local_id = 1;</code>
      * @return The modifierLocalId.
      */
     int getModifierLocalId();
 
     /**
-     * <code>int32 local_id = 14;</code>
+     * <code>int32 local_id = 13;</code>
      * @return The localId.
      */
     int getLocalId();
 
     /**
-     * <code>uint32 instanced_ability_id = 1;</code>
+     * <code>uint32 instanced_ability_id = 3;</code>
      * @return The instancedAbilityId.
      */
     int getInstancedAbilityId();
 
     /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
+     * <code>.AbilityString parent_ability_name = 2;</code>
      * @return Whether the parentAbilityName field is set.
      */
     boolean hasParentAbilityName();
     /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
+     * <code>.AbilityString parent_ability_name = 2;</code>
      * @return The parentAbilityName.
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityName();
     /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
+     * <code>.AbilityString parent_ability_name = 2;</code>
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder();
 
     /**
-     * <code>uint32 caster_id = 8;</code>
+     * <code>uint32 caster_id = 7;</code>
      * @return The casterId.
      */
     int getCasterId();
@@ -110,20 +110,10 @@ public final class DetailAbilityInfoOuterClass {
               break;
             case 8: {
 
-              instancedAbilityId_ = input.readUInt32();
+              modifierLocalId_ = input.readInt32();
               break;
             }
-            case 24: {
-
-              instancedModifierId_ = input.readUInt32();
-              break;
-            }
-            case 64: {
-
-              casterId_ = input.readUInt32();
-              break;
-            }
-            case 74: {
+            case 18: {
               emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder subBuilder = null;
               if (parentAbilityName_ != null) {
                 subBuilder = parentAbilityName_.toBuilder();
@@ -136,12 +126,22 @@ public final class DetailAbilityInfoOuterClass {
 
               break;
             }
-            case 96: {
+            case 24: {
 
-              modifierLocalId_ = input.readInt32();
+              instancedAbilityId_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 56: {
+
+              casterId_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              instancedModifierId_ = input.readUInt32();
+              break;
+            }
+            case 104: {
 
               localId_ = input.readInt32();
               break;
@@ -178,10 +178,10 @@ public final class DetailAbilityInfoOuterClass {
               emu.grasscutter.net.proto.DetailAbilityInfoOuterClass.DetailAbilityInfo.class, emu.grasscutter.net.proto.DetailAbilityInfoOuterClass.DetailAbilityInfo.Builder.class);
     }
 
-    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 3;
+    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 12;
     private int instancedModifierId_;
     /**
-     * <code>uint32 instanced_modifier_id = 3;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     @java.lang.Override
@@ -189,10 +189,10 @@ public final class DetailAbilityInfoOuterClass {
       return instancedModifierId_;
     }
 
-    public static final int MODIFIER_LOCAL_ID_FIELD_NUMBER = 12;
+    public static final int MODIFIER_LOCAL_ID_FIELD_NUMBER = 1;
     private int modifierLocalId_;
     /**
-     * <code>int32 modifier_local_id = 12;</code>
+     * <code>int32 modifier_local_id = 1;</code>
      * @return The modifierLocalId.
      */
     @java.lang.Override
@@ -200,10 +200,10 @@ public final class DetailAbilityInfoOuterClass {
       return modifierLocalId_;
     }
 
-    public static final int LOCAL_ID_FIELD_NUMBER = 14;
+    public static final int LOCAL_ID_FIELD_NUMBER = 13;
     private int localId_;
     /**
-     * <code>int32 local_id = 14;</code>
+     * <code>int32 local_id = 13;</code>
      * @return The localId.
      */
     @java.lang.Override
@@ -211,10 +211,10 @@ public final class DetailAbilityInfoOuterClass {
       return localId_;
     }
 
-    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 1;
+    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 3;
     private int instancedAbilityId_;
     /**
-     * <code>uint32 instanced_ability_id = 1;</code>
+     * <code>uint32 instanced_ability_id = 3;</code>
      * @return The instancedAbilityId.
      */
     @java.lang.Override
@@ -222,10 +222,10 @@ public final class DetailAbilityInfoOuterClass {
       return instancedAbilityId_;
     }
 
-    public static final int PARENT_ABILITY_NAME_FIELD_NUMBER = 9;
+    public static final int PARENT_ABILITY_NAME_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityName_;
     /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
+     * <code>.AbilityString parent_ability_name = 2;</code>
      * @return Whether the parentAbilityName field is set.
      */
     @java.lang.Override
@@ -233,7 +233,7 @@ public final class DetailAbilityInfoOuterClass {
       return parentAbilityName_ != null;
     }
     /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
+     * <code>.AbilityString parent_ability_name = 2;</code>
      * @return The parentAbilityName.
      */
     @java.lang.Override
@@ -241,17 +241,17 @@ public final class DetailAbilityInfoOuterClass {
       return parentAbilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityName_;
     }
     /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
+     * <code>.AbilityString parent_ability_name = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder() {
       return getParentAbilityName();
     }
 
-    public static final int CASTER_ID_FIELD_NUMBER = 8;
+    public static final int CASTER_ID_FIELD_NUMBER = 7;
     private int casterId_;
     /**
-     * <code>uint32 caster_id = 8;</code>
+     * <code>uint32 caster_id = 7;</code>
      * @return The casterId.
      */
     @java.lang.Override
@@ -273,23 +273,23 @@ public final class DetailAbilityInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (instancedAbilityId_ != 0) {
-        output.writeUInt32(1, instancedAbilityId_);
-      }
-      if (instancedModifierId_ != 0) {
-        output.writeUInt32(3, instancedModifierId_);
-      }
-      if (casterId_ != 0) {
-        output.writeUInt32(8, casterId_);
+      if (modifierLocalId_ != 0) {
+        output.writeInt32(1, modifierLocalId_);
       }
       if (parentAbilityName_ != null) {
-        output.writeMessage(9, getParentAbilityName());
+        output.writeMessage(2, getParentAbilityName());
       }
-      if (modifierLocalId_ != 0) {
-        output.writeInt32(12, modifierLocalId_);
+      if (instancedAbilityId_ != 0) {
+        output.writeUInt32(3, instancedAbilityId_);
+      }
+      if (casterId_ != 0) {
+        output.writeUInt32(7, casterId_);
+      }
+      if (instancedModifierId_ != 0) {
+        output.writeUInt32(12, instancedModifierId_);
       }
       if (localId_ != 0) {
-        output.writeInt32(14, localId_);
+        output.writeInt32(13, localId_);
       }
       unknownFields.writeTo(output);
     }
@@ -300,29 +300,29 @@ public final class DetailAbilityInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (instancedAbilityId_ != 0) {
+      if (modifierLocalId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, instancedAbilityId_);
-      }
-      if (instancedModifierId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, instancedModifierId_);
-      }
-      if (casterId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, casterId_);
+          .computeInt32Size(1, modifierLocalId_);
       }
       if (parentAbilityName_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getParentAbilityName());
+          .computeMessageSize(2, getParentAbilityName());
       }
-      if (modifierLocalId_ != 0) {
+      if (instancedAbilityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, modifierLocalId_);
+          .computeUInt32Size(3, instancedAbilityId_);
+      }
+      if (casterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, casterId_);
+      }
+      if (instancedModifierId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, instancedModifierId_);
       }
       if (localId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, localId_);
+          .computeInt32Size(13, localId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -661,7 +661,7 @@ public final class DetailAbilityInfoOuterClass {
 
       private int instancedModifierId_ ;
       /**
-       * <code>uint32 instanced_modifier_id = 3;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @return The instancedModifierId.
        */
       @java.lang.Override
@@ -669,7 +669,7 @@ public final class DetailAbilityInfoOuterClass {
         return instancedModifierId_;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 3;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @param value The instancedModifierId to set.
        * @return This builder for chaining.
        */
@@ -680,7 +680,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 3;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearInstancedModifierId() {
@@ -692,7 +692,7 @@ public final class DetailAbilityInfoOuterClass {
 
       private int modifierLocalId_ ;
       /**
-       * <code>int32 modifier_local_id = 12;</code>
+       * <code>int32 modifier_local_id = 1;</code>
        * @return The modifierLocalId.
        */
       @java.lang.Override
@@ -700,7 +700,7 @@ public final class DetailAbilityInfoOuterClass {
         return modifierLocalId_;
       }
       /**
-       * <code>int32 modifier_local_id = 12;</code>
+       * <code>int32 modifier_local_id = 1;</code>
        * @param value The modifierLocalId to set.
        * @return This builder for chaining.
        */
@@ -711,7 +711,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>int32 modifier_local_id = 12;</code>
+       * <code>int32 modifier_local_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearModifierLocalId() {
@@ -723,7 +723,7 @@ public final class DetailAbilityInfoOuterClass {
 
       private int localId_ ;
       /**
-       * <code>int32 local_id = 14;</code>
+       * <code>int32 local_id = 13;</code>
        * @return The localId.
        */
       @java.lang.Override
@@ -731,7 +731,7 @@ public final class DetailAbilityInfoOuterClass {
         return localId_;
       }
       /**
-       * <code>int32 local_id = 14;</code>
+       * <code>int32 local_id = 13;</code>
        * @param value The localId to set.
        * @return This builder for chaining.
        */
@@ -742,7 +742,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>int32 local_id = 14;</code>
+       * <code>int32 local_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocalId() {
@@ -754,7 +754,7 @@ public final class DetailAbilityInfoOuterClass {
 
       private int instancedAbilityId_ ;
       /**
-       * <code>uint32 instanced_ability_id = 1;</code>
+       * <code>uint32 instanced_ability_id = 3;</code>
        * @return The instancedAbilityId.
        */
       @java.lang.Override
@@ -762,7 +762,7 @@ public final class DetailAbilityInfoOuterClass {
         return instancedAbilityId_;
       }
       /**
-       * <code>uint32 instanced_ability_id = 1;</code>
+       * <code>uint32 instanced_ability_id = 3;</code>
        * @param value The instancedAbilityId to set.
        * @return This builder for chaining.
        */
@@ -773,7 +773,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 instanced_ability_id = 1;</code>
+       * <code>uint32 instanced_ability_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearInstancedAbilityId() {
@@ -787,14 +787,14 @@ public final class DetailAbilityInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> parentAbilityNameBuilder_;
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        * @return Whether the parentAbilityName field is set.
        */
       public boolean hasParentAbilityName() {
         return parentAbilityNameBuilder_ != null || parentAbilityName_ != null;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        * @return The parentAbilityName.
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityName() {
@@ -805,7 +805,7 @@ public final class DetailAbilityInfoOuterClass {
         }
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder setParentAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (parentAbilityNameBuilder_ == null) {
@@ -821,7 +821,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder setParentAbilityName(
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
@@ -835,7 +835,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder mergeParentAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (parentAbilityNameBuilder_ == null) {
@@ -853,7 +853,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder clearParentAbilityName() {
         if (parentAbilityNameBuilder_ == null) {
@@ -867,7 +867,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getParentAbilityNameBuilder() {
         
@@ -875,7 +875,7 @@ public final class DetailAbilityInfoOuterClass {
         return getParentAbilityNameFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder() {
         if (parentAbilityNameBuilder_ != null) {
@@ -886,7 +886,7 @@ public final class DetailAbilityInfoOuterClass {
         }
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
@@ -904,7 +904,7 @@ public final class DetailAbilityInfoOuterClass {
 
       private int casterId_ ;
       /**
-       * <code>uint32 caster_id = 8;</code>
+       * <code>uint32 caster_id = 7;</code>
        * @return The casterId.
        */
       @java.lang.Override
@@ -912,7 +912,7 @@ public final class DetailAbilityInfoOuterClass {
         return casterId_;
       }
       /**
-       * <code>uint32 caster_id = 8;</code>
+       * <code>uint32 caster_id = 7;</code>
        * @param value The casterId to set.
        * @return This builder for chaining.
        */
@@ -923,7 +923,7 @@ public final class DetailAbilityInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 caster_id = 8;</code>
+       * <code>uint32 caster_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCasterId() {
@@ -1001,10 +1001,10 @@ public final class DetailAbilityInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\027DetailAbilityInfo.proto\032\023AbilityString" +
       ".proto\"\275\001\n\021DetailAbilityInfo\022\035\n\025instance" +
-      "d_modifier_id\030\003 \001(\r\022\031\n\021modifier_local_id" +
-      "\030\014 \001(\005\022\020\n\010local_id\030\016 \001(\005\022\034\n\024instanced_ab" +
-      "ility_id\030\001 \001(\r\022+\n\023parent_ability_name\030\t " +
-      "\001(\0132\016.AbilityString\022\021\n\tcaster_id\030\010 \001(\rB8" +
+      "d_modifier_id\030\014 \001(\r\022\031\n\021modifier_local_id" +
+      "\030\001 \001(\005\022\020\n\010local_id\030\r \001(\005\022\034\n\024instanced_ab" +
+      "ility_id\030\003 \001(\r\022+\n\023parent_ability_name\030\002 " +
+      "\001(\0132\016.AbilityString\022\021\n\tcaster_id\030\007 \001(\rB8" +
       "\n\031emu.grasscutter.net.protoB\033DetailAbili" +
       "tyInfoOuterClassb\006proto3"
     };

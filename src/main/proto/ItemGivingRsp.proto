@@ -4,7 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "ItemGivingRspOuterClass";
 
 message ItemGivingRsp {
-	uint32 giving_group_id = 7;
-	uint32 giving_id = 14;
-	int32 retcode = 10;
+	uint32 giving_group_id = 9;
+	uint32 giving_id = 8;
+	int32 retcode = 4;
 }

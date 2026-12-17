@@ -19,47 +19,47 @@ public final class UseItemReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 option_idx = 4;</code>
+     * <code>uint32 option_idx = 13;</code>
      * @return The optionIdx.
      */
     int getOptionIdx();
 
     /**
-     * <code>uint32 count = 9;</code>
+     * <code>uint32 count = 12;</code>
      * @return The count.
      */
     int getCount();
 
     /**
-     * <code>uint64 target_guid = 15;</code>
+     * <code>uint64 target_guid = 6;</code>
      * @return The targetGuid.
      */
     long getTargetGuid();
 
     /**
-     * <code>uint64 guid = 6;</code>
+     * <code>uint64 guid = 4;</code>
      * @return The guid.
      */
     long getGuid();
 
     /**
-     * <code>bool is_enter_mp_dungeon_team = 2;</code>
+     * <code>bool is_enter_mp_dungeon_team = 14;</code>
      * @return The isEnterMpDungeonTeam.
      */
     boolean getIsEnterMpDungeonTeam();
 
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 3;</code>
      * @return A list containing the optionIdxList.
      */
     java.util.List<java.lang.Integer> getOptionIdxListList();
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 3;</code>
      * @return The count of optionIdxList.
      */
     int getOptionIdxListCount();
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 3;</code>
      * @param index The index of the element to return.
      * @return The optionIdxList at the given index.
      */
@@ -112,7 +112,7 @@ public final class UseItemReqOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 24: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 OptionIdxList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -120,7 +120,7 @@ public final class UseItemReqOuterClass {
               OptionIdxList_.addInt(input.readUInt32());
               break;
             }
-            case 10: {
+            case 26: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -133,29 +133,29 @@ public final class UseItemReqOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 16: {
-
-              isEnterMpDungeonTeam_ = input.readBool();
-              break;
-            }
             case 32: {
-
-              optionIdx_ = input.readUInt32();
-              break;
-            }
-            case 48: {
 
               guid_ = input.readUInt64();
               break;
             }
-            case 72: {
+            case 48: {
+
+              targetGuid_ = input.readUInt64();
+              break;
+            }
+            case 96: {
 
               count_ = input.readUInt32();
               break;
             }
-            case 120: {
+            case 104: {
 
-              targetGuid_ = input.readUInt64();
+              optionIdx_ = input.readUInt32();
+              break;
+            }
+            case 112: {
+
+              isEnterMpDungeonTeam_ = input.readBool();
               break;
             }
             default: {
@@ -193,10 +193,10 @@ public final class UseItemReqOuterClass {
               emu.grasscutter.net.proto.UseItemReqOuterClass.UseItemReq.class, emu.grasscutter.net.proto.UseItemReqOuterClass.UseItemReq.Builder.class);
     }
 
-    public static final int OPTION_IDX_FIELD_NUMBER = 4;
+    public static final int OPTION_IDX_FIELD_NUMBER = 13;
     private int optionIdx_;
     /**
-     * <code>uint32 option_idx = 4;</code>
+     * <code>uint32 option_idx = 13;</code>
      * @return The optionIdx.
      */
     @java.lang.Override
@@ -204,10 +204,10 @@ public final class UseItemReqOuterClass {
       return optionIdx_;
     }
 
-    public static final int COUNT_FIELD_NUMBER = 9;
+    public static final int COUNT_FIELD_NUMBER = 12;
     private int count_;
     /**
-     * <code>uint32 count = 9;</code>
+     * <code>uint32 count = 12;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -215,10 +215,10 @@ public final class UseItemReqOuterClass {
       return count_;
     }
 
-    public static final int TARGET_GUID_FIELD_NUMBER = 15;
+    public static final int TARGET_GUID_FIELD_NUMBER = 6;
     private long targetGuid_;
     /**
-     * <code>uint64 target_guid = 15;</code>
+     * <code>uint64 target_guid = 6;</code>
      * @return The targetGuid.
      */
     @java.lang.Override
@@ -226,10 +226,10 @@ public final class UseItemReqOuterClass {
       return targetGuid_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 6;
+    public static final int GUID_FIELD_NUMBER = 4;
     private long guid_;
     /**
-     * <code>uint64 guid = 6;</code>
+     * <code>uint64 guid = 4;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -237,10 +237,10 @@ public final class UseItemReqOuterClass {
       return guid_;
     }
 
-    public static final int IS_ENTER_MP_DUNGEON_TEAM_FIELD_NUMBER = 2;
+    public static final int IS_ENTER_MP_DUNGEON_TEAM_FIELD_NUMBER = 14;
     private boolean isEnterMpDungeonTeam_;
     /**
-     * <code>bool is_enter_mp_dungeon_team = 2;</code>
+     * <code>bool is_enter_mp_dungeon_team = 14;</code>
      * @return The isEnterMpDungeonTeam.
      */
     @java.lang.Override
@@ -248,10 +248,10 @@ public final class UseItemReqOuterClass {
       return isEnterMpDungeonTeam_;
     }
 
-    public static final int _OPTION_IDX_LIST_FIELD_NUMBER = 1;
+    public static final int _OPTION_IDX_LIST_FIELD_NUMBER = 3;
     private com.google.protobuf.Internal.IntList OptionIdxList_;
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 3;</code>
      * @return A list containing the optionIdxList.
      */
     @java.lang.Override
@@ -260,14 +260,14 @@ public final class UseItemReqOuterClass {
       return OptionIdxList_;
     }
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 3;</code>
      * @return The count of optionIdxList.
      */
     public int getOptionIdxListCount() {
       return OptionIdxList_.size();
     }
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 3;</code>
      * @param index The index of the element to return.
      * @return The optionIdxList at the given index.
      */
@@ -292,26 +292,26 @@ public final class UseItemReqOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (getOptionIdxListList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(OptionIdxListMemoizedSerializedSize);
       }
       for (int i = 0; i < OptionIdxList_.size(); i++) {
         output.writeUInt32NoTag(OptionIdxList_.getInt(i));
       }
-      if (isEnterMpDungeonTeam_ != false) {
-        output.writeBool(2, isEnterMpDungeonTeam_);
-      }
-      if (optionIdx_ != 0) {
-        output.writeUInt32(4, optionIdx_);
-      }
       if (guid_ != 0L) {
-        output.writeUInt64(6, guid_);
-      }
-      if (count_ != 0) {
-        output.writeUInt32(9, count_);
+        output.writeUInt64(4, guid_);
       }
       if (targetGuid_ != 0L) {
-        output.writeUInt64(15, targetGuid_);
+        output.writeUInt64(6, targetGuid_);
+      }
+      if (count_ != 0) {
+        output.writeUInt32(12, count_);
+      }
+      if (optionIdx_ != 0) {
+        output.writeUInt32(13, optionIdx_);
+      }
+      if (isEnterMpDungeonTeam_ != false) {
+        output.writeBool(14, isEnterMpDungeonTeam_);
       }
       unknownFields.writeTo(output);
     }
@@ -336,25 +336,25 @@ public final class UseItemReqOuterClass {
         }
         OptionIdxListMemoizedSerializedSize = dataSize;
       }
-      if (isEnterMpDungeonTeam_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isEnterMpDungeonTeam_);
-      }
-      if (optionIdx_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, optionIdx_);
-      }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(6, guid_);
-      }
-      if (count_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, count_);
+          .computeUInt64Size(4, guid_);
       }
       if (targetGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, targetGuid_);
+          .computeUInt64Size(6, targetGuid_);
+      }
+      if (count_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, count_);
+      }
+      if (optionIdx_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, optionIdx_);
+      }
+      if (isEnterMpDungeonTeam_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isEnterMpDungeonTeam_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -698,7 +698,7 @@ public final class UseItemReqOuterClass {
 
       private int optionIdx_ ;
       /**
-       * <code>uint32 option_idx = 4;</code>
+       * <code>uint32 option_idx = 13;</code>
        * @return The optionIdx.
        */
       @java.lang.Override
@@ -706,7 +706,7 @@ public final class UseItemReqOuterClass {
         return optionIdx_;
       }
       /**
-       * <code>uint32 option_idx = 4;</code>
+       * <code>uint32 option_idx = 13;</code>
        * @param value The optionIdx to set.
        * @return This builder for chaining.
        */
@@ -717,7 +717,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 option_idx = 4;</code>
+       * <code>uint32 option_idx = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearOptionIdx() {
@@ -729,7 +729,7 @@ public final class UseItemReqOuterClass {
 
       private int count_ ;
       /**
-       * <code>uint32 count = 9;</code>
+       * <code>uint32 count = 12;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -737,7 +737,7 @@ public final class UseItemReqOuterClass {
         return count_;
       }
       /**
-       * <code>uint32 count = 9;</code>
+       * <code>uint32 count = 12;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
@@ -748,7 +748,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 count = 9;</code>
+       * <code>uint32 count = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
@@ -760,7 +760,7 @@ public final class UseItemReqOuterClass {
 
       private long targetGuid_ ;
       /**
-       * <code>uint64 target_guid = 15;</code>
+       * <code>uint64 target_guid = 6;</code>
        * @return The targetGuid.
        */
       @java.lang.Override
@@ -768,7 +768,7 @@ public final class UseItemReqOuterClass {
         return targetGuid_;
       }
       /**
-       * <code>uint64 target_guid = 15;</code>
+       * <code>uint64 target_guid = 6;</code>
        * @param value The targetGuid to set.
        * @return This builder for chaining.
        */
@@ -779,7 +779,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 target_guid = 15;</code>
+       * <code>uint64 target_guid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetGuid() {
@@ -791,7 +791,7 @@ public final class UseItemReqOuterClass {
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 6;</code>
+       * <code>uint64 guid = 4;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -799,7 +799,7 @@ public final class UseItemReqOuterClass {
         return guid_;
       }
       /**
-       * <code>uint64 guid = 6;</code>
+       * <code>uint64 guid = 4;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -810,7 +810,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 guid = 6;</code>
+       * <code>uint64 guid = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -822,7 +822,7 @@ public final class UseItemReqOuterClass {
 
       private boolean isEnterMpDungeonTeam_ ;
       /**
-       * <code>bool is_enter_mp_dungeon_team = 2;</code>
+       * <code>bool is_enter_mp_dungeon_team = 14;</code>
        * @return The isEnterMpDungeonTeam.
        */
       @java.lang.Override
@@ -830,7 +830,7 @@ public final class UseItemReqOuterClass {
         return isEnterMpDungeonTeam_;
       }
       /**
-       * <code>bool is_enter_mp_dungeon_team = 2;</code>
+       * <code>bool is_enter_mp_dungeon_team = 14;</code>
        * @param value The isEnterMpDungeonTeam to set.
        * @return This builder for chaining.
        */
@@ -841,7 +841,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>bool is_enter_mp_dungeon_team = 2;</code>
+       * <code>bool is_enter_mp_dungeon_team = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnterMpDungeonTeam() {
@@ -859,7 +859,7 @@ public final class UseItemReqOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 3;</code>
        * @return A list containing the optionIdxList.
        */
       public java.util.List<java.lang.Integer>
@@ -868,14 +868,14 @@ public final class UseItemReqOuterClass {
                  java.util.Collections.unmodifiableList(OptionIdxList_) : OptionIdxList_;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 3;</code>
        * @return The count of optionIdxList.
        */
       public int getOptionIdxListCount() {
         return OptionIdxList_.size();
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 3;</code>
        * @param index The index of the element to return.
        * @return The optionIdxList at the given index.
        */
@@ -883,7 +883,7 @@ public final class UseItemReqOuterClass {
         return OptionIdxList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The optionIdxList to set.
        * @return This builder for chaining.
@@ -896,7 +896,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 3;</code>
        * @param value The optionIdxList to add.
        * @return This builder for chaining.
        */
@@ -907,7 +907,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 3;</code>
        * @param values The optionIdxList to add.
        * @return This builder for chaining.
        */
@@ -920,7 +920,7 @@ public final class UseItemReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOptionIdxList() {
@@ -997,9 +997,9 @@ public final class UseItemReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\020UseItemReq.proto\"\216\001\n\nUseItemReq\022\022\n\nopt" +
-      "ion_idx\030\004 \001(\r\022\r\n\005count\030\t \001(\r\022\023\n\013target_g" +
-      "uid\030\017 \001(\004\022\014\n\004guid\030\006 \001(\004\022 \n\030is_enter_mp_d" +
-      "ungeon_team\030\002 \001(\010\022\030\n\020_option_idx_list\030\001 " +
+      "ion_idx\030\r \001(\r\022\r\n\005count\030\014 \001(\r\022\023\n\013target_g" +
+      "uid\030\006 \001(\004\022\014\n\004guid\030\004 \001(\004\022 \n\030is_enter_mp_d" +
+      "ungeon_team\030\016 \001(\010\022\030\n\020_option_idx_list\030\003 " +
       "\003(\rB1\n\031emu.grasscutter.net.protoB\024UseIte" +
       "mReqOuterClassb\006proto3"
     };

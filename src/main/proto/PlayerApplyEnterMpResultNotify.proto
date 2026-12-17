@@ -25,8 +25,8 @@ message PlayerApplyEnterMpResultNotify {
 		Reason_PLAYER_OFFLINE = 17;
 		Reason_XBOX_ONLY = 18;
 	}
-	uint32 target_uid = 4;
+	uint32 target_uid = 15;
 	Reason reason = 8;
-	bool is_agreed = 3;
-	string target_nickname = 14;
+	bool is_agreed = 9;
+	string target_nickname = 1;
 }

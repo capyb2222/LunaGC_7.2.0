@@ -30,7 +30,7 @@ public final class DungeonEntryCondOuterClass {
     emu.grasscutter.net.proto.DungeonEntryBlockReasonOuterClass.DungeonEntryBlockReason getCondReason();
 
     /**
-     * <code>uint32 param1 = 3;</code>
+     * <code>uint32 param1 = 5;</code>
      * @return The param1.
      */
     int getParam1();
@@ -81,7 +81,7 @@ public final class DungeonEntryCondOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 40: {
 
               param1_ = input.readUInt32();
               break;
@@ -143,10 +143,10 @@ public final class DungeonEntryCondOuterClass {
       return result == null ? emu.grasscutter.net.proto.DungeonEntryBlockReasonOuterClass.DungeonEntryBlockReason.UNRECOGNIZED : result;
     }
 
-    public static final int PARAM1_FIELD_NUMBER = 3;
+    public static final int PARAM1_FIELD_NUMBER = 5;
     private int param1_;
     /**
-     * <code>uint32 param1 = 3;</code>
+     * <code>uint32 param1 = 5;</code>
      * @return The param1.
      */
     @java.lang.Override
@@ -169,7 +169,7 @@ public final class DungeonEntryCondOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (param1_ != 0) {
-        output.writeUInt32(3, param1_);
+        output.writeUInt32(5, param1_);
       }
       if (condReason_ != emu.grasscutter.net.proto.DungeonEntryBlockReasonOuterClass.DungeonEntryBlockReason.DUNGEON_ENTRY_REASON_NONE.getNumber()) {
         output.writeEnum(10, condReason_);
@@ -185,7 +185,7 @@ public final class DungeonEntryCondOuterClass {
       size = 0;
       if (param1_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, param1_);
+          .computeUInt32Size(5, param1_);
       }
       if (condReason_ != emu.grasscutter.net.proto.DungeonEntryBlockReasonOuterClass.DungeonEntryBlockReason.DUNGEON_ENTRY_REASON_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
@@ -528,7 +528,7 @@ public final class DungeonEntryCondOuterClass {
 
       private int param1_ ;
       /**
-       * <code>uint32 param1 = 3;</code>
+       * <code>uint32 param1 = 5;</code>
        * @return The param1.
        */
       @java.lang.Override
@@ -536,7 +536,7 @@ public final class DungeonEntryCondOuterClass {
         return param1_;
       }
       /**
-       * <code>uint32 param1 = 3;</code>
+       * <code>uint32 param1 = 5;</code>
        * @param value The param1 to set.
        * @return This builder for chaining.
        */
@@ -547,7 +547,7 @@ public final class DungeonEntryCondOuterClass {
         return this;
       }
       /**
-       * <code>uint32 param1 = 3;</code>
+       * <code>uint32 param1 = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam1() {
@@ -626,7 +626,7 @@ public final class DungeonEntryCondOuterClass {
       "\n\026DungeonEntryCond.proto\032\035DungeonEntryBl" +
       "ockReason.proto\"Q\n\020DungeonEntryCond\022-\n\013c" +
       "ond_reason\030\n \001(\0162\030.DungeonEntryBlockReas" +
-      "on\022\016\n\006param1\030\003 \001(\rB7\n\031emu.grasscutter.ne" +
+      "on\022\016\n\006param1\030\005 \001(\rB7\n\031emu.grasscutter.ne" +
       "t.protoB\032DungeonEntryCondOuterClassb\006pro" +
       "to3"
     };

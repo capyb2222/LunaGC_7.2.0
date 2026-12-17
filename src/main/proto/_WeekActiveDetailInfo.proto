@@ -5,10 +5,10 @@ option java_outer_classname = "_WeekActiveDetailInfoOuterClass";
 
 message _WeekActiveDetailInfo {
 	repeated uint32 JOHCCPGDECJ = 20002;
-	uint32 avatar_id = 2;
+	uint32 avatar_id = 6;
 	repeated uint32 LCOBFDMFKHK = 50001;
 	bool _is_week_active_viewed = 12;
-	uint32 ILEHAFHFMJN = 14;
+	uint32 ILEHAFHFMJN = 5;
 	repeated uint32 _claimed_avatar_id_list = 20001;
-	uint32 progress = 15;
+	uint32 progress = 8;
 }

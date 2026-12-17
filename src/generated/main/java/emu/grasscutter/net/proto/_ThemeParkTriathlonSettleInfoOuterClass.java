@@ -19,13 +19,13 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool OABFNCIAGMK = 9;</code>
+     * <code>bool OABFNCIAGMK = 13;</code>
      * @return The oABFNCIAGMK.
      */
     boolean getOABFNCIAGMK();
 
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -75,14 +75,14 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 72: {
+            case 16: {
 
-              oABFNCIAGMK_ = input.readBool();
+              levelId_ = input.readUInt32();
               break;
             }
             case 104: {
 
-              levelId_ = input.readUInt32();
+              oABFNCIAGMK_ = input.readBool();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
               emu.grasscutter.net.proto._ThemeParkTriathlonSettleInfoOuterClass._ThemeParkTriathlonSettleInfo.class, emu.grasscutter.net.proto._ThemeParkTriathlonSettleInfoOuterClass._ThemeParkTriathlonSettleInfo.Builder.class);
     }
 
-    public static final int OABFNCIAGMK_FIELD_NUMBER = 9;
+    public static final int OABFNCIAGMK_FIELD_NUMBER = 13;
     private boolean oABFNCIAGMK_;
     /**
-     * <code>bool OABFNCIAGMK = 9;</code>
+     * <code>bool OABFNCIAGMK = 13;</code>
      * @return The oABFNCIAGMK.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
       return oABFNCIAGMK_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 13;
+    public static final int LEVEL_ID_FIELD_NUMBER = 2;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (oABFNCIAGMK_ != false) {
-        output.writeBool(9, oABFNCIAGMK_);
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(13, levelId_);
+        output.writeUInt32(2, levelId_);
+      }
+      if (oABFNCIAGMK_ != false) {
+        output.writeBool(13, oABFNCIAGMK_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (oABFNCIAGMK_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, oABFNCIAGMK_);
-      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, levelId_);
+          .computeUInt32Size(2, levelId_);
+      }
+      if (oABFNCIAGMK_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, oABFNCIAGMK_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -461,7 +461,7 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
 
       private boolean oABFNCIAGMK_ ;
       /**
-       * <code>bool OABFNCIAGMK = 9;</code>
+       * <code>bool OABFNCIAGMK = 13;</code>
        * @return The oABFNCIAGMK.
        */
       @java.lang.Override
@@ -469,7 +469,7 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
         return oABFNCIAGMK_;
       }
       /**
-       * <code>bool OABFNCIAGMK = 9;</code>
+       * <code>bool OABFNCIAGMK = 13;</code>
        * @param value The oABFNCIAGMK to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool OABFNCIAGMK = 9;</code>
+       * <code>bool OABFNCIAGMK = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearOABFNCIAGMK() {
@@ -492,7 +492,7 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 2;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -500,7 +500,7 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 2;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -511,7 +511,7 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -589,7 +589,7 @@ public final class _ThemeParkTriathlonSettleInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n#_ThemeParkTriathlonSettleInfo.proto\"F\n" +
       "\035_ThemeParkTriathlonSettleInfo\022\023\n\013OABFNC" +
-      "IAGMK\030\t \001(\010\022\020\n\010level_id\030\r \001(\rBD\n\031emu.gra" +
+      "IAGMK\030\r \001(\010\022\020\n\010level_id\030\002 \001(\rBD\n\031emu.gra" +
       "sscutter.net.protoB\'_ThemeParkTriathlonS" +
       "ettleInfoOuterClassb\006proto3"
     };

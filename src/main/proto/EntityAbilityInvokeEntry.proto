@@ -7,5 +7,5 @@ import "AbilityInvokeEntry.proto";
 
 message EntityAbilityInvokeEntry {
 	uint32 entity_id = 14;
-	repeated AbilityInvokeEntry invokes = 1;
+	repeated AbilityInvokeEntry invokes = 11;
 }

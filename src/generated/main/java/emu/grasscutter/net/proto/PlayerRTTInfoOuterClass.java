@@ -25,7 +25,7 @@ public final class PlayerRTTInfoOuterClass {
     int getRtt();
 
     /**
-     * <code>uint32 uid = 10;</code>
+     * <code>uint32 uid = 12;</code>
      * @return The uid.
      */
     int getUid();
@@ -80,7 +80,7 @@ public final class PlayerRTTInfoOuterClass {
               rtt_ = input.readUInt32();
               break;
             }
-            case 80: {
+            case 96: {
 
               uid_ = input.readUInt32();
               break;
@@ -128,10 +128,10 @@ public final class PlayerRTTInfoOuterClass {
       return rtt_;
     }
 
-    public static final int UID_FIELD_NUMBER = 10;
+    public static final int UID_FIELD_NUMBER = 12;
     private int uid_;
     /**
-     * <code>uint32 uid = 10;</code>
+     * <code>uint32 uid = 12;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -157,7 +157,7 @@ public final class PlayerRTTInfoOuterClass {
         output.writeUInt32(5, rtt_);
       }
       if (uid_ != 0) {
-        output.writeUInt32(10, uid_);
+        output.writeUInt32(12, uid_);
       }
       unknownFields.writeTo(output);
     }
@@ -174,7 +174,7 @@ public final class PlayerRTTInfoOuterClass {
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, uid_);
+          .computeUInt32Size(12, uid_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -491,7 +491,7 @@ public final class PlayerRTTInfoOuterClass {
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 12;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -499,7 +499,7 @@ public final class PlayerRTTInfoOuterClass {
         return uid_;
       }
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 12;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class PlayerRTTInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -587,7 +587,7 @@ public final class PlayerRTTInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\023PlayerRTTInfo.proto\")\n\rPlayerRTTInfo\022\013" +
-      "\n\003rtt\030\005 \001(\r\022\013\n\003uid\030\n \001(\rB4\n\031emu.grasscut" +
+      "\n\003rtt\030\005 \001(\r\022\013\n\003uid\030\014 \001(\rB4\n\031emu.grasscut" +
       "ter.net.protoB\027PlayerRTTInfoOuterClassb\006" +
       "proto3"
     };

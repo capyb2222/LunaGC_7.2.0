@@ -19,46 +19,46 @@ public final class DungeonEntryInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 next_refresh_time = 9;</code>
+     * <code>uint32 next_refresh_time = 14;</code>
      * @return The nextRefreshTime.
      */
     int getNextRefreshTime();
 
     /**
-     * <code>bool is_passed = 11;</code>
+     * <code>bool is_passed = 1;</code>
      * @return The isPassed.
      */
     boolean getIsPassed();
 
     /**
-     * <code>uint32 boss_chest_num = 15;</code>
+     * <code>uint32 boss_chest_num = 6;</code>
      * @return The bossChestNum.
      */
     int getBossChestNum();
 
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
      * @return Whether the weeklyBossResinDiscountInfo field is set.
      */
     boolean hasWeeklyBossResinDiscountInfo();
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
      * @return The weeklyBossResinDiscountInfo.
      */
     emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo getWeeklyBossResinDiscountInfo();
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
      */
     emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder getWeeklyBossResinDiscountInfoOrBuilder();
 
     /**
-     * <code>uint32 max_boss_chest_num = 5;</code>
+     * <code>uint32 max_boss_chest_num = 13;</code>
      * @return The maxBossChestNum.
      */
     int getMaxBossChestNum();
 
     /**
-     * <code>uint32 dungeon_id = 1;</code>
+     * <code>uint32 dungeon_id = 4;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
@@ -110,15 +110,20 @@ public final class DungeonEntryInfoOuterClass {
               break;
             case 8: {
 
+              isPassed_ = input.readBool();
+              break;
+            }
+            case 32: {
+
               dungeonId_ = input.readUInt32();
               break;
             }
-            case 40: {
+            case 48: {
 
-              maxBossChestNum_ = input.readUInt32();
+              bossChestNum_ = input.readUInt32();
               break;
             }
-            case 58: {
+            case 82: {
               emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder subBuilder = null;
               if (weeklyBossResinDiscountInfo_ != null) {
                 subBuilder = weeklyBossResinDiscountInfo_.toBuilder();
@@ -131,19 +136,14 @@ public final class DungeonEntryInfoOuterClass {
 
               break;
             }
-            case 72: {
+            case 104: {
+
+              maxBossChestNum_ = input.readUInt32();
+              break;
+            }
+            case 112: {
 
               nextRefreshTime_ = input.readUInt32();
-              break;
-            }
-            case 88: {
-
-              isPassed_ = input.readBool();
-              break;
-            }
-            case 120: {
-
-              bossChestNum_ = input.readUInt32();
               break;
             }
             default: {
@@ -178,10 +178,10 @@ public final class DungeonEntryInfoOuterClass {
               emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder.class);
     }
 
-    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 9;
+    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 14;
     private int nextRefreshTime_;
     /**
-     * <code>uint32 next_refresh_time = 9;</code>
+     * <code>uint32 next_refresh_time = 14;</code>
      * @return The nextRefreshTime.
      */
     @java.lang.Override
@@ -189,10 +189,10 @@ public final class DungeonEntryInfoOuterClass {
       return nextRefreshTime_;
     }
 
-    public static final int IS_PASSED_FIELD_NUMBER = 11;
+    public static final int IS_PASSED_FIELD_NUMBER = 1;
     private boolean isPassed_;
     /**
-     * <code>bool is_passed = 11;</code>
+     * <code>bool is_passed = 1;</code>
      * @return The isPassed.
      */
     @java.lang.Override
@@ -200,10 +200,10 @@ public final class DungeonEntryInfoOuterClass {
       return isPassed_;
     }
 
-    public static final int BOSS_CHEST_NUM_FIELD_NUMBER = 15;
+    public static final int BOSS_CHEST_NUM_FIELD_NUMBER = 6;
     private int bossChestNum_;
     /**
-     * <code>uint32 boss_chest_num = 15;</code>
+     * <code>uint32 boss_chest_num = 6;</code>
      * @return The bossChestNum.
      */
     @java.lang.Override
@@ -211,10 +211,10 @@ public final class DungeonEntryInfoOuterClass {
       return bossChestNum_;
     }
 
-    public static final int WEEKLY_BOSS_RESIN_DISCOUNT_INFO_FIELD_NUMBER = 7;
+    public static final int WEEKLY_BOSS_RESIN_DISCOUNT_INFO_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo weeklyBossResinDiscountInfo_;
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
      * @return Whether the weeklyBossResinDiscountInfo field is set.
      */
     @java.lang.Override
@@ -222,7 +222,7 @@ public final class DungeonEntryInfoOuterClass {
       return weeklyBossResinDiscountInfo_ != null;
     }
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
      * @return The weeklyBossResinDiscountInfo.
      */
     @java.lang.Override
@@ -230,17 +230,17 @@ public final class DungeonEntryInfoOuterClass {
       return weeklyBossResinDiscountInfo_ == null ? emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.getDefaultInstance() : weeklyBossResinDiscountInfo_;
     }
     /**
-     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+     * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder getWeeklyBossResinDiscountInfoOrBuilder() {
       return getWeeklyBossResinDiscountInfo();
     }
 
-    public static final int MAX_BOSS_CHEST_NUM_FIELD_NUMBER = 5;
+    public static final int MAX_BOSS_CHEST_NUM_FIELD_NUMBER = 13;
     private int maxBossChestNum_;
     /**
-     * <code>uint32 max_boss_chest_num = 5;</code>
+     * <code>uint32 max_boss_chest_num = 13;</code>
      * @return The maxBossChestNum.
      */
     @java.lang.Override
@@ -248,10 +248,10 @@ public final class DungeonEntryInfoOuterClass {
       return maxBossChestNum_;
     }
 
-    public static final int DUNGEON_ID_FIELD_NUMBER = 1;
+    public static final int DUNGEON_ID_FIELD_NUMBER = 4;
     private int dungeonId_;
     /**
-     * <code>uint32 dungeon_id = 1;</code>
+     * <code>uint32 dungeon_id = 4;</code>
      * @return The dungeonId.
      */
     @java.lang.Override
@@ -273,23 +273,23 @@ public final class DungeonEntryInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (dungeonId_ != 0) {
-        output.writeUInt32(1, dungeonId_);
-      }
-      if (maxBossChestNum_ != 0) {
-        output.writeUInt32(5, maxBossChestNum_);
-      }
-      if (weeklyBossResinDiscountInfo_ != null) {
-        output.writeMessage(7, getWeeklyBossResinDiscountInfo());
-      }
-      if (nextRefreshTime_ != 0) {
-        output.writeUInt32(9, nextRefreshTime_);
-      }
       if (isPassed_ != false) {
-        output.writeBool(11, isPassed_);
+        output.writeBool(1, isPassed_);
+      }
+      if (dungeonId_ != 0) {
+        output.writeUInt32(4, dungeonId_);
       }
       if (bossChestNum_ != 0) {
-        output.writeUInt32(15, bossChestNum_);
+        output.writeUInt32(6, bossChestNum_);
+      }
+      if (weeklyBossResinDiscountInfo_ != null) {
+        output.writeMessage(10, getWeeklyBossResinDiscountInfo());
+      }
+      if (maxBossChestNum_ != 0) {
+        output.writeUInt32(13, maxBossChestNum_);
+      }
+      if (nextRefreshTime_ != 0) {
+        output.writeUInt32(14, nextRefreshTime_);
       }
       unknownFields.writeTo(output);
     }
@@ -300,29 +300,29 @@ public final class DungeonEntryInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (dungeonId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, dungeonId_);
-      }
-      if (maxBossChestNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, maxBossChestNum_);
-      }
-      if (weeklyBossResinDiscountInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getWeeklyBossResinDiscountInfo());
-      }
-      if (nextRefreshTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, nextRefreshTime_);
-      }
       if (isPassed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isPassed_);
+          .computeBoolSize(1, isPassed_);
+      }
+      if (dungeonId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, dungeonId_);
       }
       if (bossChestNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, bossChestNum_);
+          .computeUInt32Size(6, bossChestNum_);
+      }
+      if (weeklyBossResinDiscountInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getWeeklyBossResinDiscountInfo());
+      }
+      if (maxBossChestNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, maxBossChestNum_);
+      }
+      if (nextRefreshTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, nextRefreshTime_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -662,7 +662,7 @@ public final class DungeonEntryInfoOuterClass {
 
       private int nextRefreshTime_ ;
       /**
-       * <code>uint32 next_refresh_time = 9;</code>
+       * <code>uint32 next_refresh_time = 14;</code>
        * @return The nextRefreshTime.
        */
       @java.lang.Override
@@ -670,7 +670,7 @@ public final class DungeonEntryInfoOuterClass {
         return nextRefreshTime_;
       }
       /**
-       * <code>uint32 next_refresh_time = 9;</code>
+       * <code>uint32 next_refresh_time = 14;</code>
        * @param value The nextRefreshTime to set.
        * @return This builder for chaining.
        */
@@ -681,7 +681,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 next_refresh_time = 9;</code>
+       * <code>uint32 next_refresh_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
@@ -693,7 +693,7 @@ public final class DungeonEntryInfoOuterClass {
 
       private boolean isPassed_ ;
       /**
-       * <code>bool is_passed = 11;</code>
+       * <code>bool is_passed = 1;</code>
        * @return The isPassed.
        */
       @java.lang.Override
@@ -701,7 +701,7 @@ public final class DungeonEntryInfoOuterClass {
         return isPassed_;
       }
       /**
-       * <code>bool is_passed = 11;</code>
+       * <code>bool is_passed = 1;</code>
        * @param value The isPassed to set.
        * @return This builder for chaining.
        */
@@ -712,7 +712,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_passed = 11;</code>
+       * <code>bool is_passed = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPassed() {
@@ -724,7 +724,7 @@ public final class DungeonEntryInfoOuterClass {
 
       private int bossChestNum_ ;
       /**
-       * <code>uint32 boss_chest_num = 15;</code>
+       * <code>uint32 boss_chest_num = 6;</code>
        * @return The bossChestNum.
        */
       @java.lang.Override
@@ -732,7 +732,7 @@ public final class DungeonEntryInfoOuterClass {
         return bossChestNum_;
       }
       /**
-       * <code>uint32 boss_chest_num = 15;</code>
+       * <code>uint32 boss_chest_num = 6;</code>
        * @param value The bossChestNum to set.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 boss_chest_num = 15;</code>
+       * <code>uint32 boss_chest_num = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearBossChestNum() {
@@ -757,14 +757,14 @@ public final class DungeonEntryInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder> weeklyBossResinDiscountInfoBuilder_;
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        * @return Whether the weeklyBossResinDiscountInfo field is set.
        */
       public boolean hasWeeklyBossResinDiscountInfo() {
         return weeklyBossResinDiscountInfoBuilder_ != null || weeklyBossResinDiscountInfo_ != null;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        * @return The weeklyBossResinDiscountInfo.
        */
       public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo getWeeklyBossResinDiscountInfo() {
@@ -775,7 +775,7 @@ public final class DungeonEntryInfoOuterClass {
         }
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        */
       public Builder setWeeklyBossResinDiscountInfo(emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo value) {
         if (weeklyBossResinDiscountInfoBuilder_ == null) {
@@ -791,7 +791,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        */
       public Builder setWeeklyBossResinDiscountInfo(
           emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder builderForValue) {
@@ -805,7 +805,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        */
       public Builder mergeWeeklyBossResinDiscountInfo(emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo value) {
         if (weeklyBossResinDiscountInfoBuilder_ == null) {
@@ -823,7 +823,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        */
       public Builder clearWeeklyBossResinDiscountInfo() {
         if (weeklyBossResinDiscountInfoBuilder_ == null) {
@@ -837,7 +837,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        */
       public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder getWeeklyBossResinDiscountInfoBuilder() {
         
@@ -845,7 +845,7 @@ public final class DungeonEntryInfoOuterClass {
         return getWeeklyBossResinDiscountInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        */
       public emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder getWeeklyBossResinDiscountInfoOrBuilder() {
         if (weeklyBossResinDiscountInfoBuilder_ != null) {
@@ -856,7 +856,7 @@ public final class DungeonEntryInfoOuterClass {
         }
       }
       /**
-       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 7;</code>
+       * <code>.WeeklyBossResinDiscountInfo weekly_boss_resin_discount_info = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfoOrBuilder> 
@@ -874,7 +874,7 @@ public final class DungeonEntryInfoOuterClass {
 
       private int maxBossChestNum_ ;
       /**
-       * <code>uint32 max_boss_chest_num = 5;</code>
+       * <code>uint32 max_boss_chest_num = 13;</code>
        * @return The maxBossChestNum.
        */
       @java.lang.Override
@@ -882,7 +882,7 @@ public final class DungeonEntryInfoOuterClass {
         return maxBossChestNum_;
       }
       /**
-       * <code>uint32 max_boss_chest_num = 5;</code>
+       * <code>uint32 max_boss_chest_num = 13;</code>
        * @param value The maxBossChestNum to set.
        * @return This builder for chaining.
        */
@@ -893,7 +893,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 max_boss_chest_num = 5;</code>
+       * <code>uint32 max_boss_chest_num = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxBossChestNum() {
@@ -905,7 +905,7 @@ public final class DungeonEntryInfoOuterClass {
 
       private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 4;</code>
        * @return The dungeonId.
        */
       @java.lang.Override
@@ -913,7 +913,7 @@ public final class DungeonEntryInfoOuterClass {
         return dungeonId_;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 4;</code>
        * @param value The dungeonId to set.
        * @return This builder for chaining.
        */
@@ -924,7 +924,7 @@ public final class DungeonEntryInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>uint32 dungeon_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
@@ -1002,11 +1002,11 @@ public final class DungeonEntryInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\026DungeonEntryInfo.proto\032!WeeklyBossResi" +
       "nDiscountInfo.proto\"\317\001\n\020DungeonEntryInfo" +
-      "\022\031\n\021next_refresh_time\030\t \001(\r\022\021\n\tis_passed" +
-      "\030\013 \001(\010\022\026\n\016boss_chest_num\030\017 \001(\r\022E\n\037weekly" +
-      "_boss_resin_discount_info\030\007 \001(\0132\034.Weekly" +
+      "\022\031\n\021next_refresh_time\030\016 \001(\r\022\021\n\tis_passed" +
+      "\030\001 \001(\010\022\026\n\016boss_chest_num\030\006 \001(\r\022E\n\037weekly" +
+      "_boss_resin_discount_info\030\n \001(\0132\034.Weekly" +
       "BossResinDiscountInfo\022\032\n\022max_boss_chest_" +
-      "num\030\005 \001(\r\022\022\n\ndungeon_id\030\001 \001(\rB7\n\031emu.gra" +
+      "num\030\r \001(\r\022\022\n\ndungeon_id\030\004 \001(\rB7\n\031emu.gra" +
       "sscutter.net.protoB\032DungeonEntryInfoOute" +
       "rClassb\006proto3"
     };

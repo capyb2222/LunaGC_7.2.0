@@ -25,7 +25,7 @@ public final class AiSyncInfoOuterClass {
     boolean getCOFJBBPPANA();
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -81,7 +81,7 @@ public final class AiSyncInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
+            case 8: {
 
               entityId_ = input.readUInt32();
               break;
@@ -139,10 +139,10 @@ public final class AiSyncInfoOuterClass {
       return cOFJBBPPANA_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
     private int entityId_;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -176,7 +176,7 @@ public final class AiSyncInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
+        output.writeUInt32(1, entityId_);
       }
       if (cOFJBBPPANA_ != false) {
         output.writeBool(20000, cOFJBBPPANA_);
@@ -195,7 +195,7 @@ public final class AiSyncInfoOuterClass {
       size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
+          .computeUInt32Size(1, entityId_);
       }
       if (cOFJBBPPANA_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -532,7 +532,7 @@ public final class AiSyncInfoOuterClass {
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class AiSyncInfoOuterClass {
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class AiSyncInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -659,7 +659,7 @@ public final class AiSyncInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\020AiSyncInfo.proto\"M\n\nAiSyncInfo\022\025\n\013COFJ" +
-      "BBPPANA\030\240\234\001 \001(\010\022\021\n\tentity_id\030\005 \001(\r\022\025\n\013MB" +
+      "BBPPANA\030\240\234\001 \001(\010\022\021\n\tentity_id\030\001 \001(\r\022\025\n\013MB" +
       "NNMNHEDAB\030\241\234\001 \001(\010B1\n\031emu.grasscutter.net" +
       ".protoB\024AiSyncInfoOuterClassb\006proto3"
     };

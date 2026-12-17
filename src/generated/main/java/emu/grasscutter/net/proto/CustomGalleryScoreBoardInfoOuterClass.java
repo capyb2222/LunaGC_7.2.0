@@ -19,99 +19,99 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_score = 2;</code>
+     * <code>uint32 target_score = 14;</code>
      * @return The targetScore.
      */
     int getTargetScore();
 
     /**
-     * <code>.CustomGalleryScoreBoardType type = 10;</code>
+     * <code>.CustomGalleryScoreBoardType type = 4;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>.CustomGalleryScoreBoardType type = 10;</code>
+     * <code>.CustomGalleryScoreBoardType type = 4;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType getType();
 
     /**
-     * <code>uint32 current_score = 11;</code>
+     * <code>uint32 current_score = 6;</code>
      * @return The currentScore.
      */
     int getCurrentScore();
 
     /**
-     * <code>repeated uint32 progress_id_list = 12;</code>
+     * <code>repeated uint32 progress_id_list = 2;</code>
      * @return A list containing the progressIdList.
      */
     java.util.List<java.lang.Integer> getProgressIdListList();
     /**
-     * <code>repeated uint32 progress_id_list = 12;</code>
+     * <code>repeated uint32 progress_id_list = 2;</code>
      * @return The count of progressIdList.
      */
     int getProgressIdListCount();
     /**
-     * <code>repeated uint32 progress_id_list = 12;</code>
+     * <code>repeated uint32 progress_id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The progressIdList at the given index.
      */
     int getProgressIdList(int index);
 
     /**
-     * <code>string name = 14;</code>
+     * <code>string name = 9;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
-     * <code>string name = 14;</code>
+     * <code>string name = 9;</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
         getNameBytes();
 
     /**
-     * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+     * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
      * @return Whether the timer field is set.
      */
     boolean hasTimer();
     /**
-     * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+     * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
      * @return The timer.
      */
     emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard getTimer();
     /**
-     * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+     * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoardOrBuilder getTimerOrBuilder();
 
     /**
-     * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+     * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
      * @return Whether the normal field is set.
      */
     boolean hasNormal();
     /**
-     * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+     * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
      * @return The normal.
      */
     emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard getNormal();
     /**
-     * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+     * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoardOrBuilder getNormalOrBuilder();
 
     /**
-     * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+     * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
      * @return Whether the countdown field is set.
      */
     boolean hasCountdown();
     /**
-     * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+     * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
      * @return The countdown.
      */
     emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard getCountdown();
     /**
-     * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+     * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
      */
     emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoardOrBuilder getCountdownOrBuilder();
 
@@ -167,22 +167,6 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
               done = true;
               break;
             case 16: {
-
-              targetScore_ = input.readUInt32();
-              break;
-            }
-            case 80: {
-              int rawValue = input.readEnum();
-
-              type_ = rawValue;
-              break;
-            }
-            case 88: {
-
-              currentScore_ = input.readUInt32();
-              break;
-            }
-            case 96: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 progressIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -190,7 +174,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
               progressIdList_.addInt(input.readUInt32());
               break;
             }
-            case 98: {
+            case 18: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -203,15 +187,31 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 114: {
+            case 32: {
+              int rawValue = input.readEnum();
+
+              type_ = rawValue;
+              break;
+            }
+            case 48: {
+
+              currentScore_ = input.readUInt32();
+              break;
+            }
+            case 74: {
               java.lang.String s = input.readStringRequireUtf8();
 
               name_ = s;
               break;
             }
-            case 1698: {
+            case 112: {
+
+              targetScore_ = input.readUInt32();
+              break;
+            }
+            case 322: {
               emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.Builder subBuilder = null;
-              if (detailCase_ == 212) {
+              if (detailCase_ == 40) {
                 subBuilder = ((emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_).toBuilder();
               }
               detail_ =
@@ -220,12 +220,12 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
                 subBuilder.mergeFrom((emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_);
                 detail_ = subBuilder.buildPartial();
               }
-              detailCase_ = 212;
+              detailCase_ = 40;
               break;
             }
-            case 10618: {
+            case 10370: {
               emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.Builder subBuilder = null;
-              if (detailCase_ == 1327) {
+              if (detailCase_ == 1296) {
                 subBuilder = ((emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_).toBuilder();
               }
               detail_ =
@@ -234,12 +234,12 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
                 subBuilder.mergeFrom((emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_);
                 detail_ = subBuilder.buildPartial();
               }
-              detailCase_ = 1327;
+              detailCase_ = 1296;
               break;
             }
-            case 13802: {
+            case 15642: {
               emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.Builder subBuilder = null;
-              if (detailCase_ == 1725) {
+              if (detailCase_ == 1955) {
                 subBuilder = ((emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_).toBuilder();
               }
               detail_ =
@@ -248,7 +248,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
                 subBuilder.mergeFrom((emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_);
                 detail_ = subBuilder.buildPartial();
               }
-              detailCase_ = 1725;
+              detailCase_ = 1955;
               break;
             }
             default: {
@@ -291,9 +291,9 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      TIMER(212),
-      NORMAL(1327),
-      COUNTDOWN(1725),
+      TIMER(40),
+      NORMAL(1296),
+      COUNTDOWN(1955),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -311,9 +311,9 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 212: return TIMER;
-          case 1327: return NORMAL;
-          case 1725: return COUNTDOWN;
+          case 40: return TIMER;
+          case 1296: return NORMAL;
+          case 1955: return COUNTDOWN;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -329,10 +329,10 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
           detailCase_);
     }
 
-    public static final int TARGET_SCORE_FIELD_NUMBER = 2;
+    public static final int TARGET_SCORE_FIELD_NUMBER = 14;
     private int targetScore_;
     /**
-     * <code>uint32 target_score = 2;</code>
+     * <code>uint32 target_score = 14;</code>
      * @return The targetScore.
      */
     @java.lang.Override
@@ -340,17 +340,17 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       return targetScore_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 10;
+    public static final int TYPE_FIELD_NUMBER = 4;
     private int type_;
     /**
-     * <code>.CustomGalleryScoreBoardType type = 10;</code>
+     * <code>.CustomGalleryScoreBoardType type = 4;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>.CustomGalleryScoreBoardType type = 10;</code>
+     * <code>.CustomGalleryScoreBoardType type = 4;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType getType() {
@@ -359,10 +359,10 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType.UNRECOGNIZED : result;
     }
 
-    public static final int CURRENT_SCORE_FIELD_NUMBER = 11;
+    public static final int CURRENT_SCORE_FIELD_NUMBER = 6;
     private int currentScore_;
     /**
-     * <code>uint32 current_score = 11;</code>
+     * <code>uint32 current_score = 6;</code>
      * @return The currentScore.
      */
     @java.lang.Override
@@ -370,10 +370,10 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       return currentScore_;
     }
 
-    public static final int PROGRESS_ID_LIST_FIELD_NUMBER = 12;
+    public static final int PROGRESS_ID_LIST_FIELD_NUMBER = 2;
     private com.google.protobuf.Internal.IntList progressIdList_;
     /**
-     * <code>repeated uint32 progress_id_list = 12;</code>
+     * <code>repeated uint32 progress_id_list = 2;</code>
      * @return A list containing the progressIdList.
      */
     @java.lang.Override
@@ -382,14 +382,14 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       return progressIdList_;
     }
     /**
-     * <code>repeated uint32 progress_id_list = 12;</code>
+     * <code>repeated uint32 progress_id_list = 2;</code>
      * @return The count of progressIdList.
      */
     public int getProgressIdListCount() {
       return progressIdList_.size();
     }
     /**
-     * <code>repeated uint32 progress_id_list = 12;</code>
+     * <code>repeated uint32 progress_id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The progressIdList at the given index.
      */
@@ -398,10 +398,10 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
     }
     private int progressIdListMemoizedSerializedSize = -1;
 
-    public static final int NAME_FIELD_NUMBER = 14;
+    public static final int NAME_FIELD_NUMBER = 9;
     private volatile java.lang.Object name_;
     /**
-     * <code>string name = 14;</code>
+     * <code>string name = 9;</code>
      * @return The name.
      */
     @java.lang.Override
@@ -418,7 +418,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       }
     }
     /**
-     * <code>string name = 14;</code>
+     * <code>string name = 9;</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -436,94 +436,94 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       }
     }
 
-    public static final int TIMER_FIELD_NUMBER = 212;
+    public static final int TIMER_FIELD_NUMBER = 40;
     /**
-     * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+     * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
      * @return Whether the timer field is set.
      */
     @java.lang.Override
     public boolean hasTimer() {
-      return detailCase_ == 212;
+      return detailCase_ == 40;
     }
     /**
-     * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+     * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
      * @return The timer.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard getTimer() {
-      if (detailCase_ == 212) {
+      if (detailCase_ == 40) {
          return (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_;
       }
       return emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.getDefaultInstance();
     }
     /**
-     * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+     * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoardOrBuilder getTimerOrBuilder() {
-      if (detailCase_ == 212) {
+      if (detailCase_ == 40) {
          return (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_;
       }
       return emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.getDefaultInstance();
     }
 
-    public static final int NORMAL_FIELD_NUMBER = 1327;
+    public static final int NORMAL_FIELD_NUMBER = 1296;
     /**
-     * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+     * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
      * @return Whether the normal field is set.
      */
     @java.lang.Override
     public boolean hasNormal() {
-      return detailCase_ == 1327;
+      return detailCase_ == 1296;
     }
     /**
-     * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+     * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
      * @return The normal.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard getNormal() {
-      if (detailCase_ == 1327) {
+      if (detailCase_ == 1296) {
          return (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_;
       }
       return emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.getDefaultInstance();
     }
     /**
-     * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+     * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoardOrBuilder getNormalOrBuilder() {
-      if (detailCase_ == 1327) {
+      if (detailCase_ == 1296) {
          return (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_;
       }
       return emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.getDefaultInstance();
     }
 
-    public static final int COUNTDOWN_FIELD_NUMBER = 1725;
+    public static final int COUNTDOWN_FIELD_NUMBER = 1955;
     /**
-     * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+     * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
      * @return Whether the countdown field is set.
      */
     @java.lang.Override
     public boolean hasCountdown() {
-      return detailCase_ == 1725;
+      return detailCase_ == 1955;
     }
     /**
-     * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+     * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
      * @return The countdown.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard getCountdown() {
-      if (detailCase_ == 1725) {
+      if (detailCase_ == 1955) {
          return (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_;
       }
       return emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.getDefaultInstance();
     }
     /**
-     * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+     * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoardOrBuilder getCountdownOrBuilder() {
-      if (detailCase_ == 1725) {
+      if (detailCase_ == 1955) {
          return (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_;
       }
       return emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.getDefaultInstance();
@@ -544,33 +544,33 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (targetScore_ != 0) {
-        output.writeUInt32(2, targetScore_);
-      }
-      if (type_ != emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType.CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL.getNumber()) {
-        output.writeEnum(10, type_);
-      }
-      if (currentScore_ != 0) {
-        output.writeUInt32(11, currentScore_);
-      }
       if (getProgressIdListList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(progressIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < progressIdList_.size(); i++) {
         output.writeUInt32NoTag(progressIdList_.getInt(i));
       }
+      if (type_ != emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType.CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL.getNumber()) {
+        output.writeEnum(4, type_);
+      }
+      if (currentScore_ != 0) {
+        output.writeUInt32(6, currentScore_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, name_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, name_);
       }
-      if (detailCase_ == 212) {
-        output.writeMessage(212, (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_);
+      if (targetScore_ != 0) {
+        output.writeUInt32(14, targetScore_);
       }
-      if (detailCase_ == 1327) {
-        output.writeMessage(1327, (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_);
+      if (detailCase_ == 40) {
+        output.writeMessage(40, (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_);
       }
-      if (detailCase_ == 1725) {
-        output.writeMessage(1725, (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_);
+      if (detailCase_ == 1296) {
+        output.writeMessage(1296, (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_);
+      }
+      if (detailCase_ == 1955) {
+        output.writeMessage(1955, (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_);
       }
       unknownFields.writeTo(output);
     }
@@ -581,18 +581,6 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (targetScore_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, targetScore_);
-      }
-      if (type_ != emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType.CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(10, type_);
-      }
-      if (currentScore_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, currentScore_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < progressIdList_.size(); i++) {
@@ -607,20 +595,32 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         }
         progressIdListMemoizedSerializedSize = dataSize;
       }
+      if (type_ != emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType.CustomGalleryScoreBoardType_CUSTOM_GALLERY_SCORE_BOARD_NORMAL.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(4, type_);
+      }
+      if (currentScore_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, currentScore_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, name_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, name_);
       }
-      if (detailCase_ == 212) {
+      if (targetScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(212, (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_);
+          .computeUInt32Size(14, targetScore_);
       }
-      if (detailCase_ == 1327) {
+      if (detailCase_ == 40) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1327, (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_);
+          .computeMessageSize(40, (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_);
       }
-      if (detailCase_ == 1725) {
+      if (detailCase_ == 1296) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1725, (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_);
+          .computeMessageSize(1296, (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_);
+      }
+      if (detailCase_ == 1955) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1955, (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -648,15 +648,15 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
           .equals(other.getName())) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 212:
+        case 40:
           if (!getTimer()
               .equals(other.getTimer())) return false;
           break;
-        case 1327:
+        case 1296:
           if (!getNormal()
               .equals(other.getNormal())) return false;
           break;
-        case 1725:
+        case 1955:
           if (!getCountdown()
               .equals(other.getCountdown())) return false;
           break;
@@ -687,15 +687,15 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       switch (detailCase_) {
-        case 212:
+        case 40:
           hash = (37 * hash) + TIMER_FIELD_NUMBER;
           hash = (53 * hash) + getTimer().hashCode();
           break;
-        case 1327:
+        case 1296:
           hash = (37 * hash) + NORMAL_FIELD_NUMBER;
           hash = (53 * hash) + getNormal().hashCode();
           break;
-        case 1725:
+        case 1955:
           hash = (37 * hash) + COUNTDOWN_FIELD_NUMBER;
           hash = (53 * hash) + getCountdown().hashCode();
           break;
@@ -883,21 +883,21 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         }
         result.progressIdList_ = progressIdList_;
         result.name_ = name_;
-        if (detailCase_ == 212) {
+        if (detailCase_ == 40) {
           if (timerBuilder_ == null) {
             result.detail_ = detail_;
           } else {
             result.detail_ = timerBuilder_.build();
           }
         }
-        if (detailCase_ == 1327) {
+        if (detailCase_ == 1296) {
           if (normalBuilder_ == null) {
             result.detail_ = detail_;
           } else {
             result.detail_ = normalBuilder_.build();
           }
         }
-        if (detailCase_ == 1725) {
+        if (detailCase_ == 1955) {
           if (countdownBuilder_ == null) {
             result.detail_ = detail_;
           } else {
@@ -1040,7 +1040,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
 
       private int targetScore_ ;
       /**
-       * <code>uint32 target_score = 2;</code>
+       * <code>uint32 target_score = 14;</code>
        * @return The targetScore.
        */
       @java.lang.Override
@@ -1048,7 +1048,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return targetScore_;
       }
       /**
-       * <code>uint32 target_score = 2;</code>
+       * <code>uint32 target_score = 14;</code>
        * @param value The targetScore to set.
        * @return This builder for chaining.
        */
@@ -1059,7 +1059,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 target_score = 2;</code>
+       * <code>uint32 target_score = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetScore() {
@@ -1071,14 +1071,14 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
 
       private int type_ = 0;
       /**
-       * <code>.CustomGalleryScoreBoardType type = 10;</code>
+       * <code>.CustomGalleryScoreBoardType type = 4;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>.CustomGalleryScoreBoardType type = 10;</code>
+       * <code>.CustomGalleryScoreBoardType type = 4;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
@@ -1089,7 +1089,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryScoreBoardType type = 10;</code>
+       * <code>.CustomGalleryScoreBoardType type = 4;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -1099,7 +1099,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return result == null ? emu.grasscutter.net.proto.CustomGalleryScoreBoardTypeOuterClass.CustomGalleryScoreBoardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CustomGalleryScoreBoardType type = 10;</code>
+       * <code>.CustomGalleryScoreBoardType type = 4;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -1113,7 +1113,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryScoreBoardType type = 10;</code>
+       * <code>.CustomGalleryScoreBoardType type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -1125,7 +1125,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
 
       private int currentScore_ ;
       /**
-       * <code>uint32 current_score = 11;</code>
+       * <code>uint32 current_score = 6;</code>
        * @return The currentScore.
        */
       @java.lang.Override
@@ -1133,7 +1133,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return currentScore_;
       }
       /**
-       * <code>uint32 current_score = 11;</code>
+       * <code>uint32 current_score = 6;</code>
        * @param value The currentScore to set.
        * @return This builder for chaining.
        */
@@ -1144,7 +1144,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 current_score = 11;</code>
+       * <code>uint32 current_score = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurrentScore() {
@@ -1162,7 +1162,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 progress_id_list = 12;</code>
+       * <code>repeated uint32 progress_id_list = 2;</code>
        * @return A list containing the progressIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1171,14 +1171,14 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
                  java.util.Collections.unmodifiableList(progressIdList_) : progressIdList_;
       }
       /**
-       * <code>repeated uint32 progress_id_list = 12;</code>
+       * <code>repeated uint32 progress_id_list = 2;</code>
        * @return The count of progressIdList.
        */
       public int getProgressIdListCount() {
         return progressIdList_.size();
       }
       /**
-       * <code>repeated uint32 progress_id_list = 12;</code>
+       * <code>repeated uint32 progress_id_list = 2;</code>
        * @param index The index of the element to return.
        * @return The progressIdList at the given index.
        */
@@ -1186,7 +1186,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return progressIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 progress_id_list = 12;</code>
+       * <code>repeated uint32 progress_id_list = 2;</code>
        * @param index The index to set the value at.
        * @param value The progressIdList to set.
        * @return This builder for chaining.
@@ -1199,7 +1199,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 progress_id_list = 12;</code>
+       * <code>repeated uint32 progress_id_list = 2;</code>
        * @param value The progressIdList to add.
        * @return This builder for chaining.
        */
@@ -1210,7 +1210,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 progress_id_list = 12;</code>
+       * <code>repeated uint32 progress_id_list = 2;</code>
        * @param values The progressIdList to add.
        * @return This builder for chaining.
        */
@@ -1223,7 +1223,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 progress_id_list = 12;</code>
+       * <code>repeated uint32 progress_id_list = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgressIdList() {
@@ -1235,7 +1235,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
 
       private java.lang.Object name_ = "";
       /**
-       * <code>string name = 14;</code>
+       * <code>string name = 9;</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -1251,7 +1251,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         }
       }
       /**
-       * <code>string name = 14;</code>
+       * <code>string name = 9;</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -1268,7 +1268,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         }
       }
       /**
-       * <code>string name = 14;</code>
+       * <code>string name = 9;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -1283,7 +1283,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>string name = 14;</code>
+       * <code>string name = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
@@ -1293,7 +1293,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>string name = 14;</code>
+       * <code>string name = 9;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -1312,33 +1312,33 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard, emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.Builder, emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoardOrBuilder> timerBuilder_;
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        * @return Whether the timer field is set.
        */
       @java.lang.Override
       public boolean hasTimer() {
-        return detailCase_ == 212;
+        return detailCase_ == 40;
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        * @return The timer.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard getTimer() {
         if (timerBuilder_ == null) {
-          if (detailCase_ == 212) {
+          if (detailCase_ == 40) {
             return (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_;
           }
           return emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.getDefaultInstance();
         } else {
-          if (detailCase_ == 212) {
+          if (detailCase_ == 40) {
             return timerBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        */
       public Builder setTimer(emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard value) {
         if (timerBuilder_ == null) {
@@ -1350,11 +1350,11 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         } else {
           timerBuilder_.setMessage(value);
         }
-        detailCase_ = 212;
+        detailCase_ = 40;
         return this;
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        */
       public Builder setTimer(
           emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.Builder builderForValue) {
@@ -1364,15 +1364,15 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         } else {
           timerBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 212;
+        detailCase_ = 40;
         return this;
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        */
       public Builder mergeTimer(emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard value) {
         if (timerBuilder_ == null) {
-          if (detailCase_ == 212 &&
+          if (detailCase_ == 40 &&
               detail_ != emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.newBuilder((emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1381,26 +1381,26 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
           }
           onChanged();
         } else {
-          if (detailCase_ == 212) {
+          if (detailCase_ == 40) {
             timerBuilder_.mergeFrom(value);
           }
           timerBuilder_.setMessage(value);
         }
-        detailCase_ = 212;
+        detailCase_ = 40;
         return this;
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        */
       public Builder clearTimer() {
         if (timerBuilder_ == null) {
-          if (detailCase_ == 212) {
+          if (detailCase_ == 40) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 212) {
+          if (detailCase_ == 40) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1409,33 +1409,33 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.Builder getTimerBuilder() {
         return getTimerFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoardOrBuilder getTimerOrBuilder() {
-        if ((detailCase_ == 212) && (timerBuilder_ != null)) {
+        if ((detailCase_ == 40) && (timerBuilder_ != null)) {
           return timerBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 212) {
+          if (detailCase_ == 40) {
             return (emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard) detail_;
           }
           return emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomGalleryTimerScoreBoard timer = 212;</code>
+       * <code>.CustomGalleryTimerScoreBoard timer = 40;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard, emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.Builder, emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoardOrBuilder> 
           getTimerFieldBuilder() {
         if (timerBuilder_ == null) {
-          if (!(detailCase_ == 212)) {
+          if (!(detailCase_ == 40)) {
             detail_ = emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.getDefaultInstance();
           }
           timerBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1445,7 +1445,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 212;
+        detailCase_ = 40;
         onChanged();;
         return timerBuilder_;
       }
@@ -1453,33 +1453,33 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard, emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.Builder, emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoardOrBuilder> normalBuilder_;
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        * @return Whether the normal field is set.
        */
       @java.lang.Override
       public boolean hasNormal() {
-        return detailCase_ == 1327;
+        return detailCase_ == 1296;
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        * @return The normal.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard getNormal() {
         if (normalBuilder_ == null) {
-          if (detailCase_ == 1327) {
+          if (detailCase_ == 1296) {
             return (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_;
           }
           return emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.getDefaultInstance();
         } else {
-          if (detailCase_ == 1327) {
+          if (detailCase_ == 1296) {
             return normalBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        */
       public Builder setNormal(emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard value) {
         if (normalBuilder_ == null) {
@@ -1491,11 +1491,11 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         } else {
           normalBuilder_.setMessage(value);
         }
-        detailCase_ = 1327;
+        detailCase_ = 1296;
         return this;
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        */
       public Builder setNormal(
           emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.Builder builderForValue) {
@@ -1505,15 +1505,15 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         } else {
           normalBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1327;
+        detailCase_ = 1296;
         return this;
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        */
       public Builder mergeNormal(emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard value) {
         if (normalBuilder_ == null) {
-          if (detailCase_ == 1327 &&
+          if (detailCase_ == 1296 &&
               detail_ != emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.newBuilder((emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1522,26 +1522,26 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
           }
           onChanged();
         } else {
-          if (detailCase_ == 1327) {
+          if (detailCase_ == 1296) {
             normalBuilder_.mergeFrom(value);
           }
           normalBuilder_.setMessage(value);
         }
-        detailCase_ = 1327;
+        detailCase_ = 1296;
         return this;
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        */
       public Builder clearNormal() {
         if (normalBuilder_ == null) {
-          if (detailCase_ == 1327) {
+          if (detailCase_ == 1296) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1327) {
+          if (detailCase_ == 1296) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1550,33 +1550,33 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.Builder getNormalBuilder() {
         return getNormalFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoardOrBuilder getNormalOrBuilder() {
-        if ((detailCase_ == 1327) && (normalBuilder_ != null)) {
+        if ((detailCase_ == 1296) && (normalBuilder_ != null)) {
           return normalBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1327) {
+          if (detailCase_ == 1296) {
             return (emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard) detail_;
           }
           return emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomGalleryNormalScoreBoard normal = 1327;</code>
+       * <code>.CustomGalleryNormalScoreBoard normal = 1296;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard, emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.Builder, emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoardOrBuilder> 
           getNormalFieldBuilder() {
         if (normalBuilder_ == null) {
-          if (!(detailCase_ == 1327)) {
+          if (!(detailCase_ == 1296)) {
             detail_ = emu.grasscutter.net.proto.CustomGalleryNormalScoreBoardOuterClass.CustomGalleryNormalScoreBoard.getDefaultInstance();
           }
           normalBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1586,7 +1586,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1327;
+        detailCase_ = 1296;
         onChanged();;
         return normalBuilder_;
       }
@@ -1594,33 +1594,33 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard, emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.Builder, emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoardOrBuilder> countdownBuilder_;
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        * @return Whether the countdown field is set.
        */
       @java.lang.Override
       public boolean hasCountdown() {
-        return detailCase_ == 1725;
+        return detailCase_ == 1955;
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        * @return The countdown.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard getCountdown() {
         if (countdownBuilder_ == null) {
-          if (detailCase_ == 1725) {
+          if (detailCase_ == 1955) {
             return (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_;
           }
           return emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.getDefaultInstance();
         } else {
-          if (detailCase_ == 1725) {
+          if (detailCase_ == 1955) {
             return countdownBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        */
       public Builder setCountdown(emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard value) {
         if (countdownBuilder_ == null) {
@@ -1632,11 +1632,11 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         } else {
           countdownBuilder_.setMessage(value);
         }
-        detailCase_ = 1725;
+        detailCase_ = 1955;
         return this;
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        */
       public Builder setCountdown(
           emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.Builder builderForValue) {
@@ -1646,15 +1646,15 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         } else {
           countdownBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1725;
+        detailCase_ = 1955;
         return this;
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        */
       public Builder mergeCountdown(emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard value) {
         if (countdownBuilder_ == null) {
-          if (detailCase_ == 1725 &&
+          if (detailCase_ == 1955 &&
               detail_ != emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.newBuilder((emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1663,26 +1663,26 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
           }
           onChanged();
         } else {
-          if (detailCase_ == 1725) {
+          if (detailCase_ == 1955) {
             countdownBuilder_.mergeFrom(value);
           }
           countdownBuilder_.setMessage(value);
         }
-        detailCase_ = 1725;
+        detailCase_ = 1955;
         return this;
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        */
       public Builder clearCountdown() {
         if (countdownBuilder_ == null) {
-          if (detailCase_ == 1725) {
+          if (detailCase_ == 1955) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1725) {
+          if (detailCase_ == 1955) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1691,33 +1691,33 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        */
       public emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.Builder getCountdownBuilder() {
         return getCountdownFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoardOrBuilder getCountdownOrBuilder() {
-        if ((detailCase_ == 1725) && (countdownBuilder_ != null)) {
+        if ((detailCase_ == 1955) && (countdownBuilder_ != null)) {
           return countdownBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1725) {
+          if (detailCase_ == 1955) {
             return (emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard) detail_;
           }
           return emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomGalleryCountdownScoreBoard countdown = 1725;</code>
+       * <code>.CustomGalleryCountdownScoreBoard countdown = 1955;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard, emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.Builder, emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoardOrBuilder> 
           getCountdownFieldBuilder() {
         if (countdownBuilder_ == null) {
-          if (!(detailCase_ == 1725)) {
+          if (!(detailCase_ == 1955)) {
             detail_ = emu.grasscutter.net.proto.CustomGalleryCountdownScoreBoardOuterClass.CustomGalleryCountdownScoreBoard.getDefaultInstance();
           }
           countdownBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1727,7 +1727,7 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1725;
+        detailCase_ = 1955;
         onChanged();;
         return countdownBuilder_;
       }
@@ -1802,17 +1802,17 @@ public final class CustomGalleryScoreBoardInfoOuterClass {
       "tomGalleryScoreBoardType.proto\032#CustomGa" +
       "lleryNormalScoreBoard.proto\032&CustomGalle" +
       "ryCountdownScoreBoard.proto\032\"CustomGalle" +
-      "ryTimerScoreBoard.proto\"\305\002\n\033CustomGaller" +
-      "yScoreBoardInfo\022\024\n\014target_score\030\002 \001(\r\022*\n" +
-      "\004type\030\n \001(\0162\034.CustomGalleryScoreBoardTyp" +
-      "e\022\025\n\rcurrent_score\030\013 \001(\r\022\030\n\020progress_id_" +
-      "list\030\014 \003(\r\022\014\n\004name\030\016 \001(\t\022/\n\005timer\030\324\001 \001(\013" +
-      "2\035.CustomGalleryTimerScoreBoardH\000\0221\n\006nor" +
-      "mal\030\257\n \001(\0132\036.CustomGalleryNormalScoreBoa" +
-      "rdH\000\0227\n\tcountdown\030\275\r \001(\0132!.CustomGallery" +
-      "CountdownScoreBoardH\000B\010\n\006detailBB\n\031emu.g" +
-      "rasscutter.net.protoB%CustomGalleryScore" +
-      "BoardInfoOuterClassb\006proto3"
+      "ryTimerScoreBoard.proto\"\304\002\n\033CustomGaller" +
+      "yScoreBoardInfo\022\024\n\014target_score\030\016 \001(\r\022*\n" +
+      "\004type\030\004 \001(\0162\034.CustomGalleryScoreBoardTyp" +
+      "e\022\025\n\rcurrent_score\030\006 \001(\r\022\030\n\020progress_id_" +
+      "list\030\002 \003(\r\022\014\n\004name\030\t \001(\t\022.\n\005timer\030( \001(\0132" +
+      "\035.CustomGalleryTimerScoreBoardH\000\0221\n\006norm" +
+      "al\030\220\n \001(\0132\036.CustomGalleryNormalScoreBoar" +
+      "dH\000\0227\n\tcountdown\030\243\017 \001(\0132!.CustomGalleryC" +
+      "ountdownScoreBoardH\000B\010\n\006detailBB\n\031emu.gr" +
+      "asscutter.net.protoB%CustomGalleryScoreB" +
+      "oardInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

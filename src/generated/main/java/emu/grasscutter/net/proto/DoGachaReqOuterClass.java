@@ -25,19 +25,19 @@ public final class DoGachaReqOuterClass {
     int getGachaTimes();
 
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>string gacha_tag = 6;</code>
      * @return The gachaTag.
      */
     java.lang.String getGachaTag();
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>string gacha_tag = 6;</code>
      * @return The bytes for gachaTag.
      */
     com.google.protobuf.ByteString
         getGachaTagBytes();
 
     /**
-     * <code>uint32 gacha_schedule_id = 7;</code>
+     * <code>uint32 gacha_schedule_id = 9;</code>
      * @return The gachaScheduleId.
      */
     int getGachaScheduleId();
@@ -110,9 +110,10 @@ public final class DoGachaReqOuterClass {
               gachaType_ = input.readUInt32();
               break;
             }
-            case 56: {
+            case 50: {
+              java.lang.String s = input.readStringRequireUtf8();
 
-              gachaScheduleId_ = input.readUInt32();
+              gachaTag_ = s;
               break;
             }
             case 64: {
@@ -120,10 +121,9 @@ public final class DoGachaReqOuterClass {
               gachaRandom_ = input.readUInt32();
               break;
             }
-            case 98: {
-              java.lang.String s = input.readStringRequireUtf8();
+            case 72: {
 
-              gachaTag_ = s;
+              gachaScheduleId_ = input.readUInt32();
               break;
             }
             default: {
@@ -169,10 +169,10 @@ public final class DoGachaReqOuterClass {
       return gachaTimes_;
     }
 
-    public static final int GACHA_TAG_FIELD_NUMBER = 12;
+    public static final int GACHA_TAG_FIELD_NUMBER = 6;
     private volatile java.lang.Object gachaTag_;
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>string gacha_tag = 6;</code>
      * @return The gachaTag.
      */
     @java.lang.Override
@@ -189,7 +189,7 @@ public final class DoGachaReqOuterClass {
       }
     }
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>string gacha_tag = 6;</code>
      * @return The bytes for gachaTag.
      */
     @java.lang.Override
@@ -207,10 +207,10 @@ public final class DoGachaReqOuterClass {
       }
     }
 
-    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 7;
+    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 9;
     private int gachaScheduleId_;
     /**
-     * <code>uint32 gacha_schedule_id = 7;</code>
+     * <code>uint32 gacha_schedule_id = 9;</code>
      * @return The gachaScheduleId.
      */
     @java.lang.Override
@@ -260,14 +260,14 @@ public final class DoGachaReqOuterClass {
       if (gachaType_ != 0) {
         output.writeUInt32(5, gachaType_);
       }
-      if (gachaScheduleId_ != 0) {
-        output.writeUInt32(7, gachaScheduleId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gachaTag_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, gachaTag_);
       }
       if (gachaRandom_ != 0) {
         output.writeUInt32(8, gachaRandom_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gachaTag_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, gachaTag_);
+      if (gachaScheduleId_ != 0) {
+        output.writeUInt32(9, gachaScheduleId_);
       }
       unknownFields.writeTo(output);
     }
@@ -286,16 +286,16 @@ public final class DoGachaReqOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, gachaType_);
       }
-      if (gachaScheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, gachaScheduleId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gachaTag_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, gachaTag_);
       }
       if (gachaRandom_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, gachaRandom_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gachaTag_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, gachaTag_);
+      if (gachaScheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, gachaScheduleId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -643,7 +643,7 @@ public final class DoGachaReqOuterClass {
 
       private java.lang.Object gachaTag_ = "";
       /**
-       * <code>string gacha_tag = 12;</code>
+       * <code>string gacha_tag = 6;</code>
        * @return The gachaTag.
        */
       public java.lang.String getGachaTag() {
@@ -659,7 +659,7 @@ public final class DoGachaReqOuterClass {
         }
       }
       /**
-       * <code>string gacha_tag = 12;</code>
+       * <code>string gacha_tag = 6;</code>
        * @return The bytes for gachaTag.
        */
       public com.google.protobuf.ByteString
@@ -676,7 +676,7 @@ public final class DoGachaReqOuterClass {
         }
       }
       /**
-       * <code>string gacha_tag = 12;</code>
+       * <code>string gacha_tag = 6;</code>
        * @param value The gachaTag to set.
        * @return This builder for chaining.
        */
@@ -691,7 +691,7 @@ public final class DoGachaReqOuterClass {
         return this;
       }
       /**
-       * <code>string gacha_tag = 12;</code>
+       * <code>string gacha_tag = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaTag() {
@@ -701,7 +701,7 @@ public final class DoGachaReqOuterClass {
         return this;
       }
       /**
-       * <code>string gacha_tag = 12;</code>
+       * <code>string gacha_tag = 6;</code>
        * @param value The bytes for gachaTag to set.
        * @return This builder for chaining.
        */
@@ -719,7 +719,7 @@ public final class DoGachaReqOuterClass {
 
       private int gachaScheduleId_ ;
       /**
-       * <code>uint32 gacha_schedule_id = 7;</code>
+       * <code>uint32 gacha_schedule_id = 9;</code>
        * @return The gachaScheduleId.
        */
       @java.lang.Override
@@ -727,7 +727,7 @@ public final class DoGachaReqOuterClass {
         return gachaScheduleId_;
       }
       /**
-       * <code>uint32 gacha_schedule_id = 7;</code>
+       * <code>uint32 gacha_schedule_id = 9;</code>
        * @param value The gachaScheduleId to set.
        * @return This builder for chaining.
        */
@@ -738,7 +738,7 @@ public final class DoGachaReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 gacha_schedule_id = 7;</code>
+       * <code>uint32 gacha_schedule_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaScheduleId() {
@@ -877,8 +877,8 @@ public final class DoGachaReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\020DoGachaReq.proto\"y\n\nDoGachaReq\022\023\n\013gach" +
-      "a_times\030\004 \001(\r\022\021\n\tgacha_tag\030\014 \001(\t\022\031\n\021gach" +
-      "a_schedule_id\030\007 \001(\r\022\022\n\ngacha_type\030\005 \001(\r\022" +
+      "a_times\030\004 \001(\r\022\021\n\tgacha_tag\030\006 \001(\t\022\031\n\021gach" +
+      "a_schedule_id\030\t \001(\r\022\022\n\ngacha_type\030\005 \001(\r\022" +
       "\024\n\014gacha_random\030\010 \001(\rB1\n\031emu.grasscutter" +
       ".net.protoB\024DoGachaReqOuterClassb\006proto3"
     };

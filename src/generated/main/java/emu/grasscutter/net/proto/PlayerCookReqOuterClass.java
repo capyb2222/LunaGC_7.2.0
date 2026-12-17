@@ -25,7 +25,7 @@ public final class PlayerCookReqOuterClass {
     int getKLACBPCPCMJ();
 
     /**
-     * <code>uint32 assist_avatar = 6;</code>
+     * <code>uint32 assist_avatar = 15;</code>
      * @return The assistAvatar.
      */
     int getAssistAvatar();
@@ -37,7 +37,7 @@ public final class PlayerCookReqOuterClass {
     int getDDACKLBMIKL();
 
     /**
-     * <code>uint32 recipe_id = 8;</code>
+     * <code>uint32 recipe_id = 4;</code>
      * @return The recipeId.
      */
     int getRecipeId();
@@ -99,14 +99,14 @@ public final class PlayerCookReqOuterClass {
             case 0:
               done = true;
               break;
-            case 48: {
-
-              assistAvatar_ = input.readUInt32();
-              break;
-            }
-            case 64: {
+            case 32: {
 
               recipeId_ = input.readUInt32();
+              break;
+            }
+            case 120: {
+
+              assistAvatar_ = input.readUInt32();
               break;
             }
             case 400000: {
@@ -172,10 +172,10 @@ public final class PlayerCookReqOuterClass {
       return kLACBPCPCMJ_;
     }
 
-    public static final int ASSIST_AVATAR_FIELD_NUMBER = 6;
+    public static final int ASSIST_AVATAR_FIELD_NUMBER = 15;
     private int assistAvatar_;
     /**
-     * <code>uint32 assist_avatar = 6;</code>
+     * <code>uint32 assist_avatar = 15;</code>
      * @return The assistAvatar.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class PlayerCookReqOuterClass {
       return dDACKLBMIKL_;
     }
 
-    public static final int RECIPE_ID_FIELD_NUMBER = 8;
+    public static final int RECIPE_ID_FIELD_NUMBER = 4;
     private int recipeId_;
     /**
-     * <code>uint32 recipe_id = 8;</code>
+     * <code>uint32 recipe_id = 4;</code>
      * @return The recipeId.
      */
     @java.lang.Override
@@ -241,11 +241,11 @@ public final class PlayerCookReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (assistAvatar_ != 0) {
-        output.writeUInt32(6, assistAvatar_);
-      }
       if (recipeId_ != 0) {
-        output.writeUInt32(8, recipeId_);
+        output.writeUInt32(4, recipeId_);
+      }
+      if (assistAvatar_ != 0) {
+        output.writeUInt32(15, assistAvatar_);
       }
       if (kLACBPCPCMJ_ != 0) {
         output.writeUInt32(50000, kLACBPCPCMJ_);
@@ -268,13 +268,13 @@ public final class PlayerCookReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (assistAvatar_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, assistAvatar_);
-      }
       if (recipeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, recipeId_);
+          .computeUInt32Size(4, recipeId_);
+      }
+      if (assistAvatar_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, assistAvatar_);
       }
       if (kLACBPCPCMJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -647,7 +647,7 @@ public final class PlayerCookReqOuterClass {
 
       private int assistAvatar_ ;
       /**
-       * <code>uint32 assist_avatar = 6;</code>
+       * <code>uint32 assist_avatar = 15;</code>
        * @return The assistAvatar.
        */
       @java.lang.Override
@@ -655,7 +655,7 @@ public final class PlayerCookReqOuterClass {
         return assistAvatar_;
       }
       /**
-       * <code>uint32 assist_avatar = 6;</code>
+       * <code>uint32 assist_avatar = 15;</code>
        * @param value The assistAvatar to set.
        * @return This builder for chaining.
        */
@@ -666,7 +666,7 @@ public final class PlayerCookReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 assist_avatar = 6;</code>
+       * <code>uint32 assist_avatar = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearAssistAvatar() {
@@ -709,7 +709,7 @@ public final class PlayerCookReqOuterClass {
 
       private int recipeId_ ;
       /**
-       * <code>uint32 recipe_id = 8;</code>
+       * <code>uint32 recipe_id = 4;</code>
        * @return The recipeId.
        */
       @java.lang.Override
@@ -717,7 +717,7 @@ public final class PlayerCookReqOuterClass {
         return recipeId_;
       }
       /**
-       * <code>uint32 recipe_id = 8;</code>
+       * <code>uint32 recipe_id = 4;</code>
        * @param value The recipeId to set.
        * @return This builder for chaining.
        */
@@ -728,7 +728,7 @@ public final class PlayerCookReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 recipe_id = 8;</code>
+       * <code>uint32 recipe_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRecipeId() {
@@ -868,8 +868,8 @@ public final class PlayerCookReqOuterClass {
     java.lang.String[] descriptorData = {
       "\n\023PlayerCookReq.proto\"\225\001\n\rPlayerCookReq\022" +
       "\025\n\013KLACBPCPCMJ\030\320\206\003 \001(\r\022\025\n\rassist_avatar\030" +
-      "\006 \001(\r\022\025\n\013DDACKLBMIKL\030\322\206\003 \001(\r\022\021\n\trecipe_i" +
-      "d\030\010 \001(\r\022\025\n\013OLLOPKLIIAC\030\323\206\003 \001(\r\022\025\n\013JJPABE" +
+      "\017 \001(\r\022\025\n\013DDACKLBMIKL\030\322\206\003 \001(\r\022\021\n\trecipe_i" +
+      "d\030\004 \001(\r\022\025\n\013OLLOPKLIIAC\030\323\206\003 \001(\r\022\025\n\013JJPABE" +
       "HGMCH\030\324\206\003 \001(\rB4\n\031emu.grasscutter.net.pro" +
       "toB\027PlayerCookReqOuterClassb\006proto3"
     };

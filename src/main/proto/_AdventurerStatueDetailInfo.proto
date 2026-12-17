@@ -13,5 +13,5 @@ message _AdventurerStatueDetailInfo {
 	uint32 MLJLLMKIAEK = 20003;
 	repeated ItemParam LHPCAMJGPPN = 20001;
 	uint32 DLKAPMLCIGN = 20002;
-	repeated uint32 open_stage_list = 5;
+	repeated uint32 open_stage_list = 14;
 }

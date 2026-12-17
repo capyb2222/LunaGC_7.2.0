@@ -19,7 +19,7 @@ public final class DelTeamEntityNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 15;</code>
+     * <code>uint32 scene_id = 9;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -88,6 +88,11 @@ public final class DelTeamEntityNotifyOuterClass {
             case 0:
               done = true;
               break;
+            case 72: {
+
+              sceneId_ = input.readUInt32();
+              break;
+            }
             case 88: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 delEntityIdList_ = newIntList();
@@ -107,11 +112,6 @@ public final class DelTeamEntityNotifyOuterClass {
                 delEntityIdList_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
-              break;
-            }
-            case 120: {
-
-              sceneId_ = input.readUInt32();
               break;
             }
             default: {
@@ -149,10 +149,10 @@ public final class DelTeamEntityNotifyOuterClass {
               emu.grasscutter.net.proto.DelTeamEntityNotifyOuterClass.DelTeamEntityNotify.class, emu.grasscutter.net.proto.DelTeamEntityNotifyOuterClass.DelTeamEntityNotify.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 15;
+    public static final int SCENE_ID_FIELD_NUMBER = 9;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 15;</code>
+     * <code>uint32 scene_id = 9;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -203,15 +203,15 @@ public final class DelTeamEntityNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (sceneId_ != 0) {
+        output.writeUInt32(9, sceneId_);
+      }
       if (getDelEntityIdListList().size() > 0) {
         output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(delEntityIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < delEntityIdList_.size(); i++) {
         output.writeUInt32NoTag(delEntityIdList_.getInt(i));
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(15, sceneId_);
       }
       unknownFields.writeTo(output);
     }
@@ -222,6 +222,10 @@ public final class DelTeamEntityNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, sceneId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < delEntityIdList_.size(); i++) {
@@ -235,10 +239,6 @@ public final class DelTeamEntityNotifyOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         delEntityIdListMemoizedSerializedSize = dataSize;
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, sceneId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -539,7 +539,7 @@ public final class DelTeamEntityNotifyOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 15;</code>
+       * <code>uint32 scene_id = 9;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class DelTeamEntityNotifyOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 15;</code>
+       * <code>uint32 scene_id = 9;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class DelTeamEntityNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 15;</code>
+       * <code>uint32 scene_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -714,7 +714,7 @@ public final class DelTeamEntityNotifyOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\031DelTeamEntityNotify.proto\"C\n\023DelTeamEn" +
-      "tityNotify\022\020\n\010scene_id\030\017 \001(\r\022\032\n\022del_enti" +
+      "tityNotify\022\020\n\010scene_id\030\t \001(\r\022\032\n\022del_enti" +
       "ty_id_list\030\013 \003(\rB:\n\031emu.grasscutter.net." +
       "protoB\035DelTeamEntityNotifyOuterClassb\006pr" +
       "oto3"

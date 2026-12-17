@@ -4,7 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "CrystalLinkDungeonSettleInfoOuterClass";
 
 message CrystalLinkDungeonSettleInfo {
-	bool pdkdbgnjpdl = 8;
+	bool pdkdbgnjpdl = 7;
 	uint32 difficulty_id = 2;
 	uint32 kill_elite_monster_num = 6;
 	uint32 kill_normal_mosnter_num = 5;

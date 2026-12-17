@@ -19,7 +19,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 camp_id = 14;</code>
+     * <code>uint32 camp_id = 4;</code>
      * @return The campId.
      */
     int getCampId();
@@ -31,43 +31,43 @@ public final class EvtCreateGadgetNotifyOuterClass {
     boolean getLMLMALLLGBB();
 
     /**
-     * <code>.Vector init_euler_angles = 10;</code>
+     * <code>.Vector init_euler_angles = 15;</code>
      * @return Whether the initEulerAngles field is set.
      */
     boolean hasInitEulerAngles();
     /**
-     * <code>.Vector init_euler_angles = 10;</code>
+     * <code>.Vector init_euler_angles = 15;</code>
      * @return The initEulerAngles.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles();
     /**
-     * <code>.Vector init_euler_angles = 10;</code>
+     * <code>.Vector init_euler_angles = 15;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder();
 
     /**
-     * <code>.Vector init_pos = 12;</code>
+     * <code>.Vector init_pos = 9;</code>
      * @return Whether the initPos field is set.
      */
     boolean hasInitPos();
     /**
-     * <code>.Vector init_pos = 12;</code>
+     * <code>.Vector init_pos = 9;</code>
      * @return The initPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos();
     /**
-     * <code>.Vector init_pos = 12;</code>
+     * <code>.Vector init_pos = 9;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder();
 
     /**
-     * <code>uint32 config_id = 9;</code>
+     * <code>uint32 config_id = 12;</code>
      * @return The configId.
      */
     int getConfigId();
 
     /**
-     * <code>uint64 guid = 15;</code>
+     * <code>uint64 guid = 1;</code>
      * @return The guid.
      */
     long getGuid();
@@ -85,24 +85,24 @@ public final class EvtCreateGadgetNotifyOuterClass {
     int getOwnerEntityId();
 
     /**
-     * <code>uint32 room_id = 1;</code>
+     * <code>uint32 room_id = 10;</code>
      * @return The roomId.
      */
     int getRoomId();
 
     /**
-     * <code>.ForwardType forward_type = 4;</code>
+     * <code>.ForwardType forward_type = 5;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 4;</code>
+     * <code>.ForwardType forward_type = 5;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
 
     /**
-     * <code>uint32 entity_id = 7;</code>
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -114,7 +114,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
     boolean getPBLACGNNCDF();
 
     /**
-     * <code>uint32 camp_type = 5;</code>
+     * <code>uint32 camp_type = 6;</code>
      * @return The campType.
      */
     int getCampType();
@@ -126,7 +126,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
     int getAAMABJDMIFN();
 
     /**
-     * <code>uint32 prop_owner_entity_id = 3;</code>
+     * <code>uint32 prop_owner_entity_id = 7;</code>
      * @return The propOwnerEntityId.
      */
     int getPropOwnerEntityId();
@@ -138,7 +138,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
     int getKMDOFBPMGAI();
 
     /**
-     * <code>int32 local_id = 1480;</code>
+     * <code>int32 local_id = 217;</code>
      * @return The localId.
      */
     int getLocalId();
@@ -150,23 +150,23 @@ public final class EvtCreateGadgetNotifyOuterClass {
     boolean getNHNFGNMNDDE();
 
     /**
-     * <code>bool is_peer_id_from_player = 914;</code>
+     * <code>bool is_peer_id_from_player = 1721;</code>
      * @return The isPeerIdFromPlayer.
      */
     boolean getIsPeerIdFromPlayer();
 
     /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
      * @return A list containing the targetLockPointIndexList.
      */
     java.util.List<java.lang.Integer> getTargetLockPointIndexListList();
     /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
      * @return The count of targetLockPointIndexList.
      */
     int getTargetLockPointIndexListCount();
     /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
      * @param index The index of the element to return.
      * @return The targetLockPointIndexList at the given index.
      */
@@ -188,28 +188,28 @@ public final class EvtCreateGadgetNotifyOuterClass {
     emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder getBHJNCGINIJBOrBuilder();
 
     /**
-     * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+     * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
      * @return The enum numeric value on the wire for lifeByOwnerType.
      */
     int getLifeByOwnerTypeValue();
     /**
-     * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+     * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
      * @return The lifeByOwnerType.
      */
     emu.grasscutter.net.proto.LifeByOwnerTypeOuterClass.LifeByOwnerType getLifeByOwnerType();
 
     /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
      * @return A list containing the targetEntityIdList.
      */
     java.util.List<java.lang.Integer> getTargetEntityIdListList();
     /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
      * @return The count of targetEntityIdList.
      */
     int getTargetEntityIdListCount();
     /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
      * @param index The index of the element to return.
      * @return The targetEntityIdList at the given index.
      */
@@ -222,28 +222,28 @@ public final class EvtCreateGadgetNotifyOuterClass {
     int getLDAODDFLPGB();
 
     /**
-     * <code>uint32 born_slot_index = 762;</code>
+     * <code>uint32 born_slot_index = 1722;</code>
      * @return The bornSlotIndex.
      */
     int getBornSlotIndex();
 
     /**
-     * <code>.AbilityString ability_name = 1496;</code>
+     * <code>.AbilityString ability_name = 639;</code>
      * @return Whether the abilityName field is set.
      */
     boolean hasAbilityName();
     /**
-     * <code>.AbilityString ability_name = 1496;</code>
+     * <code>.AbilityString ability_name = 639;</code>
      * @return The abilityName.
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName();
     /**
-     * <code>.AbilityString ability_name = 1496;</code>
+     * <code>.AbilityString ability_name = 639;</code>
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder();
 
     /**
-     * <code>uint32 init_pose_id = 1255;</code>
+     * <code>uint32 init_pose_id = 747;</code>
      * @return The initPoseId.
      */
     int getInitPoseId();
@@ -300,7 +300,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
               break;
             case 8: {
 
-              roomId_ = input.readUInt32();
+              guid_ = input.readUInt64();
               break;
             }
             case 16: {
@@ -308,46 +308,28 @@ public final class EvtCreateGadgetNotifyOuterClass {
               ownerEntityId_ = input.readUInt32();
               break;
             }
-            case 24: {
+            case 32: {
 
-              propOwnerEntityId_ = input.readUInt32();
+              campId_ = input.readUInt32();
               break;
             }
-            case 32: {
+            case 40: {
               int rawValue = input.readEnum();
 
               forwardType_ = rawValue;
               break;
             }
-            case 40: {
+            case 48: {
 
               campType_ = input.readUInt32();
               break;
             }
             case 56: {
 
-              entityId_ = input.readUInt32();
+              propOwnerEntityId_ = input.readUInt32();
               break;
             }
-            case 72: {
-
-              configId_ = input.readUInt32();
-              break;
-            }
-            case 82: {
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
-              if (initEulerAngles_ != null) {
-                subBuilder = initEulerAngles_.toBuilder();
-              }
-              initEulerAngles_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(initEulerAngles_);
-                initEulerAngles_ = subBuilder.buildPartial();
-              }
-
-              break;
-            }
-            case 98: {
+            case 74: {
               emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
               if (initPos_ != null) {
                 subBuilder = initPos_.toBuilder();
@@ -360,54 +342,69 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
               break;
             }
+            case 80: {
+
+              roomId_ = input.readUInt32();
+              break;
+            }
+            case 88: {
+
+              entityId_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              configId_ = input.readUInt32();
+              break;
+            }
             case 104: {
 
               targetEntityId_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 122: {
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
+              if (initEulerAngles_ != null) {
+                subBuilder = initEulerAngles_.toBuilder();
+              }
+              initEulerAngles_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(initEulerAngles_);
+                initEulerAngles_ = subBuilder.buildPartial();
+              }
 
-              campId_ = input.readUInt32();
               break;
             }
-            case 120: {
+            case 1736: {
 
-              guid_ = input.readUInt64();
+              localId_ = input.readInt32();
               break;
             }
-            case 1008: {
+            case 4088: {
               int rawValue = input.readEnum();
 
               LifeByOwnerType_ = rawValue;
               break;
             }
-            case 6096: {
+            case 5114: {
+              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder subBuilder = null;
+              if (abilityName_ != null) {
+                subBuilder = abilityName_.toBuilder();
+              }
+              abilityName_ = input.readMessage(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(abilityName_);
+                abilityName_ = subBuilder.buildPartial();
+              }
 
-              bornSlotIndex_ = input.readUInt32();
               break;
             }
-            case 6104: {
-              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
-                targetLockPointIndexList_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              targetLockPointIndexList_.addInt(input.readUInt32());
+            case 5976: {
+
+              initPoseId_ = input.readUInt32();
               break;
             }
-            case 6106: {
-              int length = input.readRawVarint32();
-              int limit = input.pushLimit(length);
-              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
-                targetLockPointIndexList_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              while (input.getBytesUntilLimit() > 0) {
-                targetLockPointIndexList_.addInt(input.readUInt32());
-              }
-              input.popLimit(limit);
-              break;
-            }
-            case 6144: {
+            case 11504: {
               if (!((mutable_bitField0_ & 0x00000002) != 0)) {
                 targetEntityIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000002;
@@ -415,7 +412,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
               targetEntityIdList_.addInt(input.readUInt32());
               break;
             }
-            case 6146: {
+            case 11506: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000002) != 0) && input.getBytesUntilLimit() > 0) {
@@ -428,32 +425,35 @@ public final class EvtCreateGadgetNotifyOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 7312: {
+            case 13768: {
 
               isPeerIdFromPlayer_ = input.readBool();
               break;
             }
-            case 10040: {
+            case 13776: {
 
-              initPoseId_ = input.readUInt32();
+              bornSlotIndex_ = input.readUInt32();
               break;
             }
-            case 11840: {
-
-              localId_ = input.readInt32();
+            case 15288: {
+              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
+                targetLockPointIndexList_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              targetLockPointIndexList_.addInt(input.readUInt32());
               break;
             }
-            case 11970: {
-              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder subBuilder = null;
-              if (abilityName_ != null) {
-                subBuilder = abilityName_.toBuilder();
+            case 15290: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
+                targetLockPointIndexList_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
               }
-              abilityName_ = input.readMessage(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(abilityName_);
-                abilityName_ = subBuilder.buildPartial();
+              while (input.getBytesUntilLimit() > 0) {
+                targetLockPointIndexList_.addInt(input.readUInt32());
               }
-
+              input.popLimit(limit);
               break;
             }
             case 15560: {
@@ -514,11 +514,11 @@ public final class EvtCreateGadgetNotifyOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000001) != 0)) {
-          targetLockPointIndexList_.makeImmutable(); // C
-        }
         if (((mutable_bitField0_ & 0x00000002) != 0)) {
           targetEntityIdList_.makeImmutable(); // C
+        }
+        if (((mutable_bitField0_ & 0x00000001) != 0)) {
+          targetLockPointIndexList_.makeImmutable(); // C
         }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
@@ -537,10 +537,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
               emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify.class, emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify.Builder.class);
     }
 
-    public static final int CAMP_ID_FIELD_NUMBER = 14;
+    public static final int CAMP_ID_FIELD_NUMBER = 4;
     private int campId_;
     /**
-     * <code>uint32 camp_id = 14;</code>
+     * <code>uint32 camp_id = 4;</code>
      * @return The campId.
      */
     @java.lang.Override
@@ -559,10 +559,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return lMLMALLLGBB_;
     }
 
-    public static final int INIT_EULER_ANGLES_FIELD_NUMBER = 10;
+    public static final int INIT_EULER_ANGLES_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector initEulerAngles_;
     /**
-     * <code>.Vector init_euler_angles = 10;</code>
+     * <code>.Vector init_euler_angles = 15;</code>
      * @return Whether the initEulerAngles field is set.
      */
     @java.lang.Override
@@ -570,7 +570,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return initEulerAngles_ != null;
     }
     /**
-     * <code>.Vector init_euler_angles = 10;</code>
+     * <code>.Vector init_euler_angles = 15;</code>
      * @return The initEulerAngles.
      */
     @java.lang.Override
@@ -578,17 +578,17 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return initEulerAngles_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
     }
     /**
-     * <code>.Vector init_euler_angles = 10;</code>
+     * <code>.Vector init_euler_angles = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder() {
       return getInitEulerAngles();
     }
 
-    public static final int INIT_POS_FIELD_NUMBER = 12;
+    public static final int INIT_POS_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector initPos_;
     /**
-     * <code>.Vector init_pos = 12;</code>
+     * <code>.Vector init_pos = 9;</code>
      * @return Whether the initPos field is set.
      */
     @java.lang.Override
@@ -596,7 +596,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return initPos_ != null;
     }
     /**
-     * <code>.Vector init_pos = 12;</code>
+     * <code>.Vector init_pos = 9;</code>
      * @return The initPos.
      */
     @java.lang.Override
@@ -604,17 +604,17 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
     }
     /**
-     * <code>.Vector init_pos = 12;</code>
+     * <code>.Vector init_pos = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder() {
       return getInitPos();
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 9;
+    public static final int CONFIG_ID_FIELD_NUMBER = 12;
     private int configId_;
     /**
-     * <code>uint32 config_id = 9;</code>
+     * <code>uint32 config_id = 12;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -622,10 +622,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return configId_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 15;
+    public static final int GUID_FIELD_NUMBER = 1;
     private long guid_;
     /**
-     * <code>uint64 guid = 15;</code>
+     * <code>uint64 guid = 1;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -655,10 +655,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return ownerEntityId_;
     }
 
-    public static final int ROOM_ID_FIELD_NUMBER = 1;
+    public static final int ROOM_ID_FIELD_NUMBER = 10;
     private int roomId_;
     /**
-     * <code>uint32 room_id = 1;</code>
+     * <code>uint32 room_id = 10;</code>
      * @return The roomId.
      */
     @java.lang.Override
@@ -666,17 +666,17 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return roomId_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 4;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 5;
     private int forwardType_;
     /**
-     * <code>.ForwardType forward_type = 4;</code>
+     * <code>.ForwardType forward_type = 5;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     @java.lang.Override public int getForwardTypeValue() {
       return forwardType_;
     }
     /**
-     * <code>.ForwardType forward_type = 4;</code>
+     * <code>.ForwardType forward_type = 5;</code>
      * @return The forwardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
@@ -685,10 +685,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 7;
+    public static final int ENTITY_ID_FIELD_NUMBER = 11;
     private int entityId_;
     /**
-     * <code>uint32 entity_id = 7;</code>
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -707,10 +707,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return pBLACGNNCDF_;
     }
 
-    public static final int CAMP_TYPE_FIELD_NUMBER = 5;
+    public static final int CAMP_TYPE_FIELD_NUMBER = 6;
     private int campType_;
     /**
-     * <code>uint32 camp_type = 5;</code>
+     * <code>uint32 camp_type = 6;</code>
      * @return The campType.
      */
     @java.lang.Override
@@ -729,10 +729,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return aAMABJDMIFN_;
     }
 
-    public static final int PROP_OWNER_ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int PROP_OWNER_ENTITY_ID_FIELD_NUMBER = 7;
     private int propOwnerEntityId_;
     /**
-     * <code>uint32 prop_owner_entity_id = 3;</code>
+     * <code>uint32 prop_owner_entity_id = 7;</code>
      * @return The propOwnerEntityId.
      */
     @java.lang.Override
@@ -751,10 +751,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return kMDOFBPMGAI_;
     }
 
-    public static final int LOCAL_ID_FIELD_NUMBER = 1480;
+    public static final int LOCAL_ID_FIELD_NUMBER = 217;
     private int localId_;
     /**
-     * <code>int32 local_id = 1480;</code>
+     * <code>int32 local_id = 217;</code>
      * @return The localId.
      */
     @java.lang.Override
@@ -773,10 +773,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return nHNFGNMNDDE_;
     }
 
-    public static final int IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER = 914;
+    public static final int IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER = 1721;
     private boolean isPeerIdFromPlayer_;
     /**
-     * <code>bool is_peer_id_from_player = 914;</code>
+     * <code>bool is_peer_id_from_player = 1721;</code>
      * @return The isPeerIdFromPlayer.
      */
     @java.lang.Override
@@ -784,10 +784,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return isPeerIdFromPlayer_;
     }
 
-    public static final int TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER = 763;
+    public static final int TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER = 1911;
     private com.google.protobuf.Internal.IntList targetLockPointIndexList_;
     /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
      * @return A list containing the targetLockPointIndexList.
      */
     @java.lang.Override
@@ -796,14 +796,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return targetLockPointIndexList_;
     }
     /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
      * @return The count of targetLockPointIndexList.
      */
     public int getTargetLockPointIndexListCount() {
       return targetLockPointIndexList_.size();
     }
     /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
      * @param index The index of the element to return.
      * @return The targetLockPointIndexList at the given index.
      */
@@ -838,17 +838,17 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return getBHJNCGINIJB();
     }
 
-    public static final int _LIFE_BY_OWNER_TYPE_FIELD_NUMBER = 126;
+    public static final int _LIFE_BY_OWNER_TYPE_FIELD_NUMBER = 511;
     private int LifeByOwnerType_;
     /**
-     * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+     * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
      * @return The enum numeric value on the wire for lifeByOwnerType.
      */
     @java.lang.Override public int getLifeByOwnerTypeValue() {
       return LifeByOwnerType_;
     }
     /**
-     * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+     * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
      * @return The lifeByOwnerType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.LifeByOwnerTypeOuterClass.LifeByOwnerType getLifeByOwnerType() {
@@ -857,10 +857,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.LifeByOwnerTypeOuterClass.LifeByOwnerType.UNRECOGNIZED : result;
     }
 
-    public static final int TARGET_ENTITY_ID_LIST_FIELD_NUMBER = 768;
+    public static final int TARGET_ENTITY_ID_LIST_FIELD_NUMBER = 1438;
     private com.google.protobuf.Internal.IntList targetEntityIdList_;
     /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
      * @return A list containing the targetEntityIdList.
      */
     @java.lang.Override
@@ -869,14 +869,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return targetEntityIdList_;
     }
     /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
      * @return The count of targetEntityIdList.
      */
     public int getTargetEntityIdListCount() {
       return targetEntityIdList_.size();
     }
     /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
      * @param index The index of the element to return.
      * @return The targetEntityIdList at the given index.
      */
@@ -896,10 +896,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return lDAODDFLPGB_;
     }
 
-    public static final int BORN_SLOT_INDEX_FIELD_NUMBER = 762;
+    public static final int BORN_SLOT_INDEX_FIELD_NUMBER = 1722;
     private int bornSlotIndex_;
     /**
-     * <code>uint32 born_slot_index = 762;</code>
+     * <code>uint32 born_slot_index = 1722;</code>
      * @return The bornSlotIndex.
      */
     @java.lang.Override
@@ -907,10 +907,10 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return bornSlotIndex_;
     }
 
-    public static final int ABILITY_NAME_FIELD_NUMBER = 1496;
+    public static final int ABILITY_NAME_FIELD_NUMBER = 639;
     private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityName_;
     /**
-     * <code>.AbilityString ability_name = 1496;</code>
+     * <code>.AbilityString ability_name = 639;</code>
      * @return Whether the abilityName field is set.
      */
     @java.lang.Override
@@ -918,7 +918,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return abilityName_ != null;
     }
     /**
-     * <code>.AbilityString ability_name = 1496;</code>
+     * <code>.AbilityString ability_name = 639;</code>
      * @return The abilityName.
      */
     @java.lang.Override
@@ -926,17 +926,17 @@ public final class EvtCreateGadgetNotifyOuterClass {
       return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
     }
     /**
-     * <code>.AbilityString ability_name = 1496;</code>
+     * <code>.AbilityString ability_name = 639;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder() {
       return getAbilityName();
     }
 
-    public static final int INIT_POSE_ID_FIELD_NUMBER = 1255;
+    public static final int INIT_POSE_ID_FIELD_NUMBER = 747;
     private int initPoseId_;
     /**
-     * <code>uint32 init_pose_id = 1255;</code>
+     * <code>uint32 init_pose_id = 747;</code>
      * @return The initPoseId.
      */
     @java.lang.Override
@@ -959,73 +959,73 @@ public final class EvtCreateGadgetNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (roomId_ != 0) {
-        output.writeUInt32(1, roomId_);
+      if (guid_ != 0L) {
+        output.writeUInt64(1, guid_);
       }
       if (ownerEntityId_ != 0) {
         output.writeUInt32(2, ownerEntityId_);
       }
-      if (propOwnerEntityId_ != 0) {
-        output.writeUInt32(3, propOwnerEntityId_);
+      if (campId_ != 0) {
+        output.writeUInt32(4, campId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(4, forwardType_);
+        output.writeEnum(5, forwardType_);
       }
       if (campType_ != 0) {
-        output.writeUInt32(5, campType_);
+        output.writeUInt32(6, campType_);
       }
-      if (entityId_ != 0) {
-        output.writeUInt32(7, entityId_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(9, configId_);
-      }
-      if (initEulerAngles_ != null) {
-        output.writeMessage(10, getInitEulerAngles());
+      if (propOwnerEntityId_ != 0) {
+        output.writeUInt32(7, propOwnerEntityId_);
       }
       if (initPos_ != null) {
-        output.writeMessage(12, getInitPos());
+        output.writeMessage(9, getInitPos());
+      }
+      if (roomId_ != 0) {
+        output.writeUInt32(10, roomId_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(11, entityId_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(12, configId_);
       }
       if (targetEntityId_ != 0) {
         output.writeUInt32(13, targetEntityId_);
       }
-      if (campId_ != 0) {
-        output.writeUInt32(14, campId_);
+      if (initEulerAngles_ != null) {
+        output.writeMessage(15, getInitEulerAngles());
       }
-      if (guid_ != 0L) {
-        output.writeUInt64(15, guid_);
+      if (localId_ != 0) {
+        output.writeInt32(217, localId_);
       }
       if (LifeByOwnerType_ != emu.grasscutter.net.proto.LifeByOwnerTypeOuterClass.LifeByOwnerType.LifeByOwnerType_LIFE_BY_OWNER_NONE.getNumber()) {
-        output.writeEnum(126, LifeByOwnerType_);
+        output.writeEnum(511, LifeByOwnerType_);
       }
-      if (bornSlotIndex_ != 0) {
-        output.writeUInt32(762, bornSlotIndex_);
+      if (abilityName_ != null) {
+        output.writeMessage(639, getAbilityName());
       }
-      if (getTargetLockPointIndexListList().size() > 0) {
-        output.writeUInt32NoTag(6106);
-        output.writeUInt32NoTag(targetLockPointIndexListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
-        output.writeUInt32NoTag(targetLockPointIndexList_.getInt(i));
+      if (initPoseId_ != 0) {
+        output.writeUInt32(747, initPoseId_);
       }
       if (getTargetEntityIdListList().size() > 0) {
-        output.writeUInt32NoTag(6146);
+        output.writeUInt32NoTag(11506);
         output.writeUInt32NoTag(targetEntityIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < targetEntityIdList_.size(); i++) {
         output.writeUInt32NoTag(targetEntityIdList_.getInt(i));
       }
       if (isPeerIdFromPlayer_ != false) {
-        output.writeBool(914, isPeerIdFromPlayer_);
+        output.writeBool(1721, isPeerIdFromPlayer_);
       }
-      if (initPoseId_ != 0) {
-        output.writeUInt32(1255, initPoseId_);
+      if (bornSlotIndex_ != 0) {
+        output.writeUInt32(1722, bornSlotIndex_);
       }
-      if (localId_ != 0) {
-        output.writeInt32(1480, localId_);
+      if (getTargetLockPointIndexListList().size() > 0) {
+        output.writeUInt32NoTag(15290);
+        output.writeUInt32NoTag(targetLockPointIndexListMemoizedSerializedSize);
       }
-      if (abilityName_ != null) {
-        output.writeMessage(1496, getAbilityName());
+      for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
+        output.writeUInt32NoTag(targetLockPointIndexList_.getInt(i));
       }
       if (lDAODDFLPGB_ != 0) {
         output.writeUInt32(1945, lDAODDFLPGB_);
@@ -1057,75 +1057,69 @@ public final class EvtCreateGadgetNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (roomId_ != 0) {
+      if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, roomId_);
+          .computeUInt64Size(1, guid_);
       }
       if (ownerEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, ownerEntityId_);
       }
-      if (propOwnerEntityId_ != 0) {
+      if (campId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, propOwnerEntityId_);
+          .computeUInt32Size(4, campId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(4, forwardType_);
+          .computeEnumSize(5, forwardType_);
       }
       if (campType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, campType_);
+          .computeUInt32Size(6, campType_);
       }
-      if (entityId_ != 0) {
+      if (propOwnerEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, entityId_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, configId_);
-      }
-      if (initEulerAngles_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getInitEulerAngles());
+          .computeUInt32Size(7, propOwnerEntityId_);
       }
       if (initPos_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getInitPos());
+          .computeMessageSize(9, getInitPos());
+      }
+      if (roomId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, roomId_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, entityId_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, configId_);
       }
       if (targetEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, targetEntityId_);
       }
-      if (campId_ != 0) {
+      if (initEulerAngles_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, campId_);
+          .computeMessageSize(15, getInitEulerAngles());
       }
-      if (guid_ != 0L) {
+      if (localId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, guid_);
+          .computeInt32Size(217, localId_);
       }
       if (LifeByOwnerType_ != emu.grasscutter.net.proto.LifeByOwnerTypeOuterClass.LifeByOwnerType.LifeByOwnerType_LIFE_BY_OWNER_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(126, LifeByOwnerType_);
+          .computeEnumSize(511, LifeByOwnerType_);
       }
-      if (bornSlotIndex_ != 0) {
+      if (abilityName_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(762, bornSlotIndex_);
+          .computeMessageSize(639, getAbilityName());
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(targetLockPointIndexList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getTargetLockPointIndexListList().isEmpty()) {
-          size += 2;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        targetLockPointIndexListMemoizedSerializedSize = dataSize;
+      if (initPoseId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(747, initPoseId_);
       }
       {
         int dataSize = 0;
@@ -1143,19 +1137,25 @@ public final class EvtCreateGadgetNotifyOuterClass {
       }
       if (isPeerIdFromPlayer_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(914, isPeerIdFromPlayer_);
+          .computeBoolSize(1721, isPeerIdFromPlayer_);
       }
-      if (initPoseId_ != 0) {
+      if (bornSlotIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1255, initPoseId_);
+          .computeUInt32Size(1722, bornSlotIndex_);
       }
-      if (localId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1480, localId_);
-      }
-      if (abilityName_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1496, getAbilityName());
+      {
+        int dataSize = 0;
+        for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(targetLockPointIndexList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getTargetLockPointIndexListList().isEmpty()) {
+          size += 2;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        targetLockPointIndexListMemoizedSerializedSize = dataSize;
       }
       if (lDAODDFLPGB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1802,7 +1802,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int campId_ ;
       /**
-       * <code>uint32 camp_id = 14;</code>
+       * <code>uint32 camp_id = 4;</code>
        * @return The campId.
        */
       @java.lang.Override
@@ -1810,7 +1810,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return campId_;
       }
       /**
-       * <code>uint32 camp_id = 14;</code>
+       * <code>uint32 camp_id = 4;</code>
        * @param value The campId to set.
        * @return This builder for chaining.
        */
@@ -1821,7 +1821,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 camp_id = 14;</code>
+       * <code>uint32 camp_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCampId() {
@@ -1866,14 +1866,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> initEulerAnglesBuilder_;
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        * @return Whether the initEulerAngles field is set.
        */
       public boolean hasInitEulerAngles() {
         return initEulerAnglesBuilder_ != null || initEulerAngles_ != null;
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        * @return The initEulerAngles.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles() {
@@ -1884,7 +1884,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        */
       public Builder setInitEulerAngles(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (initEulerAnglesBuilder_ == null) {
@@ -1900,7 +1900,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        */
       public Builder setInitEulerAngles(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1914,7 +1914,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        */
       public Builder mergeInitEulerAngles(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (initEulerAnglesBuilder_ == null) {
@@ -1932,7 +1932,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        */
       public Builder clearInitEulerAngles() {
         if (initEulerAnglesBuilder_ == null) {
@@ -1946,7 +1946,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getInitEulerAnglesBuilder() {
         
@@ -1954,7 +1954,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return getInitEulerAnglesFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder() {
         if (initEulerAnglesBuilder_ != null) {
@@ -1965,7 +1965,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector init_euler_angles = 10;</code>
+       * <code>.Vector init_euler_angles = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1985,14 +1985,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> initPosBuilder_;
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        * @return Whether the initPos field is set.
        */
       public boolean hasInitPos() {
         return initPosBuilder_ != null || initPos_ != null;
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        * @return The initPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos() {
@@ -2003,7 +2003,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        */
       public Builder setInitPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (initPosBuilder_ == null) {
@@ -2019,7 +2019,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        */
       public Builder setInitPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -2033,7 +2033,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        */
       public Builder mergeInitPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (initPosBuilder_ == null) {
@@ -2051,7 +2051,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        */
       public Builder clearInitPos() {
         if (initPosBuilder_ == null) {
@@ -2065,7 +2065,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getInitPosBuilder() {
         
@@ -2073,7 +2073,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return getInitPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder() {
         if (initPosBuilder_ != null) {
@@ -2084,7 +2084,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         }
       }
       /**
-       * <code>.Vector init_pos = 12;</code>
+       * <code>.Vector init_pos = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -2102,7 +2102,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 9;</code>
+       * <code>uint32 config_id = 12;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -2110,7 +2110,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 9;</code>
+       * <code>uint32 config_id = 12;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -2121,7 +2121,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 config_id = 9;</code>
+       * <code>uint32 config_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -2133,7 +2133,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 15;</code>
+       * <code>uint64 guid = 1;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -2141,7 +2141,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return guid_;
       }
       /**
-       * <code>uint64 guid = 15;</code>
+       * <code>uint64 guid = 1;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -2152,7 +2152,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint64 guid = 15;</code>
+       * <code>uint64 guid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -2226,7 +2226,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int roomId_ ;
       /**
-       * <code>uint32 room_id = 1;</code>
+       * <code>uint32 room_id = 10;</code>
        * @return The roomId.
        */
       @java.lang.Override
@@ -2234,7 +2234,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return roomId_;
       }
       /**
-       * <code>uint32 room_id = 1;</code>
+       * <code>uint32 room_id = 10;</code>
        * @param value The roomId to set.
        * @return This builder for chaining.
        */
@@ -2245,7 +2245,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 room_id = 1;</code>
+       * <code>uint32 room_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearRoomId() {
@@ -2257,14 +2257,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int forwardType_ = 0;
       /**
-       * <code>.ForwardType forward_type = 4;</code>
+       * <code>.ForwardType forward_type = 5;</code>
        * @return The enum numeric value on the wire for forwardType.
        */
       @java.lang.Override public int getForwardTypeValue() {
         return forwardType_;
       }
       /**
-       * <code>.ForwardType forward_type = 4;</code>
+       * <code>.ForwardType forward_type = 5;</code>
        * @param value The enum numeric value on the wire for forwardType to set.
        * @return This builder for chaining.
        */
@@ -2275,7 +2275,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 4;</code>
+       * <code>.ForwardType forward_type = 5;</code>
        * @return The forwardType.
        */
       @java.lang.Override
@@ -2285,7 +2285,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForwardType forward_type = 4;</code>
+       * <code>.ForwardType forward_type = 5;</code>
        * @param value The forwardType to set.
        * @return This builder for chaining.
        */
@@ -2299,7 +2299,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 4;</code>
+       * <code>.ForwardType forward_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearForwardType() {
@@ -2311,7 +2311,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -2319,7 +2319,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -2330,7 +2330,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -2373,7 +2373,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int campType_ ;
       /**
-       * <code>uint32 camp_type = 5;</code>
+       * <code>uint32 camp_type = 6;</code>
        * @return The campType.
        */
       @java.lang.Override
@@ -2381,7 +2381,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return campType_;
       }
       /**
-       * <code>uint32 camp_type = 5;</code>
+       * <code>uint32 camp_type = 6;</code>
        * @param value The campType to set.
        * @return This builder for chaining.
        */
@@ -2392,7 +2392,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 camp_type = 5;</code>
+       * <code>uint32 camp_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCampType() {
@@ -2435,7 +2435,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int propOwnerEntityId_ ;
       /**
-       * <code>uint32 prop_owner_entity_id = 3;</code>
+       * <code>uint32 prop_owner_entity_id = 7;</code>
        * @return The propOwnerEntityId.
        */
       @java.lang.Override
@@ -2443,7 +2443,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return propOwnerEntityId_;
       }
       /**
-       * <code>uint32 prop_owner_entity_id = 3;</code>
+       * <code>uint32 prop_owner_entity_id = 7;</code>
        * @param value The propOwnerEntityId to set.
        * @return This builder for chaining.
        */
@@ -2454,7 +2454,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 prop_owner_entity_id = 3;</code>
+       * <code>uint32 prop_owner_entity_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPropOwnerEntityId() {
@@ -2497,7 +2497,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int localId_ ;
       /**
-       * <code>int32 local_id = 1480;</code>
+       * <code>int32 local_id = 217;</code>
        * @return The localId.
        */
       @java.lang.Override
@@ -2505,7 +2505,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return localId_;
       }
       /**
-       * <code>int32 local_id = 1480;</code>
+       * <code>int32 local_id = 217;</code>
        * @param value The localId to set.
        * @return This builder for chaining.
        */
@@ -2516,7 +2516,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>int32 local_id = 1480;</code>
+       * <code>int32 local_id = 217;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocalId() {
@@ -2559,7 +2559,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private boolean isPeerIdFromPlayer_ ;
       /**
-       * <code>bool is_peer_id_from_player = 914;</code>
+       * <code>bool is_peer_id_from_player = 1721;</code>
        * @return The isPeerIdFromPlayer.
        */
       @java.lang.Override
@@ -2567,7 +2567,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return isPeerIdFromPlayer_;
       }
       /**
-       * <code>bool is_peer_id_from_player = 914;</code>
+       * <code>bool is_peer_id_from_player = 1721;</code>
        * @param value The isPeerIdFromPlayer to set.
        * @return This builder for chaining.
        */
@@ -2578,7 +2578,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool is_peer_id_from_player = 914;</code>
+       * <code>bool is_peer_id_from_player = 1721;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPeerIdFromPlayer() {
@@ -2596,7 +2596,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
        * @return A list containing the targetLockPointIndexList.
        */
       public java.util.List<java.lang.Integer>
@@ -2605,14 +2605,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
                  java.util.Collections.unmodifiableList(targetLockPointIndexList_) : targetLockPointIndexList_;
       }
       /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
        * @return The count of targetLockPointIndexList.
        */
       public int getTargetLockPointIndexListCount() {
         return targetLockPointIndexList_.size();
       }
       /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
        * @param index The index of the element to return.
        * @return The targetLockPointIndexList at the given index.
        */
@@ -2620,7 +2620,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return targetLockPointIndexList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
        * @param index The index to set the value at.
        * @param value The targetLockPointIndexList to set.
        * @return This builder for chaining.
@@ -2633,7 +2633,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
        * @param value The targetLockPointIndexList to add.
        * @return This builder for chaining.
        */
@@ -2644,7 +2644,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
        * @param values The targetLockPointIndexList to add.
        * @return This builder for chaining.
        */
@@ -2657,7 +2657,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetLockPointIndexList() {
@@ -2788,14 +2788,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int LifeByOwnerType_ = 0;
       /**
-       * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+       * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
        * @return The enum numeric value on the wire for lifeByOwnerType.
        */
       @java.lang.Override public int getLifeByOwnerTypeValue() {
         return LifeByOwnerType_;
       }
       /**
-       * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+       * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
        * @param value The enum numeric value on the wire for lifeByOwnerType to set.
        * @return This builder for chaining.
        */
@@ -2806,7 +2806,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+       * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
        * @return The lifeByOwnerType.
        */
       @java.lang.Override
@@ -2816,7 +2816,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.LifeByOwnerTypeOuterClass.LifeByOwnerType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+       * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
        * @param value The lifeByOwnerType to set.
        * @return This builder for chaining.
        */
@@ -2830,7 +2830,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.LifeByOwnerType _life_by_owner_type = 126;</code>
+       * <code>.LifeByOwnerType _life_by_owner_type = 511;</code>
        * @return This builder for chaining.
        */
       public Builder clearLifeByOwnerType() {
@@ -2848,7 +2848,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
        * @return A list containing the targetEntityIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -2857,14 +2857,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
                  java.util.Collections.unmodifiableList(targetEntityIdList_) : targetEntityIdList_;
       }
       /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
        * @return The count of targetEntityIdList.
        */
       public int getTargetEntityIdListCount() {
         return targetEntityIdList_.size();
       }
       /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
        * @param index The index of the element to return.
        * @return The targetEntityIdList at the given index.
        */
@@ -2872,7 +2872,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return targetEntityIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
        * @param index The index to set the value at.
        * @param value The targetEntityIdList to set.
        * @return This builder for chaining.
@@ -2885,7 +2885,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
        * @param value The targetEntityIdList to add.
        * @return This builder for chaining.
        */
@@ -2896,7 +2896,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
        * @param values The targetEntityIdList to add.
        * @return This builder for chaining.
        */
@@ -2909,7 +2909,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetEntityIdList() {
@@ -2952,7 +2952,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int bornSlotIndex_ ;
       /**
-       * <code>uint32 born_slot_index = 762;</code>
+       * <code>uint32 born_slot_index = 1722;</code>
        * @return The bornSlotIndex.
        */
       @java.lang.Override
@@ -2960,7 +2960,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return bornSlotIndex_;
       }
       /**
-       * <code>uint32 born_slot_index = 762;</code>
+       * <code>uint32 born_slot_index = 1722;</code>
        * @param value The bornSlotIndex to set.
        * @return This builder for chaining.
        */
@@ -2971,7 +2971,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 born_slot_index = 762;</code>
+       * <code>uint32 born_slot_index = 1722;</code>
        * @return This builder for chaining.
        */
       public Builder clearBornSlotIndex() {
@@ -2985,14 +2985,14 @@ public final class EvtCreateGadgetNotifyOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> abilityNameBuilder_;
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        * @return Whether the abilityName field is set.
        */
       public boolean hasAbilityName() {
         return abilityNameBuilder_ != null || abilityName_ != null;
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        * @return The abilityName.
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName() {
@@ -3003,7 +3003,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         }
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        */
       public Builder setAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (abilityNameBuilder_ == null) {
@@ -3019,7 +3019,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        */
       public Builder setAbilityName(
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
@@ -3033,7 +3033,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        */
       public Builder mergeAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (abilityNameBuilder_ == null) {
@@ -3051,7 +3051,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        */
       public Builder clearAbilityName() {
         if (abilityNameBuilder_ == null) {
@@ -3065,7 +3065,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getAbilityNameBuilder() {
         
@@ -3073,7 +3073,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return getAbilityNameFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder() {
         if (abilityNameBuilder_ != null) {
@@ -3084,7 +3084,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         }
       }
       /**
-       * <code>.AbilityString ability_name = 1496;</code>
+       * <code>.AbilityString ability_name = 639;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
@@ -3102,7 +3102,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
 
       private int initPoseId_ ;
       /**
-       * <code>uint32 init_pose_id = 1255;</code>
+       * <code>uint32 init_pose_id = 747;</code>
        * @return The initPoseId.
        */
       @java.lang.Override
@@ -3110,7 +3110,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return initPoseId_;
       }
       /**
-       * <code>uint32 init_pose_id = 1255;</code>
+       * <code>uint32 init_pose_id = 747;</code>
        * @param value The initPoseId to set.
        * @return This builder for chaining.
        */
@@ -3121,7 +3121,7 @@ public final class EvtCreateGadgetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 init_pose_id = 1255;</code>
+       * <code>uint32 init_pose_id = 747;</code>
        * @return This builder for chaining.
        */
       public Builder clearInitPoseId() {
@@ -3200,27 +3200,27 @@ public final class EvtCreateGadgetNotifyOuterClass {
       "\n\033EvtCreateGadgetNotify.proto\032\023AbilitySt" +
       "ring.proto\032\021CEAFBJOBFJE.proto\032\021ForwardTy" +
       "pe.proto\032\025LifeByOwnerType.proto\032\014Vector." +
-      "proto\"\342\005\n\025EvtCreateGadgetNotify\022\017\n\007camp_" +
-      "id\030\016 \001(\r\022\025\n\013LMLMALLLGBB\030\245\234\001 \001(\010\022\"\n\021init_" +
-      "euler_angles\030\n \001(\0132\007.Vector\022\031\n\010init_pos\030" +
-      "\014 \001(\0132\007.Vector\022\021\n\tconfig_id\030\t \001(\r\022\014\n\004gui" +
-      "d\030\017 \001(\004\022\030\n\020target_entity_id\030\r \001(\r\022\027\n\017own" +
-      "er_entity_id\030\002 \001(\r\022\017\n\007room_id\030\001 \001(\r\022\"\n\014f" +
-      "orward_type\030\004 \001(\0162\014.ForwardType\022\021\n\tentit" +
-      "y_id\030\007 \001(\r\022\025\n\013PBLACGNNCDF\030\246\234\001 \001(\010\022\021\n\tcam" +
-      "p_type\030\005 \001(\r\022\025\n\013AAMABJDMIFN\030\242\234\001 \001(\r\022\034\n\024p" +
-      "rop_owner_entity_id\030\003 \001(\r\022\024\n\013KMDOFBPMGAI" +
-      "\030\354\017 \001(\r\022\021\n\010local_id\030\310\013 \001(\005\022\025\n\013NHNFGNMNDD" +
-      "E\030\244\234\001 \001(\010\022\037\n\026is_peer_id_from_player\030\222\007 \001" +
-      "(\010\022%\n\034target_lock_point_index_list\030\373\005 \003(" +
-      "\r\022\"\n\013BHJNCGINIJB\030\326\017 \001(\0132\014.CEAFBJOBFJE\022-\n" +
-      "\023_life_by_owner_type\030~ \001(\0162\020.LifeByOwner" +
-      "Type\022\036\n\025target_entity_id_list\030\200\006 \003(\r\022\024\n\013" +
-      "LDAODDFLPGB\030\231\017 \001(\r\022\030\n\017born_slot_index\030\372\005" +
-      " \001(\r\022%\n\014ability_name\030\330\013 \001(\0132\016.AbilityStr" +
-      "ing\022\025\n\014init_pose_id\030\347\t \001(\rB<\n\031emu.grassc" +
-      "utter.net.protoB\037EvtCreateGadgetNotifyOu" +
-      "terClassb\006proto3"
+      "proto\"\343\005\n\025EvtCreateGadgetNotify\022\017\n\007camp_" +
+      "id\030\004 \001(\r\022\025\n\013LMLMALLLGBB\030\245\234\001 \001(\010\022\"\n\021init_" +
+      "euler_angles\030\017 \001(\0132\007.Vector\022\031\n\010init_pos\030" +
+      "\t \001(\0132\007.Vector\022\021\n\tconfig_id\030\014 \001(\r\022\014\n\004gui" +
+      "d\030\001 \001(\004\022\030\n\020target_entity_id\030\r \001(\r\022\027\n\017own" +
+      "er_entity_id\030\002 \001(\r\022\017\n\007room_id\030\n \001(\r\022\"\n\014f" +
+      "orward_type\030\005 \001(\0162\014.ForwardType\022\021\n\tentit" +
+      "y_id\030\013 \001(\r\022\025\n\013PBLACGNNCDF\030\246\234\001 \001(\010\022\021\n\tcam" +
+      "p_type\030\006 \001(\r\022\025\n\013AAMABJDMIFN\030\242\234\001 \001(\r\022\034\n\024p" +
+      "rop_owner_entity_id\030\007 \001(\r\022\024\n\013KMDOFBPMGAI" +
+      "\030\354\017 \001(\r\022\021\n\010local_id\030\331\001 \001(\005\022\025\n\013NHNFGNMNDD" +
+      "E\030\244\234\001 \001(\010\022\037\n\026is_peer_id_from_player\030\271\r \001" +
+      "(\010\022%\n\034target_lock_point_index_list\030\367\016 \003(" +
+      "\r\022\"\n\013BHJNCGINIJB\030\326\017 \001(\0132\014.CEAFBJOBFJE\022.\n" +
+      "\023_life_by_owner_type\030\377\003 \001(\0162\020.LifeByOwne" +
+      "rType\022\036\n\025target_entity_id_list\030\236\013 \003(\r\022\024\n" +
+      "\013LDAODDFLPGB\030\231\017 \001(\r\022\030\n\017born_slot_index\030\272" +
+      "\r \001(\r\022%\n\014ability_name\030\377\004 \001(\0132\016.AbilitySt" +
+      "ring\022\025\n\014init_pose_id\030\353\005 \001(\rB<\n\031emu.grass" +
+      "cutter.net.protoB\037EvtCreateGadgetNotifyO" +
+      "uterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -19,24 +19,24 @@ public final class SetWidgetSlotRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.WidgetSlotOp op = 15;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The enum numeric value on the wire for op.
      */
     int getOpValue();
     /**
-     * <code>.WidgetSlotOp op = 15;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The op.
      */
     emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp getOp();
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 material_id = 7;</code>
+     * <code>uint32 material_id = 3;</code>
      * @return The materialId.
      */
     int getMaterialId();
@@ -118,6 +118,11 @@ public final class SetWidgetSlotRspOuterClass {
             case 0:
               done = true;
               break;
+            case 24: {
+
+              materialId_ = input.readUInt32();
+              break;
+            }
             case 32: {
               int rawValue = input.readEnum();
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
@@ -141,17 +146,12 @@ public final class SetWidgetSlotRspOuterClass {
               input.popLimit(oldLimit);
               break;
             }
-            case 48: {
+            case 56: {
 
               retcode_ = input.readInt32();
               break;
             }
-            case 56: {
-
-              materialId_ = input.readUInt32();
-              break;
-            }
-            case 120: {
+            case 64: {
               int rawValue = input.readEnum();
 
               op_ = rawValue;
@@ -192,17 +192,17 @@ public final class SetWidgetSlotRspOuterClass {
               emu.grasscutter.net.proto.SetWidgetSlotRspOuterClass.SetWidgetSlotRsp.class, emu.grasscutter.net.proto.SetWidgetSlotRspOuterClass.SetWidgetSlotRsp.Builder.class);
     }
 
-    public static final int OP_FIELD_NUMBER = 15;
+    public static final int OP_FIELD_NUMBER = 8;
     private int op_;
     /**
-     * <code>.WidgetSlotOp op = 15;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The enum numeric value on the wire for op.
      */
     @java.lang.Override public int getOpValue() {
       return op_;
     }
     /**
-     * <code>.WidgetSlotOp op = 15;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The op.
      */
     @java.lang.Override public emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp getOp() {
@@ -211,10 +211,10 @@ public final class SetWidgetSlotRspOuterClass {
       return result == null ? emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.UNRECOGNIZED : result;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -222,10 +222,10 @@ public final class SetWidgetSlotRspOuterClass {
       return retcode_;
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 7;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 3;
     private int materialId_;
     /**
-     * <code>uint32 material_id = 7;</code>
+     * <code>uint32 material_id = 3;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -306,6 +306,9 @@ public final class SetWidgetSlotRspOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (materialId_ != 0) {
+        output.writeUInt32(3, materialId_);
+      }
       if (getTagListList().size() > 0) {
         output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(tagListMemoizedSerializedSize);
@@ -314,13 +317,10 @@ public final class SetWidgetSlotRspOuterClass {
         output.writeEnumNoTag(tagList_.get(i));
       }
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
-      }
-      if (materialId_ != 0) {
-        output.writeUInt32(7, materialId_);
+        output.writeInt32(7, retcode_);
       }
       if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
-        output.writeEnum(15, op_);
+        output.writeEnum(8, op_);
       }
       unknownFields.writeTo(output);
     }
@@ -331,6 +331,10 @@ public final class SetWidgetSlotRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (materialId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, materialId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < tagList_.size(); i++) {
@@ -345,15 +349,11 @@ public final class SetWidgetSlotRspOuterClass {
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
-      }
-      if (materialId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, materialId_);
+          .computeInt32Size(7, retcode_);
       }
       if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, op_);
+          .computeEnumSize(8, op_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -672,14 +672,14 @@ public final class SetWidgetSlotRspOuterClass {
 
       private int op_ = 0;
       /**
-       * <code>.WidgetSlotOp op = 15;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @return The enum numeric value on the wire for op.
        */
       @java.lang.Override public int getOpValue() {
         return op_;
       }
       /**
-       * <code>.WidgetSlotOp op = 15;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @param value The enum numeric value on the wire for op to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class SetWidgetSlotRspOuterClass {
         return this;
       }
       /**
-       * <code>.WidgetSlotOp op = 15;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @return The op.
        */
       @java.lang.Override
@@ -700,7 +700,7 @@ public final class SetWidgetSlotRspOuterClass {
         return result == null ? emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.UNRECOGNIZED : result;
       }
       /**
-       * <code>.WidgetSlotOp op = 15;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @param value The op to set.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class SetWidgetSlotRspOuterClass {
         return this;
       }
       /**
-       * <code>.WidgetSlotOp op = 15;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearOp() {
@@ -726,7 +726,7 @@ public final class SetWidgetSlotRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -734,7 +734,7 @@ public final class SetWidgetSlotRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -745,7 +745,7 @@ public final class SetWidgetSlotRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -757,7 +757,7 @@ public final class SetWidgetSlotRspOuterClass {
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 7;</code>
+       * <code>uint32 material_id = 3;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -765,7 +765,7 @@ public final class SetWidgetSlotRspOuterClass {
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 7;</code>
+       * <code>uint32 material_id = 3;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -776,7 +776,7 @@ public final class SetWidgetSlotRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 material_id = 7;</code>
+       * <code>uint32 material_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -994,8 +994,8 @@ public final class SetWidgetSlotRspOuterClass {
     java.lang.String[] descriptorData = {
       "\n\026SetWidgetSlotRsp.proto\032\022WidgetSlotOp.p" +
       "roto\032\023WidgetSlotTag.proto\"u\n\020SetWidgetSl" +
-      "otRsp\022\031\n\002op\030\017 \001(\0162\r.WidgetSlotOp\022\017\n\007retc" +
-      "ode\030\006 \001(\005\022\023\n\013material_id\030\007 \001(\r\022 \n\010tag_li" +
+      "otRsp\022\031\n\002op\030\010 \001(\0162\r.WidgetSlotOp\022\017\n\007retc" +
+      "ode\030\007 \001(\005\022\023\n\013material_id\030\003 \001(\r\022 \n\010tag_li" +
       "st\030\004 \003(\0162\016.WidgetSlotTagB7\n\031emu.grasscut" +
       "ter.net.protoB\032SetWidgetSlotRspOuterClas" +
       "sb\006proto3"

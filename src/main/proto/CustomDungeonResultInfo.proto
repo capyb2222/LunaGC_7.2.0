@@ -7,12 +7,12 @@ import "ChallengeBrief.proto";
 import "CustomDungeonFinishType.proto";
 
 message CustomDungeonResultInfo {
-	uint32 time_cost = 10;
-	bool is_arrive_finish = 7;
-	repeated ChallengeBrief child_challenge_list = 1;
+	uint32 time_cost = 8;
+	bool is_arrive_finish = 1;
+	repeated ChallengeBrief child_challenge_list = 12;
 	bool is_liked = 3;
-	CustomDungeonFinishType finish_type = 15;
-	uint64 dungeon_guid = 13;
-	uint32 got_coin_num = 4;
-	bool is_stored = 2;
+	CustomDungeonFinishType finish_type = 10;
+	uint64 dungeon_guid = 2;
+	uint32 got_coin_num = 15;
+	bool is_stored = 11;
 }

@@ -19,7 +19,7 @@ public final class TowerSurrenderReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool FOADKAEOCGD = 11;</code>
+     * <code>bool FOADKAEOCGD = 14;</code>
      * @return The fOADKAEOCGD.
      */
     boolean getFOADKAEOCGD();
@@ -69,7 +69,7 @@ public final class TowerSurrenderReqOuterClass {
             case 0:
               done = true;
               break;
-            case 88: {
+            case 112: {
 
               fOADKAEOCGD_ = input.readBool();
               break;
@@ -106,10 +106,10 @@ public final class TowerSurrenderReqOuterClass {
               emu.grasscutter.net.proto.TowerSurrenderReqOuterClass.TowerSurrenderReq.class, emu.grasscutter.net.proto.TowerSurrenderReqOuterClass.TowerSurrenderReq.Builder.class);
     }
 
-    public static final int FOADKAEOCGD_FIELD_NUMBER = 11;
+    public static final int FOADKAEOCGD_FIELD_NUMBER = 14;
     private boolean fOADKAEOCGD_;
     /**
-     * <code>bool FOADKAEOCGD = 11;</code>
+     * <code>bool FOADKAEOCGD = 14;</code>
      * @return The fOADKAEOCGD.
      */
     @java.lang.Override
@@ -132,7 +132,7 @@ public final class TowerSurrenderReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (fOADKAEOCGD_ != false) {
-        output.writeBool(11, fOADKAEOCGD_);
+        output.writeBool(14, fOADKAEOCGD_);
       }
       unknownFields.writeTo(output);
     }
@@ -145,7 +145,7 @@ public final class TowerSurrenderReqOuterClass {
       size = 0;
       if (fOADKAEOCGD_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, fOADKAEOCGD_);
+          .computeBoolSize(14, fOADKAEOCGD_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -422,7 +422,7 @@ public final class TowerSurrenderReqOuterClass {
 
       private boolean fOADKAEOCGD_ ;
       /**
-       * <code>bool FOADKAEOCGD = 11;</code>
+       * <code>bool FOADKAEOCGD = 14;</code>
        * @return The fOADKAEOCGD.
        */
       @java.lang.Override
@@ -430,7 +430,7 @@ public final class TowerSurrenderReqOuterClass {
         return fOADKAEOCGD_;
       }
       /**
-       * <code>bool FOADKAEOCGD = 11;</code>
+       * <code>bool FOADKAEOCGD = 14;</code>
        * @param value The fOADKAEOCGD to set.
        * @return This builder for chaining.
        */
@@ -441,7 +441,7 @@ public final class TowerSurrenderReqOuterClass {
         return this;
       }
       /**
-       * <code>bool FOADKAEOCGD = 11;</code>
+       * <code>bool FOADKAEOCGD = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearFOADKAEOCGD() {
@@ -518,7 +518,7 @@ public final class TowerSurrenderReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027TowerSurrenderReq.proto\"(\n\021TowerSurren" +
-      "derReq\022\023\n\013FOADKAEOCGD\030\013 \001(\010B8\n\031emu.grass" +
+      "derReq\022\023\n\013FOADKAEOCGD\030\016 \001(\010B8\n\031emu.grass" +
       "cutter.net.protoB\033TowerSurrenderReqOuter" +
       "Classb\006proto3"
     };

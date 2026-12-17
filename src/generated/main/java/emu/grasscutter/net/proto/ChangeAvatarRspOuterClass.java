@@ -19,7 +19,7 @@ public final class ChangeAvatarRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 skill_id = 8;</code>
+     * <code>uint32 skill_id = 14;</code>
      * @return The skillId.
      */
     int getSkillId();
@@ -31,7 +31,7 @@ public final class ChangeAvatarRspOuterClass {
     int getRetcode();
 
     /**
-     * <code>uint64 cur_guid = 1;</code>
+     * <code>uint64 cur_guid = 13;</code>
      * @return The curGuid.
      */
     long getCurGuid();
@@ -81,19 +81,19 @@ public final class ChangeAvatarRspOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 72: {
+
+              retcode_ = input.readInt32();
+              break;
+            }
+            case 104: {
 
               curGuid_ = input.readUInt64();
               break;
             }
-            case 64: {
+            case 112: {
 
               skillId_ = input.readUInt32();
-              break;
-            }
-            case 72: {
-
-              retcode_ = input.readInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class ChangeAvatarRspOuterClass {
               emu.grasscutter.net.proto.ChangeAvatarRspOuterClass.ChangeAvatarRsp.class, emu.grasscutter.net.proto.ChangeAvatarRspOuterClass.ChangeAvatarRsp.Builder.class);
     }
 
-    public static final int SKILL_ID_FIELD_NUMBER = 8;
+    public static final int SKILL_ID_FIELD_NUMBER = 14;
     private int skillId_;
     /**
-     * <code>uint32 skill_id = 8;</code>
+     * <code>uint32 skill_id = 14;</code>
      * @return The skillId.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class ChangeAvatarRspOuterClass {
       return retcode_;
     }
 
-    public static final int CUR_GUID_FIELD_NUMBER = 1;
+    public static final int CUR_GUID_FIELD_NUMBER = 13;
     private long curGuid_;
     /**
-     * <code>uint64 cur_guid = 1;</code>
+     * <code>uint64 cur_guid = 13;</code>
      * @return The curGuid.
      */
     @java.lang.Override
@@ -175,14 +175,14 @@ public final class ChangeAvatarRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (curGuid_ != 0L) {
-        output.writeUInt64(1, curGuid_);
-      }
-      if (skillId_ != 0) {
-        output.writeUInt32(8, skillId_);
-      }
       if (retcode_ != 0) {
         output.writeInt32(9, retcode_);
+      }
+      if (curGuid_ != 0L) {
+        output.writeUInt64(13, curGuid_);
+      }
+      if (skillId_ != 0) {
+        output.writeUInt32(14, skillId_);
       }
       unknownFields.writeTo(output);
     }
@@ -193,17 +193,17 @@ public final class ChangeAvatarRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (curGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, curGuid_);
-      }
-      if (skillId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, skillId_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(9, retcode_);
+      }
+      if (curGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, curGuid_);
+      }
+      if (skillId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, skillId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -500,7 +500,7 @@ public final class ChangeAvatarRspOuterClass {
 
       private int skillId_ ;
       /**
-       * <code>uint32 skill_id = 8;</code>
+       * <code>uint32 skill_id = 14;</code>
        * @return The skillId.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class ChangeAvatarRspOuterClass {
         return skillId_;
       }
       /**
-       * <code>uint32 skill_id = 8;</code>
+       * <code>uint32 skill_id = 14;</code>
        * @param value The skillId to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class ChangeAvatarRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 skill_id = 8;</code>
+       * <code>uint32 skill_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSkillId() {
@@ -562,7 +562,7 @@ public final class ChangeAvatarRspOuterClass {
 
       private long curGuid_ ;
       /**
-       * <code>uint64 cur_guid = 1;</code>
+       * <code>uint64 cur_guid = 13;</code>
        * @return The curGuid.
        */
       @java.lang.Override
@@ -570,7 +570,7 @@ public final class ChangeAvatarRspOuterClass {
         return curGuid_;
       }
       /**
-       * <code>uint64 cur_guid = 1;</code>
+       * <code>uint64 cur_guid = 13;</code>
        * @param value The curGuid to set.
        * @return This builder for chaining.
        */
@@ -581,7 +581,7 @@ public final class ChangeAvatarRspOuterClass {
         return this;
       }
       /**
-       * <code>uint64 cur_guid = 1;</code>
+       * <code>uint64 cur_guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurGuid() {
@@ -658,8 +658,8 @@ public final class ChangeAvatarRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025ChangeAvatarRsp.proto\"F\n\017ChangeAvatarR" +
-      "sp\022\020\n\010skill_id\030\010 \001(\r\022\017\n\007retcode\030\t \001(\005\022\020\n" +
-      "\010cur_guid\030\001 \001(\004B6\n\031emu.grasscutter.net.p" +
+      "sp\022\020\n\010skill_id\030\016 \001(\r\022\017\n\007retcode\030\t \001(\005\022\020\n" +
+      "\010cur_guid\030\r \001(\004B6\n\031emu.grasscutter.net.p" +
       "rotoB\031ChangeAvatarRspOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

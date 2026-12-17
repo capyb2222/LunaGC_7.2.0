@@ -6,6 +6,6 @@ option java_outer_classname = "SetEntityClientDataNotifyOuterClass";
 import "EntityClientData.proto";
 
 message SetEntityClientDataNotify {
-	uint32 entity_id = 4;
-	EntityClientData entity_client_data = 8;
+	uint32 entity_id = 1;
+	EntityClientData entity_client_data = 12;
 }

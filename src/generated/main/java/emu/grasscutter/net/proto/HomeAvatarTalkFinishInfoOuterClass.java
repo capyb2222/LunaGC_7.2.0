@@ -19,17 +19,17 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 finish_talk_id_list = 3;</code>
+     * <code>repeated uint32 finish_talk_id_list = 12;</code>
      * @return A list containing the finishTalkIdList.
      */
     java.util.List<java.lang.Integer> getFinishTalkIdListList();
     /**
-     * <code>repeated uint32 finish_talk_id_list = 3;</code>
+     * <code>repeated uint32 finish_talk_id_list = 12;</code>
      * @return The count of finishTalkIdList.
      */
     int getFinishTalkIdListCount();
     /**
-     * <code>repeated uint32 finish_talk_id_list = 3;</code>
+     * <code>repeated uint32 finish_talk_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The finishTalkIdList at the given index.
      */
@@ -88,7 +88,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 96: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 finishTalkIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -96,7 +96,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
               finishTalkIdList_.addInt(input.readUInt32());
               break;
             }
-            case 26: {
+            case 98: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -149,10 +149,10 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
               emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class, emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.Builder.class);
     }
 
-    public static final int FINISH_TALK_ID_LIST_FIELD_NUMBER = 3;
+    public static final int FINISH_TALK_ID_LIST_FIELD_NUMBER = 12;
     private com.google.protobuf.Internal.IntList finishTalkIdList_;
     /**
-     * <code>repeated uint32 finish_talk_id_list = 3;</code>
+     * <code>repeated uint32 finish_talk_id_list = 12;</code>
      * @return A list containing the finishTalkIdList.
      */
     @java.lang.Override
@@ -161,14 +161,14 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
       return finishTalkIdList_;
     }
     /**
-     * <code>repeated uint32 finish_talk_id_list = 3;</code>
+     * <code>repeated uint32 finish_talk_id_list = 12;</code>
      * @return The count of finishTalkIdList.
      */
     public int getFinishTalkIdListCount() {
       return finishTalkIdList_.size();
     }
     /**
-     * <code>repeated uint32 finish_talk_id_list = 3;</code>
+     * <code>repeated uint32 finish_talk_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The finishTalkIdList at the given index.
      */
@@ -204,7 +204,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (getFinishTalkIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(finishTalkIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < finishTalkIdList_.size(); i++) {
@@ -545,7 +545,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 finish_talk_id_list = 3;</code>
+       * <code>repeated uint32 finish_talk_id_list = 12;</code>
        * @return A list containing the finishTalkIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -554,14 +554,14 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
                  java.util.Collections.unmodifiableList(finishTalkIdList_) : finishTalkIdList_;
       }
       /**
-       * <code>repeated uint32 finish_talk_id_list = 3;</code>
+       * <code>repeated uint32 finish_talk_id_list = 12;</code>
        * @return The count of finishTalkIdList.
        */
       public int getFinishTalkIdListCount() {
         return finishTalkIdList_.size();
       }
       /**
-       * <code>repeated uint32 finish_talk_id_list = 3;</code>
+       * <code>repeated uint32 finish_talk_id_list = 12;</code>
        * @param index The index of the element to return.
        * @return The finishTalkIdList at the given index.
        */
@@ -569,7 +569,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
         return finishTalkIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 finish_talk_id_list = 3;</code>
+       * <code>repeated uint32 finish_talk_id_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The finishTalkIdList to set.
        * @return This builder for chaining.
@@ -582,7 +582,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 finish_talk_id_list = 3;</code>
+       * <code>repeated uint32 finish_talk_id_list = 12;</code>
        * @param value The finishTalkIdList to add.
        * @return This builder for chaining.
        */
@@ -593,7 +593,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 finish_talk_id_list = 3;</code>
+       * <code>repeated uint32 finish_talk_id_list = 12;</code>
        * @param values The finishTalkIdList to add.
        * @return This builder for chaining.
        */
@@ -606,7 +606,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 finish_talk_id_list = 3;</code>
+       * <code>repeated uint32 finish_talk_id_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishTalkIdList() {
@@ -715,7 +715,7 @@ public final class HomeAvatarTalkFinishInfoOuterClass {
     java.lang.String[] descriptorData = {
       "\n\036HomeAvatarTalkFinishInfo.proto\"J\n\030Home" +
       "AvatarTalkFinishInfo\022\033\n\023finish_talk_id_l" +
-      "ist\030\003 \003(\r\022\021\n\tavatar_id\030\016 \001(\rB?\n\031emu.gras" +
+      "ist\030\014 \003(\r\022\021\n\tavatar_id\030\016 \001(\rB?\n\031emu.gras" +
       "scutter.net.protoB\"HomeAvatarTalkFinishI" +
       "nfoOuterClassb\006proto3"
     };

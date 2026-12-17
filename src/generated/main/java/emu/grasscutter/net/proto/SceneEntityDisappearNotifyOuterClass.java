@@ -19,35 +19,35 @@ public final class SceneEntityDisappearNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 entity_list = 1;</code>
+     * <code>repeated uint32 entity_list = 11;</code>
      * @return A list containing the entityList.
      */
     java.util.List<java.lang.Integer> getEntityListList();
     /**
-     * <code>repeated uint32 entity_list = 1;</code>
+     * <code>repeated uint32 entity_list = 11;</code>
      * @return The count of entityList.
      */
     int getEntityListCount();
     /**
-     * <code>repeated uint32 entity_list = 1;</code>
+     * <code>repeated uint32 entity_list = 11;</code>
      * @param index The index of the element to return.
      * @return The entityList at the given index.
      */
     int getEntityList(int index);
 
     /**
-     * <code>uint32 param = 8;</code>
+     * <code>uint32 param = 13;</code>
      * @return The param.
      */
     int getParam();
 
     /**
-     * <code>.VisionType disappear_type = 4;</code>
+     * <code>.VisionType disappear_type = 5;</code>
      * @return The enum numeric value on the wire for disappearType.
      */
     int getDisappearTypeValue();
     /**
-     * <code>.VisionType disappear_type = 4;</code>
+     * <code>.VisionType disappear_type = 5;</code>
      * @return The disappearType.
      */
     emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType getDisappearType();
@@ -100,7 +100,13 @@ public final class SceneEntityDisappearNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 40: {
+              int rawValue = input.readEnum();
+
+              disappearType_ = rawValue;
+              break;
+            }
+            case 88: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 entityList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -108,7 +114,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
               entityList_.addInt(input.readUInt32());
               break;
             }
-            case 10: {
+            case 90: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -121,13 +127,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 32: {
-              int rawValue = input.readEnum();
-
-              disappearType_ = rawValue;
-              break;
-            }
-            case 64: {
+            case 104: {
 
               param_ = input.readUInt32();
               break;
@@ -167,10 +167,10 @@ public final class SceneEntityDisappearNotifyOuterClass {
               emu.grasscutter.net.proto.SceneEntityDisappearNotifyOuterClass.SceneEntityDisappearNotify.class, emu.grasscutter.net.proto.SceneEntityDisappearNotifyOuterClass.SceneEntityDisappearNotify.Builder.class);
     }
 
-    public static final int ENTITY_LIST_FIELD_NUMBER = 1;
+    public static final int ENTITY_LIST_FIELD_NUMBER = 11;
     private com.google.protobuf.Internal.IntList entityList_;
     /**
-     * <code>repeated uint32 entity_list = 1;</code>
+     * <code>repeated uint32 entity_list = 11;</code>
      * @return A list containing the entityList.
      */
     @java.lang.Override
@@ -179,14 +179,14 @@ public final class SceneEntityDisappearNotifyOuterClass {
       return entityList_;
     }
     /**
-     * <code>repeated uint32 entity_list = 1;</code>
+     * <code>repeated uint32 entity_list = 11;</code>
      * @return The count of entityList.
      */
     public int getEntityListCount() {
       return entityList_.size();
     }
     /**
-     * <code>repeated uint32 entity_list = 1;</code>
+     * <code>repeated uint32 entity_list = 11;</code>
      * @param index The index of the element to return.
      * @return The entityList at the given index.
      */
@@ -195,10 +195,10 @@ public final class SceneEntityDisappearNotifyOuterClass {
     }
     private int entityListMemoizedSerializedSize = -1;
 
-    public static final int PARAM_FIELD_NUMBER = 8;
+    public static final int PARAM_FIELD_NUMBER = 13;
     private int param_;
     /**
-     * <code>uint32 param = 8;</code>
+     * <code>uint32 param = 13;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -206,17 +206,17 @@ public final class SceneEntityDisappearNotifyOuterClass {
       return param_;
     }
 
-    public static final int DISAPPEAR_TYPE_FIELD_NUMBER = 4;
+    public static final int DISAPPEAR_TYPE_FIELD_NUMBER = 5;
     private int disappearType_;
     /**
-     * <code>.VisionType disappear_type = 4;</code>
+     * <code>.VisionType disappear_type = 5;</code>
      * @return The enum numeric value on the wire for disappearType.
      */
     @java.lang.Override public int getDisappearTypeValue() {
       return disappearType_;
     }
     /**
-     * <code>.VisionType disappear_type = 4;</code>
+     * <code>.VisionType disappear_type = 5;</code>
      * @return The disappearType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType getDisappearType() {
@@ -240,18 +240,18 @@ public final class SceneEntityDisappearNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (disappearType_ != emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.VisionType_VISION_NONE.getNumber()) {
+        output.writeEnum(5, disappearType_);
+      }
       if (getEntityListList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(entityListMemoizedSerializedSize);
       }
       for (int i = 0; i < entityList_.size(); i++) {
         output.writeUInt32NoTag(entityList_.getInt(i));
       }
-      if (disappearType_ != emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.VisionType_VISION_NONE.getNumber()) {
-        output.writeEnum(4, disappearType_);
-      }
       if (param_ != 0) {
-        output.writeUInt32(8, param_);
+        output.writeUInt32(13, param_);
       }
       unknownFields.writeTo(output);
     }
@@ -262,6 +262,10 @@ public final class SceneEntityDisappearNotifyOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (disappearType_ != emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.VisionType_VISION_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(5, disappearType_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < entityList_.size(); i++) {
@@ -276,13 +280,9 @@ public final class SceneEntityDisappearNotifyOuterClass {
         }
         entityListMemoizedSerializedSize = dataSize;
       }
-      if (disappearType_ != emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.VisionType_VISION_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(4, disappearType_);
-      }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, param_);
+          .computeUInt32Size(13, param_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -598,7 +598,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 entity_list = 1;</code>
+       * <code>repeated uint32 entity_list = 11;</code>
        * @return A list containing the entityList.
        */
       public java.util.List<java.lang.Integer>
@@ -607,14 +607,14 @@ public final class SceneEntityDisappearNotifyOuterClass {
                  java.util.Collections.unmodifiableList(entityList_) : entityList_;
       }
       /**
-       * <code>repeated uint32 entity_list = 1;</code>
+       * <code>repeated uint32 entity_list = 11;</code>
        * @return The count of entityList.
        */
       public int getEntityListCount() {
         return entityList_.size();
       }
       /**
-       * <code>repeated uint32 entity_list = 1;</code>
+       * <code>repeated uint32 entity_list = 11;</code>
        * @param index The index of the element to return.
        * @return The entityList at the given index.
        */
@@ -622,7 +622,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return entityList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 entity_list = 1;</code>
+       * <code>repeated uint32 entity_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The entityList to set.
        * @return This builder for chaining.
@@ -635,7 +635,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 entity_list = 1;</code>
+       * <code>repeated uint32 entity_list = 11;</code>
        * @param value The entityList to add.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 entity_list = 1;</code>
+       * <code>repeated uint32 entity_list = 11;</code>
        * @param values The entityList to add.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 entity_list = 1;</code>
+       * <code>repeated uint32 entity_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityList() {
@@ -671,7 +671,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
 
       private int param_ ;
       /**
-       * <code>uint32 param = 8;</code>
+       * <code>uint32 param = 13;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -679,7 +679,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return param_;
       }
       /**
-       * <code>uint32 param = 8;</code>
+       * <code>uint32 param = 13;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 param = 8;</code>
+       * <code>uint32 param = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -702,14 +702,14 @@ public final class SceneEntityDisappearNotifyOuterClass {
 
       private int disappearType_ = 0;
       /**
-       * <code>.VisionType disappear_type = 4;</code>
+       * <code>.VisionType disappear_type = 5;</code>
        * @return The enum numeric value on the wire for disappearType.
        */
       @java.lang.Override public int getDisappearTypeValue() {
         return disappearType_;
       }
       /**
-       * <code>.VisionType disappear_type = 4;</code>
+       * <code>.VisionType disappear_type = 5;</code>
        * @param value The enum numeric value on the wire for disappearType to set.
        * @return This builder for chaining.
        */
@@ -720,7 +720,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.VisionType disappear_type = 4;</code>
+       * <code>.VisionType disappear_type = 5;</code>
        * @return The disappearType.
        */
       @java.lang.Override
@@ -730,7 +730,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.VisionType disappear_type = 4;</code>
+       * <code>.VisionType disappear_type = 5;</code>
        * @param value The disappearType to set.
        * @return This builder for chaining.
        */
@@ -744,7 +744,7 @@ public final class SceneEntityDisappearNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.VisionType disappear_type = 4;</code>
+       * <code>.VisionType disappear_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisappearType() {
@@ -822,8 +822,8 @@ public final class SceneEntityDisappearNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n SceneEntityDisappearNotify.proto\032\020Visi" +
       "onType.proto\"e\n\032SceneEntityDisappearNoti" +
-      "fy\022\023\n\013entity_list\030\001 \003(\r\022\r\n\005param\030\010 \001(\r\022#" +
-      "\n\016disappear_type\030\004 \001(\0162\013.VisionTypeBA\n\031e" +
+      "fy\022\023\n\013entity_list\030\013 \003(\r\022\r\n\005param\030\r \001(\r\022#" +
+      "\n\016disappear_type\030\005 \001(\0162\013.VisionTypeBA\n\031e" +
       "mu.grasscutter.net.protoB$SceneEntityDis" +
       "appearNotifyOuterClassb\006proto3"
     };

@@ -19,37 +19,37 @@ public final class CustomDungeonResultInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 time_cost = 10;</code>
+     * <code>uint32 time_cost = 8;</code>
      * @return The timeCost.
      */
     int getTimeCost();
 
     /**
-     * <code>bool is_arrive_finish = 7;</code>
+     * <code>bool is_arrive_finish = 1;</code>
      * @return The isArriveFinish.
      */
     boolean getIsArriveFinish();
 
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> 
         getChildChallengeListList();
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief getChildChallengeList(int index);
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     int getChildChallengeListCount();
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBriefOrBuilder> 
         getChildChallengeListOrBuilderList();
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBriefOrBuilder getChildChallengeListOrBuilder(
         int index);
@@ -61,30 +61,30 @@ public final class CustomDungeonResultInfoOuterClass {
     boolean getIsLiked();
 
     /**
-     * <code>.CustomDungeonFinishType finish_type = 15;</code>
+     * <code>.CustomDungeonFinishType finish_type = 10;</code>
      * @return The enum numeric value on the wire for finishType.
      */
     int getFinishTypeValue();
     /**
-     * <code>.CustomDungeonFinishType finish_type = 15;</code>
+     * <code>.CustomDungeonFinishType finish_type = 10;</code>
      * @return The finishType.
      */
     emu.grasscutter.net.proto.CustomDungeonFinishTypeOuterClass.CustomDungeonFinishType getFinishType();
 
     /**
-     * <code>uint64 dungeon_guid = 13;</code>
+     * <code>uint64 dungeon_guid = 2;</code>
      * @return The dungeonGuid.
      */
     long getDungeonGuid();
 
     /**
-     * <code>uint32 got_coin_num = 4;</code>
+     * <code>uint32 got_coin_num = 15;</code>
      * @return The gotCoinNum.
      */
     int getGotCoinNum();
 
     /**
-     * <code>bool is_stored = 2;</code>
+     * <code>bool is_stored = 11;</code>
      * @return The isStored.
      */
     boolean getIsStored();
@@ -137,7 +137,38 @@ public final class CustomDungeonResultInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 10: {
+            case 8: {
+
+              isArriveFinish_ = input.readBool();
+              break;
+            }
+            case 16: {
+
+              dungeonGuid_ = input.readUInt64();
+              break;
+            }
+            case 24: {
+
+              isLiked_ = input.readBool();
+              break;
+            }
+            case 64: {
+
+              timeCost_ = input.readUInt32();
+              break;
+            }
+            case 80: {
+              int rawValue = input.readEnum();
+
+              finishType_ = rawValue;
+              break;
+            }
+            case 88: {
+
+              isStored_ = input.readBool();
+              break;
+            }
+            case 98: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 childChallengeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief>();
                 mutable_bitField0_ |= 0x00000001;
@@ -146,40 +177,9 @@ public final class CustomDungeonResultInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.parser(), extensionRegistry));
               break;
             }
-            case 16: {
-
-              isStored_ = input.readBool();
-              break;
-            }
-            case 24: {
-
-              isLiked_ = input.readBool();
-              break;
-            }
-            case 32: {
+            case 120: {
 
               gotCoinNum_ = input.readUInt32();
-              break;
-            }
-            case 56: {
-
-              isArriveFinish_ = input.readBool();
-              break;
-            }
-            case 80: {
-
-              timeCost_ = input.readUInt32();
-              break;
-            }
-            case 104: {
-
-              dungeonGuid_ = input.readUInt64();
-              break;
-            }
-            case 120: {
-              int rawValue = input.readEnum();
-
-              finishType_ = rawValue;
               break;
             }
             default: {
@@ -217,10 +217,10 @@ public final class CustomDungeonResultInfoOuterClass {
               emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.class, emu.grasscutter.net.proto.CustomDungeonResultInfoOuterClass.CustomDungeonResultInfo.Builder.class);
     }
 
-    public static final int TIME_COST_FIELD_NUMBER = 10;
+    public static final int TIME_COST_FIELD_NUMBER = 8;
     private int timeCost_;
     /**
-     * <code>uint32 time_cost = 10;</code>
+     * <code>uint32 time_cost = 8;</code>
      * @return The timeCost.
      */
     @java.lang.Override
@@ -228,10 +228,10 @@ public final class CustomDungeonResultInfoOuterClass {
       return timeCost_;
     }
 
-    public static final int IS_ARRIVE_FINISH_FIELD_NUMBER = 7;
+    public static final int IS_ARRIVE_FINISH_FIELD_NUMBER = 1;
     private boolean isArriveFinish_;
     /**
-     * <code>bool is_arrive_finish = 7;</code>
+     * <code>bool is_arrive_finish = 1;</code>
      * @return The isArriveFinish.
      */
     @java.lang.Override
@@ -239,17 +239,17 @@ public final class CustomDungeonResultInfoOuterClass {
       return isArriveFinish_;
     }
 
-    public static final int CHILD_CHALLENGE_LIST_FIELD_NUMBER = 1;
+    public static final int CHILD_CHALLENGE_LIST_FIELD_NUMBER = 12;
     private java.util.List<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> childChallengeList_;
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> getChildChallengeListList() {
       return childChallengeList_;
     }
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBriefOrBuilder> 
@@ -257,21 +257,21 @@ public final class CustomDungeonResultInfoOuterClass {
       return childChallengeList_;
     }
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     @java.lang.Override
     public int getChildChallengeListCount() {
       return childChallengeList_.size();
     }
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief getChildChallengeList(int index) {
       return childChallengeList_.get(index);
     }
     /**
-     * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+     * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBriefOrBuilder getChildChallengeListOrBuilder(
@@ -290,17 +290,17 @@ public final class CustomDungeonResultInfoOuterClass {
       return isLiked_;
     }
 
-    public static final int FINISH_TYPE_FIELD_NUMBER = 15;
+    public static final int FINISH_TYPE_FIELD_NUMBER = 10;
     private int finishType_;
     /**
-     * <code>.CustomDungeonFinishType finish_type = 15;</code>
+     * <code>.CustomDungeonFinishType finish_type = 10;</code>
      * @return The enum numeric value on the wire for finishType.
      */
     @java.lang.Override public int getFinishTypeValue() {
       return finishType_;
     }
     /**
-     * <code>.CustomDungeonFinishType finish_type = 15;</code>
+     * <code>.CustomDungeonFinishType finish_type = 10;</code>
      * @return The finishType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CustomDungeonFinishTypeOuterClass.CustomDungeonFinishType getFinishType() {
@@ -309,10 +309,10 @@ public final class CustomDungeonResultInfoOuterClass {
       return result == null ? emu.grasscutter.net.proto.CustomDungeonFinishTypeOuterClass.CustomDungeonFinishType.UNRECOGNIZED : result;
     }
 
-    public static final int DUNGEON_GUID_FIELD_NUMBER = 13;
+    public static final int DUNGEON_GUID_FIELD_NUMBER = 2;
     private long dungeonGuid_;
     /**
-     * <code>uint64 dungeon_guid = 13;</code>
+     * <code>uint64 dungeon_guid = 2;</code>
      * @return The dungeonGuid.
      */
     @java.lang.Override
@@ -320,10 +320,10 @@ public final class CustomDungeonResultInfoOuterClass {
       return dungeonGuid_;
     }
 
-    public static final int GOT_COIN_NUM_FIELD_NUMBER = 4;
+    public static final int GOT_COIN_NUM_FIELD_NUMBER = 15;
     private int gotCoinNum_;
     /**
-     * <code>uint32 got_coin_num = 4;</code>
+     * <code>uint32 got_coin_num = 15;</code>
      * @return The gotCoinNum.
      */
     @java.lang.Override
@@ -331,10 +331,10 @@ public final class CustomDungeonResultInfoOuterClass {
       return gotCoinNum_;
     }
 
-    public static final int IS_STORED_FIELD_NUMBER = 2;
+    public static final int IS_STORED_FIELD_NUMBER = 11;
     private boolean isStored_;
     /**
-     * <code>bool is_stored = 2;</code>
+     * <code>bool is_stored = 11;</code>
      * @return The isStored.
      */
     @java.lang.Override
@@ -356,29 +356,29 @@ public final class CustomDungeonResultInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < childChallengeList_.size(); i++) {
-        output.writeMessage(1, childChallengeList_.get(i));
+      if (isArriveFinish_ != false) {
+        output.writeBool(1, isArriveFinish_);
       }
-      if (isStored_ != false) {
-        output.writeBool(2, isStored_);
+      if (dungeonGuid_ != 0L) {
+        output.writeUInt64(2, dungeonGuid_);
       }
       if (isLiked_ != false) {
         output.writeBool(3, isLiked_);
       }
-      if (gotCoinNum_ != 0) {
-        output.writeUInt32(4, gotCoinNum_);
-      }
-      if (isArriveFinish_ != false) {
-        output.writeBool(7, isArriveFinish_);
-      }
       if (timeCost_ != 0) {
-        output.writeUInt32(10, timeCost_);
-      }
-      if (dungeonGuid_ != 0L) {
-        output.writeUInt64(13, dungeonGuid_);
+        output.writeUInt32(8, timeCost_);
       }
       if (finishType_ != emu.grasscutter.net.proto.CustomDungeonFinishTypeOuterClass.CustomDungeonFinishType.CustomDungeonFinishType_CUSTOM_DUNGEON_FINISH_PLAY_NORMAL.getNumber()) {
-        output.writeEnum(15, finishType_);
+        output.writeEnum(10, finishType_);
+      }
+      if (isStored_ != false) {
+        output.writeBool(11, isStored_);
+      }
+      for (int i = 0; i < childChallengeList_.size(); i++) {
+        output.writeMessage(12, childChallengeList_.get(i));
+      }
+      if (gotCoinNum_ != 0) {
+        output.writeUInt32(15, gotCoinNum_);
       }
       unknownFields.writeTo(output);
     }
@@ -389,37 +389,37 @@ public final class CustomDungeonResultInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < childChallengeList_.size(); i++) {
+      if (isArriveFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, childChallengeList_.get(i));
+          .computeBoolSize(1, isArriveFinish_);
       }
-      if (isStored_ != false) {
+      if (dungeonGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isStored_);
+          .computeUInt64Size(2, dungeonGuid_);
       }
       if (isLiked_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isLiked_);
       }
-      if (gotCoinNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, gotCoinNum_);
-      }
-      if (isArriveFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isArriveFinish_);
-      }
       if (timeCost_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, timeCost_);
-      }
-      if (dungeonGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, dungeonGuid_);
+          .computeUInt32Size(8, timeCost_);
       }
       if (finishType_ != emu.grasscutter.net.proto.CustomDungeonFinishTypeOuterClass.CustomDungeonFinishType.CustomDungeonFinishType_CUSTOM_DUNGEON_FINISH_PLAY_NORMAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, finishType_);
+          .computeEnumSize(10, finishType_);
+      }
+      if (isStored_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isStored_);
+      }
+      for (int i = 0; i < childChallengeList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(12, childChallengeList_.get(i));
+      }
+      if (gotCoinNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, gotCoinNum_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -808,7 +808,7 @@ public final class CustomDungeonResultInfoOuterClass {
 
       private int timeCost_ ;
       /**
-       * <code>uint32 time_cost = 10;</code>
+       * <code>uint32 time_cost = 8;</code>
        * @return The timeCost.
        */
       @java.lang.Override
@@ -816,7 +816,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return timeCost_;
       }
       /**
-       * <code>uint32 time_cost = 10;</code>
+       * <code>uint32 time_cost = 8;</code>
        * @param value The timeCost to set.
        * @return This builder for chaining.
        */
@@ -827,7 +827,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 time_cost = 10;</code>
+       * <code>uint32 time_cost = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimeCost() {
@@ -839,7 +839,7 @@ public final class CustomDungeonResultInfoOuterClass {
 
       private boolean isArriveFinish_ ;
       /**
-       * <code>bool is_arrive_finish = 7;</code>
+       * <code>bool is_arrive_finish = 1;</code>
        * @return The isArriveFinish.
        */
       @java.lang.Override
@@ -847,7 +847,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return isArriveFinish_;
       }
       /**
-       * <code>bool is_arrive_finish = 7;</code>
+       * <code>bool is_arrive_finish = 1;</code>
        * @param value The isArriveFinish to set.
        * @return This builder for chaining.
        */
@@ -858,7 +858,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_arrive_finish = 7;</code>
+       * <code>bool is_arrive_finish = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsArriveFinish() {
@@ -881,7 +881,7 @@ public final class CustomDungeonResultInfoOuterClass {
           emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBriefOrBuilder> childChallengeListBuilder_;
 
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> getChildChallengeListList() {
         if (childChallengeListBuilder_ == null) {
@@ -891,7 +891,7 @@ public final class CustomDungeonResultInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public int getChildChallengeListCount() {
         if (childChallengeListBuilder_ == null) {
@@ -901,7 +901,7 @@ public final class CustomDungeonResultInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief getChildChallengeList(int index) {
         if (childChallengeListBuilder_ == null) {
@@ -911,7 +911,7 @@ public final class CustomDungeonResultInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder setChildChallengeList(
           int index, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief value) {
@@ -928,7 +928,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder setChildChallengeList(
           int index, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder builderForValue) {
@@ -942,7 +942,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder addChildChallengeList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief value) {
         if (childChallengeListBuilder_ == null) {
@@ -958,7 +958,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder addChildChallengeList(
           int index, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief value) {
@@ -975,7 +975,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder addChildChallengeList(
           emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder builderForValue) {
@@ -989,7 +989,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder addChildChallengeList(
           int index, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder builderForValue) {
@@ -1003,7 +1003,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder addAllChildChallengeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> values) {
@@ -1018,7 +1018,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder clearChildChallengeList() {
         if (childChallengeListBuilder_ == null) {
@@ -1031,7 +1031,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public Builder removeChildChallengeList(int index) {
         if (childChallengeListBuilder_ == null) {
@@ -1044,14 +1044,14 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder getChildChallengeListBuilder(
           int index) {
         return getChildChallengeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBriefOrBuilder getChildChallengeListOrBuilder(
           int index) {
@@ -1061,7 +1061,7 @@ public final class CustomDungeonResultInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBriefOrBuilder> 
            getChildChallengeListOrBuilderList() {
@@ -1072,14 +1072,14 @@ public final class CustomDungeonResultInfoOuterClass {
         }
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder addChildChallengeListBuilder() {
         return getChildChallengeListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.getDefaultInstance());
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder addChildChallengeListBuilder(
           int index) {
@@ -1087,7 +1087,7 @@ public final class CustomDungeonResultInfoOuterClass {
             index, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.getDefaultInstance());
       }
       /**
-       * <code>repeated .ChallengeBrief child_challenge_list = 1;</code>
+       * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder> 
            getChildChallengeListBuilderList() {
@@ -1141,14 +1141,14 @@ public final class CustomDungeonResultInfoOuterClass {
 
       private int finishType_ = 0;
       /**
-       * <code>.CustomDungeonFinishType finish_type = 15;</code>
+       * <code>.CustomDungeonFinishType finish_type = 10;</code>
        * @return The enum numeric value on the wire for finishType.
        */
       @java.lang.Override public int getFinishTypeValue() {
         return finishType_;
       }
       /**
-       * <code>.CustomDungeonFinishType finish_type = 15;</code>
+       * <code>.CustomDungeonFinishType finish_type = 10;</code>
        * @param value The enum numeric value on the wire for finishType to set.
        * @return This builder for chaining.
        */
@@ -1159,7 +1159,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomDungeonFinishType finish_type = 15;</code>
+       * <code>.CustomDungeonFinishType finish_type = 10;</code>
        * @return The finishType.
        */
       @java.lang.Override
@@ -1169,7 +1169,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return result == null ? emu.grasscutter.net.proto.CustomDungeonFinishTypeOuterClass.CustomDungeonFinishType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CustomDungeonFinishType finish_type = 15;</code>
+       * <code>.CustomDungeonFinishType finish_type = 10;</code>
        * @param value The finishType to set.
        * @return This builder for chaining.
        */
@@ -1183,7 +1183,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>.CustomDungeonFinishType finish_type = 15;</code>
+       * <code>.CustomDungeonFinishType finish_type = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishType() {
@@ -1195,7 +1195,7 @@ public final class CustomDungeonResultInfoOuterClass {
 
       private long dungeonGuid_ ;
       /**
-       * <code>uint64 dungeon_guid = 13;</code>
+       * <code>uint64 dungeon_guid = 2;</code>
        * @return The dungeonGuid.
        */
       @java.lang.Override
@@ -1203,7 +1203,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return dungeonGuid_;
       }
       /**
-       * <code>uint64 dungeon_guid = 13;</code>
+       * <code>uint64 dungeon_guid = 2;</code>
        * @param value The dungeonGuid to set.
        * @return This builder for chaining.
        */
@@ -1214,7 +1214,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint64 dungeon_guid = 13;</code>
+       * <code>uint64 dungeon_guid = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonGuid() {
@@ -1226,7 +1226,7 @@ public final class CustomDungeonResultInfoOuterClass {
 
       private int gotCoinNum_ ;
       /**
-       * <code>uint32 got_coin_num = 4;</code>
+       * <code>uint32 got_coin_num = 15;</code>
        * @return The gotCoinNum.
        */
       @java.lang.Override
@@ -1234,7 +1234,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return gotCoinNum_;
       }
       /**
-       * <code>uint32 got_coin_num = 4;</code>
+       * <code>uint32 got_coin_num = 15;</code>
        * @param value The gotCoinNum to set.
        * @return This builder for chaining.
        */
@@ -1245,7 +1245,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 got_coin_num = 4;</code>
+       * <code>uint32 got_coin_num = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGotCoinNum() {
@@ -1257,7 +1257,7 @@ public final class CustomDungeonResultInfoOuterClass {
 
       private boolean isStored_ ;
       /**
-       * <code>bool is_stored = 2;</code>
+       * <code>bool is_stored = 11;</code>
        * @return The isStored.
        */
       @java.lang.Override
@@ -1265,7 +1265,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return isStored_;
       }
       /**
-       * <code>bool is_stored = 2;</code>
+       * <code>bool is_stored = 11;</code>
        * @param value The isStored to set.
        * @return This builder for chaining.
        */
@@ -1276,7 +1276,7 @@ public final class CustomDungeonResultInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_stored = 2;</code>
+       * <code>bool is_stored = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsStored() {
@@ -1355,12 +1355,12 @@ public final class CustomDungeonResultInfoOuterClass {
       "\n\035CustomDungeonResultInfo.proto\032\024Challen" +
       "geBrief.proto\032\035CustomDungeonFinishType.p" +
       "roto\"\365\001\n\027CustomDungeonResultInfo\022\021\n\ttime" +
-      "_cost\030\n \001(\r\022\030\n\020is_arrive_finish\030\007 \001(\010\022-\n" +
-      "\024child_challenge_list\030\001 \003(\0132\017.ChallengeB" +
-      "rief\022\020\n\010is_liked\030\003 \001(\010\022-\n\013finish_type\030\017 " +
+      "_cost\030\010 \001(\r\022\030\n\020is_arrive_finish\030\001 \001(\010\022-\n" +
+      "\024child_challenge_list\030\014 \003(\0132\017.ChallengeB" +
+      "rief\022\020\n\010is_liked\030\003 \001(\010\022-\n\013finish_type\030\n " +
       "\001(\0162\030.CustomDungeonFinishType\022\024\n\014dungeon" +
-      "_guid\030\r \001(\004\022\024\n\014got_coin_num\030\004 \001(\r\022\021\n\tis_" +
-      "stored\030\002 \001(\010B>\n\031emu.grasscutter.net.prot" +
+      "_guid\030\002 \001(\004\022\024\n\014got_coin_num\030\017 \001(\r\022\021\n\tis_" +
+      "stored\030\013 \001(\010B>\n\031emu.grasscutter.net.prot" +
       "oB!CustomDungeonResultInfoOuterClassb\006pr" +
       "oto3"
     };

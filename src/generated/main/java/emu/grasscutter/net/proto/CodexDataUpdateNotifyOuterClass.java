@@ -19,30 +19,30 @@ public final class CodexDataUpdateNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType();
 
     /**
-     * <code>bool OBEHJKBNDJG = 20000;</code>
+     * <code>bool OBEHJKBNDJG = 9;</code>
      * @return The oBEHJKBNDJG.
      */
     boolean getOBEHJKBNDJG();
 
     /**
-     * <code>uint32 weapon_max_promote_level = 6;</code>
+     * <code>uint32 weapon_max_promote_level = 4;</code>
      * @return The weaponMaxPromoteLevel.
      */
     int getWeaponMaxPromoteLevel();
 
     /**
-     * <code>uint32 id = 10;</code>
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     int getId();
@@ -93,23 +93,23 @@ public final class CodexDataUpdateNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 48: {
+            case 32: {
 
               weaponMaxPromoteLevel_ = input.readUInt32();
               break;
             }
-            case 72: {
+            case 40: {
+
+              id_ = input.readUInt32();
+              break;
+            }
+            case 48: {
               int rawValue = input.readEnum();
 
               type_ = rawValue;
               break;
             }
-            case 80: {
-
-              id_ = input.readUInt32();
-              break;
-            }
-            case 160000: {
+            case 72: {
 
               oBEHJKBNDJG_ = input.readBool();
               break;
@@ -146,17 +146,17 @@ public final class CodexDataUpdateNotifyOuterClass {
               emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify.class, emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify.Builder.class);
     }
 
-    public static final int TYPE_FIELD_NUMBER = 9;
+    public static final int TYPE_FIELD_NUMBER = 6;
     private int type_;
     /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType() {
@@ -165,10 +165,10 @@ public final class CodexDataUpdateNotifyOuterClass {
       return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
     }
 
-    public static final int OBEHJKBNDJG_FIELD_NUMBER = 20000;
+    public static final int OBEHJKBNDJG_FIELD_NUMBER = 9;
     private boolean oBEHJKBNDJG_;
     /**
-     * <code>bool OBEHJKBNDJG = 20000;</code>
+     * <code>bool OBEHJKBNDJG = 9;</code>
      * @return The oBEHJKBNDJG.
      */
     @java.lang.Override
@@ -176,10 +176,10 @@ public final class CodexDataUpdateNotifyOuterClass {
       return oBEHJKBNDJG_;
     }
 
-    public static final int WEAPON_MAX_PROMOTE_LEVEL_FIELD_NUMBER = 6;
+    public static final int WEAPON_MAX_PROMOTE_LEVEL_FIELD_NUMBER = 4;
     private int weaponMaxPromoteLevel_;
     /**
-     * <code>uint32 weapon_max_promote_level = 6;</code>
+     * <code>uint32 weapon_max_promote_level = 4;</code>
      * @return The weaponMaxPromoteLevel.
      */
     @java.lang.Override
@@ -187,10 +187,10 @@ public final class CodexDataUpdateNotifyOuterClass {
       return weaponMaxPromoteLevel_;
     }
 
-    public static final int ID_FIELD_NUMBER = 10;
+    public static final int ID_FIELD_NUMBER = 5;
     private int id_;
     /**
-     * <code>uint32 id = 10;</code>
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -213,16 +213,16 @@ public final class CodexDataUpdateNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (weaponMaxPromoteLevel_ != 0) {
-        output.writeUInt32(6, weaponMaxPromoteLevel_);
-      }
-      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
-        output.writeEnum(9, type_);
+        output.writeUInt32(4, weaponMaxPromoteLevel_);
       }
       if (id_ != 0) {
-        output.writeUInt32(10, id_);
+        output.writeUInt32(5, id_);
+      }
+      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
+        output.writeEnum(6, type_);
       }
       if (oBEHJKBNDJG_ != false) {
-        output.writeBool(20000, oBEHJKBNDJG_);
+        output.writeBool(9, oBEHJKBNDJG_);
       }
       unknownFields.writeTo(output);
     }
@@ -235,19 +235,19 @@ public final class CodexDataUpdateNotifyOuterClass {
       size = 0;
       if (weaponMaxPromoteLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, weaponMaxPromoteLevel_);
-      }
-      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, type_);
+          .computeUInt32Size(4, weaponMaxPromoteLevel_);
       }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, id_);
+          .computeUInt32Size(5, id_);
+      }
+      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(6, type_);
       }
       if (oBEHJKBNDJG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, oBEHJKBNDJG_);
+          .computeBoolSize(9, oBEHJKBNDJG_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -553,14 +553,14 @@ public final class CodexDataUpdateNotifyOuterClass {
 
       private int type_ = 0;
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
@@ -571,7 +571,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -581,7 +581,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -595,7 +595,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -607,7 +607,7 @@ public final class CodexDataUpdateNotifyOuterClass {
 
       private boolean oBEHJKBNDJG_ ;
       /**
-       * <code>bool OBEHJKBNDJG = 20000;</code>
+       * <code>bool OBEHJKBNDJG = 9;</code>
        * @return The oBEHJKBNDJG.
        */
       @java.lang.Override
@@ -615,7 +615,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return oBEHJKBNDJG_;
       }
       /**
-       * <code>bool OBEHJKBNDJG = 20000;</code>
+       * <code>bool OBEHJKBNDJG = 9;</code>
        * @param value The oBEHJKBNDJG to set.
        * @return This builder for chaining.
        */
@@ -626,7 +626,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>bool OBEHJKBNDJG = 20000;</code>
+       * <code>bool OBEHJKBNDJG = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearOBEHJKBNDJG() {
@@ -638,7 +638,7 @@ public final class CodexDataUpdateNotifyOuterClass {
 
       private int weaponMaxPromoteLevel_ ;
       /**
-       * <code>uint32 weapon_max_promote_level = 6;</code>
+       * <code>uint32 weapon_max_promote_level = 4;</code>
        * @return The weaponMaxPromoteLevel.
        */
       @java.lang.Override
@@ -646,7 +646,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return weaponMaxPromoteLevel_;
       }
       /**
-       * <code>uint32 weapon_max_promote_level = 6;</code>
+       * <code>uint32 weapon_max_promote_level = 4;</code>
        * @param value The weaponMaxPromoteLevel to set.
        * @return This builder for chaining.
        */
@@ -657,7 +657,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 weapon_max_promote_level = 6;</code>
+       * <code>uint32 weapon_max_promote_level = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeaponMaxPromoteLevel() {
@@ -669,7 +669,7 @@ public final class CodexDataUpdateNotifyOuterClass {
 
       private int id_ ;
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 5;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -677,7 +677,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return id_;
       }
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 5;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -688,7 +688,7 @@ public final class CodexDataUpdateNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -765,11 +765,11 @@ public final class CodexDataUpdateNotifyOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\033CodexDataUpdateNotify.proto\032\017CodexType" +
-      ".proto\"v\n\025CodexDataUpdateNotify\022\030\n\004type\030" +
-      "\t \001(\0162\n.CodexType\022\025\n\013OBEHJKBNDJG\030\240\234\001 \001(\010" +
-      "\022 \n\030weapon_max_promote_level\030\006 \001(\r\022\n\n\002id" +
-      "\030\n \001(\rB<\n\031emu.grasscutter.net.protoB\037Cod" +
-      "exDataUpdateNotifyOuterClassb\006proto3"
+      ".proto\"t\n\025CodexDataUpdateNotify\022\030\n\004type\030" +
+      "\006 \001(\0162\n.CodexType\022\023\n\013OBEHJKBNDJG\030\t \001(\010\022 " +
+      "\n\030weapon_max_promote_level\030\004 \001(\r\022\n\n\002id\030\005" +
+      " \001(\rB<\n\031emu.grasscutter.net.protoB\037Codex" +
+      "DataUpdateNotifyOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

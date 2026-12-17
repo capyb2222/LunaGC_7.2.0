@@ -19,31 +19,31 @@ public final class DailyTaskInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 reward_id = 7;</code>
+     * <code>uint32 reward_id = 11;</code>
      * @return The rewardId.
      */
     int getRewardId();
 
     /**
-     * <code>uint32 finish_progress = 11;</code>
+     * <code>uint32 finish_progress = 6;</code>
      * @return The finishProgress.
      */
     int getFinishProgress();
 
     /**
-     * <code>bool is_finished = 2;</code>
+     * <code>bool is_finished = 12;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
 
     /**
-     * <code>uint32 progress = 12;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     int getProgress();
 
     /**
-     * <code>uint32 daily_task_id = 14;</code>
+     * <code>uint32 daily_task_id = 9;</code>
      * @return The dailyTaskId.
      */
     int getDailyTaskId();
@@ -93,29 +93,29 @@ public final class DailyTaskInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-
-              isFinished_ = input.readBool();
-              break;
-            }
-            case 56: {
-
-              rewardId_ = input.readUInt32();
-              break;
-            }
-            case 88: {
+            case 48: {
 
               finishProgress_ = input.readUInt32();
               break;
             }
-            case 96: {
+            case 64: {
 
               progress_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 72: {
 
               dailyTaskId_ = input.readUInt32();
+              break;
+            }
+            case 88: {
+
+              rewardId_ = input.readUInt32();
+              break;
+            }
+            case 96: {
+
+              isFinished_ = input.readBool();
               break;
             }
             default: {
@@ -150,10 +150,10 @@ public final class DailyTaskInfoOuterClass {
               emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.class, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder.class);
     }
 
-    public static final int REWARD_ID_FIELD_NUMBER = 7;
+    public static final int REWARD_ID_FIELD_NUMBER = 11;
     private int rewardId_;
     /**
-     * <code>uint32 reward_id = 7;</code>
+     * <code>uint32 reward_id = 11;</code>
      * @return The rewardId.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class DailyTaskInfoOuterClass {
       return rewardId_;
     }
 
-    public static final int FINISH_PROGRESS_FIELD_NUMBER = 11;
+    public static final int FINISH_PROGRESS_FIELD_NUMBER = 6;
     private int finishProgress_;
     /**
-     * <code>uint32 finish_progress = 11;</code>
+     * <code>uint32 finish_progress = 6;</code>
      * @return The finishProgress.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class DailyTaskInfoOuterClass {
       return finishProgress_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 2;
+    public static final int IS_FINISHED_FIELD_NUMBER = 12;
     private boolean isFinished_;
     /**
-     * <code>bool is_finished = 2;</code>
+     * <code>bool is_finished = 12;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class DailyTaskInfoOuterClass {
       return isFinished_;
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 12;
+    public static final int PROGRESS_FIELD_NUMBER = 8;
     private int progress_;
     /**
-     * <code>uint32 progress = 12;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class DailyTaskInfoOuterClass {
       return progress_;
     }
 
-    public static final int DAILY_TASK_ID_FIELD_NUMBER = 14;
+    public static final int DAILY_TASK_ID_FIELD_NUMBER = 9;
     private int dailyTaskId_;
     /**
-     * <code>uint32 daily_task_id = 14;</code>
+     * <code>uint32 daily_task_id = 9;</code>
      * @return The dailyTaskId.
      */
     @java.lang.Override
@@ -219,20 +219,20 @@ public final class DailyTaskInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isFinished_ != false) {
-        output.writeBool(2, isFinished_);
-      }
-      if (rewardId_ != 0) {
-        output.writeUInt32(7, rewardId_);
-      }
       if (finishProgress_ != 0) {
-        output.writeUInt32(11, finishProgress_);
+        output.writeUInt32(6, finishProgress_);
       }
       if (progress_ != 0) {
-        output.writeUInt32(12, progress_);
+        output.writeUInt32(8, progress_);
       }
       if (dailyTaskId_ != 0) {
-        output.writeUInt32(14, dailyTaskId_);
+        output.writeUInt32(9, dailyTaskId_);
+      }
+      if (rewardId_ != 0) {
+        output.writeUInt32(11, rewardId_);
+      }
+      if (isFinished_ != false) {
+        output.writeBool(12, isFinished_);
       }
       unknownFields.writeTo(output);
     }
@@ -243,25 +243,25 @@ public final class DailyTaskInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (isFinished_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isFinished_);
-      }
-      if (rewardId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, rewardId_);
-      }
       if (finishProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, finishProgress_);
+          .computeUInt32Size(6, finishProgress_);
       }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, progress_);
+          .computeUInt32Size(8, progress_);
       }
       if (dailyTaskId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, dailyTaskId_);
+          .computeUInt32Size(9, dailyTaskId_);
+      }
+      if (rewardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, rewardId_);
+      }
+      if (isFinished_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isFinished_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -578,7 +578,7 @@ public final class DailyTaskInfoOuterClass {
 
       private int rewardId_ ;
       /**
-       * <code>uint32 reward_id = 7;</code>
+       * <code>uint32 reward_id = 11;</code>
        * @return The rewardId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class DailyTaskInfoOuterClass {
         return rewardId_;
       }
       /**
-       * <code>uint32 reward_id = 7;</code>
+       * <code>uint32 reward_id = 11;</code>
        * @param value The rewardId to set.
        * @return This builder for chaining.
        */
@@ -597,7 +597,7 @@ public final class DailyTaskInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 reward_id = 7;</code>
+       * <code>uint32 reward_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardId() {
@@ -609,7 +609,7 @@ public final class DailyTaskInfoOuterClass {
 
       private int finishProgress_ ;
       /**
-       * <code>uint32 finish_progress = 11;</code>
+       * <code>uint32 finish_progress = 6;</code>
        * @return The finishProgress.
        */
       @java.lang.Override
@@ -617,7 +617,7 @@ public final class DailyTaskInfoOuterClass {
         return finishProgress_;
       }
       /**
-       * <code>uint32 finish_progress = 11;</code>
+       * <code>uint32 finish_progress = 6;</code>
        * @param value The finishProgress to set.
        * @return This builder for chaining.
        */
@@ -628,7 +628,7 @@ public final class DailyTaskInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 finish_progress = 11;</code>
+       * <code>uint32 finish_progress = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishProgress() {
@@ -640,7 +640,7 @@ public final class DailyTaskInfoOuterClass {
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 2;</code>
+       * <code>bool is_finished = 12;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -648,7 +648,7 @@ public final class DailyTaskInfoOuterClass {
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 2;</code>
+       * <code>bool is_finished = 12;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class DailyTaskInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_finished = 2;</code>
+       * <code>bool is_finished = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -671,7 +671,7 @@ public final class DailyTaskInfoOuterClass {
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 12;</code>
+       * <code>uint32 progress = 8;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -679,7 +679,7 @@ public final class DailyTaskInfoOuterClass {
         return progress_;
       }
       /**
-       * <code>uint32 progress = 12;</code>
+       * <code>uint32 progress = 8;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class DailyTaskInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 progress = 12;</code>
+       * <code>uint32 progress = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -702,7 +702,7 @@ public final class DailyTaskInfoOuterClass {
 
       private int dailyTaskId_ ;
       /**
-       * <code>uint32 daily_task_id = 14;</code>
+       * <code>uint32 daily_task_id = 9;</code>
        * @return The dailyTaskId.
        */
       @java.lang.Override
@@ -710,7 +710,7 @@ public final class DailyTaskInfoOuterClass {
         return dailyTaskId_;
       }
       /**
-       * <code>uint32 daily_task_id = 14;</code>
+       * <code>uint32 daily_task_id = 9;</code>
        * @param value The dailyTaskId to set.
        * @return This builder for chaining.
        */
@@ -721,7 +721,7 @@ public final class DailyTaskInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 daily_task_id = 14;</code>
+       * <code>uint32 daily_task_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDailyTaskId() {
@@ -798,9 +798,9 @@ public final class DailyTaskInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\023DailyTaskInfo.proto\"y\n\rDailyTaskInfo\022\021" +
-      "\n\treward_id\030\007 \001(\r\022\027\n\017finish_progress\030\013 \001" +
-      "(\r\022\023\n\013is_finished\030\002 \001(\010\022\020\n\010progress\030\014 \001(" +
-      "\r\022\025\n\rdaily_task_id\030\016 \001(\rB4\n\031emu.grasscut" +
+      "\n\treward_id\030\013 \001(\r\022\027\n\017finish_progress\030\006 \001" +
+      "(\r\022\023\n\013is_finished\030\014 \001(\010\022\020\n\010progress\030\010 \001(" +
+      "\r\022\025\n\rdaily_task_id\030\t \001(\rB4\n\031emu.grasscut" +
       "ter.net.protoB\027DailyTaskInfoOuterClassb\006" +
       "proto3"
     };

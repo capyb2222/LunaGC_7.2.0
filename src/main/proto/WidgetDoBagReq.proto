@@ -8,8 +8,8 @@ import "WidgetCreatorInfo.proto";
 
 message WidgetDoBagReq {
 	oneof op_info {
-		WidgetCreatorInfo widget_creator_info = 1416;
-		WidgetCreateLocationInfo location_info = 1628;
+		WidgetCreatorInfo widget_creator_info = 1801;
+		WidgetCreateLocationInfo location_info = 863;
 	}
-	uint32 material_id = 1;
+	uint32 material_id = 6;
 }

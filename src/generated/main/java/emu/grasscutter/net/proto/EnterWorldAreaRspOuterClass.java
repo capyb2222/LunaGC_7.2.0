@@ -19,19 +19,19 @@ public final class EnterWorldAreaRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 area_type = 5;</code>
+     * <code>uint32 area_type = 12;</code>
      * @return The areaType.
      */
     int getAreaType();
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 area_id = 12;</code>
+     * <code>uint32 area_id = 3;</code>
      * @return The areaId.
      */
     int getAreaId();
@@ -83,17 +83,17 @@ public final class EnterWorldAreaRspOuterClass {
               break;
             case 24: {
 
-              retcode_ = input.readInt32();
+              areaId_ = input.readUInt32();
               break;
             }
-            case 40: {
+            case 56: {
 
-              areaType_ = input.readUInt32();
+              retcode_ = input.readInt32();
               break;
             }
             case 96: {
 
-              areaId_ = input.readUInt32();
+              areaType_ = input.readUInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class EnterWorldAreaRspOuterClass {
               emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp.class, emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp.Builder.class);
     }
 
-    public static final int AREA_TYPE_FIELD_NUMBER = 5;
+    public static final int AREA_TYPE_FIELD_NUMBER = 12;
     private int areaType_;
     /**
-     * <code>uint32 area_type = 5;</code>
+     * <code>uint32 area_type = 12;</code>
      * @return The areaType.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class EnterWorldAreaRspOuterClass {
       return areaType_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class EnterWorldAreaRspOuterClass {
       return retcode_;
     }
 
-    public static final int AREA_ID_FIELD_NUMBER = 12;
+    public static final int AREA_ID_FIELD_NUMBER = 3;
     private int areaId_;
     /**
-     * <code>uint32 area_id = 12;</code>
+     * <code>uint32 area_id = 3;</code>
      * @return The areaId.
      */
     @java.lang.Override
@@ -175,14 +175,14 @@ public final class EnterWorldAreaRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (areaId_ != 0) {
+        output.writeUInt32(3, areaId_);
+      }
       if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+        output.writeInt32(7, retcode_);
       }
       if (areaType_ != 0) {
-        output.writeUInt32(5, areaType_);
-      }
-      if (areaId_ != 0) {
-        output.writeUInt32(12, areaId_);
+        output.writeUInt32(12, areaType_);
       }
       unknownFields.writeTo(output);
     }
@@ -193,17 +193,17 @@ public final class EnterWorldAreaRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (areaId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, areaId_);
+      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeInt32Size(7, retcode_);
       }
       if (areaType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, areaType_);
-      }
-      if (areaId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, areaId_);
+          .computeUInt32Size(12, areaType_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -499,7 +499,7 @@ public final class EnterWorldAreaRspOuterClass {
 
       private int areaType_ ;
       /**
-       * <code>uint32 area_type = 5;</code>
+       * <code>uint32 area_type = 12;</code>
        * @return The areaType.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class EnterWorldAreaRspOuterClass {
         return areaType_;
       }
       /**
-       * <code>uint32 area_type = 5;</code>
+       * <code>uint32 area_type = 12;</code>
        * @param value The areaType to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class EnterWorldAreaRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 area_type = 5;</code>
+       * <code>uint32 area_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaType() {
@@ -530,7 +530,7 @@ public final class EnterWorldAreaRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class EnterWorldAreaRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class EnterWorldAreaRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -561,7 +561,7 @@ public final class EnterWorldAreaRspOuterClass {
 
       private int areaId_ ;
       /**
-       * <code>uint32 area_id = 12;</code>
+       * <code>uint32 area_id = 3;</code>
        * @return The areaId.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class EnterWorldAreaRspOuterClass {
         return areaId_;
       }
       /**
-       * <code>uint32 area_id = 12;</code>
+       * <code>uint32 area_id = 3;</code>
        * @param value The areaId to set.
        * @return This builder for chaining.
        */
@@ -580,7 +580,7 @@ public final class EnterWorldAreaRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 area_id = 12;</code>
+       * <code>uint32 area_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaId() {
@@ -657,8 +657,8 @@ public final class EnterWorldAreaRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027EnterWorldAreaRsp.proto\"H\n\021EnterWorldA" +
-      "reaRsp\022\021\n\tarea_type\030\005 \001(\r\022\017\n\007retcode\030\003 \001" +
-      "(\005\022\017\n\007area_id\030\014 \001(\rB8\n\031emu.grasscutter.n" +
+      "reaRsp\022\021\n\tarea_type\030\014 \001(\r\022\017\n\007retcode\030\007 \001" +
+      "(\005\022\017\n\007area_id\030\003 \001(\rB8\n\031emu.grasscutter.n" +
       "et.protoB\033EnterWorldAreaRspOuterClassb\006p" +
       "roto3"
     };

@@ -4,13 +4,13 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "_LeyLineChallengeSettleNotifyOuterClass";
 
 message _LeyLineChallengeSettleNotify {
-	uint32 _cur_round_num = 1;
+	uint32 _cur_round_num = 12;
 	bool OKGNELDLCDK = 2;
-	bool is_new_record = 3;
-	bool FJFILEJJCPN = 4;
-	bool is_succ = 5;
+	bool is_new_record = 50027;
+	bool FJFILEJJCPN = 50024;
+	bool is_succ = 50028;
 	repeated uint32 AGAGAOOEEIP = 6;
-	bool MPCBAIDONJN = 7;
+	bool MPCBAIDONJN = 50025;
 	bool HOCNBJHDCLK = 8;
-	uint32 difficulty = 12;
+	uint32 difficulty = 50026;
 }

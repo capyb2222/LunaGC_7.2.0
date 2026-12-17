@@ -4,7 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "CustomGalleryTimerScoreBoardOuterClass";
 
 message CustomGalleryTimerScoreBoard {
-	uint32 start_time = 2;
-	int32 passed_time = 6;
-	bool is_paused = 8;
+	uint32 start_time = 7;
+	int32 passed_time = 4;
+	bool is_paused = 2;
 }

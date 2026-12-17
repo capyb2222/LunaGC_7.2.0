@@ -6,5 +6,5 @@ option java_outer_classname = "_LeyLineChallengeTeamOuterClass";
 import "_ActivityAvatarInfo.proto";
 
 message _LeyLineChallengeTeam {
-	repeated _ActivityAvatarInfo avatar_list = 6;
+	repeated _ActivityAvatarInfo avatar_list = 10;
 }

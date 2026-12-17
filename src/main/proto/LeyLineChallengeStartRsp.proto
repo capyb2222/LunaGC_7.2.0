@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "LeyLineChallengeStartRspOuterClass";
 
 message LeyLineChallengeStartRsp {
-	int32 retcode = 4;
+	int32 retcode = 1;
 	repeated uint32 NKMEBMGFMLO = 10;
 }

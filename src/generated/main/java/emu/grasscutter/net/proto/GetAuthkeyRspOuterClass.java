@@ -19,55 +19,55 @@ public final class GetAuthkeyRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string authkey = 12;</code>
+     * <code>string authkey = 6;</code>
      * @return The authkey.
      */
     java.lang.String getAuthkey();
     /**
-     * <code>string authkey = 12;</code>
+     * <code>string authkey = 6;</code>
      * @return The bytes for authkey.
      */
     com.google.protobuf.ByteString
         getAuthkeyBytes();
 
     /**
-     * <code>string game_biz = 5;</code>
+     * <code>string game_biz = 11;</code>
      * @return The gameBiz.
      */
     java.lang.String getGameBiz();
     /**
-     * <code>string game_biz = 5;</code>
+     * <code>string game_biz = 11;</code>
      * @return The bytes for gameBiz.
      */
     com.google.protobuf.ByteString
         getGameBizBytes();
 
     /**
-     * <code>string auth_appid = 50000;</code>
+     * <code>string auth_appid = 2;</code>
      * @return The authAppid.
      */
     java.lang.String getAuthAppid();
     /**
-     * <code>string auth_appid = 50000;</code>
+     * <code>string auth_appid = 2;</code>
      * @return The bytes for authAppid.
      */
     com.google.protobuf.ByteString
         getAuthAppidBytes();
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 authkey_ver = 4;</code>
+     * <code>uint32 authkey_ver = 1;</code>
      * @return The authkeyVer.
      */
     int getAuthkeyVer();
 
     /**
-     * <code>uint32 sign_type = 13;</code>
+     * <code>uint32 sign_type = 5;</code>
      * @return The signType.
      */
     int getSignType();
@@ -120,37 +120,37 @@ public final class GetAuthkeyRspOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-
-              retcode_ = input.readInt32();
-              break;
-            }
-            case 32: {
+            case 8: {
 
               authkeyVer_ = input.readUInt32();
               break;
             }
-            case 42: {
+            case 18: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              gameBiz_ = s;
+              authAppid_ = s;
               break;
             }
-            case 98: {
+            case 40: {
+
+              signType_ = input.readUInt32();
+              break;
+            }
+            case 50: {
               java.lang.String s = input.readStringRequireUtf8();
 
               authkey_ = s;
               break;
             }
-            case 104: {
+            case 72: {
 
-              signType_ = input.readUInt32();
+              retcode_ = input.readInt32();
               break;
             }
-            case 400002: {
+            case 90: {
               java.lang.String s = input.readStringRequireUtf8();
 
-              authAppid_ = s;
+              gameBiz_ = s;
               break;
             }
             default: {
@@ -185,10 +185,10 @@ public final class GetAuthkeyRspOuterClass {
               emu.grasscutter.net.proto.GetAuthkeyRspOuterClass.GetAuthkeyRsp.class, emu.grasscutter.net.proto.GetAuthkeyRspOuterClass.GetAuthkeyRsp.Builder.class);
     }
 
-    public static final int AUTHKEY_FIELD_NUMBER = 12;
+    public static final int AUTHKEY_FIELD_NUMBER = 6;
     private volatile java.lang.Object authkey_;
     /**
-     * <code>string authkey = 12;</code>
+     * <code>string authkey = 6;</code>
      * @return The authkey.
      */
     @java.lang.Override
@@ -205,7 +205,7 @@ public final class GetAuthkeyRspOuterClass {
       }
     }
     /**
-     * <code>string authkey = 12;</code>
+     * <code>string authkey = 6;</code>
      * @return The bytes for authkey.
      */
     @java.lang.Override
@@ -223,10 +223,10 @@ public final class GetAuthkeyRspOuterClass {
       }
     }
 
-    public static final int GAME_BIZ_FIELD_NUMBER = 5;
+    public static final int GAME_BIZ_FIELD_NUMBER = 11;
     private volatile java.lang.Object gameBiz_;
     /**
-     * <code>string game_biz = 5;</code>
+     * <code>string game_biz = 11;</code>
      * @return The gameBiz.
      */
     @java.lang.Override
@@ -243,7 +243,7 @@ public final class GetAuthkeyRspOuterClass {
       }
     }
     /**
-     * <code>string game_biz = 5;</code>
+     * <code>string game_biz = 11;</code>
      * @return The bytes for gameBiz.
      */
     @java.lang.Override
@@ -261,10 +261,10 @@ public final class GetAuthkeyRspOuterClass {
       }
     }
 
-    public static final int AUTH_APPID_FIELD_NUMBER = 50000;
+    public static final int AUTH_APPID_FIELD_NUMBER = 2;
     private volatile java.lang.Object authAppid_;
     /**
-     * <code>string auth_appid = 50000;</code>
+     * <code>string auth_appid = 2;</code>
      * @return The authAppid.
      */
     @java.lang.Override
@@ -281,7 +281,7 @@ public final class GetAuthkeyRspOuterClass {
       }
     }
     /**
-     * <code>string auth_appid = 50000;</code>
+     * <code>string auth_appid = 2;</code>
      * @return The bytes for authAppid.
      */
     @java.lang.Override
@@ -299,10 +299,10 @@ public final class GetAuthkeyRspOuterClass {
       }
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -310,10 +310,10 @@ public final class GetAuthkeyRspOuterClass {
       return retcode_;
     }
 
-    public static final int AUTHKEY_VER_FIELD_NUMBER = 4;
+    public static final int AUTHKEY_VER_FIELD_NUMBER = 1;
     private int authkeyVer_;
     /**
-     * <code>uint32 authkey_ver = 4;</code>
+     * <code>uint32 authkey_ver = 1;</code>
      * @return The authkeyVer.
      */
     @java.lang.Override
@@ -321,10 +321,10 @@ public final class GetAuthkeyRspOuterClass {
       return authkeyVer_;
     }
 
-    public static final int SIGN_TYPE_FIELD_NUMBER = 13;
+    public static final int SIGN_TYPE_FIELD_NUMBER = 5;
     private int signType_;
     /**
-     * <code>uint32 sign_type = 13;</code>
+     * <code>uint32 sign_type = 5;</code>
      * @return The signType.
      */
     @java.lang.Override
@@ -346,23 +346,23 @@ public final class GetAuthkeyRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       if (authkeyVer_ != 0) {
-        output.writeUInt32(4, authkeyVer_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gameBiz_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, gameBiz_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authkey_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, authkey_);
-      }
-      if (signType_ != 0) {
-        output.writeUInt32(13, signType_);
+        output.writeUInt32(1, authkeyVer_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authAppid_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 50000, authAppid_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, authAppid_);
+      }
+      if (signType_ != 0) {
+        output.writeUInt32(5, signType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authkey_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, authkey_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(9, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gameBiz_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, gameBiz_);
       }
       unknownFields.writeTo(output);
     }
@@ -373,26 +373,26 @@ public final class GetAuthkeyRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
       if (authkeyVer_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, authkeyVer_);
+          .computeUInt32Size(1, authkeyVer_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gameBiz_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, gameBiz_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authkey_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, authkey_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authAppid_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, authAppid_);
       }
       if (signType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, signType_);
+          .computeUInt32Size(5, signType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authAppid_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50000, authAppid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authkey_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, authkey_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gameBiz_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, gameBiz_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -721,7 +721,7 @@ public final class GetAuthkeyRspOuterClass {
 
       private java.lang.Object authkey_ = "";
       /**
-       * <code>string authkey = 12;</code>
+       * <code>string authkey = 6;</code>
        * @return The authkey.
        */
       public java.lang.String getAuthkey() {
@@ -737,7 +737,7 @@ public final class GetAuthkeyRspOuterClass {
         }
       }
       /**
-       * <code>string authkey = 12;</code>
+       * <code>string authkey = 6;</code>
        * @return The bytes for authkey.
        */
       public com.google.protobuf.ByteString
@@ -754,7 +754,7 @@ public final class GetAuthkeyRspOuterClass {
         }
       }
       /**
-       * <code>string authkey = 12;</code>
+       * <code>string authkey = 6;</code>
        * @param value The authkey to set.
        * @return This builder for chaining.
        */
@@ -769,7 +769,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>string authkey = 12;</code>
+       * <code>string authkey = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthkey() {
@@ -779,7 +779,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>string authkey = 12;</code>
+       * <code>string authkey = 6;</code>
        * @param value The bytes for authkey to set.
        * @return This builder for chaining.
        */
@@ -797,7 +797,7 @@ public final class GetAuthkeyRspOuterClass {
 
       private java.lang.Object gameBiz_ = "";
       /**
-       * <code>string game_biz = 5;</code>
+       * <code>string game_biz = 11;</code>
        * @return The gameBiz.
        */
       public java.lang.String getGameBiz() {
@@ -813,7 +813,7 @@ public final class GetAuthkeyRspOuterClass {
         }
       }
       /**
-       * <code>string game_biz = 5;</code>
+       * <code>string game_biz = 11;</code>
        * @return The bytes for gameBiz.
        */
       public com.google.protobuf.ByteString
@@ -830,7 +830,7 @@ public final class GetAuthkeyRspOuterClass {
         }
       }
       /**
-       * <code>string game_biz = 5;</code>
+       * <code>string game_biz = 11;</code>
        * @param value The gameBiz to set.
        * @return This builder for chaining.
        */
@@ -845,7 +845,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>string game_biz = 5;</code>
+       * <code>string game_biz = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameBiz() {
@@ -855,7 +855,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>string game_biz = 5;</code>
+       * <code>string game_biz = 11;</code>
        * @param value The bytes for gameBiz to set.
        * @return This builder for chaining.
        */
@@ -873,7 +873,7 @@ public final class GetAuthkeyRspOuterClass {
 
       private java.lang.Object authAppid_ = "";
       /**
-       * <code>string auth_appid = 50000;</code>
+       * <code>string auth_appid = 2;</code>
        * @return The authAppid.
        */
       public java.lang.String getAuthAppid() {
@@ -889,7 +889,7 @@ public final class GetAuthkeyRspOuterClass {
         }
       }
       /**
-       * <code>string auth_appid = 50000;</code>
+       * <code>string auth_appid = 2;</code>
        * @return The bytes for authAppid.
        */
       public com.google.protobuf.ByteString
@@ -906,7 +906,7 @@ public final class GetAuthkeyRspOuterClass {
         }
       }
       /**
-       * <code>string auth_appid = 50000;</code>
+       * <code>string auth_appid = 2;</code>
        * @param value The authAppid to set.
        * @return This builder for chaining.
        */
@@ -921,7 +921,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>string auth_appid = 50000;</code>
+       * <code>string auth_appid = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthAppid() {
@@ -931,7 +931,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>string auth_appid = 50000;</code>
+       * <code>string auth_appid = 2;</code>
        * @param value The bytes for authAppid to set.
        * @return This builder for chaining.
        */
@@ -949,7 +949,7 @@ public final class GetAuthkeyRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 9;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -957,7 +957,7 @@ public final class GetAuthkeyRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 9;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -968,7 +968,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -980,7 +980,7 @@ public final class GetAuthkeyRspOuterClass {
 
       private int authkeyVer_ ;
       /**
-       * <code>uint32 authkey_ver = 4;</code>
+       * <code>uint32 authkey_ver = 1;</code>
        * @return The authkeyVer.
        */
       @java.lang.Override
@@ -988,7 +988,7 @@ public final class GetAuthkeyRspOuterClass {
         return authkeyVer_;
       }
       /**
-       * <code>uint32 authkey_ver = 4;</code>
+       * <code>uint32 authkey_ver = 1;</code>
        * @param value The authkeyVer to set.
        * @return This builder for chaining.
        */
@@ -999,7 +999,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 authkey_ver = 4;</code>
+       * <code>uint32 authkey_ver = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthkeyVer() {
@@ -1011,7 +1011,7 @@ public final class GetAuthkeyRspOuterClass {
 
       private int signType_ ;
       /**
-       * <code>uint32 sign_type = 13;</code>
+       * <code>uint32 sign_type = 5;</code>
        * @return The signType.
        */
       @java.lang.Override
@@ -1019,7 +1019,7 @@ public final class GetAuthkeyRspOuterClass {
         return signType_;
       }
       /**
-       * <code>uint32 sign_type = 13;</code>
+       * <code>uint32 sign_type = 5;</code>
        * @param value The signType to set.
        * @return This builder for chaining.
        */
@@ -1030,7 +1030,7 @@ public final class GetAuthkeyRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 sign_type = 13;</code>
+       * <code>uint32 sign_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearSignType() {
@@ -1106,12 +1106,12 @@ public final class GetAuthkeyRspOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023GetAuthkeyRsp.proto\"\201\001\n\rGetAuthkeyRsp\022" +
-      "\017\n\007authkey\030\014 \001(\t\022\020\n\010game_biz\030\005 \001(\t\022\024\n\nau" +
-      "th_appid\030\320\206\003 \001(\t\022\017\n\007retcode\030\002 \001(\005\022\023\n\013aut" +
-      "hkey_ver\030\004 \001(\r\022\021\n\tsign_type\030\r \001(\rB4\n\031emu" +
-      ".grasscutter.net.protoB\027GetAuthkeyRspOut" +
-      "erClassb\006proto3"
+      "\n\023GetAuthkeyRsp.proto\"\177\n\rGetAuthkeyRsp\022\017" +
+      "\n\007authkey\030\006 \001(\t\022\020\n\010game_biz\030\013 \001(\t\022\022\n\naut" +
+      "h_appid\030\002 \001(\t\022\017\n\007retcode\030\t \001(\005\022\023\n\013authke" +
+      "y_ver\030\001 \001(\r\022\021\n\tsign_type\030\005 \001(\rB4\n\031emu.gr" +
+      "asscutter.net.protoB\027GetAuthkeyRspOuterC" +
+      "lassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

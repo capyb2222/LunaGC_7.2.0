@@ -19,13 +19,13 @@ public final class PingReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 akgpfdhngbo = 1;</code>
+     * <code>uint64 akgpfdhngbo = 9;</code>
      * @return The akgpfdhngbo.
      */
     long getAkgpfdhngbo();
 
     /**
-     * <code>uint32 _cur_fps = 2;</code>
+     * <code>uint32 _cur_fps = 15;</code>
      * @return The curFps.
      */
     int getCurFps();
@@ -37,7 +37,7 @@ public final class PingReqOuterClass {
     com.google.protobuf.ByteString getMCCPJDKDNMJ();
 
     /**
-     * <code>double total_tick_time = 5;</code>
+     * <code>double total_tick_time = 10;</code>
      * @return The totalTickTime.
      */
     double getTotalTickTime();
@@ -49,7 +49,7 @@ public final class PingReqOuterClass {
     com.google.protobuf.ByteString getBLOPFLFBDAE();
 
     /**
-     * <code>float ue_time = 10;</code>
+     * <code>float ue_time = 5;</code>
      * @return The ueTime.
      */
     float getUeTime();
@@ -61,7 +61,7 @@ public final class PingReqOuterClass {
     int getClientTime();
 
     /**
-     * <code>uint32 seq = 14;</code>
+     * <code>uint32 seq = 12;</code>
      * @return The seq.
      */
     int getSeq();
@@ -113,24 +113,24 @@ public final class PingReqOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 45: {
+
+              ueTime_ = input.readFloat();
+              break;
+            }
+            case 72: {
 
               akgpfdhngbo_ = input.readUInt64();
               break;
             }
-            case 16: {
-
-              CurFps_ = input.readUInt32();
-              break;
-            }
-            case 41: {
+            case 81: {
 
               totalTickTime_ = input.readDouble();
               break;
             }
-            case 85: {
+            case 96: {
 
-              ueTime_ = input.readFloat();
+              seq_ = input.readUInt32();
               break;
             }
             case 104: {
@@ -138,9 +138,9 @@ public final class PingReqOuterClass {
               clientTime_ = input.readUInt32();
               break;
             }
-            case 112: {
+            case 120: {
 
-              seq_ = input.readUInt32();
+              CurFps_ = input.readUInt32();
               break;
             }
             case 160002: {
@@ -185,10 +185,10 @@ public final class PingReqOuterClass {
               emu.grasscutter.net.proto.PingReqOuterClass.PingReq.class, emu.grasscutter.net.proto.PingReqOuterClass.PingReq.Builder.class);
     }
 
-    public static final int AKGPFDHNGBO_FIELD_NUMBER = 1;
+    public static final int AKGPFDHNGBO_FIELD_NUMBER = 9;
     private long akgpfdhngbo_;
     /**
-     * <code>uint64 akgpfdhngbo = 1;</code>
+     * <code>uint64 akgpfdhngbo = 9;</code>
      * @return The akgpfdhngbo.
      */
     @java.lang.Override
@@ -196,10 +196,10 @@ public final class PingReqOuterClass {
       return akgpfdhngbo_;
     }
 
-    public static final int _CUR_FPS_FIELD_NUMBER = 2;
+    public static final int _CUR_FPS_FIELD_NUMBER = 15;
     private int CurFps_;
     /**
-     * <code>uint32 _cur_fps = 2;</code>
+     * <code>uint32 _cur_fps = 15;</code>
      * @return The curFps.
      */
     @java.lang.Override
@@ -218,10 +218,10 @@ public final class PingReqOuterClass {
       return mCCPJDKDNMJ_;
     }
 
-    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 5;
+    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 10;
     private double totalTickTime_;
     /**
-     * <code>double total_tick_time = 5;</code>
+     * <code>double total_tick_time = 10;</code>
      * @return The totalTickTime.
      */
     @java.lang.Override
@@ -240,10 +240,10 @@ public final class PingReqOuterClass {
       return bLOPFLFBDAE_;
     }
 
-    public static final int UE_TIME_FIELD_NUMBER = 10;
+    public static final int UE_TIME_FIELD_NUMBER = 5;
     private float ueTime_;
     /**
-     * <code>float ue_time = 10;</code>
+     * <code>float ue_time = 5;</code>
      * @return The ueTime.
      */
     @java.lang.Override
@@ -262,10 +262,10 @@ public final class PingReqOuterClass {
       return clientTime_;
     }
 
-    public static final int SEQ_FIELD_NUMBER = 14;
+    public static final int SEQ_FIELD_NUMBER = 12;
     private int seq_;
     /**
-     * <code>uint32 seq = 14;</code>
+     * <code>uint32 seq = 12;</code>
      * @return The seq.
      */
     @java.lang.Override
@@ -287,23 +287,23 @@ public final class PingReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (akgpfdhngbo_ != 0L) {
-        output.writeUInt64(1, akgpfdhngbo_);
+      if (ueTime_ != 0F) {
+        output.writeFloat(5, ueTime_);
       }
-      if (CurFps_ != 0) {
-        output.writeUInt32(2, CurFps_);
+      if (akgpfdhngbo_ != 0L) {
+        output.writeUInt64(9, akgpfdhngbo_);
       }
       if (totalTickTime_ != 0D) {
-        output.writeDouble(5, totalTickTime_);
+        output.writeDouble(10, totalTickTime_);
       }
-      if (ueTime_ != 0F) {
-        output.writeFloat(10, ueTime_);
+      if (seq_ != 0) {
+        output.writeUInt32(12, seq_);
       }
       if (clientTime_ != 0) {
         output.writeUInt32(13, clientTime_);
       }
-      if (seq_ != 0) {
-        output.writeUInt32(14, seq_);
+      if (CurFps_ != 0) {
+        output.writeUInt32(15, CurFps_);
       }
       if (!bLOPFLFBDAE_.isEmpty()) {
         output.writeBytes(20000, bLOPFLFBDAE_);
@@ -320,29 +320,29 @@ public final class PingReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (ueTime_ != 0F) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(5, ueTime_);
+      }
       if (akgpfdhngbo_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, akgpfdhngbo_);
-      }
-      if (CurFps_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, CurFps_);
+          .computeUInt64Size(9, akgpfdhngbo_);
       }
       if (totalTickTime_ != 0D) {
         size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(5, totalTickTime_);
+          .computeDoubleSize(10, totalTickTime_);
       }
-      if (ueTime_ != 0F) {
+      if (seq_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(10, ueTime_);
+          .computeUInt32Size(12, seq_);
       }
       if (clientTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, clientTime_);
       }
-      if (seq_ != 0) {
+      if (CurFps_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, seq_);
+          .computeUInt32Size(15, CurFps_);
       }
       if (!bLOPFLFBDAE_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
@@ -701,7 +701,7 @@ public final class PingReqOuterClass {
 
       private long akgpfdhngbo_ ;
       /**
-       * <code>uint64 akgpfdhngbo = 1;</code>
+       * <code>uint64 akgpfdhngbo = 9;</code>
        * @return The akgpfdhngbo.
        */
       @java.lang.Override
@@ -709,7 +709,7 @@ public final class PingReqOuterClass {
         return akgpfdhngbo_;
       }
       /**
-       * <code>uint64 akgpfdhngbo = 1;</code>
+       * <code>uint64 akgpfdhngbo = 9;</code>
        * @param value The akgpfdhngbo to set.
        * @return This builder for chaining.
        */
@@ -720,7 +720,7 @@ public final class PingReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 akgpfdhngbo = 1;</code>
+       * <code>uint64 akgpfdhngbo = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearAkgpfdhngbo() {
@@ -732,7 +732,7 @@ public final class PingReqOuterClass {
 
       private int CurFps_ ;
       /**
-       * <code>uint32 _cur_fps = 2;</code>
+       * <code>uint32 _cur_fps = 15;</code>
        * @return The curFps.
        */
       @java.lang.Override
@@ -740,7 +740,7 @@ public final class PingReqOuterClass {
         return CurFps_;
       }
       /**
-       * <code>uint32 _cur_fps = 2;</code>
+       * <code>uint32 _cur_fps = 15;</code>
        * @param value The curFps to set.
        * @return This builder for chaining.
        */
@@ -751,7 +751,7 @@ public final class PingReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _cur_fps = 2;</code>
+       * <code>uint32 _cur_fps = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurFps() {
@@ -797,7 +797,7 @@ public final class PingReqOuterClass {
 
       private double totalTickTime_ ;
       /**
-       * <code>double total_tick_time = 5;</code>
+       * <code>double total_tick_time = 10;</code>
        * @return The totalTickTime.
        */
       @java.lang.Override
@@ -805,7 +805,7 @@ public final class PingReqOuterClass {
         return totalTickTime_;
       }
       /**
-       * <code>double total_tick_time = 5;</code>
+       * <code>double total_tick_time = 10;</code>
        * @param value The totalTickTime to set.
        * @return This builder for chaining.
        */
@@ -816,7 +816,7 @@ public final class PingReqOuterClass {
         return this;
       }
       /**
-       * <code>double total_tick_time = 5;</code>
+       * <code>double total_tick_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalTickTime() {
@@ -862,7 +862,7 @@ public final class PingReqOuterClass {
 
       private float ueTime_ ;
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @return The ueTime.
        */
       @java.lang.Override
@@ -870,7 +870,7 @@ public final class PingReqOuterClass {
         return ueTime_;
       }
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @param value The ueTime to set.
        * @return This builder for chaining.
        */
@@ -881,7 +881,7 @@ public final class PingReqOuterClass {
         return this;
       }
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUeTime() {
@@ -924,7 +924,7 @@ public final class PingReqOuterClass {
 
       private int seq_ ;
       /**
-       * <code>uint32 seq = 14;</code>
+       * <code>uint32 seq = 12;</code>
        * @return The seq.
        */
       @java.lang.Override
@@ -932,7 +932,7 @@ public final class PingReqOuterClass {
         return seq_;
       }
       /**
-       * <code>uint32 seq = 14;</code>
+       * <code>uint32 seq = 12;</code>
        * @param value The seq to set.
        * @return This builder for chaining.
        */
@@ -943,7 +943,7 @@ public final class PingReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 seq = 14;</code>
+       * <code>uint32 seq = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearSeq() {
@@ -1020,10 +1020,10 @@ public final class PingReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\rPingReq.proto\"\252\001\n\007PingReq\022\023\n\013akgpfdhng" +
-      "bo\030\001 \001(\004\022\020\n\010_cur_fps\030\002 \001(\r\022\025\n\013MCCPJDKDNM" +
-      "J\030\241\234\001 \001(\014\022\027\n\017total_tick_time\030\005 \001(\001\022\025\n\013BL" +
-      "OPFLFBDAE\030\240\234\001 \001(\014\022\017\n\007ue_time\030\n \001(\002\022\023\n\013cl" +
-      "ient_time\030\r \001(\r\022\013\n\003seq\030\016 \001(\rB.\n\031emu.gras" +
+      "bo\030\t \001(\004\022\020\n\010_cur_fps\030\017 \001(\r\022\025\n\013MCCPJDKDNM" +
+      "J\030\241\234\001 \001(\014\022\027\n\017total_tick_time\030\n \001(\001\022\025\n\013BL" +
+      "OPFLFBDAE\030\240\234\001 \001(\014\022\017\n\007ue_time\030\005 \001(\002\022\023\n\013cl" +
+      "ient_time\030\r \001(\r\022\013\n\003seq\030\014 \001(\rB.\n\031emu.gras" +
       "scutter.net.protoB\021PingReqOuterClassb\006pr" +
       "oto3"
     };

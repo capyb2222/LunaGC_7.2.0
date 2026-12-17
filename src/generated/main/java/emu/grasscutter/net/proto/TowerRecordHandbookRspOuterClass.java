@@ -43,7 +43,7 @@ public final class TowerRecordHandbookRspOuterClass {
         int index);
 
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>int32 retcode = 10;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -104,7 +104,7 @@ public final class TowerRecordHandbookRspOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.PFKDJJKPFHCOuterClass.PFKDJJKPFHC.parser(), extensionRegistry));
               break;
             }
-            case 104: {
+            case 80: {
 
               retcode_ = input.readInt32();
               break;
@@ -184,10 +184,10 @@ public final class TowerRecordHandbookRspOuterClass {
       return mIFCPDBBMIK_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 13;
+    public static final int RETCODE_FIELD_NUMBER = 10;
     private int retcode_;
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>int32 retcode = 10;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -213,7 +213,7 @@ public final class TowerRecordHandbookRspOuterClass {
         output.writeMessage(8, mIFCPDBBMIK_.get(i));
       }
       if (retcode_ != 0) {
-        output.writeInt32(13, retcode_);
+        output.writeInt32(10, retcode_);
       }
       unknownFields.writeTo(output);
     }
@@ -230,7 +230,7 @@ public final class TowerRecordHandbookRspOuterClass {
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(13, retcode_);
+          .computeInt32Size(10, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -796,7 +796,7 @@ public final class TowerRecordHandbookRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 10;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -804,7 +804,7 @@ public final class TowerRecordHandbookRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 10;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -815,7 +815,7 @@ public final class TowerRecordHandbookRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -894,7 +894,7 @@ public final class TowerRecordHandbookRspOuterClass {
       "\n\034TowerRecordHandbookRsp.proto\032\021PFKDJJKP" +
       "FHC.proto\"L\n\026TowerRecordHandbookRsp\022!\n\013M" +
       "IFCPDBBMIK\030\010 \003(\0132\014.PFKDJJKPFHC\022\017\n\007retcod" +
-      "e\030\r \001(\005B=\n\031emu.grasscutter.net.protoB To" +
+      "e\030\n \001(\005B=\n\031emu.grasscutter.net.protoB To" +
       "werRecordHandbookRspOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -6,6 +6,6 @@ option java_outer_classname = "FireworksReformParamOuterClass";
 import "FireworksReformParamType.proto";
 
 message FireworksReformParam {
-	int32 value = 1;
-	FireworksReformParamType type = 13;
+	int32 value = 6;
+	FireworksReformParamType type = 7;
 }

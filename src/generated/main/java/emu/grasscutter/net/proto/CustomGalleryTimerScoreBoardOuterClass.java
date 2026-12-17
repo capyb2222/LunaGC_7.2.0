@@ -19,19 +19,19 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 start_time = 2;</code>
+     * <code>uint32 start_time = 7;</code>
      * @return The startTime.
      */
     int getStartTime();
 
     /**
-     * <code>int32 passed_time = 6;</code>
+     * <code>int32 passed_time = 4;</code>
      * @return The passedTime.
      */
     int getPassedTime();
 
     /**
-     * <code>bool is_paused = 8;</code>
+     * <code>bool is_paused = 2;</code>
      * @return The isPaused.
      */
     boolean getIsPaused();
@@ -83,17 +83,17 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
               break;
             case 16: {
 
-              startTime_ = input.readUInt32();
+              isPaused_ = input.readBool();
               break;
             }
-            case 48: {
+            case 32: {
 
               passedTime_ = input.readInt32();
               break;
             }
-            case 64: {
+            case 56: {
 
-              isPaused_ = input.readBool();
+              startTime_ = input.readUInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
               emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.class, emu.grasscutter.net.proto.CustomGalleryTimerScoreBoardOuterClass.CustomGalleryTimerScoreBoard.Builder.class);
     }
 
-    public static final int START_TIME_FIELD_NUMBER = 2;
+    public static final int START_TIME_FIELD_NUMBER = 7;
     private int startTime_;
     /**
-     * <code>uint32 start_time = 2;</code>
+     * <code>uint32 start_time = 7;</code>
      * @return The startTime.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
       return startTime_;
     }
 
-    public static final int PASSED_TIME_FIELD_NUMBER = 6;
+    public static final int PASSED_TIME_FIELD_NUMBER = 4;
     private int passedTime_;
     /**
-     * <code>int32 passed_time = 6;</code>
+     * <code>int32 passed_time = 4;</code>
      * @return The passedTime.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
       return passedTime_;
     }
 
-    public static final int IS_PAUSED_FIELD_NUMBER = 8;
+    public static final int IS_PAUSED_FIELD_NUMBER = 2;
     private boolean isPaused_;
     /**
-     * <code>bool is_paused = 8;</code>
+     * <code>bool is_paused = 2;</code>
      * @return The isPaused.
      */
     @java.lang.Override
@@ -175,14 +175,14 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (startTime_ != 0) {
-        output.writeUInt32(2, startTime_);
+      if (isPaused_ != false) {
+        output.writeBool(2, isPaused_);
       }
       if (passedTime_ != 0) {
-        output.writeInt32(6, passedTime_);
+        output.writeInt32(4, passedTime_);
       }
-      if (isPaused_ != false) {
-        output.writeBool(8, isPaused_);
+      if (startTime_ != 0) {
+        output.writeUInt32(7, startTime_);
       }
       unknownFields.writeTo(output);
     }
@@ -193,17 +193,17 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (startTime_ != 0) {
+      if (isPaused_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, startTime_);
+          .computeBoolSize(2, isPaused_);
       }
       if (passedTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, passedTime_);
+          .computeInt32Size(4, passedTime_);
       }
-      if (isPaused_ != false) {
+      if (startTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isPaused_);
+          .computeUInt32Size(7, startTime_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -500,7 +500,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
 
       private int startTime_ ;
       /**
-       * <code>uint32 start_time = 2;</code>
+       * <code>uint32 start_time = 7;</code>
        * @return The startTime.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
         return startTime_;
       }
       /**
-       * <code>uint32 start_time = 2;</code>
+       * <code>uint32 start_time = 7;</code>
        * @param value The startTime to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
         return this;
       }
       /**
-       * <code>uint32 start_time = 2;</code>
+       * <code>uint32 start_time = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearStartTime() {
@@ -531,7 +531,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
 
       private int passedTime_ ;
       /**
-       * <code>int32 passed_time = 6;</code>
+       * <code>int32 passed_time = 4;</code>
        * @return The passedTime.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
         return passedTime_;
       }
       /**
-       * <code>int32 passed_time = 6;</code>
+       * <code>int32 passed_time = 4;</code>
        * @param value The passedTime to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
         return this;
       }
       /**
-       * <code>int32 passed_time = 6;</code>
+       * <code>int32 passed_time = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPassedTime() {
@@ -562,7 +562,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
 
       private boolean isPaused_ ;
       /**
-       * <code>bool is_paused = 8;</code>
+       * <code>bool is_paused = 2;</code>
        * @return The isPaused.
        */
       @java.lang.Override
@@ -570,7 +570,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
         return isPaused_;
       }
       /**
-       * <code>bool is_paused = 8;</code>
+       * <code>bool is_paused = 2;</code>
        * @param value The isPaused to set.
        * @return This builder for chaining.
        */
@@ -581,7 +581,7 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
         return this;
       }
       /**
-       * <code>bool is_paused = 8;</code>
+       * <code>bool is_paused = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPaused() {
@@ -659,8 +659,8 @@ public final class CustomGalleryTimerScoreBoardOuterClass {
     java.lang.String[] descriptorData = {
       "\n\"CustomGalleryTimerScoreBoard.proto\"Z\n\034" +
       "CustomGalleryTimerScoreBoard\022\022\n\nstart_ti" +
-      "me\030\002 \001(\r\022\023\n\013passed_time\030\006 \001(\005\022\021\n\tis_paus" +
-      "ed\030\010 \001(\010BC\n\031emu.grasscutter.net.protoB&C" +
+      "me\030\007 \001(\r\022\023\n\013passed_time\030\004 \001(\005\022\021\n\tis_paus" +
+      "ed\030\002 \001(\010BC\n\031emu.grasscutter.net.protoB&C" +
       "ustomGalleryTimerScoreBoardOuterClassb\006p" +
       "roto3"
     };

@@ -13,15 +13,15 @@ import "_UgcShortVideoRecord.proto";
 
 message SaveUgcReq {
 	oneof record {
-		UgcMusicRecord music_record = 5;
-		_UgcLanV5CardRecord lan_v5_card_record = 9;
-		_UgcShortVideoRecord short_video_record = 10;
+		UgcMusicRecord music_record = 10;
+		_UgcLanV5CardRecord lan_v5_card_record = 6;
+		_UgcShortVideoRecord short_video_record = 13;
 	}
 	oneof brief {
-		UgcMusicBriefInfo music_brief_info = 1740;
-		_UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;
+		UgcMusicBriefInfo music_brief_info = 1668;
+		_UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;
 	}
-	UgcType ugc_type = 14;
+	UgcType ugc_type = 8;
 	KLALGJNDAFD ugcType_x = 50000;
-	uint32 schedule_id = 1;
+	uint32 schedule_id = 7;
 }

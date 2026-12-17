@@ -7,9 +7,9 @@ import "Vector.proto";
 
 message AnchorPointData {
 	uint32 material_id = 10;
-	uint32 end_time = 6;
-	uint32 anchor_point_id = 11;
-	Vector pos = 1;
-	Vector rot = 15;
-	uint32 scene_id = 12;
+	uint32 end_time = 4;
+	uint32 anchor_point_id = 2;
+	Vector pos = 12;
+	Vector rot = 3;
+	uint32 scene_id = 6;
 }

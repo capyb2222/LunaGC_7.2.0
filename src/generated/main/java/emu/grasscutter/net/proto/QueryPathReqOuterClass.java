@@ -19,17 +19,17 @@ public final class QueryPathReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return Whether the sourcePos field is set.
      */
     boolean hasSourcePos();
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return The sourcePos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getSourcePos();
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSourcePosOrBuilder();
 
@@ -64,63 +64,63 @@ public final class QueryPathReqOuterClass {
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getMebhbiiiindOrBuilder();
 
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> 
         getDestinationPosList();
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDestinationPos(int index);
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     int getDestinationPosCount();
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
         getDestinationPosOrBuilderList();
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestinationPosOrBuilder(
         int index);
 
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return Whether the filter field is set.
      */
     boolean hasFilter();
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return The filter.
      */
     emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter getFilter();
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      */
     emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder getFilterOrBuilder();
 
     /**
-     * <code>int32 query_id = 2;</code>
+     * <code>int32 query_id = 14;</code>
      * @return The queryId.
      */
     int getQueryId();
 
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The enum numeric value on the wire for queryType.
      */
     int getQueryTypeValue();
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The queryType.
      */
     emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType getQueryType();
 
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -188,40 +188,9 @@ public final class QueryPathReqOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
+            case 32: {
 
               sceneId_ = input.readUInt32();
-              break;
-            }
-            case 16: {
-
-              queryId_ = input.readInt32();
-              break;
-            }
-            case 26: {
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
-              if (sourcePos_ != null) {
-                subBuilder = sourcePos_.toBuilder();
-              }
-              sourcePos_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(sourcePos_);
-                sourcePos_ = subBuilder.buildPartial();
-              }
-
-              break;
-            }
-            case 34: {
-              emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder subBuilder = null;
-              if (filter_ != null) {
-                subBuilder = filter_.toBuilder();
-              }
-              filter_ = input.readMessage(emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(filter_);
-                filter_ = subBuilder.buildPartial();
-              }
-
               break;
             }
             case 42: {
@@ -238,6 +207,19 @@ public final class QueryPathReqOuterClass {
               break;
             }
             case 66: {
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder subBuilder = null;
+              if (sourcePos_ != null) {
+                subBuilder = sourcePos_.toBuilder();
+              }
+              sourcePos_ = input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(sourcePos_);
+                sourcePos_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 74: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 destinationPos_ = new java.util.ArrayList<emu.grasscutter.net.proto.VectorOuterClass.Vector>();
                 mutable_bitField0_ |= 0x00000001;
@@ -246,7 +228,25 @@ public final class QueryPathReqOuterClass {
                   input.readMessage(emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(), extensionRegistry));
               break;
             }
-            case 72: {
+            case 82: {
+              emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder subBuilder = null;
+              if (filter_ != null) {
+                subBuilder = filter_.toBuilder();
+              }
+              filter_ = input.readMessage(emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(filter_);
+                filter_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 112: {
+
+              queryId_ = input.readInt32();
+              break;
+            }
+            case 120: {
               int rawValue = input.readEnum();
 
               queryType_ = rawValue;
@@ -439,10 +439,10 @@ public final class QueryPathReqOuterClass {
       // @@protoc_insertion_point(enum_scope:QueryPathReq.OptionType)
     }
 
-    public static final int SOURCE_POS_FIELD_NUMBER = 3;
+    public static final int SOURCE_POS_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector sourcePos_;
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return Whether the sourcePos field is set.
      */
     @java.lang.Override
@@ -450,7 +450,7 @@ public final class QueryPathReqOuterClass {
       return sourcePos_ != null;
     }
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return The sourcePos.
      */
     @java.lang.Override
@@ -458,7 +458,7 @@ public final class QueryPathReqOuterClass {
       return sourcePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : sourcePos_;
     }
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSourcePosOrBuilder() {
@@ -517,17 +517,17 @@ public final class QueryPathReqOuterClass {
       return getMebhbiiiind();
     }
 
-    public static final int DESTINATION_POS_FIELD_NUMBER = 8;
+    public static final int DESTINATION_POS_FIELD_NUMBER = 9;
     private java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> destinationPos_;
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> getDestinationPosList() {
       return destinationPos_;
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -535,21 +535,21 @@ public final class QueryPathReqOuterClass {
       return destinationPos_;
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public int getDestinationPosCount() {
       return destinationPos_.size();
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.Vector getDestinationPos(int index) {
       return destinationPos_.get(index);
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestinationPosOrBuilder(
@@ -557,10 +557,10 @@ public final class QueryPathReqOuterClass {
       return destinationPos_.get(index);
     }
 
-    public static final int FILTER_FIELD_NUMBER = 4;
+    public static final int FILTER_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter filter_;
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return Whether the filter field is set.
      */
     @java.lang.Override
@@ -568,7 +568,7 @@ public final class QueryPathReqOuterClass {
       return filter_ != null;
     }
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return The filter.
      */
     @java.lang.Override
@@ -576,17 +576,17 @@ public final class QueryPathReqOuterClass {
       return filter_ == null ? emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.getDefaultInstance() : filter_;
     }
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder getFilterOrBuilder() {
       return getFilter();
     }
 
-    public static final int QUERY_ID_FIELD_NUMBER = 2;
+    public static final int QUERY_ID_FIELD_NUMBER = 14;
     private int queryId_;
     /**
-     * <code>int32 query_id = 2;</code>
+     * <code>int32 query_id = 14;</code>
      * @return The queryId.
      */
     @java.lang.Override
@@ -594,17 +594,17 @@ public final class QueryPathReqOuterClass {
       return queryId_;
     }
 
-    public static final int QUERY_TYPE_FIELD_NUMBER = 9;
+    public static final int QUERY_TYPE_FIELD_NUMBER = 15;
     private int queryType_;
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The enum numeric value on the wire for queryType.
      */
     @java.lang.Override public int getQueryTypeValue() {
       return queryType_;
     }
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The queryType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType getQueryType() {
@@ -613,10 +613,10 @@ public final class QueryPathReqOuterClass {
       return result == null ? emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.UNRECOGNIZED : result;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 1;
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
     private int sceneId_;
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -665,25 +665,25 @@ public final class QueryPathReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (sceneId_ != 0) {
-        output.writeUInt32(1, sceneId_);
-      }
-      if (queryId_ != 0) {
-        output.writeInt32(2, queryId_);
-      }
-      if (sourcePos_ != null) {
-        output.writeMessage(3, getSourcePos());
-      }
-      if (filter_ != null) {
-        output.writeMessage(4, getFilter());
+        output.writeUInt32(4, sceneId_);
       }
       if (fLFPHIAAGME_ != null) {
         output.writeMessage(5, getFLFPHIAAGME());
       }
+      if (sourcePos_ != null) {
+        output.writeMessage(8, getSourcePos());
+      }
       for (int i = 0; i < destinationPos_.size(); i++) {
-        output.writeMessage(8, destinationPos_.get(i));
+        output.writeMessage(9, destinationPos_.get(i));
+      }
+      if (filter_ != null) {
+        output.writeMessage(10, getFilter());
+      }
+      if (queryId_ != 0) {
+        output.writeInt32(14, queryId_);
       }
       if (queryType_ != emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.OptionType_OPTION_NONE.getNumber()) {
-        output.writeEnum(9, queryType_);
+        output.writeEnum(15, queryType_);
       }
       if (cPMFACKILJN_ != null) {
         output.writeMessage(20002, getCPMFACKILJN());
@@ -702,31 +702,31 @@ public final class QueryPathReqOuterClass {
       size = 0;
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sceneId_);
-      }
-      if (queryId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, queryId_);
-      }
-      if (sourcePos_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getSourcePos());
-      }
-      if (filter_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getFilter());
+          .computeUInt32Size(4, sceneId_);
       }
       if (fLFPHIAAGME_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, getFLFPHIAAGME());
       }
+      if (sourcePos_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getSourcePos());
+      }
       for (int i = 0; i < destinationPos_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, destinationPos_.get(i));
+          .computeMessageSize(9, destinationPos_.get(i));
+      }
+      if (filter_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getFilter());
+      }
+      if (queryId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, queryId_);
       }
       if (queryType_ != emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.OptionType_OPTION_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, queryType_);
+          .computeEnumSize(15, queryType_);
       }
       if (cPMFACKILJN_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -1196,14 +1196,14 @@ public final class QueryPathReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> sourcePosBuilder_;
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        * @return Whether the sourcePos field is set.
        */
       public boolean hasSourcePos() {
         return sourcePosBuilder_ != null || sourcePos_ != null;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        * @return The sourcePos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getSourcePos() {
@@ -1214,7 +1214,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder setSourcePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (sourcePosBuilder_ == null) {
@@ -1230,7 +1230,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder setSourcePos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1244,7 +1244,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder mergeSourcePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (sourcePosBuilder_ == null) {
@@ -1262,7 +1262,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder clearSourcePos() {
         if (sourcePosBuilder_ == null) {
@@ -1276,7 +1276,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSourcePosBuilder() {
         
@@ -1284,7 +1284,7 @@ public final class QueryPathReqOuterClass {
         return getSourcePosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSourcePosOrBuilder() {
         if (sourcePosBuilder_ != null) {
@@ -1295,7 +1295,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1562,7 +1562,7 @@ public final class QueryPathReqOuterClass {
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> destinationPosBuilder_;
 
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> getDestinationPosList() {
         if (destinationPosBuilder_ == null) {
@@ -1572,7 +1572,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public int getDestinationPosCount() {
         if (destinationPosBuilder_ == null) {
@@ -1582,7 +1582,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDestinationPos(int index) {
         if (destinationPosBuilder_ == null) {
@@ -1592,7 +1592,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder setDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
@@ -1609,7 +1609,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder setDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1623,7 +1623,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (destinationPosBuilder_ == null) {
@@ -1639,7 +1639,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
@@ -1656,7 +1656,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1670,7 +1670,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1684,7 +1684,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addAllDestinationPos(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorOuterClass.Vector> values) {
@@ -1699,7 +1699,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder clearDestinationPos() {
         if (destinationPosBuilder_ == null) {
@@ -1712,7 +1712,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder removeDestinationPos(int index) {
         if (destinationPosBuilder_ == null) {
@@ -1725,14 +1725,14 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDestinationPosBuilder(
           int index) {
         return getDestinationPosFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestinationPosOrBuilder(
           int index) {
@@ -1742,7 +1742,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
            getDestinationPosOrBuilderList() {
@@ -1753,14 +1753,14 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder addDestinationPosBuilder() {
         return getDestinationPosFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance());
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder addDestinationPosBuilder(
           int index) {
@@ -1768,7 +1768,7 @@ public final class QueryPathReqOuterClass {
             index, emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance());
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder> 
            getDestinationPosBuilderList() {
@@ -1793,14 +1793,14 @@ public final class QueryPathReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder> filterBuilder_;
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        * @return Whether the filter field is set.
        */
       public boolean hasFilter() {
         return filterBuilder_ != null || filter_ != null;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        * @return The filter.
        */
       public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter getFilter() {
@@ -1811,7 +1811,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder setFilter(emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter value) {
         if (filterBuilder_ == null) {
@@ -1827,7 +1827,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder setFilter(
           emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder builderForValue) {
@@ -1841,7 +1841,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder mergeFilter(emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter value) {
         if (filterBuilder_ == null) {
@@ -1859,7 +1859,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder clearFilter() {
         if (filterBuilder_ == null) {
@@ -1873,7 +1873,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder getFilterBuilder() {
         
@@ -1881,7 +1881,7 @@ public final class QueryPathReqOuterClass {
         return getFilterFieldBuilder().getBuilder();
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder getFilterOrBuilder() {
         if (filterBuilder_ != null) {
@@ -1892,7 +1892,7 @@ public final class QueryPathReqOuterClass {
         }
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder> 
@@ -1910,7 +1910,7 @@ public final class QueryPathReqOuterClass {
 
       private int queryId_ ;
       /**
-       * <code>int32 query_id = 2;</code>
+       * <code>int32 query_id = 14;</code>
        * @return The queryId.
        */
       @java.lang.Override
@@ -1918,7 +1918,7 @@ public final class QueryPathReqOuterClass {
         return queryId_;
       }
       /**
-       * <code>int32 query_id = 2;</code>
+       * <code>int32 query_id = 14;</code>
        * @param value The queryId to set.
        * @return This builder for chaining.
        */
@@ -1929,7 +1929,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>int32 query_id = 2;</code>
+       * <code>int32 query_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearQueryId() {
@@ -1941,14 +1941,14 @@ public final class QueryPathReqOuterClass {
 
       private int queryType_ = 0;
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @return The enum numeric value on the wire for queryType.
        */
       @java.lang.Override public int getQueryTypeValue() {
         return queryType_;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @param value The enum numeric value on the wire for queryType to set.
        * @return This builder for chaining.
        */
@@ -1959,7 +1959,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @return The queryType.
        */
       @java.lang.Override
@@ -1969,7 +1969,7 @@ public final class QueryPathReqOuterClass {
         return result == null ? emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @param value The queryType to set.
        * @return This builder for chaining.
        */
@@ -1983,7 +1983,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearQueryType() {
@@ -1995,7 +1995,7 @@ public final class QueryPathReqOuterClass {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -2003,7 +2003,7 @@ public final class QueryPathReqOuterClass {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -2014,7 +2014,7 @@ public final class QueryPathReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -2212,12 +2212,12 @@ public final class QueryPathReqOuterClass {
       "\n\022QueryPathReq.proto\032\021DICLKEBODEC.proto\032" +
       "\021QueryFilter.proto\032\014Vector.proto\032\020Vector" +
       "3Int.proto\"\273\003\n\014QueryPathReq\022\033\n\nsource_po" +
-      "s\030\003 \001(\0132\007.Vector\022\"\n\013CPMFACKILJN\030\242\234\001 \001(\0132" +
+      "s\030\010 \001(\0132\007.Vector\022\"\n\013CPMFACKILJN\030\242\234\001 \001(\0132" +
       "\013.Vector3Int\022\"\n\013mebhbiiiind\030\321\206\003 \001(\0132\013.Ve" +
-      "ctor3Int\022 \n\017destination_pos\030\010 \003(\0132\007.Vect" +
-      "or\022\034\n\006filter\030\004 \001(\0132\014.QueryFilter\022\020\n\010quer" +
-      "y_id\030\002 \001(\005\022,\n\nquery_type\030\t \001(\0162\030.QueryPa" +
-      "thReq.OptionType\022\020\n\010scene_id\030\001 \001(\r\022!\n\013FL" +
+      "ctor3Int\022 \n\017destination_pos\030\t \003(\0132\007.Vect" +
+      "or\022\034\n\006filter\030\n \001(\0132\014.QueryFilter\022\020\n\010quer" +
+      "y_id\030\016 \001(\005\022,\n\nquery_type\030\017 \001(\0162\030.QueryPa" +
+      "thReq.OptionType\022\020\n\010scene_id\030\004 \001(\r\022!\n\013FL" +
       "FPHIAAGME\030\005 \001(\0132\014.DICLKEBODEC\"\220\001\n\nOption" +
       "Type\022\032\n\026OptionType_OPTION_NONE\020\000\022\034\n\030Opti" +
       "onType_OPTION_NORMAL\020\001\022\"\n\036OptionType_OPT" +

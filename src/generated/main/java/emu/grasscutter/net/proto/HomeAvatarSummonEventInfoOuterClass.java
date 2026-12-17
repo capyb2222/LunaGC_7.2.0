@@ -19,37 +19,37 @@ public final class HomeAvatarSummonEventInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 guid = 6;</code>
+     * <code>uint32 guid = 13;</code>
      * @return The guid.
      */
     int getGuid();
 
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 14;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 random_position = 4;</code>
+     * <code>uint32 random_position = 3;</code>
      * @return The randomPosition.
      */
     int getRandomPosition();
 
     /**
-     * <code>uint32 event_over_time = 14;</code>
+     * <code>uint32 event_over_time = 5;</code>
      * @return The eventOverTime.
      */
     int getEventOverTime();
 
     /**
-     * <code>uint32 event_id = 9;</code>
+     * <code>uint32 event_id = 6;</code>
      * @return The eventId.
      */
     int getEventId();
 
     /**
-     * <code>uint32 suit_id = 3;</code>
+     * <code>uint32 suit_id = 10;</code>
      * @return The suitId.
      */
     int getSuitId();
@@ -99,34 +99,34 @@ public final class HomeAvatarSummonEventInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
-
-              avatarId_ = input.readUInt32();
-              break;
-            }
             case 24: {
-
-              suitId_ = input.readUInt32();
-              break;
-            }
-            case 32: {
 
               randomPosition_ = input.readUInt32();
               break;
             }
-            case 48: {
+            case 40: {
 
-              guid_ = input.readUInt32();
+              eventOverTime_ = input.readUInt32();
               break;
             }
-            case 72: {
+            case 48: {
 
               eventId_ = input.readUInt32();
               break;
             }
+            case 80: {
+
+              suitId_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              guid_ = input.readUInt32();
+              break;
+            }
             case 112: {
 
-              eventOverTime_ = input.readUInt32();
+              avatarId_ = input.readUInt32();
               break;
             }
             default: {
@@ -161,10 +161,10 @@ public final class HomeAvatarSummonEventInfoOuterClass {
               emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder.class);
     }
 
-    public static final int GUID_FIELD_NUMBER = 6;
+    public static final int GUID_FIELD_NUMBER = 13;
     private int guid_;
     /**
-     * <code>uint32 guid = 6;</code>
+     * <code>uint32 guid = 13;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class HomeAvatarSummonEventInfoOuterClass {
       return guid_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 2;
+    public static final int AVATAR_ID_FIELD_NUMBER = 14;
     private int avatarId_;
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 14;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class HomeAvatarSummonEventInfoOuterClass {
       return avatarId_;
     }
 
-    public static final int RANDOM_POSITION_FIELD_NUMBER = 4;
+    public static final int RANDOM_POSITION_FIELD_NUMBER = 3;
     private int randomPosition_;
     /**
-     * <code>uint32 random_position = 4;</code>
+     * <code>uint32 random_position = 3;</code>
      * @return The randomPosition.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class HomeAvatarSummonEventInfoOuterClass {
       return randomPosition_;
     }
 
-    public static final int EVENT_OVER_TIME_FIELD_NUMBER = 14;
+    public static final int EVENT_OVER_TIME_FIELD_NUMBER = 5;
     private int eventOverTime_;
     /**
-     * <code>uint32 event_over_time = 14;</code>
+     * <code>uint32 event_over_time = 5;</code>
      * @return The eventOverTime.
      */
     @java.lang.Override
@@ -205,10 +205,10 @@ public final class HomeAvatarSummonEventInfoOuterClass {
       return eventOverTime_;
     }
 
-    public static final int EVENT_ID_FIELD_NUMBER = 9;
+    public static final int EVENT_ID_FIELD_NUMBER = 6;
     private int eventId_;
     /**
-     * <code>uint32 event_id = 9;</code>
+     * <code>uint32 event_id = 6;</code>
      * @return The eventId.
      */
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class HomeAvatarSummonEventInfoOuterClass {
       return eventId_;
     }
 
-    public static final int SUIT_ID_FIELD_NUMBER = 3;
+    public static final int SUIT_ID_FIELD_NUMBER = 10;
     private int suitId_;
     /**
-     * <code>uint32 suit_id = 3;</code>
+     * <code>uint32 suit_id = 10;</code>
      * @return The suitId.
      */
     @java.lang.Override
@@ -241,23 +241,23 @@ public final class HomeAvatarSummonEventInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarId_ != 0) {
-        output.writeUInt32(2, avatarId_);
-      }
-      if (suitId_ != 0) {
-        output.writeUInt32(3, suitId_);
-      }
       if (randomPosition_ != 0) {
-        output.writeUInt32(4, randomPosition_);
-      }
-      if (guid_ != 0) {
-        output.writeUInt32(6, guid_);
-      }
-      if (eventId_ != 0) {
-        output.writeUInt32(9, eventId_);
+        output.writeUInt32(3, randomPosition_);
       }
       if (eventOverTime_ != 0) {
-        output.writeUInt32(14, eventOverTime_);
+        output.writeUInt32(5, eventOverTime_);
+      }
+      if (eventId_ != 0) {
+        output.writeUInt32(6, eventId_);
+      }
+      if (suitId_ != 0) {
+        output.writeUInt32(10, suitId_);
+      }
+      if (guid_ != 0) {
+        output.writeUInt32(13, guid_);
+      }
+      if (avatarId_ != 0) {
+        output.writeUInt32(14, avatarId_);
       }
       unknownFields.writeTo(output);
     }
@@ -268,29 +268,29 @@ public final class HomeAvatarSummonEventInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (avatarId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, avatarId_);
-      }
-      if (suitId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, suitId_);
-      }
       if (randomPosition_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, randomPosition_);
-      }
-      if (guid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, guid_);
-      }
-      if (eventId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, eventId_);
+          .computeUInt32Size(3, randomPosition_);
       }
       if (eventOverTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, eventOverTime_);
+          .computeUInt32Size(5, eventOverTime_);
+      }
+      if (eventId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, eventId_);
+      }
+      if (suitId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, suitId_);
+      }
+      if (guid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, guid_);
+      }
+      if (avatarId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, avatarId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -616,7 +616,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
 
       private int guid_ ;
       /**
-       * <code>uint32 guid = 6;</code>
+       * <code>uint32 guid = 13;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -624,7 +624,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return guid_;
       }
       /**
-       * <code>uint32 guid = 6;</code>
+       * <code>uint32 guid = 13;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -635,7 +635,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 guid = 6;</code>
+       * <code>uint32 guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -647,7 +647,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -655,7 +655,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -666,7 +666,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -678,7 +678,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
 
       private int randomPosition_ ;
       /**
-       * <code>uint32 random_position = 4;</code>
+       * <code>uint32 random_position = 3;</code>
        * @return The randomPosition.
        */
       @java.lang.Override
@@ -686,7 +686,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return randomPosition_;
       }
       /**
-       * <code>uint32 random_position = 4;</code>
+       * <code>uint32 random_position = 3;</code>
        * @param value The randomPosition to set.
        * @return This builder for chaining.
        */
@@ -697,7 +697,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 random_position = 4;</code>
+       * <code>uint32 random_position = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRandomPosition() {
@@ -709,7 +709,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
 
       private int eventOverTime_ ;
       /**
-       * <code>uint32 event_over_time = 14;</code>
+       * <code>uint32 event_over_time = 5;</code>
        * @return The eventOverTime.
        */
       @java.lang.Override
@@ -717,7 +717,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return eventOverTime_;
       }
       /**
-       * <code>uint32 event_over_time = 14;</code>
+       * <code>uint32 event_over_time = 5;</code>
        * @param value The eventOverTime to set.
        * @return This builder for chaining.
        */
@@ -728,7 +728,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 event_over_time = 14;</code>
+       * <code>uint32 event_over_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventOverTime() {
@@ -740,7 +740,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
 
       private int eventId_ ;
       /**
-       * <code>uint32 event_id = 9;</code>
+       * <code>uint32 event_id = 6;</code>
        * @return The eventId.
        */
       @java.lang.Override
@@ -748,7 +748,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return eventId_;
       }
       /**
-       * <code>uint32 event_id = 9;</code>
+       * <code>uint32 event_id = 6;</code>
        * @param value The eventId to set.
        * @return This builder for chaining.
        */
@@ -759,7 +759,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 event_id = 9;</code>
+       * <code>uint32 event_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventId() {
@@ -771,7 +771,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
 
       private int suitId_ ;
       /**
-       * <code>uint32 suit_id = 3;</code>
+       * <code>uint32 suit_id = 10;</code>
        * @return The suitId.
        */
       @java.lang.Override
@@ -779,7 +779,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return suitId_;
       }
       /**
-       * <code>uint32 suit_id = 3;</code>
+       * <code>uint32 suit_id = 10;</code>
        * @param value The suitId to set.
        * @return This builder for chaining.
        */
@@ -790,7 +790,7 @@ public final class HomeAvatarSummonEventInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 suit_id = 3;</code>
+       * <code>uint32 suit_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSuitId() {
@@ -867,10 +867,10 @@ public final class HomeAvatarSummonEventInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\037HomeAvatarSummonEventInfo.proto\"\221\001\n\031Ho" +
-      "meAvatarSummonEventInfo\022\014\n\004guid\030\006 \001(\r\022\021\n" +
-      "\tavatar_id\030\002 \001(\r\022\027\n\017random_position\030\004 \001(" +
-      "\r\022\027\n\017event_over_time\030\016 \001(\r\022\020\n\010event_id\030\t" +
-      " \001(\r\022\017\n\007suit_id\030\003 \001(\rB@\n\031emu.grasscutter" +
+      "meAvatarSummonEventInfo\022\014\n\004guid\030\r \001(\r\022\021\n" +
+      "\tavatar_id\030\016 \001(\r\022\027\n\017random_position\030\003 \001(" +
+      "\r\022\027\n\017event_over_time\030\005 \001(\r\022\020\n\010event_id\030\006" +
+      " \001(\r\022\017\n\007suit_id\030\n \001(\rB@\n\031emu.grasscutter" +
       ".net.protoB#HomeAvatarSummonEventInfoOut" +
       "erClassb\006proto3"
     };

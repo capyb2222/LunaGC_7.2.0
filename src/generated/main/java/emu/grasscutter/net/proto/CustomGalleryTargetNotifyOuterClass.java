@@ -25,17 +25,17 @@ public final class CustomGalleryTargetNotifyOuterClass {
     int getGalleryId();
 
     /**
-     * <code>repeated uint32 value_list = 9;</code>
+     * <code>repeated uint32 value_list = 3;</code>
      * @return A list containing the valueList.
      */
     java.util.List<java.lang.Integer> getValueListList();
     /**
-     * <code>repeated uint32 value_list = 9;</code>
+     * <code>repeated uint32 value_list = 3;</code>
      * @return The count of valueList.
      */
     int getValueListCount();
     /**
-     * <code>repeated uint32 value_list = 9;</code>
+     * <code>repeated uint32 value_list = 3;</code>
      * @param index The index of the element to return.
      * @return The valueList at the given index.
      */
@@ -59,24 +59,24 @@ public final class CustomGalleryTargetNotifyOuterClass {
     int getAIPBGJILDPO(int index);
 
     /**
-     * <code>repeated uint32 uid_list = 14;</code>
+     * <code>repeated uint32 uid_list = 15;</code>
      * @return A list containing the uidList.
      */
     java.util.List<java.lang.Integer> getUidListList();
     /**
-     * <code>repeated uint32 uid_list = 14;</code>
+     * <code>repeated uint32 uid_list = 15;</code>
      * @return The count of uidList.
      */
     int getUidListCount();
     /**
-     * <code>repeated uint32 uid_list = 14;</code>
+     * <code>repeated uint32 uid_list = 15;</code>
      * @param index The index of the element to return.
      * @return The uidList at the given index.
      */
     int getUidList(int index);
 
     /**
-     * <code>uint32 target_id = 15;</code>
+     * <code>uint32 target_id = 4;</code>
      * @return The targetId.
      */
     int getTargetId();
@@ -135,7 +135,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
               galleryId_ = input.readUInt32();
               break;
             }
-            case 72: {
+            case 24: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 valueList_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -143,7 +143,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
               valueList_.addInt(input.readUInt32());
               break;
             }
-            case 74: {
+            case 26: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -154,6 +154,11 @@ public final class CustomGalleryTargetNotifyOuterClass {
                 valueList_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
+              break;
+            }
+            case 32: {
+
+              targetId_ = input.readUInt32();
               break;
             }
             case 104: {
@@ -177,7 +182,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 112: {
+            case 120: {
               if (!((mutable_bitField0_ & 0x00000004) != 0)) {
                 uidList_ = newIntList();
                 mutable_bitField0_ |= 0x00000004;
@@ -185,7 +190,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
               uidList_.addInt(input.readUInt32());
               break;
             }
-            case 114: {
+            case 122: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000004) != 0) && input.getBytesUntilLimit() > 0) {
@@ -196,11 +201,6 @@ public final class CustomGalleryTargetNotifyOuterClass {
                 uidList_.addInt(input.readUInt32());
               }
               input.popLimit(limit);
-              break;
-            }
-            case 120: {
-
-              targetId_ = input.readUInt32();
               break;
             }
             default: {
@@ -255,10 +255,10 @@ public final class CustomGalleryTargetNotifyOuterClass {
       return galleryId_;
     }
 
-    public static final int VALUE_LIST_FIELD_NUMBER = 9;
+    public static final int VALUE_LIST_FIELD_NUMBER = 3;
     private com.google.protobuf.Internal.IntList valueList_;
     /**
-     * <code>repeated uint32 value_list = 9;</code>
+     * <code>repeated uint32 value_list = 3;</code>
      * @return A list containing the valueList.
      */
     @java.lang.Override
@@ -267,14 +267,14 @@ public final class CustomGalleryTargetNotifyOuterClass {
       return valueList_;
     }
     /**
-     * <code>repeated uint32 value_list = 9;</code>
+     * <code>repeated uint32 value_list = 3;</code>
      * @return The count of valueList.
      */
     public int getValueListCount() {
       return valueList_.size();
     }
     /**
-     * <code>repeated uint32 value_list = 9;</code>
+     * <code>repeated uint32 value_list = 3;</code>
      * @param index The index of the element to return.
      * @return The valueList at the given index.
      */
@@ -311,10 +311,10 @@ public final class CustomGalleryTargetNotifyOuterClass {
     }
     private int aIPBGJILDPOMemoizedSerializedSize = -1;
 
-    public static final int UID_LIST_FIELD_NUMBER = 14;
+    public static final int UID_LIST_FIELD_NUMBER = 15;
     private com.google.protobuf.Internal.IntList uidList_;
     /**
-     * <code>repeated uint32 uid_list = 14;</code>
+     * <code>repeated uint32 uid_list = 15;</code>
      * @return A list containing the uidList.
      */
     @java.lang.Override
@@ -323,14 +323,14 @@ public final class CustomGalleryTargetNotifyOuterClass {
       return uidList_;
     }
     /**
-     * <code>repeated uint32 uid_list = 14;</code>
+     * <code>repeated uint32 uid_list = 15;</code>
      * @return The count of uidList.
      */
     public int getUidListCount() {
       return uidList_.size();
     }
     /**
-     * <code>repeated uint32 uid_list = 14;</code>
+     * <code>repeated uint32 uid_list = 15;</code>
      * @param index The index of the element to return.
      * @return The uidList at the given index.
      */
@@ -339,10 +339,10 @@ public final class CustomGalleryTargetNotifyOuterClass {
     }
     private int uidListMemoizedSerializedSize = -1;
 
-    public static final int TARGET_ID_FIELD_NUMBER = 15;
+    public static final int TARGET_ID_FIELD_NUMBER = 4;
     private int targetId_;
     /**
-     * <code>uint32 target_id = 15;</code>
+     * <code>uint32 target_id = 4;</code>
      * @return The targetId.
      */
     @java.lang.Override
@@ -369,11 +369,14 @@ public final class CustomGalleryTargetNotifyOuterClass {
         output.writeUInt32(2, galleryId_);
       }
       if (getValueListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(valueListMemoizedSerializedSize);
       }
       for (int i = 0; i < valueList_.size(); i++) {
         output.writeUInt32NoTag(valueList_.getInt(i));
+      }
+      if (targetId_ != 0) {
+        output.writeUInt32(4, targetId_);
       }
       if (getAIPBGJILDPOList().size() > 0) {
         output.writeUInt32NoTag(106);
@@ -383,14 +386,11 @@ public final class CustomGalleryTargetNotifyOuterClass {
         output.writeUInt32NoTag(aIPBGJILDPO_.getInt(i));
       }
       if (getUidListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(uidListMemoizedSerializedSize);
       }
       for (int i = 0; i < uidList_.size(); i++) {
         output.writeUInt32NoTag(uidList_.getInt(i));
-      }
-      if (targetId_ != 0) {
-        output.writeUInt32(15, targetId_);
       }
       unknownFields.writeTo(output);
     }
@@ -419,6 +419,10 @@ public final class CustomGalleryTargetNotifyOuterClass {
         }
         valueListMemoizedSerializedSize = dataSize;
       }
+      if (targetId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, targetId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < aIPBGJILDPO_.size(); i++) {
@@ -446,10 +450,6 @@ public final class CustomGalleryTargetNotifyOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         uidListMemoizedSerializedSize = dataSize;
-      }
-      if (targetId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, targetId_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -843,7 +843,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 value_list = 9;</code>
+       * <code>repeated uint32 value_list = 3;</code>
        * @return A list containing the valueList.
        */
       public java.util.List<java.lang.Integer>
@@ -852,14 +852,14 @@ public final class CustomGalleryTargetNotifyOuterClass {
                  java.util.Collections.unmodifiableList(valueList_) : valueList_;
       }
       /**
-       * <code>repeated uint32 value_list = 9;</code>
+       * <code>repeated uint32 value_list = 3;</code>
        * @return The count of valueList.
        */
       public int getValueListCount() {
         return valueList_.size();
       }
       /**
-       * <code>repeated uint32 value_list = 9;</code>
+       * <code>repeated uint32 value_list = 3;</code>
        * @param index The index of the element to return.
        * @return The valueList at the given index.
        */
@@ -867,7 +867,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return valueList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 value_list = 9;</code>
+       * <code>repeated uint32 value_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The valueList to set.
        * @return This builder for chaining.
@@ -880,7 +880,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 value_list = 9;</code>
+       * <code>repeated uint32 value_list = 3;</code>
        * @param value The valueList to add.
        * @return This builder for chaining.
        */
@@ -891,7 +891,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 value_list = 9;</code>
+       * <code>repeated uint32 value_list = 3;</code>
        * @param values The valueList to add.
        * @return This builder for chaining.
        */
@@ -904,7 +904,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 value_list = 9;</code>
+       * <code>repeated uint32 value_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearValueList() {
@@ -1001,7 +1001,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 uid_list = 14;</code>
+       * <code>repeated uint32 uid_list = 15;</code>
        * @return A list containing the uidList.
        */
       public java.util.List<java.lang.Integer>
@@ -1010,14 +1010,14 @@ public final class CustomGalleryTargetNotifyOuterClass {
                  java.util.Collections.unmodifiableList(uidList_) : uidList_;
       }
       /**
-       * <code>repeated uint32 uid_list = 14;</code>
+       * <code>repeated uint32 uid_list = 15;</code>
        * @return The count of uidList.
        */
       public int getUidListCount() {
         return uidList_.size();
       }
       /**
-       * <code>repeated uint32 uid_list = 14;</code>
+       * <code>repeated uint32 uid_list = 15;</code>
        * @param index The index of the element to return.
        * @return The uidList at the given index.
        */
@@ -1025,7 +1025,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return uidList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 uid_list = 14;</code>
+       * <code>repeated uint32 uid_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The uidList to set.
        * @return This builder for chaining.
@@ -1038,7 +1038,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 14;</code>
+       * <code>repeated uint32 uid_list = 15;</code>
        * @param value The uidList to add.
        * @return This builder for chaining.
        */
@@ -1049,7 +1049,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 14;</code>
+       * <code>repeated uint32 uid_list = 15;</code>
        * @param values The uidList to add.
        * @return This builder for chaining.
        */
@@ -1062,7 +1062,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 14;</code>
+       * <code>repeated uint32 uid_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
@@ -1074,7 +1074,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
 
       private int targetId_ ;
       /**
-       * <code>uint32 target_id = 15;</code>
+       * <code>uint32 target_id = 4;</code>
        * @return The targetId.
        */
       @java.lang.Override
@@ -1082,7 +1082,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return targetId_;
       }
       /**
-       * <code>uint32 target_id = 15;</code>
+       * <code>uint32 target_id = 4;</code>
        * @param value The targetId to set.
        * @return This builder for chaining.
        */
@@ -1093,7 +1093,7 @@ public final class CustomGalleryTargetNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 target_id = 15;</code>
+       * <code>uint32 target_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetId() {
@@ -1171,8 +1171,8 @@ public final class CustomGalleryTargetNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n\037CustomGalleryTargetNotify.proto\"}\n\031Cus" +
       "tomGalleryTargetNotify\022\022\n\ngallery_id\030\002 \001" +
-      "(\r\022\022\n\nvalue_list\030\t \003(\r\022\023\n\013AIPBGJILDPO\030\r " +
-      "\003(\r\022\020\n\010uid_list\030\016 \003(\r\022\021\n\ttarget_id\030\017 \001(\r" +
+      "(\r\022\022\n\nvalue_list\030\003 \003(\r\022\023\n\013AIPBGJILDPO\030\r " +
+      "\003(\r\022\020\n\010uid_list\030\017 \003(\r\022\021\n\ttarget_id\030\004 \001(\r" +
       "B@\n\031emu.grasscutter.net.protoB#CustomGal" +
       "leryTargetNotifyOuterClassb\006proto3"
     };

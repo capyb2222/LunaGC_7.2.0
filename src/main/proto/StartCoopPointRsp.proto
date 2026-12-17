@@ -6,8 +6,8 @@ option java_outer_classname = "StartCoopPointRspOuterClass";
 import "MainCoop.proto";
 
 message StartCoopPointRsp {
-	uint32 coop_point = 6;
-	MainCoop start_main_coop = 3;
-	bool is_start = 9;
-	int32 retcode = 4;
+	uint32 coop_point = 14;
+	MainCoop start_main_coop = 8;
+	bool is_start = 1;
+	int32 retcode = 15;
 }

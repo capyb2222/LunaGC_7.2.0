@@ -19,7 +19,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _battle_pass_plan = 11;</code>
+     * <code>uint32 _battle_pass_plan = 15;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
@@ -91,7 +91,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
               fBHFDJJIDBD_ = input.readUInt32();
               break;
             }
-            case 88: {
+            case 120: {
 
               BattlePassPlan_ = input.readUInt32();
               break;
@@ -128,10 +128,10 @@ public final class BattlePassRewardPlanOptionOuterClass {
               emu.grasscutter.net.proto.BattlePassRewardPlanOptionOuterClass.BattlePassRewardPlanOption.class, emu.grasscutter.net.proto.BattlePassRewardPlanOptionOuterClass.BattlePassRewardPlanOption.Builder.class);
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 11;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 15;
     private int BattlePassPlan_;
     /**
-     * <code>uint32 _battle_pass_plan = 11;</code>
+     * <code>uint32 _battle_pass_plan = 15;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
@@ -182,7 +182,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
         output.writeUInt32(7, fBHFDJJIDBD_);
       }
       if (BattlePassPlan_ != 0) {
-        output.writeUInt32(11, BattlePassPlan_);
+        output.writeUInt32(15, BattlePassPlan_);
       }
       unknownFields.writeTo(output);
     }
@@ -203,7 +203,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
       }
       if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, BattlePassPlan_);
+          .computeUInt32Size(15, BattlePassPlan_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -500,7 +500,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassPlan() {
@@ -659,7 +659,7 @@ public final class BattlePassRewardPlanOptionOuterClass {
     java.lang.String[] descriptorData = {
       "\n BattlePassRewardPlanOption.proto\"a\n\032Ba" +
       "ttlePassRewardPlanOption\022\031\n\021_battle_pass" +
-      "_plan\030\013 \001(\r\022\023\n\013bajoajbladk\030\003 \001(\010\022\023\n\013FBHF" +
+      "_plan\030\017 \001(\r\022\023\n\013bajoajbladk\030\003 \001(\010\022\023\n\013FBHF" +
       "DJJIDBD\030\007 \001(\rBA\n\031emu.grasscutter.net.pro" +
       "toB$BattlePassRewardPlanOptionOuterClass" +
       "b\006proto3"

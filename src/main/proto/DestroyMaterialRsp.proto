@@ -4,7 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "DestroyMaterialRspOuterClass";
 
 message DestroyMaterialRsp {
-	repeated uint32 item_id_list = 10;
-	repeated uint32 item_count_list = 9;
-	int32 retcode = 12;
+	repeated uint32 item_id_list = 12;
+	repeated uint32 item_count_list = 13;
+	int32 retcode = 6;
 }

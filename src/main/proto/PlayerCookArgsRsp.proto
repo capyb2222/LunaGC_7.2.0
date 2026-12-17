@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "PlayerCookArgsRspOuterClass";
 
 message PlayerCookArgsRsp {
-	float qte_range_ratio = 15;
-	int32 retcode = 3;
+	float qte_range_ratio = 5;
+	int32 retcode = 11;
 }

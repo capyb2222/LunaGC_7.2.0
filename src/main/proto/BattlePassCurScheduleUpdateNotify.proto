@@ -6,9 +6,9 @@ option java_outer_classname = "BattlePassCurScheduleUpdateNotifyOuterClass";
 import "BattlePassSchedule.proto";
 
 message BattlePassCurScheduleUpdateNotify {
-	bool is_viewed = 15;
-	bool have_cur_schedule = 2;
-	bool phlgoaddenj = 8;
-	BattlePassSchedule cur_schedule = 12;
-	uint32 _battle_pass_plan = 3;
+	bool is_viewed = 2;
+	bool have_cur_schedule = 15;
+	bool phlgoaddenj = 1;
+	BattlePassSchedule cur_schedule = 4;
+	uint32 _battle_pass_plan = 5;
 }

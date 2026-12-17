@@ -10,10 +10,10 @@ import "Uint32Pair.proto";
 message _AdShootingSettleInfo {
 	bool AAPHBOOLCJJ = 20001;
 	bool JDOMINLKBJH = 20003;
-	repeated Uint32Pair BGKNOBGMOIP = 15;
-	FriendBrief _friend_brief = 1;
-	NBKIIACAEDE type = 8;
-	uint32 score = 5;
+	repeated Uint32Pair BGKNOBGMOIP = 3;
+	FriendBrief _friend_brief = 11;
+	NBKIIACAEDE type = 13;
+	uint32 score = 6;
 	bool AIMJHJLEPEM = 20002;
-	uint32 level_id = 14;
+	uint32 level_id = 12;
 }

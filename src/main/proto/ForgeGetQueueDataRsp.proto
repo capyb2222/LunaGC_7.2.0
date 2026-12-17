@@ -6,7 +6,7 @@ option java_outer_classname = "ForgeGetQueueDataRspOuterClass";
 import "ForgeQueueData.proto";
 
 message ForgeGetQueueDataRsp {
-	uint32 max_queue_num = 15;
-	int32 retcode = 10;
-	map<uint32, ForgeQueueData> forge_queue_map = 14;
+	uint32 max_queue_num = 9;
+	int32 retcode = 2;
+	map<uint32, ForgeQueueData> forge_queue_map = 3;
 }

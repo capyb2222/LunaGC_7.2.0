@@ -5,8 +5,8 @@ option java_outer_classname = "DoGachaReqOuterClass";
 
 message DoGachaReq {
 	uint32 gacha_times = 4;
-	string gacha_tag = 12;
-	uint32 gacha_schedule_id = 7;
+	string gacha_tag = 6;
+	uint32 gacha_schedule_id = 9;
 	uint32 gacha_type = 5;
 	uint32 gacha_random = 8;
 }

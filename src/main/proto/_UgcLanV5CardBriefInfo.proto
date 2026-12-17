@@ -6,17 +6,17 @@ option java_outer_classname = "_UgcLanV5CardBriefInfoOuterClass";
 import "_LanV5CardSocial.proto";
 
 message _UgcLanV5CardBriefInfo {
-	bool KPEEGKCFFBA = 9;
-	uint32 PNLPELDJLFL = 7;
-	bool is_liked = 8;
-	uint32 audit_state = 2;
-	bool is_published = 4;
-	uint32 slot_id = 1;
-	uint64 ugc_guid = 5;
-	uint32 BHBJOKCFMPN = 10;
-	_LanV5CardSocial social = 13;
-	bool is_stored = 11;
-	uint32 save_time = 6;
-	string FOGGDOBPMJO = 15;
-	string creator_nickname = 3;
+	bool KPEEGKCFFBA = 50025;
+	uint32 PNLPELDJLFL = 50026;
+	bool is_liked = 10;
+	uint32 audit_state = 6;
+	bool is_published = 13;
+	uint32 slot_id = 15;
+	uint64 ugc_guid = 1;
+	uint32 BHBJOKCFMPN = 50024;
+	_LanV5CardSocial social = 5;
+	bool is_stored = 2;
+	uint32 save_time = 14;
+	string FOGGDOBPMJO = 11;
+	string creator_nickname = 4;
 }

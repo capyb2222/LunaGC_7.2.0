@@ -19,87 +19,87 @@ public final class SaveUgcReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.UgcMusicRecord music_record = 5;</code>
+     * <code>.UgcMusicRecord music_record = 10;</code>
      * @return Whether the musicRecord field is set.
      */
     boolean hasMusicRecord();
     /**
-     * <code>.UgcMusicRecord music_record = 5;</code>
+     * <code>.UgcMusicRecord music_record = 10;</code>
      * @return The musicRecord.
      */
     emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord getMusicRecord();
     /**
-     * <code>.UgcMusicRecord music_record = 5;</code>
+     * <code>.UgcMusicRecord music_record = 10;</code>
      */
     emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecordOrBuilder getMusicRecordOrBuilder();
 
     /**
-     * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+     * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
      * @return Whether the lanV5CardRecord field is set.
      */
     boolean hasLanV5CardRecord();
     /**
-     * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+     * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
      * @return The lanV5CardRecord.
      */
     emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord getLanV5CardRecord();
     /**
-     * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+     * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
      */
     emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecordOrBuilder getLanV5CardRecordOrBuilder();
 
     /**
-     * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+     * <code>._UgcShortVideoRecord short_video_record = 13;</code>
      * @return Whether the shortVideoRecord field is set.
      */
     boolean hasShortVideoRecord();
     /**
-     * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+     * <code>._UgcShortVideoRecord short_video_record = 13;</code>
      * @return The shortVideoRecord.
      */
     emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord getShortVideoRecord();
     /**
-     * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+     * <code>._UgcShortVideoRecord short_video_record = 13;</code>
      */
     emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecordOrBuilder getShortVideoRecordOrBuilder();
 
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
      * @return Whether the musicBriefInfo field is set.
      */
     boolean hasMusicBriefInfo();
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
      * @return The musicBriefInfo.
      */
     emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getMusicBriefInfo();
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
      */
     emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getMusicBriefInfoOrBuilder();
 
     /**
-     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
      * @return Whether the lanV5CardBriefInfo field is set.
      */
     boolean hasLanV5CardBriefInfo();
     /**
-     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
      * @return The lanV5CardBriefInfo.
      */
     emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo getLanV5CardBriefInfo();
     /**
-     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
      */
     emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfoOrBuilder getLanV5CardBriefInfoOrBuilder();
 
     /**
-     * <code>.UgcType ugc_type = 14;</code>
+     * <code>.UgcType ugc_type = 8;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     int getUgcTypeValue();
     /**
-     * <code>.UgcType ugc_type = 14;</code>
+     * <code>.UgcType ugc_type = 8;</code>
      * @return The ugcType.
      */
     emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType();
@@ -116,7 +116,7 @@ public final class SaveUgcReqOuterClass {
     emu.grasscutter.net.proto.KLALGJNDAFDOuterClass.KLALGJNDAFD getUgcTypeX();
 
     /**
-     * <code>uint32 schedule_id = 1;</code>
+     * <code>uint32 schedule_id = 7;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
@@ -172,28 +172,9 @@ public final class SaveUgcReqOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              scheduleId_ = input.readUInt32();
-              break;
-            }
-            case 42: {
-              emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.Builder subBuilder = null;
-              if (recordCase_ == 5) {
-                subBuilder = ((emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_).toBuilder();
-              }
-              record_ =
-                  input.readMessage(emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom((emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_);
-                record_ = subBuilder.buildPartial();
-              }
-              recordCase_ = 5;
-              break;
-            }
-            case 74: {
+            case 50: {
               emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.Builder subBuilder = null;
-              if (recordCase_ == 9) {
+              if (recordCase_ == 6) {
                 subBuilder = ((emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_).toBuilder();
               }
               record_ =
@@ -202,12 +183,37 @@ public final class SaveUgcReqOuterClass {
                 subBuilder.mergeFrom((emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_);
                 record_ = subBuilder.buildPartial();
               }
-              recordCase_ = 9;
+              recordCase_ = 6;
+              break;
+            }
+            case 56: {
+
+              scheduleId_ = input.readUInt32();
+              break;
+            }
+            case 64: {
+              int rawValue = input.readEnum();
+
+              ugcType_ = rawValue;
               break;
             }
             case 82: {
-              emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.Builder subBuilder = null;
+              emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.Builder subBuilder = null;
               if (recordCase_ == 10) {
+                subBuilder = ((emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_).toBuilder();
+              }
+              record_ =
+                  input.readMessage(emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom((emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_);
+                record_ = subBuilder.buildPartial();
+              }
+              recordCase_ = 10;
+              break;
+            }
+            case 106: {
+              emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.Builder subBuilder = null;
+              if (recordCase_ == 13) {
                 subBuilder = ((emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_).toBuilder();
               }
               record_ =
@@ -216,18 +222,12 @@ public final class SaveUgcReqOuterClass {
                 subBuilder.mergeFrom((emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_);
                 record_ = subBuilder.buildPartial();
               }
-              recordCase_ = 10;
+              recordCase_ = 13;
               break;
             }
-            case 112: {
-              int rawValue = input.readEnum();
-
-              ugcType_ = rawValue;
-              break;
-            }
-            case 9354: {
+            case 8578: {
               emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.Builder subBuilder = null;
-              if (briefCase_ == 1169) {
+              if (briefCase_ == 1072) {
                 subBuilder = ((emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_).toBuilder();
               }
               brief_ =
@@ -236,12 +236,12 @@ public final class SaveUgcReqOuterClass {
                 subBuilder.mergeFrom((emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_);
                 brief_ = subBuilder.buildPartial();
               }
-              briefCase_ = 1169;
+              briefCase_ = 1072;
               break;
             }
-            case 13922: {
+            case 13346: {
               emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder subBuilder = null;
-              if (briefCase_ == 1740) {
+              if (briefCase_ == 1668) {
                 subBuilder = ((emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_).toBuilder();
               }
               brief_ =
@@ -250,7 +250,7 @@ public final class SaveUgcReqOuterClass {
                 subBuilder.mergeFrom((emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
                 brief_ = subBuilder.buildPartial();
               }
-              briefCase_ = 1740;
+              briefCase_ = 1668;
               break;
             }
             case 400000: {
@@ -296,9 +296,9 @@ public final class SaveUgcReqOuterClass {
     public enum RecordCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      MUSIC_RECORD(5),
-      LAN_V5_CARD_RECORD(9),
-      SHORT_VIDEO_RECORD(10),
+      MUSIC_RECORD(10),
+      LAN_V5_CARD_RECORD(6),
+      SHORT_VIDEO_RECORD(13),
       RECORD_NOT_SET(0);
       private final int value;
       private RecordCase(int value) {
@@ -316,9 +316,9 @@ public final class SaveUgcReqOuterClass {
 
       public static RecordCase forNumber(int value) {
         switch (value) {
-          case 5: return MUSIC_RECORD;
-          case 9: return LAN_V5_CARD_RECORD;
-          case 10: return SHORT_VIDEO_RECORD;
+          case 10: return MUSIC_RECORD;
+          case 6: return LAN_V5_CARD_RECORD;
+          case 13: return SHORT_VIDEO_RECORD;
           case 0: return RECORD_NOT_SET;
           default: return null;
         }
@@ -339,8 +339,8 @@ public final class SaveUgcReqOuterClass {
     public enum BriefCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      MUSIC_BRIEF_INFO(1740),
-      LAN_V5_CARD_BRIEF_INFO(1169),
+      MUSIC_BRIEF_INFO(1668),
+      LAN_V5_CARD_BRIEF_INFO(1072),
       BRIEF_NOT_SET(0);
       private final int value;
       private BriefCase(int value) {
@@ -358,8 +358,8 @@ public final class SaveUgcReqOuterClass {
 
       public static BriefCase forNumber(int value) {
         switch (value) {
-          case 1740: return MUSIC_BRIEF_INFO;
-          case 1169: return LAN_V5_CARD_BRIEF_INFO;
+          case 1668: return MUSIC_BRIEF_INFO;
+          case 1072: return LAN_V5_CARD_BRIEF_INFO;
           case 0: return BRIEF_NOT_SET;
           default: return null;
         }
@@ -375,172 +375,172 @@ public final class SaveUgcReqOuterClass {
           briefCase_);
     }
 
-    public static final int MUSIC_RECORD_FIELD_NUMBER = 5;
+    public static final int MUSIC_RECORD_FIELD_NUMBER = 10;
     /**
-     * <code>.UgcMusicRecord music_record = 5;</code>
+     * <code>.UgcMusicRecord music_record = 10;</code>
      * @return Whether the musicRecord field is set.
      */
     @java.lang.Override
     public boolean hasMusicRecord() {
-      return recordCase_ == 5;
+      return recordCase_ == 10;
     }
     /**
-     * <code>.UgcMusicRecord music_record = 5;</code>
+     * <code>.UgcMusicRecord music_record = 10;</code>
      * @return The musicRecord.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord getMusicRecord() {
-      if (recordCase_ == 5) {
+      if (recordCase_ == 10) {
          return (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_;
       }
       return emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance();
     }
     /**
-     * <code>.UgcMusicRecord music_record = 5;</code>
+     * <code>.UgcMusicRecord music_record = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecordOrBuilder getMusicRecordOrBuilder() {
-      if (recordCase_ == 5) {
+      if (recordCase_ == 10) {
          return (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_;
       }
       return emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance();
     }
 
-    public static final int LAN_V5_CARD_RECORD_FIELD_NUMBER = 9;
+    public static final int LAN_V5_CARD_RECORD_FIELD_NUMBER = 6;
     /**
-     * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+     * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
      * @return Whether the lanV5CardRecord field is set.
      */
     @java.lang.Override
     public boolean hasLanV5CardRecord() {
-      return recordCase_ == 9;
+      return recordCase_ == 6;
     }
     /**
-     * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+     * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
      * @return The lanV5CardRecord.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord getLanV5CardRecord() {
-      if (recordCase_ == 9) {
+      if (recordCase_ == 6) {
          return (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_;
       }
       return emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.getDefaultInstance();
     }
     /**
-     * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+     * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecordOrBuilder getLanV5CardRecordOrBuilder() {
-      if (recordCase_ == 9) {
+      if (recordCase_ == 6) {
          return (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_;
       }
       return emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.getDefaultInstance();
     }
 
-    public static final int SHORT_VIDEO_RECORD_FIELD_NUMBER = 10;
+    public static final int SHORT_VIDEO_RECORD_FIELD_NUMBER = 13;
     /**
-     * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+     * <code>._UgcShortVideoRecord short_video_record = 13;</code>
      * @return Whether the shortVideoRecord field is set.
      */
     @java.lang.Override
     public boolean hasShortVideoRecord() {
-      return recordCase_ == 10;
+      return recordCase_ == 13;
     }
     /**
-     * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+     * <code>._UgcShortVideoRecord short_video_record = 13;</code>
      * @return The shortVideoRecord.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord getShortVideoRecord() {
-      if (recordCase_ == 10) {
+      if (recordCase_ == 13) {
          return (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_;
       }
       return emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.getDefaultInstance();
     }
     /**
-     * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+     * <code>._UgcShortVideoRecord short_video_record = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecordOrBuilder getShortVideoRecordOrBuilder() {
-      if (recordCase_ == 10) {
+      if (recordCase_ == 13) {
          return (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_;
       }
       return emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.getDefaultInstance();
     }
 
-    public static final int MUSIC_BRIEF_INFO_FIELD_NUMBER = 1740;
+    public static final int MUSIC_BRIEF_INFO_FIELD_NUMBER = 1668;
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
      * @return Whether the musicBriefInfo field is set.
      */
     @java.lang.Override
     public boolean hasMusicBriefInfo() {
-      return briefCase_ == 1740;
+      return briefCase_ == 1668;
     }
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
      * @return The musicBriefInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getMusicBriefInfo() {
-      if (briefCase_ == 1740) {
+      if (briefCase_ == 1668) {
          return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
       }
       return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
     }
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getMusicBriefInfoOrBuilder() {
-      if (briefCase_ == 1740) {
+      if (briefCase_ == 1668) {
          return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
       }
       return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
     }
 
-    public static final int LAN_V5_CARD_BRIEF_INFO_FIELD_NUMBER = 1169;
+    public static final int LAN_V5_CARD_BRIEF_INFO_FIELD_NUMBER = 1072;
     /**
-     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
      * @return Whether the lanV5CardBriefInfo field is set.
      */
     @java.lang.Override
     public boolean hasLanV5CardBriefInfo() {
-      return briefCase_ == 1169;
+      return briefCase_ == 1072;
     }
     /**
-     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
      * @return The lanV5CardBriefInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo getLanV5CardBriefInfo() {
-      if (briefCase_ == 1169) {
+      if (briefCase_ == 1072) {
          return (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_;
       }
       return emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.getDefaultInstance();
     }
     /**
-     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+     * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfoOrBuilder getLanV5CardBriefInfoOrBuilder() {
-      if (briefCase_ == 1169) {
+      if (briefCase_ == 1072) {
          return (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_;
       }
       return emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.getDefaultInstance();
     }
 
-    public static final int UGC_TYPE_FIELD_NUMBER = 14;
+    public static final int UGC_TYPE_FIELD_NUMBER = 8;
     private int ugcType_;
     /**
-     * <code>.UgcType ugc_type = 14;</code>
+     * <code>.UgcType ugc_type = 8;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     @java.lang.Override public int getUgcTypeValue() {
       return ugcType_;
     }
     /**
-     * <code>.UgcType ugc_type = 14;</code>
+     * <code>.UgcType ugc_type = 8;</code>
      * @return The ugcType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType() {
@@ -568,10 +568,10 @@ public final class SaveUgcReqOuterClass {
       return result == null ? emu.grasscutter.net.proto.KLALGJNDAFDOuterClass.KLALGJNDAFD.UNRECOGNIZED : result;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 1;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 7;
     private int scheduleId_;
     /**
-     * <code>uint32 schedule_id = 1;</code>
+     * <code>uint32 schedule_id = 7;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -593,26 +593,26 @@ public final class SaveUgcReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (recordCase_ == 6) {
+        output.writeMessage(6, (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_);
+      }
       if (scheduleId_ != 0) {
-        output.writeUInt32(1, scheduleId_);
-      }
-      if (recordCase_ == 5) {
-        output.writeMessage(5, (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_);
-      }
-      if (recordCase_ == 9) {
-        output.writeMessage(9, (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_);
-      }
-      if (recordCase_ == 10) {
-        output.writeMessage(10, (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_);
+        output.writeUInt32(7, scheduleId_);
       }
       if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
-        output.writeEnum(14, ugcType_);
+        output.writeEnum(8, ugcType_);
       }
-      if (briefCase_ == 1169) {
-        output.writeMessage(1169, (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_);
+      if (recordCase_ == 10) {
+        output.writeMessage(10, (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_);
       }
-      if (briefCase_ == 1740) {
-        output.writeMessage(1740, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
+      if (recordCase_ == 13) {
+        output.writeMessage(13, (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_);
+      }
+      if (briefCase_ == 1072) {
+        output.writeMessage(1072, (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_);
+      }
+      if (briefCase_ == 1668) {
+        output.writeMessage(1668, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
       }
       if (ugcTypeX_ != emu.grasscutter.net.proto.KLALGJNDAFDOuterClass.KLALGJNDAFD.KLALGJNDAFD_NONE.getNumber()) {
         output.writeEnum(50000, ugcTypeX_);
@@ -626,33 +626,33 @@ public final class SaveUgcReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (recordCase_ == 6) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_);
+      }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, scheduleId_);
-      }
-      if (recordCase_ == 5) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_);
-      }
-      if (recordCase_ == 9) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_);
-      }
-      if (recordCase_ == 10) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_);
+          .computeUInt32Size(7, scheduleId_);
       }
       if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, ugcType_);
+          .computeEnumSize(8, ugcType_);
       }
-      if (briefCase_ == 1169) {
+      if (recordCase_ == 10) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1169, (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_);
+          .computeMessageSize(10, (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_);
       }
-      if (briefCase_ == 1740) {
+      if (recordCase_ == 13) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1740, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
+          .computeMessageSize(13, (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_);
+      }
+      if (briefCase_ == 1072) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1072, (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_);
+      }
+      if (briefCase_ == 1668) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1668, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
       }
       if (ugcTypeX_ != emu.grasscutter.net.proto.KLALGJNDAFDOuterClass.KLALGJNDAFD.KLALGJNDAFD_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
@@ -679,15 +679,15 @@ public final class SaveUgcReqOuterClass {
           != other.getScheduleId()) return false;
       if (!getRecordCase().equals(other.getRecordCase())) return false;
       switch (recordCase_) {
-        case 5:
+        case 10:
           if (!getMusicRecord()
               .equals(other.getMusicRecord())) return false;
           break;
-        case 9:
+        case 6:
           if (!getLanV5CardRecord()
               .equals(other.getLanV5CardRecord())) return false;
           break;
-        case 10:
+        case 13:
           if (!getShortVideoRecord()
               .equals(other.getShortVideoRecord())) return false;
           break;
@@ -696,11 +696,11 @@ public final class SaveUgcReqOuterClass {
       }
       if (!getBriefCase().equals(other.getBriefCase())) return false;
       switch (briefCase_) {
-        case 1740:
+        case 1668:
           if (!getMusicBriefInfo()
               .equals(other.getMusicBriefInfo())) return false;
           break;
-        case 1169:
+        case 1072:
           if (!getLanV5CardBriefInfo()
               .equals(other.getLanV5CardBriefInfo())) return false;
           break;
@@ -725,15 +725,15 @@ public final class SaveUgcReqOuterClass {
       hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getScheduleId();
       switch (recordCase_) {
-        case 5:
+        case 10:
           hash = (37 * hash) + MUSIC_RECORD_FIELD_NUMBER;
           hash = (53 * hash) + getMusicRecord().hashCode();
           break;
-        case 9:
+        case 6:
           hash = (37 * hash) + LAN_V5_CARD_RECORD_FIELD_NUMBER;
           hash = (53 * hash) + getLanV5CardRecord().hashCode();
           break;
-        case 10:
+        case 13:
           hash = (37 * hash) + SHORT_VIDEO_RECORD_FIELD_NUMBER;
           hash = (53 * hash) + getShortVideoRecord().hashCode();
           break;
@@ -741,11 +741,11 @@ public final class SaveUgcReqOuterClass {
         default:
       }
       switch (briefCase_) {
-        case 1740:
+        case 1668:
           hash = (37 * hash) + MUSIC_BRIEF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getMusicBriefInfo().hashCode();
           break;
-        case 1169:
+        case 1072:
           hash = (37 * hash) + LAN_V5_CARD_BRIEF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getLanV5CardBriefInfo().hashCode();
           break;
@@ -921,35 +921,35 @@ public final class SaveUgcReqOuterClass {
       @java.lang.Override
       public emu.grasscutter.net.proto.SaveUgcReqOuterClass.SaveUgcReq buildPartial() {
         emu.grasscutter.net.proto.SaveUgcReqOuterClass.SaveUgcReq result = new emu.grasscutter.net.proto.SaveUgcReqOuterClass.SaveUgcReq(this);
-        if (recordCase_ == 5) {
+        if (recordCase_ == 10) {
           if (musicRecordBuilder_ == null) {
             result.record_ = record_;
           } else {
             result.record_ = musicRecordBuilder_.build();
           }
         }
-        if (recordCase_ == 9) {
+        if (recordCase_ == 6) {
           if (lanV5CardRecordBuilder_ == null) {
             result.record_ = record_;
           } else {
             result.record_ = lanV5CardRecordBuilder_.build();
           }
         }
-        if (recordCase_ == 10) {
+        if (recordCase_ == 13) {
           if (shortVideoRecordBuilder_ == null) {
             result.record_ = record_;
           } else {
             result.record_ = shortVideoRecordBuilder_.build();
           }
         }
-        if (briefCase_ == 1740) {
+        if (briefCase_ == 1668) {
           if (musicBriefInfoBuilder_ == null) {
             result.brief_ = brief_;
           } else {
             result.brief_ = musicBriefInfoBuilder_.build();
           }
         }
-        if (briefCase_ == 1169) {
+        if (briefCase_ == 1072) {
           if (lanV5CardBriefInfoBuilder_ == null) {
             result.brief_ = brief_;
           } else {
@@ -1110,33 +1110,33 @@ public final class SaveUgcReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord, emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.Builder, emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecordOrBuilder> musicRecordBuilder_;
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        * @return Whether the musicRecord field is set.
        */
       @java.lang.Override
       public boolean hasMusicRecord() {
-        return recordCase_ == 5;
+        return recordCase_ == 10;
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        * @return The musicRecord.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord getMusicRecord() {
         if (musicRecordBuilder_ == null) {
-          if (recordCase_ == 5) {
+          if (recordCase_ == 10) {
             return (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_;
           }
           return emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance();
         } else {
-          if (recordCase_ == 5) {
+          if (recordCase_ == 10) {
             return musicRecordBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance();
         }
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        */
       public Builder setMusicRecord(emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord value) {
         if (musicRecordBuilder_ == null) {
@@ -1148,11 +1148,11 @@ public final class SaveUgcReqOuterClass {
         } else {
           musicRecordBuilder_.setMessage(value);
         }
-        recordCase_ = 5;
+        recordCase_ = 10;
         return this;
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        */
       public Builder setMusicRecord(
           emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.Builder builderForValue) {
@@ -1162,15 +1162,15 @@ public final class SaveUgcReqOuterClass {
         } else {
           musicRecordBuilder_.setMessage(builderForValue.build());
         }
-        recordCase_ = 5;
+        recordCase_ = 10;
         return this;
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        */
       public Builder mergeMusicRecord(emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord value) {
         if (musicRecordBuilder_ == null) {
-          if (recordCase_ == 5 &&
+          if (recordCase_ == 10 &&
               record_ != emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance()) {
             record_ = emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.newBuilder((emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_)
                 .mergeFrom(value).buildPartial();
@@ -1179,26 +1179,26 @@ public final class SaveUgcReqOuterClass {
           }
           onChanged();
         } else {
-          if (recordCase_ == 5) {
+          if (recordCase_ == 10) {
             musicRecordBuilder_.mergeFrom(value);
           }
           musicRecordBuilder_.setMessage(value);
         }
-        recordCase_ = 5;
+        recordCase_ = 10;
         return this;
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        */
       public Builder clearMusicRecord() {
         if (musicRecordBuilder_ == null) {
-          if (recordCase_ == 5) {
+          if (recordCase_ == 10) {
             recordCase_ = 0;
             record_ = null;
             onChanged();
           }
         } else {
-          if (recordCase_ == 5) {
+          if (recordCase_ == 10) {
             recordCase_ = 0;
             record_ = null;
           }
@@ -1207,33 +1207,33 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.Builder getMusicRecordBuilder() {
         return getMusicRecordFieldBuilder().getBuilder();
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecordOrBuilder getMusicRecordOrBuilder() {
-        if ((recordCase_ == 5) && (musicRecordBuilder_ != null)) {
+        if ((recordCase_ == 10) && (musicRecordBuilder_ != null)) {
           return musicRecordBuilder_.getMessageOrBuilder();
         } else {
-          if (recordCase_ == 5) {
+          if (recordCase_ == 10) {
             return (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) record_;
           }
           return emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance();
         }
       }
       /**
-       * <code>.UgcMusicRecord music_record = 5;</code>
+       * <code>.UgcMusicRecord music_record = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord, emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.Builder, emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecordOrBuilder> 
           getMusicRecordFieldBuilder() {
         if (musicRecordBuilder_ == null) {
-          if (!(recordCase_ == 5)) {
+          if (!(recordCase_ == 10)) {
             record_ = emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance();
           }
           musicRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1243,7 +1243,7 @@ public final class SaveUgcReqOuterClass {
                   isClean());
           record_ = null;
         }
-        recordCase_ = 5;
+        recordCase_ = 10;
         onChanged();;
         return musicRecordBuilder_;
       }
@@ -1251,33 +1251,33 @@ public final class SaveUgcReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord, emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.Builder, emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecordOrBuilder> lanV5CardRecordBuilder_;
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        * @return Whether the lanV5CardRecord field is set.
        */
       @java.lang.Override
       public boolean hasLanV5CardRecord() {
-        return recordCase_ == 9;
+        return recordCase_ == 6;
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        * @return The lanV5CardRecord.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord getLanV5CardRecord() {
         if (lanV5CardRecordBuilder_ == null) {
-          if (recordCase_ == 9) {
+          if (recordCase_ == 6) {
             return (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_;
           }
           return emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.getDefaultInstance();
         } else {
-          if (recordCase_ == 9) {
+          if (recordCase_ == 6) {
             return lanV5CardRecordBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.getDefaultInstance();
         }
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        */
       public Builder setLanV5CardRecord(emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord value) {
         if (lanV5CardRecordBuilder_ == null) {
@@ -1289,11 +1289,11 @@ public final class SaveUgcReqOuterClass {
         } else {
           lanV5CardRecordBuilder_.setMessage(value);
         }
-        recordCase_ = 9;
+        recordCase_ = 6;
         return this;
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        */
       public Builder setLanV5CardRecord(
           emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.Builder builderForValue) {
@@ -1303,15 +1303,15 @@ public final class SaveUgcReqOuterClass {
         } else {
           lanV5CardRecordBuilder_.setMessage(builderForValue.build());
         }
-        recordCase_ = 9;
+        recordCase_ = 6;
         return this;
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        */
       public Builder mergeLanV5CardRecord(emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord value) {
         if (lanV5CardRecordBuilder_ == null) {
-          if (recordCase_ == 9 &&
+          if (recordCase_ == 6 &&
               record_ != emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.getDefaultInstance()) {
             record_ = emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.newBuilder((emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_)
                 .mergeFrom(value).buildPartial();
@@ -1320,26 +1320,26 @@ public final class SaveUgcReqOuterClass {
           }
           onChanged();
         } else {
-          if (recordCase_ == 9) {
+          if (recordCase_ == 6) {
             lanV5CardRecordBuilder_.mergeFrom(value);
           }
           lanV5CardRecordBuilder_.setMessage(value);
         }
-        recordCase_ = 9;
+        recordCase_ = 6;
         return this;
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        */
       public Builder clearLanV5CardRecord() {
         if (lanV5CardRecordBuilder_ == null) {
-          if (recordCase_ == 9) {
+          if (recordCase_ == 6) {
             recordCase_ = 0;
             record_ = null;
             onChanged();
           }
         } else {
-          if (recordCase_ == 9) {
+          if (recordCase_ == 6) {
             recordCase_ = 0;
             record_ = null;
           }
@@ -1348,33 +1348,33 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        */
       public emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.Builder getLanV5CardRecordBuilder() {
         return getLanV5CardRecordFieldBuilder().getBuilder();
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecordOrBuilder getLanV5CardRecordOrBuilder() {
-        if ((recordCase_ == 9) && (lanV5CardRecordBuilder_ != null)) {
+        if ((recordCase_ == 6) && (lanV5CardRecordBuilder_ != null)) {
           return lanV5CardRecordBuilder_.getMessageOrBuilder();
         } else {
-          if (recordCase_ == 9) {
+          if (recordCase_ == 6) {
             return (emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord) record_;
           }
           return emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.getDefaultInstance();
         }
       }
       /**
-       * <code>._UgcLanV5CardRecord lan_v5_card_record = 9;</code>
+       * <code>._UgcLanV5CardRecord lan_v5_card_record = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord, emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.Builder, emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecordOrBuilder> 
           getLanV5CardRecordFieldBuilder() {
         if (lanV5CardRecordBuilder_ == null) {
-          if (!(recordCase_ == 9)) {
+          if (!(recordCase_ == 6)) {
             record_ = emu.grasscutter.net.proto._UgcLanV5CardRecordOuterClass._UgcLanV5CardRecord.getDefaultInstance();
           }
           lanV5CardRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1384,7 +1384,7 @@ public final class SaveUgcReqOuterClass {
                   isClean());
           record_ = null;
         }
-        recordCase_ = 9;
+        recordCase_ = 6;
         onChanged();;
         return lanV5CardRecordBuilder_;
       }
@@ -1392,33 +1392,33 @@ public final class SaveUgcReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord, emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.Builder, emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecordOrBuilder> shortVideoRecordBuilder_;
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        * @return Whether the shortVideoRecord field is set.
        */
       @java.lang.Override
       public boolean hasShortVideoRecord() {
-        return recordCase_ == 10;
+        return recordCase_ == 13;
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        * @return The shortVideoRecord.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord getShortVideoRecord() {
         if (shortVideoRecordBuilder_ == null) {
-          if (recordCase_ == 10) {
+          if (recordCase_ == 13) {
             return (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_;
           }
           return emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.getDefaultInstance();
         } else {
-          if (recordCase_ == 10) {
+          if (recordCase_ == 13) {
             return shortVideoRecordBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.getDefaultInstance();
         }
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        */
       public Builder setShortVideoRecord(emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord value) {
         if (shortVideoRecordBuilder_ == null) {
@@ -1430,11 +1430,11 @@ public final class SaveUgcReqOuterClass {
         } else {
           shortVideoRecordBuilder_.setMessage(value);
         }
-        recordCase_ = 10;
+        recordCase_ = 13;
         return this;
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        */
       public Builder setShortVideoRecord(
           emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.Builder builderForValue) {
@@ -1444,15 +1444,15 @@ public final class SaveUgcReqOuterClass {
         } else {
           shortVideoRecordBuilder_.setMessage(builderForValue.build());
         }
-        recordCase_ = 10;
+        recordCase_ = 13;
         return this;
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        */
       public Builder mergeShortVideoRecord(emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord value) {
         if (shortVideoRecordBuilder_ == null) {
-          if (recordCase_ == 10 &&
+          if (recordCase_ == 13 &&
               record_ != emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.getDefaultInstance()) {
             record_ = emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.newBuilder((emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_)
                 .mergeFrom(value).buildPartial();
@@ -1461,26 +1461,26 @@ public final class SaveUgcReqOuterClass {
           }
           onChanged();
         } else {
-          if (recordCase_ == 10) {
+          if (recordCase_ == 13) {
             shortVideoRecordBuilder_.mergeFrom(value);
           }
           shortVideoRecordBuilder_.setMessage(value);
         }
-        recordCase_ = 10;
+        recordCase_ = 13;
         return this;
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        */
       public Builder clearShortVideoRecord() {
         if (shortVideoRecordBuilder_ == null) {
-          if (recordCase_ == 10) {
+          if (recordCase_ == 13) {
             recordCase_ = 0;
             record_ = null;
             onChanged();
           }
         } else {
-          if (recordCase_ == 10) {
+          if (recordCase_ == 13) {
             recordCase_ = 0;
             record_ = null;
           }
@@ -1489,33 +1489,33 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        */
       public emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.Builder getShortVideoRecordBuilder() {
         return getShortVideoRecordFieldBuilder().getBuilder();
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecordOrBuilder getShortVideoRecordOrBuilder() {
-        if ((recordCase_ == 10) && (shortVideoRecordBuilder_ != null)) {
+        if ((recordCase_ == 13) && (shortVideoRecordBuilder_ != null)) {
           return shortVideoRecordBuilder_.getMessageOrBuilder();
         } else {
-          if (recordCase_ == 10) {
+          if (recordCase_ == 13) {
             return (emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord) record_;
           }
           return emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.getDefaultInstance();
         }
       }
       /**
-       * <code>._UgcShortVideoRecord short_video_record = 10;</code>
+       * <code>._UgcShortVideoRecord short_video_record = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord, emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.Builder, emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecordOrBuilder> 
           getShortVideoRecordFieldBuilder() {
         if (shortVideoRecordBuilder_ == null) {
-          if (!(recordCase_ == 10)) {
+          if (!(recordCase_ == 13)) {
             record_ = emu.grasscutter.net.proto._UgcShortVideoRecordOuterClass._UgcShortVideoRecord.getDefaultInstance();
           }
           shortVideoRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1525,7 +1525,7 @@ public final class SaveUgcReqOuterClass {
                   isClean());
           record_ = null;
         }
-        recordCase_ = 10;
+        recordCase_ = 13;
         onChanged();;
         return shortVideoRecordBuilder_;
       }
@@ -1533,33 +1533,33 @@ public final class SaveUgcReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> musicBriefInfoBuilder_;
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        * @return Whether the musicBriefInfo field is set.
        */
       @java.lang.Override
       public boolean hasMusicBriefInfo() {
-        return briefCase_ == 1740;
+        return briefCase_ == 1668;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        * @return The musicBriefInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getMusicBriefInfo() {
         if (musicBriefInfoBuilder_ == null) {
-          if (briefCase_ == 1740) {
+          if (briefCase_ == 1668) {
             return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
           }
           return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
         } else {
-          if (briefCase_ == 1740) {
+          if (briefCase_ == 1668) {
             return musicBriefInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        */
       public Builder setMusicBriefInfo(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
         if (musicBriefInfoBuilder_ == null) {
@@ -1571,11 +1571,11 @@ public final class SaveUgcReqOuterClass {
         } else {
           musicBriefInfoBuilder_.setMessage(value);
         }
-        briefCase_ = 1740;
+        briefCase_ = 1668;
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        */
       public Builder setMusicBriefInfo(
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
@@ -1585,15 +1585,15 @@ public final class SaveUgcReqOuterClass {
         } else {
           musicBriefInfoBuilder_.setMessage(builderForValue.build());
         }
-        briefCase_ = 1740;
+        briefCase_ = 1668;
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        */
       public Builder mergeMusicBriefInfo(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
         if (musicBriefInfoBuilder_ == null) {
-          if (briefCase_ == 1740 &&
+          if (briefCase_ == 1668 &&
               brief_ != emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance()) {
             brief_ = emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.newBuilder((emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_)
                 .mergeFrom(value).buildPartial();
@@ -1602,26 +1602,26 @@ public final class SaveUgcReqOuterClass {
           }
           onChanged();
         } else {
-          if (briefCase_ == 1740) {
+          if (briefCase_ == 1668) {
             musicBriefInfoBuilder_.mergeFrom(value);
           }
           musicBriefInfoBuilder_.setMessage(value);
         }
-        briefCase_ = 1740;
+        briefCase_ = 1668;
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        */
       public Builder clearMusicBriefInfo() {
         if (musicBriefInfoBuilder_ == null) {
-          if (briefCase_ == 1740) {
+          if (briefCase_ == 1668) {
             briefCase_ = 0;
             brief_ = null;
             onChanged();
           }
         } else {
-          if (briefCase_ == 1740) {
+          if (briefCase_ == 1668) {
             briefCase_ = 0;
             brief_ = null;
           }
@@ -1630,33 +1630,33 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder getMusicBriefInfoBuilder() {
         return getMusicBriefInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getMusicBriefInfoOrBuilder() {
-        if ((briefCase_ == 1740) && (musicBriefInfoBuilder_ != null)) {
+        if ((briefCase_ == 1668) && (musicBriefInfoBuilder_ != null)) {
           return musicBriefInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (briefCase_ == 1740) {
+          if (briefCase_ == 1668) {
             return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
           }
           return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 1740;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 1668;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
           getMusicBriefInfoFieldBuilder() {
         if (musicBriefInfoBuilder_ == null) {
-          if (!(briefCase_ == 1740)) {
+          if (!(briefCase_ == 1668)) {
             brief_ = emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
           }
           musicBriefInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1666,7 +1666,7 @@ public final class SaveUgcReqOuterClass {
                   isClean());
           brief_ = null;
         }
-        briefCase_ = 1740;
+        briefCase_ = 1668;
         onChanged();;
         return musicBriefInfoBuilder_;
       }
@@ -1674,33 +1674,33 @@ public final class SaveUgcReqOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo, emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.Builder, emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfoOrBuilder> lanV5CardBriefInfoBuilder_;
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        * @return Whether the lanV5CardBriefInfo field is set.
        */
       @java.lang.Override
       public boolean hasLanV5CardBriefInfo() {
-        return briefCase_ == 1169;
+        return briefCase_ == 1072;
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        * @return The lanV5CardBriefInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo getLanV5CardBriefInfo() {
         if (lanV5CardBriefInfoBuilder_ == null) {
-          if (briefCase_ == 1169) {
+          if (briefCase_ == 1072) {
             return (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_;
           }
           return emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.getDefaultInstance();
         } else {
-          if (briefCase_ == 1169) {
+          if (briefCase_ == 1072) {
             return lanV5CardBriefInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        */
       public Builder setLanV5CardBriefInfo(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo value) {
         if (lanV5CardBriefInfoBuilder_ == null) {
@@ -1712,11 +1712,11 @@ public final class SaveUgcReqOuterClass {
         } else {
           lanV5CardBriefInfoBuilder_.setMessage(value);
         }
-        briefCase_ = 1169;
+        briefCase_ = 1072;
         return this;
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        */
       public Builder setLanV5CardBriefInfo(
           emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.Builder builderForValue) {
@@ -1726,15 +1726,15 @@ public final class SaveUgcReqOuterClass {
         } else {
           lanV5CardBriefInfoBuilder_.setMessage(builderForValue.build());
         }
-        briefCase_ = 1169;
+        briefCase_ = 1072;
         return this;
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        */
       public Builder mergeLanV5CardBriefInfo(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo value) {
         if (lanV5CardBriefInfoBuilder_ == null) {
-          if (briefCase_ == 1169 &&
+          if (briefCase_ == 1072 &&
               brief_ != emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.getDefaultInstance()) {
             brief_ = emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.newBuilder((emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_)
                 .mergeFrom(value).buildPartial();
@@ -1743,26 +1743,26 @@ public final class SaveUgcReqOuterClass {
           }
           onChanged();
         } else {
-          if (briefCase_ == 1169) {
+          if (briefCase_ == 1072) {
             lanV5CardBriefInfoBuilder_.mergeFrom(value);
           }
           lanV5CardBriefInfoBuilder_.setMessage(value);
         }
-        briefCase_ = 1169;
+        briefCase_ = 1072;
         return this;
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        */
       public Builder clearLanV5CardBriefInfo() {
         if (lanV5CardBriefInfoBuilder_ == null) {
-          if (briefCase_ == 1169) {
+          if (briefCase_ == 1072) {
             briefCase_ = 0;
             brief_ = null;
             onChanged();
           }
         } else {
-          if (briefCase_ == 1169) {
+          if (briefCase_ == 1072) {
             briefCase_ = 0;
             brief_ = null;
           }
@@ -1771,33 +1771,33 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        */
       public emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.Builder getLanV5CardBriefInfoBuilder() {
         return getLanV5CardBriefInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfoOrBuilder getLanV5CardBriefInfoOrBuilder() {
-        if ((briefCase_ == 1169) && (lanV5CardBriefInfoBuilder_ != null)) {
+        if ((briefCase_ == 1072) && (lanV5CardBriefInfoBuilder_ != null)) {
           return lanV5CardBriefInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (briefCase_ == 1169) {
+          if (briefCase_ == 1072) {
             return (emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo) brief_;
           }
           return emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1169;</code>
+       * <code>._UgcLanV5CardBriefInfo lan_v5_card_brief_info = 1072;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo, emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.Builder, emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfoOrBuilder> 
           getLanV5CardBriefInfoFieldBuilder() {
         if (lanV5CardBriefInfoBuilder_ == null) {
-          if (!(briefCase_ == 1169)) {
+          if (!(briefCase_ == 1072)) {
             brief_ = emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.getDefaultInstance();
           }
           lanV5CardBriefInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
@@ -1807,21 +1807,21 @@ public final class SaveUgcReqOuterClass {
                   isClean());
           brief_ = null;
         }
-        briefCase_ = 1169;
+        briefCase_ = 1072;
         onChanged();;
         return lanV5CardBriefInfoBuilder_;
       }
 
       private int ugcType_ = 0;
       /**
-       * <code>.UgcType ugc_type = 14;</code>
+       * <code>.UgcType ugc_type = 8;</code>
        * @return The enum numeric value on the wire for ugcType.
        */
       @java.lang.Override public int getUgcTypeValue() {
         return ugcType_;
       }
       /**
-       * <code>.UgcType ugc_type = 14;</code>
+       * <code>.UgcType ugc_type = 8;</code>
        * @param value The enum numeric value on the wire for ugcType to set.
        * @return This builder for chaining.
        */
@@ -1832,7 +1832,7 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 14;</code>
+       * <code>.UgcType ugc_type = 8;</code>
        * @return The ugcType.
        */
       @java.lang.Override
@@ -1842,7 +1842,7 @@ public final class SaveUgcReqOuterClass {
         return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.UgcType ugc_type = 14;</code>
+       * <code>.UgcType ugc_type = 8;</code>
        * @param value The ugcType to set.
        * @return This builder for chaining.
        */
@@ -1856,7 +1856,7 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 14;</code>
+       * <code>.UgcType ugc_type = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcType() {
@@ -1922,7 +1922,7 @@ public final class SaveUgcReqOuterClass {
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 1;</code>
+       * <code>uint32 schedule_id = 7;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -1930,7 +1930,7 @@ public final class SaveUgcReqOuterClass {
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 1;</code>
+       * <code>uint32 schedule_id = 7;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -1941,7 +1941,7 @@ public final class SaveUgcReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 1;</code>
+       * <code>uint32 schedule_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -2022,15 +2022,15 @@ public final class SaveUgcReqOuterClass {
       "roto\032\rUgcType.proto\032\034_UgcLanV5CardBriefI" +
       "nfo.proto\032\031_UgcLanV5CardRecord.proto\032\032_U" +
       "gcShortVideoRecord.proto\"\362\002\n\nSaveUgcReq\022" +
-      "\'\n\014music_record\030\005 \001(\0132\017.UgcMusicRecordH\000" +
-      "\0222\n\022lan_v5_card_record\030\t \001(\0132\024._UgcLanV5" +
-      "CardRecordH\000\0223\n\022short_video_record\030\n \001(\013" +
+      "\'\n\014music_record\030\n \001(\0132\017.UgcMusicRecordH\000" +
+      "\0222\n\022lan_v5_card_record\030\006 \001(\0132\024._UgcLanV5" +
+      "CardRecordH\000\0223\n\022short_video_record\030\r \001(\013" +
       "2\025._UgcShortVideoRecordH\000\022/\n\020music_brief" +
-      "_info\030\314\r \001(\0132\022.UgcMusicBriefInfoH\001\022:\n\026la" +
-      "n_v5_card_brief_info\030\221\t \001(\0132\027._UgcLanV5C" +
-      "ardBriefInfoH\001\022\032\n\010ugc_type\030\016 \001(\0162\010.UgcTy" +
+      "_info\030\204\r \001(\0132\022.UgcMusicBriefInfoH\001\022:\n\026la" +
+      "n_v5_card_brief_info\030\260\010 \001(\0132\027._UgcLanV5C" +
+      "ardBriefInfoH\001\022\032\n\010ugc_type\030\010 \001(\0162\010.UgcTy" +
       "pe\022!\n\tugcType_x\030\320\206\003 \001(\0162\014.KLALGJNDAFD\022\023\n" +
-      "\013schedule_id\030\001 \001(\rB\010\n\006recordB\007\n\005briefB1\n" +
+      "\013schedule_id\030\007 \001(\rB\010\n\006recordB\007\n\005briefB1\n" +
       "\031emu.grasscutter.net.protoB\024SaveUgcReqOu" +
       "terClassb\006proto3"
     };

@@ -19,7 +19,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cost_time = 8;</code>
+     * <code>uint32 cost_time = 13;</code>
      * @return The costTime.
      */
     int getCostTime();
@@ -37,7 +37,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
     boolean getDAGLJBFPHEK();
 
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -61,13 +61,13 @@ public final class _NatlanArenaSettleInfoOuterClass {
     int getBBHKPGDIDOP();
 
     /**
-     * <code>uint32 EKLLGJEHJPA = 15;</code>
+     * <code>uint32 EKLLGJEHJPA = 50024;</code>
      * @return The eKLLGJEHJPA.
      */
     int getEKLLGJEHJPA();
 
     /**
-     * <code>uint32 difficulty = 13;</code>
+     * <code>uint32 difficulty = 6;</code>
      * @return The difficulty.
      */
     int getDifficulty();
@@ -130,7 +130,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
             }
             case 48: {
 
-              levelId_ = input.readUInt32();
+              difficulty_ = input.readUInt32();
               break;
             }
             case 56: {
@@ -138,19 +138,14 @@ public final class _NatlanArenaSettleInfoOuterClass {
               isNewRecord_ = input.readBool();
               break;
             }
-            case 64: {
+            case 104: {
 
               costTime_ = input.readUInt32();
               break;
             }
-            case 104: {
-
-              difficulty_ = input.readUInt32();
-              break;
-            }
             case 120: {
 
-              eKLLGJEHJPA_ = input.readUInt32();
+              levelId_ = input.readUInt32();
               break;
             }
             case 160016: {
@@ -171,6 +166,11 @@ public final class _NatlanArenaSettleInfoOuterClass {
             case 160040: {
 
               bBHKPGDIDOP_ = input.readUInt32();
+              break;
+            }
+            case 400192: {
+
+              eKLLGJEHJPA_ = input.readUInt32();
               break;
             }
             default: {
@@ -205,10 +205,10 @@ public final class _NatlanArenaSettleInfoOuterClass {
               emu.grasscutter.net.proto._NatlanArenaSettleInfoOuterClass._NatlanArenaSettleInfo.class, emu.grasscutter.net.proto._NatlanArenaSettleInfoOuterClass._NatlanArenaSettleInfo.Builder.class);
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 8;
+    public static final int COST_TIME_FIELD_NUMBER = 13;
     private int costTime_;
     /**
-     * <code>uint32 cost_time = 8;</code>
+     * <code>uint32 cost_time = 13;</code>
      * @return The costTime.
      */
     @java.lang.Override
@@ -238,10 +238,10 @@ public final class _NatlanArenaSettleInfoOuterClass {
       return dAGLJBFPHEK_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
+    public static final int LEVEL_ID_FIELD_NUMBER = 15;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -282,10 +282,10 @@ public final class _NatlanArenaSettleInfoOuterClass {
       return bBHKPGDIDOP_;
     }
 
-    public static final int EKLLGJEHJPA_FIELD_NUMBER = 15;
+    public static final int EKLLGJEHJPA_FIELD_NUMBER = 50024;
     private int eKLLGJEHJPA_;
     /**
-     * <code>uint32 EKLLGJEHJPA = 15;</code>
+     * <code>uint32 EKLLGJEHJPA = 50024;</code>
      * @return The eKLLGJEHJPA.
      */
     @java.lang.Override
@@ -293,10 +293,10 @@ public final class _NatlanArenaSettleInfoOuterClass {
       return eKLLGJEHJPA_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 13;
+    public static final int DIFFICULTY_FIELD_NUMBER = 6;
     private int difficulty_;
     /**
-     * <code>uint32 difficulty = 13;</code>
+     * <code>uint32 difficulty = 6;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -332,20 +332,17 @@ public final class _NatlanArenaSettleInfoOuterClass {
       if (dAGLJBFPHEK_ != false) {
         output.writeBool(1, dAGLJBFPHEK_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
+      if (difficulty_ != 0) {
+        output.writeUInt32(6, difficulty_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(7, isNewRecord_);
       }
       if (costTime_ != 0) {
-        output.writeUInt32(8, costTime_);
+        output.writeUInt32(13, costTime_);
       }
-      if (difficulty_ != 0) {
-        output.writeUInt32(13, difficulty_);
-      }
-      if (eKLLGJEHJPA_ != 0) {
-        output.writeUInt32(15, eKLLGJEHJPA_);
+      if (levelId_ != 0) {
+        output.writeUInt32(15, levelId_);
       }
       if (lDMJHAPIDNA_ != false) {
         output.writeBool(20002, lDMJHAPIDNA_);
@@ -358,6 +355,9 @@ public final class _NatlanArenaSettleInfoOuterClass {
       }
       if (bBHKPGDIDOP_ != 0) {
         output.writeUInt32(20005, bBHKPGDIDOP_);
+      }
+      if (eKLLGJEHJPA_ != 0) {
+        output.writeUInt32(50024, eKLLGJEHJPA_);
       }
       unknownFields.writeTo(output);
     }
@@ -372,9 +372,9 @@ public final class _NatlanArenaSettleInfoOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1, dAGLJBFPHEK_);
       }
-      if (levelId_ != 0) {
+      if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
+          .computeUInt32Size(6, difficulty_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -382,15 +382,11 @@ public final class _NatlanArenaSettleInfoOuterClass {
       }
       if (costTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, costTime_);
+          .computeUInt32Size(13, costTime_);
       }
-      if (difficulty_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, difficulty_);
-      }
-      if (eKLLGJEHJPA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, eKLLGJEHJPA_);
+          .computeUInt32Size(15, levelId_);
       }
       if (lDMJHAPIDNA_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -407,6 +403,10 @@ public final class _NatlanArenaSettleInfoOuterClass {
       if (bBHKPGDIDOP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20005, bBHKPGDIDOP_);
+      }
+      if (eKLLGJEHJPA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(50024, eKLLGJEHJPA_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -775,7 +775,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
 
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 8;</code>
+       * <code>uint32 cost_time = 13;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -783,7 +783,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 8;</code>
+       * <code>uint32 cost_time = 13;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
@@ -794,7 +794,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 cost_time = 8;</code>
+       * <code>uint32 cost_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
@@ -868,7 +868,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -876,7 +876,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -887,7 +887,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -992,7 +992,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
 
       private int eKLLGJEHJPA_ ;
       /**
-       * <code>uint32 EKLLGJEHJPA = 15;</code>
+       * <code>uint32 EKLLGJEHJPA = 50024;</code>
        * @return The eKLLGJEHJPA.
        */
       @java.lang.Override
@@ -1000,7 +1000,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return eKLLGJEHJPA_;
       }
       /**
-       * <code>uint32 EKLLGJEHJPA = 15;</code>
+       * <code>uint32 EKLLGJEHJPA = 50024;</code>
        * @param value The eKLLGJEHJPA to set.
        * @return This builder for chaining.
        */
@@ -1011,7 +1011,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 EKLLGJEHJPA = 15;</code>
+       * <code>uint32 EKLLGJEHJPA = 50024;</code>
        * @return This builder for chaining.
        */
       public Builder clearEKLLGJEHJPA() {
@@ -1023,7 +1023,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -1031,7 +1031,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -1042,7 +1042,7 @@ public final class _NatlanArenaSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -1149,15 +1149,15 @@ public final class _NatlanArenaSettleInfoOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_NatlanArenaSettleInfo.proto\"\356\001\n\026_Natl" +
-      "anArenaSettleInfo\022\021\n\tcost_time\030\010 \001(\r\022\025\n\013" +
+      "\n\034_NatlanArenaSettleInfo.proto\"\360\001\n\026_Natl" +
+      "anArenaSettleInfo\022\021\n\tcost_time\030\r \001(\r\022\025\n\013" +
       "JGLPDDIMNAC\030\243\234\001 \001(\r\022\023\n\013DAGLJBFPHEK\030\001 \001(\010" +
-      "\022\020\n\010level_id\030\006 \001(\r\022\025\n\ris_new_record\030\007 \001(" +
+      "\022\020\n\010level_id\030\017 \001(\r\022\025\n\ris_new_record\030\007 \001(" +
       "\010\022\025\n\013LDMJHAPIDNA\030\242\234\001 \001(\010\022\025\n\013BBHKPGDIDOP\030" +
-      "\245\234\001 \001(\r\022\023\n\013EKLLGJEHJPA\030\017 \001(\r\022\022\n\ndifficul" +
-      "ty\030\r \001(\r\022\025\n\013MDFOCKGPHEN\030\244\234\001 \001(\rB=\n\031emu.g" +
-      "rasscutter.net.protoB _NatlanArenaSettle" +
-      "InfoOuterClassb\006proto3"
+      "\245\234\001 \001(\r\022\025\n\013EKLLGJEHJPA\030\350\206\003 \001(\r\022\022\n\ndiffic" +
+      "ulty\030\006 \001(\r\022\025\n\013MDFOCKGPHEN\030\244\234\001 \001(\rB=\n\031emu" +
+      ".grasscutter.net.protoB _NatlanArenaSett" +
+      "leInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

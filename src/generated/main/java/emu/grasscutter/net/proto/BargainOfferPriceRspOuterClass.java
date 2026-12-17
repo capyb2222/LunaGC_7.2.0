@@ -19,30 +19,30 @@ public final class BargainOfferPriceRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 result_param = 10;</code>
+     * <code>uint32 result_param = 4;</code>
      * @return The resultParam.
      */
     int getResultParam();
 
     /**
-     * <code>int32 cur_mood = 14;</code>
+     * <code>int32 cur_mood = 6;</code>
      * @return The curMood.
      */
     int getCurMood();
 
     /**
-     * <code>.BargainResultType bargain_result = 3;</code>
+     * <code>.BargainResultType bargain_result = 15;</code>
      * @return The enum numeric value on the wire for bargainResult.
      */
     int getBargainResultValue();
     /**
-     * <code>.BargainResultType bargain_result = 3;</code>
+     * <code>.BargainResultType bargain_result = 15;</code>
      * @return The bargainResult.
      */
     emu.grasscutter.net.proto.BargainResultTypeOuterClass.BargainResultType getBargainResult();
@@ -93,25 +93,25 @@ public final class BargainOfferPriceRspOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
-              int rawValue = input.readEnum();
-
-              bargainResult_ = rawValue;
-              break;
-            }
-            case 80: {
-
-              resultParam_ = input.readUInt32();
-              break;
-            }
-            case 96: {
+            case 8: {
 
               retcode_ = input.readInt32();
               break;
             }
-            case 112: {
+            case 32: {
+
+              resultParam_ = input.readUInt32();
+              break;
+            }
+            case 48: {
 
               curMood_ = input.readInt32();
+              break;
+            }
+            case 120: {
+              int rawValue = input.readEnum();
+
+              bargainResult_ = rawValue;
               break;
             }
             default: {
@@ -146,10 +146,10 @@ public final class BargainOfferPriceRspOuterClass {
               emu.grasscutter.net.proto.BargainOfferPriceRspOuterClass.BargainOfferPriceRsp.class, emu.grasscutter.net.proto.BargainOfferPriceRspOuterClass.BargainOfferPriceRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -157,10 +157,10 @@ public final class BargainOfferPriceRspOuterClass {
       return retcode_;
     }
 
-    public static final int RESULT_PARAM_FIELD_NUMBER = 10;
+    public static final int RESULT_PARAM_FIELD_NUMBER = 4;
     private int resultParam_;
     /**
-     * <code>uint32 result_param = 10;</code>
+     * <code>uint32 result_param = 4;</code>
      * @return The resultParam.
      */
     @java.lang.Override
@@ -168,10 +168,10 @@ public final class BargainOfferPriceRspOuterClass {
       return resultParam_;
     }
 
-    public static final int CUR_MOOD_FIELD_NUMBER = 14;
+    public static final int CUR_MOOD_FIELD_NUMBER = 6;
     private int curMood_;
     /**
-     * <code>int32 cur_mood = 14;</code>
+     * <code>int32 cur_mood = 6;</code>
      * @return The curMood.
      */
     @java.lang.Override
@@ -179,17 +179,17 @@ public final class BargainOfferPriceRspOuterClass {
       return curMood_;
     }
 
-    public static final int BARGAIN_RESULT_FIELD_NUMBER = 3;
+    public static final int BARGAIN_RESULT_FIELD_NUMBER = 15;
     private int bargainResult_;
     /**
-     * <code>.BargainResultType bargain_result = 3;</code>
+     * <code>.BargainResultType bargain_result = 15;</code>
      * @return The enum numeric value on the wire for bargainResult.
      */
     @java.lang.Override public int getBargainResultValue() {
       return bargainResult_;
     }
     /**
-     * <code>.BargainResultType bargain_result = 3;</code>
+     * <code>.BargainResultType bargain_result = 15;</code>
      * @return The bargainResult.
      */
     @java.lang.Override public emu.grasscutter.net.proto.BargainResultTypeOuterClass.BargainResultType getBargainResult() {
@@ -212,17 +212,17 @@ public final class BargainOfferPriceRspOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bargainResult_ != emu.grasscutter.net.proto.BargainResultTypeOuterClass.BargainResultType.BARGAIN_COMPLETE_SUCC.getNumber()) {
-        output.writeEnum(3, bargainResult_);
+      if (retcode_ != 0) {
+        output.writeInt32(1, retcode_);
       }
       if (resultParam_ != 0) {
-        output.writeUInt32(10, resultParam_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeUInt32(4, resultParam_);
       }
       if (curMood_ != 0) {
-        output.writeInt32(14, curMood_);
+        output.writeInt32(6, curMood_);
+      }
+      if (bargainResult_ != emu.grasscutter.net.proto.BargainResultTypeOuterClass.BargainResultType.BARGAIN_COMPLETE_SUCC.getNumber()) {
+        output.writeEnum(15, bargainResult_);
       }
       unknownFields.writeTo(output);
     }
@@ -233,21 +233,21 @@ public final class BargainOfferPriceRspOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (bargainResult_ != emu.grasscutter.net.proto.BargainResultTypeOuterClass.BargainResultType.BARGAIN_COMPLETE_SUCC.getNumber()) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, bargainResult_);
+          .computeInt32Size(1, retcode_);
       }
       if (resultParam_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, resultParam_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeUInt32Size(4, resultParam_);
       }
       if (curMood_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, curMood_);
+          .computeInt32Size(6, curMood_);
+      }
+      if (bargainResult_ != emu.grasscutter.net.proto.BargainResultTypeOuterClass.BargainResultType.BARGAIN_COMPLETE_SUCC.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(15, bargainResult_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -552,7 +552,7 @@ public final class BargainOfferPriceRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -560,7 +560,7 @@ public final class BargainOfferPriceRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -571,7 +571,7 @@ public final class BargainOfferPriceRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -583,7 +583,7 @@ public final class BargainOfferPriceRspOuterClass {
 
       private int resultParam_ ;
       /**
-       * <code>uint32 result_param = 10;</code>
+       * <code>uint32 result_param = 4;</code>
        * @return The resultParam.
        */
       @java.lang.Override
@@ -591,7 +591,7 @@ public final class BargainOfferPriceRspOuterClass {
         return resultParam_;
       }
       /**
-       * <code>uint32 result_param = 10;</code>
+       * <code>uint32 result_param = 4;</code>
        * @param value The resultParam to set.
        * @return This builder for chaining.
        */
@@ -602,7 +602,7 @@ public final class BargainOfferPriceRspOuterClass {
         return this;
       }
       /**
-       * <code>uint32 result_param = 10;</code>
+       * <code>uint32 result_param = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearResultParam() {
@@ -614,7 +614,7 @@ public final class BargainOfferPriceRspOuterClass {
 
       private int curMood_ ;
       /**
-       * <code>int32 cur_mood = 14;</code>
+       * <code>int32 cur_mood = 6;</code>
        * @return The curMood.
        */
       @java.lang.Override
@@ -622,7 +622,7 @@ public final class BargainOfferPriceRspOuterClass {
         return curMood_;
       }
       /**
-       * <code>int32 cur_mood = 14;</code>
+       * <code>int32 cur_mood = 6;</code>
        * @param value The curMood to set.
        * @return This builder for chaining.
        */
@@ -633,7 +633,7 @@ public final class BargainOfferPriceRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 cur_mood = 14;</code>
+       * <code>int32 cur_mood = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurMood() {
@@ -645,14 +645,14 @@ public final class BargainOfferPriceRspOuterClass {
 
       private int bargainResult_ = 0;
       /**
-       * <code>.BargainResultType bargain_result = 3;</code>
+       * <code>.BargainResultType bargain_result = 15;</code>
        * @return The enum numeric value on the wire for bargainResult.
        */
       @java.lang.Override public int getBargainResultValue() {
         return bargainResult_;
       }
       /**
-       * <code>.BargainResultType bargain_result = 3;</code>
+       * <code>.BargainResultType bargain_result = 15;</code>
        * @param value The enum numeric value on the wire for bargainResult to set.
        * @return This builder for chaining.
        */
@@ -663,7 +663,7 @@ public final class BargainOfferPriceRspOuterClass {
         return this;
       }
       /**
-       * <code>.BargainResultType bargain_result = 3;</code>
+       * <code>.BargainResultType bargain_result = 15;</code>
        * @return The bargainResult.
        */
       @java.lang.Override
@@ -673,7 +673,7 @@ public final class BargainOfferPriceRspOuterClass {
         return result == null ? emu.grasscutter.net.proto.BargainResultTypeOuterClass.BargainResultType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.BargainResultType bargain_result = 3;</code>
+       * <code>.BargainResultType bargain_result = 15;</code>
        * @param value The bargainResult to set.
        * @return This builder for chaining.
        */
@@ -687,7 +687,7 @@ public final class BargainOfferPriceRspOuterClass {
         return this;
       }
       /**
-       * <code>.BargainResultType bargain_result = 3;</code>
+       * <code>.BargainResultType bargain_result = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearBargainResult() {
@@ -765,8 +765,8 @@ public final class BargainOfferPriceRspOuterClass {
     java.lang.String[] descriptorData = {
       "\n\032BargainOfferPriceRsp.proto\032\027BargainRes" +
       "ultType.proto\"{\n\024BargainOfferPriceRsp\022\017\n" +
-      "\007retcode\030\014 \001(\005\022\024\n\014result_param\030\n \001(\r\022\020\n\010" +
-      "cur_mood\030\016 \001(\005\022*\n\016bargain_result\030\003 \001(\0162\022" +
+      "\007retcode\030\001 \001(\005\022\024\n\014result_param\030\004 \001(\r\022\020\n\010" +
+      "cur_mood\030\006 \001(\005\022*\n\016bargain_result\030\017 \001(\0162\022" +
       ".BargainResultTypeB;\n\031emu.grasscutter.ne" +
       "t.protoB\036BargainOfferPriceRspOuterClassb" +
       "\006proto3"

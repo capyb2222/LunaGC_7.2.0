@@ -34,7 +34,7 @@ public final class AttackResultOuterClass {
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getNKCMIFFBMENOrBuilder();
 
     /**
-     * <code>uint32 attacker_id = 1;</code>
+     * <code>uint32 attacker_id = 12;</code>
      * @return The attackerId.
      */
     int getAttackerId();
@@ -58,59 +58,59 @@ public final class AttackResultOuterClass {
     boolean getEPLABAAGCKE();
 
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return Whether the hitCollision field is set.
      */
     boolean hasHitCollision();
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return The hitCollision.
      */
     emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision getHitCollision();
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      */
     emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder getHitCollisionOrBuilder();
 
     /**
-     * <code>int32 hit_retreat_angle_compat = 11;</code>
+     * <code>int32 hit_retreat_angle_compat = 5;</code>
      * @return The hitRetreatAngleCompat.
      */
     int getHitRetreatAngleCompat();
 
     /**
-     * <code>uint32 defense_id = 4;</code>
+     * <code>uint32 defense_id = 9;</code>
      * @return The defenseId.
      */
     int getDefenseId();
 
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return Whether the abilityIdentifier field is set.
      */
     boolean hasAbilityIdentifier();
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return The abilityIdentifier.
      */
     emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier getAbilityIdentifier();
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      */
     emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder getAbilityIdentifierOrBuilder();
 
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return Whether the hitEffResult field is set.
      */
     boolean hasHitEffResult();
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return The hitEffResult.
      */
     emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult getHitEffResult();
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      */
     emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder getHitEffResultOrBuilder();
 
@@ -127,12 +127,12 @@ public final class AttackResultOuterClass {
     int getAFPBFDHCDNK();
 
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The animEventId.
      */
     java.lang.String getAnimEventId();
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The bytes for animEventId.
      */
     com.google.protobuf.ByteString
@@ -151,17 +151,17 @@ public final class AttackResultOuterClass {
     float getOOFNGENKHKG();
 
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return A list containing the oHPEIAGBOIK.
      */
     java.util.List<java.lang.Integer> getOHPEIAGBOIKList();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return The count of oHPEIAGBOIK.
      */
     int getOHPEIAGBOIKCount();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @param index The index of the element to return.
      * @return The oHPEIAGBOIK at the given index.
      */
@@ -395,35 +395,18 @@ public final class AttackResultOuterClass {
             case 0:
               done = true;
               break;
-            case 8: {
-
-              attackerId_ = input.readUInt32();
-              break;
-            }
             case 16: {
 
               elementType_ = input.readUInt32();
               break;
             }
             case 26: {
-              emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder subBuilder = null;
-              if (hitEffResult_ != null) {
-                subBuilder = hitEffResult_.toBuilder();
-              }
-              hitEffResult_ = input.readMessage(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.parser(), extensionRegistry);
-              if (subBuilder != null) {
-                subBuilder.mergeFrom(hitEffResult_);
-                hitEffResult_ = subBuilder.buildPartial();
-              }
+              java.lang.String s = input.readStringRequireUtf8();
 
+              animEventId_ = s;
               break;
             }
-            case 32: {
-
-              defenseId_ = input.readUInt32();
-              break;
-            }
-            case 42: {
+            case 34: {
               emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder subBuilder = null;
               if (hitCollision_ != null) {
                 subBuilder = hitCollision_.toBuilder();
@@ -436,23 +419,22 @@ public final class AttackResultOuterClass {
 
               break;
             }
+            case 40: {
+
+              hitRetreatAngleCompat_ = input.readInt32();
+              break;
+            }
             case 48: {
 
               aFPBFDHCDNK_ = input.readInt32();
               break;
             }
-            case 88: {
+            case 72: {
 
-              hitRetreatAngleCompat_ = input.readInt32();
+              defenseId_ = input.readUInt32();
               break;
             }
-            case 98: {
-              java.lang.String s = input.readStringRequireUtf8();
-
-              animEventId_ = s;
-              break;
-            }
-            case 106: {
+            case 82: {
               emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder subBuilder = null;
               if (abilityIdentifier_ != null) {
                 subBuilder = abilityIdentifier_.toBuilder();
@@ -461,6 +443,24 @@ public final class AttackResultOuterClass {
               if (subBuilder != null) {
                 subBuilder.mergeFrom(abilityIdentifier_);
                 abilityIdentifier_ = subBuilder.buildPartial();
+              }
+
+              break;
+            }
+            case 96: {
+
+              attackerId_ = input.readUInt32();
+              break;
+            }
+            case 106: {
+              emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder subBuilder = null;
+              if (hitEffResult_ != null) {
+                subBuilder = hitEffResult_.toBuilder();
+              }
+              hitEffResult_ = input.readMessage(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.parser(), extensionRegistry);
+              if (subBuilder != null) {
+                subBuilder.mergeFrom(hitEffResult_);
+                hitEffResult_ = subBuilder.buildPartial();
               }
 
               break;
@@ -480,7 +480,7 @@ public final class AttackResultOuterClass {
               mOEKEMAHBNN_ = input.readUInt32();
               break;
             }
-            case 5088: {
+            case 10712: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 oHPEIAGBOIK_ = newIntList();
                 mutable_bitField0_ |= 0x00000001;
@@ -488,7 +488,7 @@ public final class AttackResultOuterClass {
               oHPEIAGBOIK_.addInt(input.readUInt32());
               break;
             }
-            case 5090: {
+            case 10714: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -737,10 +737,10 @@ public final class AttackResultOuterClass {
       return getNKCMIFFBMEN();
     }
 
-    public static final int ATTACKER_ID_FIELD_NUMBER = 1;
+    public static final int ATTACKER_ID_FIELD_NUMBER = 12;
     private int attackerId_;
     /**
-     * <code>uint32 attacker_id = 1;</code>
+     * <code>uint32 attacker_id = 12;</code>
      * @return The attackerId.
      */
     @java.lang.Override
@@ -781,10 +781,10 @@ public final class AttackResultOuterClass {
       return ePLABAAGCKE_;
     }
 
-    public static final int HIT_COLLISION_FIELD_NUMBER = 5;
+    public static final int HIT_COLLISION_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision hitCollision_;
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return Whether the hitCollision field is set.
      */
     @java.lang.Override
@@ -792,7 +792,7 @@ public final class AttackResultOuterClass {
       return hitCollision_ != null;
     }
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return The hitCollision.
      */
     @java.lang.Override
@@ -800,17 +800,17 @@ public final class AttackResultOuterClass {
       return hitCollision_ == null ? emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.getDefaultInstance() : hitCollision_;
     }
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder getHitCollisionOrBuilder() {
       return getHitCollision();
     }
 
-    public static final int HIT_RETREAT_ANGLE_COMPAT_FIELD_NUMBER = 11;
+    public static final int HIT_RETREAT_ANGLE_COMPAT_FIELD_NUMBER = 5;
     private int hitRetreatAngleCompat_;
     /**
-     * <code>int32 hit_retreat_angle_compat = 11;</code>
+     * <code>int32 hit_retreat_angle_compat = 5;</code>
      * @return The hitRetreatAngleCompat.
      */
     @java.lang.Override
@@ -818,10 +818,10 @@ public final class AttackResultOuterClass {
       return hitRetreatAngleCompat_;
     }
 
-    public static final int DEFENSE_ID_FIELD_NUMBER = 4;
+    public static final int DEFENSE_ID_FIELD_NUMBER = 9;
     private int defenseId_;
     /**
-     * <code>uint32 defense_id = 4;</code>
+     * <code>uint32 defense_id = 9;</code>
      * @return The defenseId.
      */
     @java.lang.Override
@@ -829,10 +829,10 @@ public final class AttackResultOuterClass {
       return defenseId_;
     }
 
-    public static final int ABILITY_IDENTIFIER_FIELD_NUMBER = 13;
+    public static final int ABILITY_IDENTIFIER_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier abilityIdentifier_;
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return Whether the abilityIdentifier field is set.
      */
     @java.lang.Override
@@ -840,7 +840,7 @@ public final class AttackResultOuterClass {
       return abilityIdentifier_ != null;
     }
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return The abilityIdentifier.
      */
     @java.lang.Override
@@ -848,17 +848,17 @@ public final class AttackResultOuterClass {
       return abilityIdentifier_ == null ? emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.getDefaultInstance() : abilityIdentifier_;
     }
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder getAbilityIdentifierOrBuilder() {
       return getAbilityIdentifier();
     }
 
-    public static final int HIT_EFF_RESULT_FIELD_NUMBER = 3;
+    public static final int HIT_EFF_RESULT_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult hitEffResult_;
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return Whether the hitEffResult field is set.
      */
     @java.lang.Override
@@ -866,7 +866,7 @@ public final class AttackResultOuterClass {
       return hitEffResult_ != null;
     }
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return The hitEffResult.
      */
     @java.lang.Override
@@ -874,7 +874,7 @@ public final class AttackResultOuterClass {
       return hitEffResult_ == null ? emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.getDefaultInstance() : hitEffResult_;
     }
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder getHitEffResultOrBuilder() {
@@ -903,10 +903,10 @@ public final class AttackResultOuterClass {
       return aFPBFDHCDNK_;
     }
 
-    public static final int ANIM_EVENT_ID_FIELD_NUMBER = 12;
+    public static final int ANIM_EVENT_ID_FIELD_NUMBER = 3;
     private volatile java.lang.Object animEventId_;
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The animEventId.
      */
     @java.lang.Override
@@ -923,7 +923,7 @@ public final class AttackResultOuterClass {
       }
     }
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The bytes for animEventId.
      */
     @java.lang.Override
@@ -963,10 +963,10 @@ public final class AttackResultOuterClass {
       return oOFNGENKHKG_;
     }
 
-    public static final int OHPEIAGBOIK_FIELD_NUMBER = 636;
+    public static final int OHPEIAGBOIK_FIELD_NUMBER = 1339;
     private com.google.protobuf.Internal.IntList oHPEIAGBOIK_;
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return A list containing the oHPEIAGBOIK.
      */
     @java.lang.Override
@@ -975,14 +975,14 @@ public final class AttackResultOuterClass {
       return oHPEIAGBOIK_;
     }
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return The count of oHPEIAGBOIK.
      */
     public int getOHPEIAGBOIKCount() {
       return oHPEIAGBOIK_.size();
     }
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @param index The index of the element to return.
      * @return The oHPEIAGBOIK at the given index.
      */
@@ -1330,32 +1330,32 @@ public final class AttackResultOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (attackerId_ != 0) {
-        output.writeUInt32(1, attackerId_);
-      }
       if (elementType_ != 0) {
         output.writeUInt32(2, elementType_);
       }
-      if (hitEffResult_ != null) {
-        output.writeMessage(3, getHitEffResult());
-      }
-      if (defenseId_ != 0) {
-        output.writeUInt32(4, defenseId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(animEventId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, animEventId_);
       }
       if (hitCollision_ != null) {
-        output.writeMessage(5, getHitCollision());
+        output.writeMessage(4, getHitCollision());
+      }
+      if (hitRetreatAngleCompat_ != 0) {
+        output.writeInt32(5, hitRetreatAngleCompat_);
       }
       if (aFPBFDHCDNK_ != 0) {
         output.writeInt32(6, aFPBFDHCDNK_);
       }
-      if (hitRetreatAngleCompat_ != 0) {
-        output.writeInt32(11, hitRetreatAngleCompat_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(animEventId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, animEventId_);
+      if (defenseId_ != 0) {
+        output.writeUInt32(9, defenseId_);
       }
       if (abilityIdentifier_ != null) {
-        output.writeMessage(13, getAbilityIdentifier());
+        output.writeMessage(10, getAbilityIdentifier());
+      }
+      if (attackerId_ != 0) {
+        output.writeUInt32(12, attackerId_);
+      }
+      if (hitEffResult_ != null) {
+        output.writeMessage(13, getHitEffResult());
       }
       if (damage_ != 0F) {
         output.writeFloat(14, damage_);
@@ -1367,7 +1367,7 @@ public final class AttackResultOuterClass {
         output.writeUInt32(550, mOEKEMAHBNN_);
       }
       if (getOHPEIAGBOIKList().size() > 0) {
-        output.writeUInt32NoTag(5090);
+        output.writeUInt32NoTag(10714);
         output.writeUInt32NoTag(oHPEIAGBOIKMemoizedSerializedSize);
       }
       for (int i = 0; i < oHPEIAGBOIK_.size(); i++) {
@@ -1463,40 +1463,40 @@ public final class AttackResultOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (attackerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, attackerId_);
-      }
       if (elementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, elementType_);
       }
-      if (hitEffResult_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getHitEffResult());
-      }
-      if (defenseId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, defenseId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(animEventId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, animEventId_);
       }
       if (hitCollision_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getHitCollision());
+          .computeMessageSize(4, getHitCollision());
+      }
+      if (hitRetreatAngleCompat_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, hitRetreatAngleCompat_);
       }
       if (aFPBFDHCDNK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(6, aFPBFDHCDNK_);
       }
-      if (hitRetreatAngleCompat_ != 0) {
+      if (defenseId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, hitRetreatAngleCompat_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(animEventId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, animEventId_);
+          .computeUInt32Size(9, defenseId_);
       }
       if (abilityIdentifier_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getAbilityIdentifier());
+          .computeMessageSize(10, getAbilityIdentifier());
+      }
+      if (attackerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, attackerId_);
+      }
+      if (hitEffResult_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getHitEffResult());
       }
       if (damage_ != 0F) {
         size += com.google.protobuf.CodedOutputStream
@@ -2552,7 +2552,7 @@ public final class AttackResultOuterClass {
 
       private int attackerId_ ;
       /**
-       * <code>uint32 attacker_id = 1;</code>
+       * <code>uint32 attacker_id = 12;</code>
        * @return The attackerId.
        */
       @java.lang.Override
@@ -2560,7 +2560,7 @@ public final class AttackResultOuterClass {
         return attackerId_;
       }
       /**
-       * <code>uint32 attacker_id = 1;</code>
+       * <code>uint32 attacker_id = 12;</code>
        * @param value The attackerId to set.
        * @return This builder for chaining.
        */
@@ -2571,7 +2571,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>uint32 attacker_id = 1;</code>
+       * <code>uint32 attacker_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAttackerId() {
@@ -2678,14 +2678,14 @@ public final class AttackResultOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder> hitCollisionBuilder_;
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        * @return Whether the hitCollision field is set.
        */
       public boolean hasHitCollision() {
         return hitCollisionBuilder_ != null || hitCollision_ != null;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        * @return The hitCollision.
        */
       public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision getHitCollision() {
@@ -2696,7 +2696,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder setHitCollision(emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision value) {
         if (hitCollisionBuilder_ == null) {
@@ -2712,7 +2712,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder setHitCollision(
           emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder builderForValue) {
@@ -2726,7 +2726,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder mergeHitCollision(emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision value) {
         if (hitCollisionBuilder_ == null) {
@@ -2744,7 +2744,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder clearHitCollision() {
         if (hitCollisionBuilder_ == null) {
@@ -2758,7 +2758,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder getHitCollisionBuilder() {
         
@@ -2766,7 +2766,7 @@ public final class AttackResultOuterClass {
         return getHitCollisionFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder getHitCollisionOrBuilder() {
         if (hitCollisionBuilder_ != null) {
@@ -2777,7 +2777,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder> 
@@ -2795,7 +2795,7 @@ public final class AttackResultOuterClass {
 
       private int hitRetreatAngleCompat_ ;
       /**
-       * <code>int32 hit_retreat_angle_compat = 11;</code>
+       * <code>int32 hit_retreat_angle_compat = 5;</code>
        * @return The hitRetreatAngleCompat.
        */
       @java.lang.Override
@@ -2803,7 +2803,7 @@ public final class AttackResultOuterClass {
         return hitRetreatAngleCompat_;
       }
       /**
-       * <code>int32 hit_retreat_angle_compat = 11;</code>
+       * <code>int32 hit_retreat_angle_compat = 5;</code>
        * @param value The hitRetreatAngleCompat to set.
        * @return This builder for chaining.
        */
@@ -2814,7 +2814,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>int32 hit_retreat_angle_compat = 11;</code>
+       * <code>int32 hit_retreat_angle_compat = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearHitRetreatAngleCompat() {
@@ -2826,7 +2826,7 @@ public final class AttackResultOuterClass {
 
       private int defenseId_ ;
       /**
-       * <code>uint32 defense_id = 4;</code>
+       * <code>uint32 defense_id = 9;</code>
        * @return The defenseId.
        */
       @java.lang.Override
@@ -2834,7 +2834,7 @@ public final class AttackResultOuterClass {
         return defenseId_;
       }
       /**
-       * <code>uint32 defense_id = 4;</code>
+       * <code>uint32 defense_id = 9;</code>
        * @param value The defenseId to set.
        * @return This builder for chaining.
        */
@@ -2845,7 +2845,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>uint32 defense_id = 4;</code>
+       * <code>uint32 defense_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDefenseId() {
@@ -2859,14 +2859,14 @@ public final class AttackResultOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder> abilityIdentifierBuilder_;
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        * @return Whether the abilityIdentifier field is set.
        */
       public boolean hasAbilityIdentifier() {
         return abilityIdentifierBuilder_ != null || abilityIdentifier_ != null;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        * @return The abilityIdentifier.
        */
       public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier getAbilityIdentifier() {
@@ -2877,7 +2877,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder setAbilityIdentifier(emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier value) {
         if (abilityIdentifierBuilder_ == null) {
@@ -2893,7 +2893,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder setAbilityIdentifier(
           emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder builderForValue) {
@@ -2907,7 +2907,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder mergeAbilityIdentifier(emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier value) {
         if (abilityIdentifierBuilder_ == null) {
@@ -2925,7 +2925,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder clearAbilityIdentifier() {
         if (abilityIdentifierBuilder_ == null) {
@@ -2939,7 +2939,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder getAbilityIdentifierBuilder() {
         
@@ -2947,7 +2947,7 @@ public final class AttackResultOuterClass {
         return getAbilityIdentifierFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder getAbilityIdentifierOrBuilder() {
         if (abilityIdentifierBuilder_ != null) {
@@ -2958,7 +2958,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder> 
@@ -2978,14 +2978,14 @@ public final class AttackResultOuterClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder> hitEffResultBuilder_;
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        * @return Whether the hitEffResult field is set.
        */
       public boolean hasHitEffResult() {
         return hitEffResultBuilder_ != null || hitEffResult_ != null;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        * @return The hitEffResult.
        */
       public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult getHitEffResult() {
@@ -2996,7 +2996,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder setHitEffResult(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult value) {
         if (hitEffResultBuilder_ == null) {
@@ -3012,7 +3012,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder setHitEffResult(
           emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder builderForValue) {
@@ -3026,7 +3026,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder mergeHitEffResult(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult value) {
         if (hitEffResultBuilder_ == null) {
@@ -3044,7 +3044,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder clearHitEffResult() {
         if (hitEffResultBuilder_ == null) {
@@ -3058,7 +3058,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder getHitEffResultBuilder() {
         
@@ -3066,7 +3066,7 @@ public final class AttackResultOuterClass {
         return getHitEffResultFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder getHitEffResultOrBuilder() {
         if (hitEffResultBuilder_ != null) {
@@ -3077,7 +3077,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder> 
@@ -3157,7 +3157,7 @@ public final class AttackResultOuterClass {
 
       private java.lang.Object animEventId_ = "";
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @return The animEventId.
        */
       public java.lang.String getAnimEventId() {
@@ -3173,7 +3173,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @return The bytes for animEventId.
        */
       public com.google.protobuf.ByteString
@@ -3190,7 +3190,7 @@ public final class AttackResultOuterClass {
         }
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @param value The animEventId to set.
        * @return This builder for chaining.
        */
@@ -3205,7 +3205,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAnimEventId() {
@@ -3215,7 +3215,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @param value The bytes for animEventId to set.
        * @return This builder for chaining.
        */
@@ -3301,7 +3301,7 @@ public final class AttackResultOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @return A list containing the oHPEIAGBOIK.
        */
       public java.util.List<java.lang.Integer>
@@ -3310,14 +3310,14 @@ public final class AttackResultOuterClass {
                  java.util.Collections.unmodifiableList(oHPEIAGBOIK_) : oHPEIAGBOIK_;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @return The count of oHPEIAGBOIK.
        */
       public int getOHPEIAGBOIKCount() {
         return oHPEIAGBOIK_.size();
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param index The index of the element to return.
        * @return The oHPEIAGBOIK at the given index.
        */
@@ -3325,7 +3325,7 @@ public final class AttackResultOuterClass {
         return oHPEIAGBOIK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param index The index to set the value at.
        * @param value The oHPEIAGBOIK to set.
        * @return This builder for chaining.
@@ -3338,7 +3338,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param value The oHPEIAGBOIK to add.
        * @return This builder for chaining.
        */
@@ -3349,7 +3349,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param values The oHPEIAGBOIK to add.
        * @return This builder for chaining.
        */
@@ -3362,7 +3362,7 @@ public final class AttackResultOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @return This builder for chaining.
        */
       public Builder clearOHPEIAGBOIK() {
@@ -4539,17 +4539,17 @@ public final class AttackResultOuterClass {
       "NMDCMGJ.proto\032\021HIMBAGFLEHM.proto\032\022HitCol" +
       "lision.proto\032\032_EntityIntMotionInfo.proto" +
       "\032\014Vector.proto\"\251\010\n\014AttackResult\022\036\n\013NKCMI" +
-      "FFBMEN\030\320\206\003 \001(\0132\007.Vector\022\023\n\013attacker_id\030\001" +
+      "FFBMEN\030\320\206\003 \001(\0132\007.Vector\022\023\n\013attacker_id\030\014" +
       " \001(\r\022\025\n\013LNFCPOINHKK\030\253\234\001 \001(\r\022\024\n\014element_t" +
       "ype\030\002 \001(\r\022\025\n\013EPLABAAGCKE\030\255\234\001 \001(\010\022$\n\rhit_" +
-      "collision\030\005 \001(\0132\r.HitCollision\022 \n\030hit_re" +
-      "treat_angle_compat\030\013 \001(\005\022\022\n\ndefense_id\030\004" +
-      " \001(\r\022.\n\022ability_identifier\030\r \001(\0132\022.Abili" +
-      "tyIdentifier\022.\n\016hit_eff_result\030\003 \001(\0132\026.A" +
+      "collision\030\004 \001(\0132\r.HitCollision\022 \n\030hit_re" +
+      "treat_angle_compat\030\005 \001(\005\022\022\n\ndefense_id\030\t" +
+      " \001(\r\022.\n\022ability_identifier\030\n \001(\0132\022.Abili" +
+      "tyIdentifier\022.\n\016hit_eff_result\030\r \001(\0132\026.A" +
       "ttackHitEffectResult\022\016\n\006damage\030\016 \001(\002\022\023\n\013" +
-      "AFPBFDHCDNK\030\006 \001(\005\022\025\n\ranim_event_id\030\014 \001(\t" +
+      "AFPBFDHCDNK\030\006 \001(\005\022\025\n\ranim_event_id\030\003 \001(\t" +
       "\022\025\n\013EKDNPKHMJIE\030\251\234\001 \001(\r\022\025\n\013OOFNGENKHKG\030\245" +
-      "\234\001 \001(\002\022\024\n\013OHPEIAGBOIK\030\374\004 \003(\r\022\025\n\013GGAMPLOE" +
+      "\234\001 \001(\002\022\024\n\013OHPEIAGBOIK\030\273\n \003(\r\022\025\n\013GGAMPLOE" +
       "PMG\030\264\234\001 \001(\010\022\025\n\013MDECMKGHDAK\030\271\234\001 \001(\002\022#\n\013EF" +
       "BFOAOJADK\030\243\234\001 \001(\0132\014.CIHENMDCMGJ\022\024\n\013BNBBL" +
       "JCDMPJ\030\233\001 \001(\r\022\025\n\013MDBPICGKMLB\030\252\234\001 \001(\002\022\025\n\013" +

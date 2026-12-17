@@ -19,19 +19,19 @@ public final class InfernceWordInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 associate_word_id = 12;</code>
+     * <code>uint32 associate_word_id = 15;</code>
      * @return The associateWordId.
      */
     int getAssociateWordId();
 
     /**
-     * <code>uint32 word_id = 11;</code>
+     * <code>uint32 word_id = 7;</code>
      * @return The wordId.
      */
     int getWordId();
 
     /**
-     * <code>uint32 unlock_by_word_id = 2;</code>
+     * <code>uint32 unlock_by_word_id = 6;</code>
      * @return The unlockByWordId.
      */
     int getUnlockByWordId();
@@ -99,17 +99,17 @@ public final class InfernceWordInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 16: {
+            case 48: {
 
               unlockByWordId_ = input.readUInt32();
               break;
             }
-            case 88: {
+            case 56: {
 
               wordId_ = input.readUInt32();
               break;
             }
-            case 96: {
+            case 120: {
 
               associateWordId_ = input.readUInt32();
               break;
@@ -161,10 +161,10 @@ public final class InfernceWordInfoOuterClass {
               emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class, emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.Builder.class);
     }
 
-    public static final int ASSOCIATE_WORD_ID_FIELD_NUMBER = 12;
+    public static final int ASSOCIATE_WORD_ID_FIELD_NUMBER = 15;
     private int associateWordId_;
     /**
-     * <code>uint32 associate_word_id = 12;</code>
+     * <code>uint32 associate_word_id = 15;</code>
      * @return The associateWordId.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class InfernceWordInfoOuterClass {
       return associateWordId_;
     }
 
-    public static final int WORD_ID_FIELD_NUMBER = 11;
+    public static final int WORD_ID_FIELD_NUMBER = 7;
     private int wordId_;
     /**
-     * <code>uint32 word_id = 11;</code>
+     * <code>uint32 word_id = 7;</code>
      * @return The wordId.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class InfernceWordInfoOuterClass {
       return wordId_;
     }
 
-    public static final int UNLOCK_BY_WORD_ID_FIELD_NUMBER = 2;
+    public static final int UNLOCK_BY_WORD_ID_FIELD_NUMBER = 6;
     private int unlockByWordId_;
     /**
-     * <code>uint32 unlock_by_word_id = 2;</code>
+     * <code>uint32 unlock_by_word_id = 6;</code>
      * @return The unlockByWordId.
      */
     @java.lang.Override
@@ -242,13 +242,13 @@ public final class InfernceWordInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (unlockByWordId_ != 0) {
-        output.writeUInt32(2, unlockByWordId_);
+        output.writeUInt32(6, unlockByWordId_);
       }
       if (wordId_ != 0) {
-        output.writeUInt32(11, wordId_);
+        output.writeUInt32(7, wordId_);
       }
       if (associateWordId_ != 0) {
-        output.writeUInt32(12, associateWordId_);
+        output.writeUInt32(15, associateWordId_);
       }
       if (dgmljikfami_ != false) {
         output.writeBool(50003, dgmljikfami_);
@@ -270,15 +270,15 @@ public final class InfernceWordInfoOuterClass {
       size = 0;
       if (unlockByWordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, unlockByWordId_);
+          .computeUInt32Size(6, unlockByWordId_);
       }
       if (wordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, wordId_);
+          .computeUInt32Size(7, wordId_);
       }
       if (associateWordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, associateWordId_);
+          .computeUInt32Size(15, associateWordId_);
       }
       if (dgmljikfami_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -619,7 +619,7 @@ public final class InfernceWordInfoOuterClass {
 
       private int associateWordId_ ;
       /**
-       * <code>uint32 associate_word_id = 12;</code>
+       * <code>uint32 associate_word_id = 15;</code>
        * @return The associateWordId.
        */
       @java.lang.Override
@@ -627,7 +627,7 @@ public final class InfernceWordInfoOuterClass {
         return associateWordId_;
       }
       /**
-       * <code>uint32 associate_word_id = 12;</code>
+       * <code>uint32 associate_word_id = 15;</code>
        * @param value The associateWordId to set.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class InfernceWordInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 associate_word_id = 12;</code>
+       * <code>uint32 associate_word_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearAssociateWordId() {
@@ -650,7 +650,7 @@ public final class InfernceWordInfoOuterClass {
 
       private int wordId_ ;
       /**
-       * <code>uint32 word_id = 11;</code>
+       * <code>uint32 word_id = 7;</code>
        * @return The wordId.
        */
       @java.lang.Override
@@ -658,7 +658,7 @@ public final class InfernceWordInfoOuterClass {
         return wordId_;
       }
       /**
-       * <code>uint32 word_id = 11;</code>
+       * <code>uint32 word_id = 7;</code>
        * @param value The wordId to set.
        * @return This builder for chaining.
        */
@@ -669,7 +669,7 @@ public final class InfernceWordInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 word_id = 11;</code>
+       * <code>uint32 word_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearWordId() {
@@ -681,7 +681,7 @@ public final class InfernceWordInfoOuterClass {
 
       private int unlockByWordId_ ;
       /**
-       * <code>uint32 unlock_by_word_id = 2;</code>
+       * <code>uint32 unlock_by_word_id = 6;</code>
        * @return The unlockByWordId.
        */
       @java.lang.Override
@@ -689,7 +689,7 @@ public final class InfernceWordInfoOuterClass {
         return unlockByWordId_;
       }
       /**
-       * <code>uint32 unlock_by_word_id = 2;</code>
+       * <code>uint32 unlock_by_word_id = 6;</code>
        * @param value The unlockByWordId to set.
        * @return This builder for chaining.
        */
@@ -700,7 +700,7 @@ public final class InfernceWordInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 unlock_by_word_id = 2;</code>
+       * <code>uint32 unlock_by_word_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockByWordId() {
@@ -870,8 +870,8 @@ public final class InfernceWordInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\026InfernceWordInfo.proto\"\236\001\n\020InfernceWor" +
-      "dInfo\022\031\n\021associate_word_id\030\014 \001(\r\022\017\n\007word" +
-      "_id\030\013 \001(\r\022\031\n\021unlock_by_word_id\030\002 \001(\r\022\025\n\013" +
+      "dInfo\022\031\n\021associate_word_id\030\017 \001(\r\022\017\n\007word" +
+      "_id\030\007 \001(\r\022\031\n\021unlock_by_word_id\030\006 \001(\r\022\025\n\013" +
       "dgmljikfami\030\323\206\003 \001(\010\022\025\n\013DKHJIGMFFOG\030\324\206\003 \001" +
       "(\010\022\025\n\013IAFPDGKDPPH\030\325\206\003 \001(\010B7\n\031emu.grasscu" +
       "tter.net.protoB\032InfernceWordInfoOuterCla" +

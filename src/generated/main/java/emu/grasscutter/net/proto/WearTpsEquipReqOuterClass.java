@@ -19,23 +19,23 @@ public final class WearTpsEquipReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 14;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 12;</code>
      * @return A list containing the equipGuidList.
      */
     java.util.List<java.lang.Long> getEquipGuidListList();
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 12;</code>
      * @return The count of equipGuidList.
      */
     int getEquipGuidListCount();
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
@@ -88,12 +88,7 @@ public final class WearTpsEquipReqOuterClass {
             case 0:
               done = true;
               break;
-            case 40: {
-
-              avatarGuid_ = input.readUInt64();
-              break;
-            }
-            case 104: {
+            case 96: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 equipGuidList_ = newLongList();
                 mutable_bitField0_ |= 0x00000001;
@@ -101,7 +96,7 @@ public final class WearTpsEquipReqOuterClass {
               equipGuidList_.addLong(input.readUInt64());
               break;
             }
-            case 106: {
+            case 98: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
@@ -112,6 +107,11 @@ public final class WearTpsEquipReqOuterClass {
                 equipGuidList_.addLong(input.readUInt64());
               }
               input.popLimit(limit);
+              break;
+            }
+            case 112: {
+
+              avatarGuid_ = input.readUInt64();
               break;
             }
             default: {
@@ -149,10 +149,10 @@ public final class WearTpsEquipReqOuterClass {
               emu.grasscutter.net.proto.WearTpsEquipReqOuterClass.WearTpsEquipReq.class, emu.grasscutter.net.proto.WearTpsEquipReqOuterClass.WearTpsEquipReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 14;
     private long avatarGuid_;
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 14;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class WearTpsEquipReqOuterClass {
       return avatarGuid_;
     }
 
-    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 13;
+    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 12;
     private com.google.protobuf.Internal.LongList equipGuidList_;
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 12;</code>
      * @return A list containing the equipGuidList.
      */
     @java.lang.Override
@@ -172,14 +172,14 @@ public final class WearTpsEquipReqOuterClass {
       return equipGuidList_;
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 12;</code>
      * @return The count of equipGuidList.
      */
     public int getEquipGuidListCount() {
       return equipGuidList_.size();
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
@@ -203,15 +203,15 @@ public final class WearTpsEquipReqOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(5, avatarGuid_);
-      }
       if (getEquipGuidListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(equipGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < equipGuidList_.size(); i++) {
         output.writeUInt64NoTag(equipGuidList_.getLong(i));
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(14, avatarGuid_);
       }
       unknownFields.writeTo(output);
     }
@@ -222,10 +222,6 @@ public final class WearTpsEquipReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, avatarGuid_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < equipGuidList_.size(); i++) {
@@ -239,6 +235,10 @@ public final class WearTpsEquipReqOuterClass {
               .computeInt32SizeNoTag(dataSize);
         }
         equipGuidListMemoizedSerializedSize = dataSize;
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(14, avatarGuid_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -540,7 +540,7 @@ public final class WearTpsEquipReqOuterClass {
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 14;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -548,7 +548,7 @@ public final class WearTpsEquipReqOuterClass {
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 14;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class WearTpsEquipReqOuterClass {
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -577,7 +577,7 @@ public final class WearTpsEquipReqOuterClass {
          }
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 12;</code>
        * @return A list containing the equipGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -586,14 +586,14 @@ public final class WearTpsEquipReqOuterClass {
                  java.util.Collections.unmodifiableList(equipGuidList_) : equipGuidList_;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 12;</code>
        * @return The count of equipGuidList.
        */
       public int getEquipGuidListCount() {
         return equipGuidList_.size();
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 12;</code>
        * @param index The index of the element to return.
        * @return The equipGuidList at the given index.
        */
@@ -601,7 +601,7 @@ public final class WearTpsEquipReqOuterClass {
         return equipGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The equipGuidList to set.
        * @return This builder for chaining.
@@ -614,7 +614,7 @@ public final class WearTpsEquipReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 12;</code>
        * @param value The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -625,7 +625,7 @@ public final class WearTpsEquipReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 12;</code>
        * @param values The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class WearTpsEquipReqOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipGuidList() {
@@ -715,8 +715,8 @@ public final class WearTpsEquipReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\025WearTpsEquipReq.proto\"?\n\017WearTpsEquipR" +
-      "eq\022\023\n\013avatar_guid\030\005 \001(\004\022\027\n\017equip_guid_li" +
-      "st\030\r \003(\004B6\n\031emu.grasscutter.net.protoB\031W" +
+      "eq\022\023\n\013avatar_guid\030\016 \001(\004\022\027\n\017equip_guid_li" +
+      "st\030\014 \003(\004B6\n\031emu.grasscutter.net.protoB\031W" +
       "earTpsEquipReqOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

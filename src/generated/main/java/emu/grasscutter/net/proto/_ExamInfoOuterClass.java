@@ -19,17 +19,17 @@ public final class _ExamInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+     * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
      * @return A list containing the cKBLJCHDKPO.
      */
     java.util.List<java.lang.Integer> getCKBLJCHDKPOList();
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+     * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
      * @return The count of cKBLJCHDKPO.
      */
     int getCKBLJCHDKPOCount();
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+     * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
      * @param index The index of the element to return.
      * @return The cKBLJCHDKPO at the given index.
      */
@@ -42,23 +42,23 @@ public final class _ExamInfoOuterClass {
     int getFCOJGHNMIKK();
 
     /**
-     * <code>uint32 GCKDBLEMLNM = 3;</code>
+     * <code>uint32 GCKDBLEMLNM = 50024;</code>
      * @return The gCKDBLEMLNM.
      */
     int getGCKDBLEMLNM();
 
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return A list containing the npcIdList.
      */
     java.util.List<java.lang.Integer> getNpcIdListList();
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return The count of npcIdList.
      */
     int getNpcIdListCount();
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The npcIdList at the given index.
      */
@@ -82,7 +82,7 @@ public final class _ExamInfoOuterClass {
     boolean getLKIIDNBEBIM();
 
     /**
-     * <code>uint32 id = 8;</code>
+     * <code>uint32 id = 12;</code>
      * @return The id.
      */
     int getId();
@@ -143,16 +143,27 @@ public final class _ExamInfoOuterClass {
               done = true;
               break;
             case 24: {
-
-              gCKDBLEMLNM_ = input.readUInt32();
+              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
+                cKBLJCHDKPO_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              cKBLJCHDKPO_.addInt(input.readUInt32());
               break;
             }
-            case 64: {
-
-              id_ = input.readUInt32();
+            case 26: {
+              int length = input.readRawVarint32();
+              int limit = input.pushLimit(length);
+              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
+                cKBLJCHDKPO_ = newIntList();
+                mutable_bitField0_ |= 0x00000001;
+              }
+              while (input.getBytesUntilLimit() > 0) {
+                cKBLJCHDKPO_.addInt(input.readUInt32());
+              }
+              input.popLimit(limit);
               break;
             }
-            case 72: {
+            case 32: {
               if (!((mutable_bitField0_ & 0x00000002) != 0)) {
                 npcIdList_ = newIntList();
                 mutable_bitField0_ |= 0x00000002;
@@ -160,7 +171,7 @@ public final class _ExamInfoOuterClass {
               npcIdList_.addInt(input.readUInt32());
               break;
             }
-            case 74: {
+            case 34: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000002) != 0) && input.getBytesUntilLimit() > 0) {
@@ -173,25 +184,9 @@ public final class _ExamInfoOuterClass {
               input.popLimit(limit);
               break;
             }
-            case 88: {
-              if (!((mutable_bitField0_ & 0x00000001) != 0)) {
-                cKBLJCHDKPO_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              cKBLJCHDKPO_.addInt(input.readUInt32());
-              break;
-            }
-            case 90: {
-              int length = input.readRawVarint32();
-              int limit = input.pushLimit(length);
-              if (!((mutable_bitField0_ & 0x00000001) != 0) && input.getBytesUntilLimit() > 0) {
-                cKBLJCHDKPO_ = newIntList();
-                mutable_bitField0_ |= 0x00000001;
-              }
-              while (input.getBytesUntilLimit() > 0) {
-                cKBLJCHDKPO_.addInt(input.readUInt32());
-              }
-              input.popLimit(limit);
+            case 96: {
+
+              id_ = input.readUInt32();
               break;
             }
             case 104: {
@@ -215,6 +210,11 @@ public final class _ExamInfoOuterClass {
               lBIEHJGLEFK_ = input.readBool();
               break;
             }
+            case 400192: {
+
+              gCKDBLEMLNM_ = input.readUInt32();
+              break;
+            }
             default: {
               if (!parseUnknownField(
                   input, unknownFields, extensionRegistry, tag)) {
@@ -230,11 +230,11 @@ public final class _ExamInfoOuterClass {
         throw new com.google.protobuf.InvalidProtocolBufferException(
             e).setUnfinishedMessage(this);
       } finally {
-        if (((mutable_bitField0_ & 0x00000002) != 0)) {
-          npcIdList_.makeImmutable(); // C
-        }
         if (((mutable_bitField0_ & 0x00000001) != 0)) {
           cKBLJCHDKPO_.makeImmutable(); // C
+        }
+        if (((mutable_bitField0_ & 0x00000002) != 0)) {
+          npcIdList_.makeImmutable(); // C
         }
         this.unknownFields = unknownFields.build();
         makeExtensionsImmutable();
@@ -253,10 +253,10 @@ public final class _ExamInfoOuterClass {
               emu.grasscutter.net.proto._ExamInfoOuterClass._ExamInfo.class, emu.grasscutter.net.proto._ExamInfoOuterClass._ExamInfo.Builder.class);
     }
 
-    public static final int CKBLJCHDKPO_FIELD_NUMBER = 11;
+    public static final int CKBLJCHDKPO_FIELD_NUMBER = 3;
     private com.google.protobuf.Internal.IntList cKBLJCHDKPO_;
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+     * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
      * @return A list containing the cKBLJCHDKPO.
      */
     @java.lang.Override
@@ -265,14 +265,14 @@ public final class _ExamInfoOuterClass {
       return cKBLJCHDKPO_;
     }
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+     * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
      * @return The count of cKBLJCHDKPO.
      */
     public int getCKBLJCHDKPOCount() {
       return cKBLJCHDKPO_.size();
     }
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+     * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
      * @param index The index of the element to return.
      * @return The cKBLJCHDKPO at the given index.
      */
@@ -292,10 +292,10 @@ public final class _ExamInfoOuterClass {
       return fCOJGHNMIKK_;
     }
 
-    public static final int GCKDBLEMLNM_FIELD_NUMBER = 3;
+    public static final int GCKDBLEMLNM_FIELD_NUMBER = 50024;
     private int gCKDBLEMLNM_;
     /**
-     * <code>uint32 GCKDBLEMLNM = 3;</code>
+     * <code>uint32 GCKDBLEMLNM = 50024;</code>
      * @return The gCKDBLEMLNM.
      */
     @java.lang.Override
@@ -303,10 +303,10 @@ public final class _ExamInfoOuterClass {
       return gCKDBLEMLNM_;
     }
 
-    public static final int NPC_ID_LIST_FIELD_NUMBER = 9;
+    public static final int NPC_ID_LIST_FIELD_NUMBER = 4;
     private com.google.protobuf.Internal.IntList npcIdList_;
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return A list containing the npcIdList.
      */
     @java.lang.Override
@@ -315,14 +315,14 @@ public final class _ExamInfoOuterClass {
       return npcIdList_;
     }
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return The count of npcIdList.
      */
     public int getNpcIdListCount() {
       return npcIdList_.size();
     }
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The npcIdList at the given index.
      */
@@ -361,10 +361,10 @@ public final class _ExamInfoOuterClass {
       return lKIIDNBEBIM_;
     }
 
-    public static final int ID_FIELD_NUMBER = 8;
+    public static final int ID_FIELD_NUMBER = 12;
     private int id_;
     /**
-     * <code>uint32 id = 8;</code>
+     * <code>uint32 id = 12;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -398,25 +398,22 @@ public final class _ExamInfoOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (gCKDBLEMLNM_ != 0) {
-        output.writeUInt32(3, gCKDBLEMLNM_);
+      if (getCKBLJCHDKPOList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(cKBLJCHDKPOMemoizedSerializedSize);
       }
-      if (id_ != 0) {
-        output.writeUInt32(8, id_);
+      for (int i = 0; i < cKBLJCHDKPO_.size(); i++) {
+        output.writeUInt32NoTag(cKBLJCHDKPO_.getInt(i));
       }
       if (getNpcIdListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(npcIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < npcIdList_.size(); i++) {
         output.writeUInt32NoTag(npcIdList_.getInt(i));
       }
-      if (getCKBLJCHDKPOList().size() > 0) {
-        output.writeUInt32NoTag(90);
-        output.writeUInt32NoTag(cKBLJCHDKPOMemoizedSerializedSize);
-      }
-      for (int i = 0; i < cKBLJCHDKPO_.size(); i++) {
-        output.writeUInt32NoTag(cKBLJCHDKPO_.getInt(i));
+      if (id_ != 0) {
+        output.writeUInt32(12, id_);
       }
       if (bHHGGMIGHHL_ != emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.FGJFGPAPOHE_NONE.getNumber()) {
         output.writeEnum(13, bHHGGMIGHHL_);
@@ -430,6 +427,9 @@ public final class _ExamInfoOuterClass {
       if (lBIEHJGLEFK_ != false) {
         output.writeBool(20005, lBIEHJGLEFK_);
       }
+      if (gCKDBLEMLNM_ != 0) {
+        output.writeUInt32(50024, gCKDBLEMLNM_);
+      }
       unknownFields.writeTo(output);
     }
 
@@ -439,13 +439,19 @@ public final class _ExamInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (gCKDBLEMLNM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gCKDBLEMLNM_);
-      }
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, id_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < cKBLJCHDKPO_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(cKBLJCHDKPO_.getInt(i));
+        }
+        size += dataSize;
+        if (!getCKBLJCHDKPOList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        cKBLJCHDKPOMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -461,19 +467,9 @@ public final class _ExamInfoOuterClass {
         }
         npcIdListMemoizedSerializedSize = dataSize;
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < cKBLJCHDKPO_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cKBLJCHDKPO_.getInt(i));
-        }
-        size += dataSize;
-        if (!getCKBLJCHDKPOList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        cKBLJCHDKPOMemoizedSerializedSize = dataSize;
+      if (id_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, id_);
       }
       if (bHHGGMIGHHL_ != emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.FGJFGPAPOHE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
@@ -490,6 +486,10 @@ public final class _ExamInfoOuterClass {
       if (lBIEHJGLEFK_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(20005, lBIEHJGLEFK_);
+      }
+      if (gCKDBLEMLNM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(50024, gCKDBLEMLNM_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -870,7 +870,7 @@ public final class _ExamInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+       * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
        * @return A list containing the cKBLJCHDKPO.
        */
       public java.util.List<java.lang.Integer>
@@ -879,14 +879,14 @@ public final class _ExamInfoOuterClass {
                  java.util.Collections.unmodifiableList(cKBLJCHDKPO_) : cKBLJCHDKPO_;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+       * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
        * @return The count of cKBLJCHDKPO.
        */
       public int getCKBLJCHDKPOCount() {
         return cKBLJCHDKPO_.size();
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+       * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
        * @param index The index of the element to return.
        * @return The cKBLJCHDKPO at the given index.
        */
@@ -894,7 +894,7 @@ public final class _ExamInfoOuterClass {
         return cKBLJCHDKPO_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+       * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
        * @param index The index to set the value at.
        * @param value The cKBLJCHDKPO to set.
        * @return This builder for chaining.
@@ -907,7 +907,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+       * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
        * @param value The cKBLJCHDKPO to add.
        * @return This builder for chaining.
        */
@@ -918,7 +918,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+       * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
        * @param values The cKBLJCHDKPO to add.
        * @return This builder for chaining.
        */
@@ -931,7 +931,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 11;</code>
+       * <code>repeated uint32 CKBLJCHDKPO = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKBLJCHDKPO() {
@@ -974,7 +974,7 @@ public final class _ExamInfoOuterClass {
 
       private int gCKDBLEMLNM_ ;
       /**
-       * <code>uint32 GCKDBLEMLNM = 3;</code>
+       * <code>uint32 GCKDBLEMLNM = 50024;</code>
        * @return The gCKDBLEMLNM.
        */
       @java.lang.Override
@@ -982,7 +982,7 @@ public final class _ExamInfoOuterClass {
         return gCKDBLEMLNM_;
       }
       /**
-       * <code>uint32 GCKDBLEMLNM = 3;</code>
+       * <code>uint32 GCKDBLEMLNM = 50024;</code>
        * @param value The gCKDBLEMLNM to set.
        * @return This builder for chaining.
        */
@@ -993,7 +993,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 GCKDBLEMLNM = 3;</code>
+       * <code>uint32 GCKDBLEMLNM = 50024;</code>
        * @return This builder for chaining.
        */
       public Builder clearGCKDBLEMLNM() {
@@ -1011,7 +1011,7 @@ public final class _ExamInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @return A list containing the npcIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1020,14 +1020,14 @@ public final class _ExamInfoOuterClass {
                  java.util.Collections.unmodifiableList(npcIdList_) : npcIdList_;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @return The count of npcIdList.
        */
       public int getNpcIdListCount() {
         return npcIdList_.size();
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param index The index of the element to return.
        * @return The npcIdList at the given index.
        */
@@ -1035,7 +1035,7 @@ public final class _ExamInfoOuterClass {
         return npcIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The npcIdList to set.
        * @return This builder for chaining.
@@ -1048,7 +1048,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param value The npcIdList to add.
        * @return This builder for chaining.
        */
@@ -1059,7 +1059,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param values The npcIdList to add.
        * @return This builder for chaining.
        */
@@ -1072,7 +1072,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearNpcIdList() {
@@ -1169,7 +1169,7 @@ public final class _ExamInfoOuterClass {
 
       private int id_ ;
       /**
-       * <code>uint32 id = 8;</code>
+       * <code>uint32 id = 12;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -1177,7 +1177,7 @@ public final class _ExamInfoOuterClass {
         return id_;
       }
       /**
-       * <code>uint32 id = 8;</code>
+       * <code>uint32 id = 12;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -1188,7 +1188,7 @@ public final class _ExamInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 id = 8;</code>
+       * <code>uint32 id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -1295,14 +1295,14 @@ public final class _ExamInfoOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017_ExamInfo.proto\032\021FGJFGPAPOHE.proto\"\274\001\n" +
-      "\t_ExamInfo\022\023\n\013CKBLJCHDKPO\030\013 \003(\r\022\025\n\013FCOJG" +
-      "HNMIKK\030\241\234\001 \001(\r\022\023\n\013GCKDBLEMLNM\030\003 \001(\r\022\023\n\013n" +
-      "pc_id_list\030\t \003(\r\022!\n\013BHHGGMIGHHL\030\r \001(\0162\014." +
-      "FGJFGPAPOHE\022\023\n\013LKIIDNBEBIM\030\016 \001(\010\022\n\n\002id\030\010" +
-      " \001(\r\022\025\n\013LBIEHJGLEFK\030\245\234\001 \001(\010B0\n\031emu.grass" +
-      "cutter.net.protoB\023_ExamInfoOuterClassb\006p" +
-      "roto3"
+      "\n\017_ExamInfo.proto\032\021FGJFGPAPOHE.proto\"\276\001\n" +
+      "\t_ExamInfo\022\023\n\013CKBLJCHDKPO\030\003 \003(\r\022\025\n\013FCOJG" +
+      "HNMIKK\030\241\234\001 \001(\r\022\025\n\013GCKDBLEMLNM\030\350\206\003 \001(\r\022\023\n" +
+      "\013npc_id_list\030\004 \003(\r\022!\n\013BHHGGMIGHHL\030\r \001(\0162" +
+      "\014.FGJFGPAPOHE\022\023\n\013LKIIDNBEBIM\030\016 \001(\010\022\n\n\002id" +
+      "\030\014 \001(\r\022\025\n\013LBIEHJGLEFK\030\245\234\001 \001(\010B0\n\031emu.gra" +
+      "sscutter.net.protoB\023_ExamInfoOuterClassb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

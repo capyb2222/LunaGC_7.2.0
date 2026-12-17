@@ -7,6 +7,6 @@ import "HPPHAPGKFNP.proto";
 import "MathQuaternion.proto";
 
 message _RouteMoverInfo {
-	MathQuaternion IINJFNJGEGP = 20001;
+	MathQuaternion IINJFNJGEGP = 1;
 	HPPHAPGKFNP MFOMGKKGCKE = 20000;
 }

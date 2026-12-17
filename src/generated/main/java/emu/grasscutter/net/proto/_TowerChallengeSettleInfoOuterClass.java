@@ -19,7 +19,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 finish_time = 4;</code>
+     * <code>uint32 finish_time = 10;</code>
      * @return The finishTime.
      */
     int getFinishTime();
@@ -37,7 +37,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
     int getLJNKIOBAHKB();
 
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 8;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -87,14 +87,14 @@ public final class _TowerChallengeSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 32: {
-
-              finishTime_ = input.readUInt32();
-              break;
-            }
-            case 112: {
+            case 64: {
 
               levelId_ = input.readUInt32();
+              break;
+            }
+            case 80: {
+
+              finishTime_ = input.readUInt32();
               break;
             }
             case 160000: {
@@ -139,10 +139,10 @@ public final class _TowerChallengeSettleInfoOuterClass {
               emu.grasscutter.net.proto._TowerChallengeSettleInfoOuterClass._TowerChallengeSettleInfo.class, emu.grasscutter.net.proto._TowerChallengeSettleInfoOuterClass._TowerChallengeSettleInfo.Builder.class);
     }
 
-    public static final int FINISH_TIME_FIELD_NUMBER = 4;
+    public static final int FINISH_TIME_FIELD_NUMBER = 10;
     private int finishTime_;
     /**
-     * <code>uint32 finish_time = 4;</code>
+     * <code>uint32 finish_time = 10;</code>
      * @return The finishTime.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class _TowerChallengeSettleInfoOuterClass {
       return lJNKIOBAHKB_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 14;
+    public static final int LEVEL_ID_FIELD_NUMBER = 8;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 8;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -197,11 +197,11 @@ public final class _TowerChallengeSettleInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (finishTime_ != 0) {
-        output.writeUInt32(4, finishTime_);
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(14, levelId_);
+        output.writeUInt32(8, levelId_);
+      }
+      if (finishTime_ != 0) {
+        output.writeUInt32(10, finishTime_);
       }
       if (lJNKIOBAHKB_ != 0) {
         output.writeUInt32(20000, lJNKIOBAHKB_);
@@ -218,13 +218,13 @@ public final class _TowerChallengeSettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (finishTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, finishTime_);
-      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, levelId_);
+          .computeUInt32Size(8, levelId_);
+      }
+      if (finishTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, finishTime_);
       }
       if (lJNKIOBAHKB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -538,7 +538,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
 
       private int finishTime_ ;
       /**
-       * <code>uint32 finish_time = 4;</code>
+       * <code>uint32 finish_time = 10;</code>
        * @return The finishTime.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
         return finishTime_;
       }
       /**
-       * <code>uint32 finish_time = 4;</code>
+       * <code>uint32 finish_time = 10;</code>
        * @param value The finishTime to set.
        * @return This builder for chaining.
        */
@@ -557,7 +557,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 finish_time = 4;</code>
+       * <code>uint32 finish_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishTime() {
@@ -631,7 +631,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 8;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -639,7 +639,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 8;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -650,7 +650,7 @@ public final class _TowerChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -727,9 +727,9 @@ public final class _TowerChallengeSettleInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\037_TowerChallengeSettleInfo.proto\"p\n\031_To" +
-      "werChallengeSettleInfo\022\023\n\013finish_time\030\004 " +
+      "werChallengeSettleInfo\022\023\n\013finish_time\030\n " +
       "\001(\r\022\025\n\013IJFBANKCHKM\030\241\234\001 \001(\r\022\025\n\013LJNKIOBAHK" +
-      "B\030\240\234\001 \001(\r\022\020\n\010level_id\030\016 \001(\rB@\n\031emu.grass" +
+      "B\030\240\234\001 \001(\r\022\020\n\010level_id\030\010 \001(\rB@\n\031emu.grass" +
       "cutter.net.protoB#_TowerChallengeSettleI" +
       "nfoOuterClassb\006proto3"
     };

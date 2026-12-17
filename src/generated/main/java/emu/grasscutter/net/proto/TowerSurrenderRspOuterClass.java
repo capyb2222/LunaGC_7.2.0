@@ -19,7 +19,7 @@ public final class TowerSurrenderRspOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -69,7 +69,7 @@ public final class TowerSurrenderRspOuterClass {
             case 0:
               done = true;
               break;
-            case 64: {
+            case 112: {
 
               retcode_ = input.readInt32();
               break;
@@ -106,10 +106,10 @@ public final class TowerSurrenderRspOuterClass {
               emu.grasscutter.net.proto.TowerSurrenderRspOuterClass.TowerSurrenderRsp.class, emu.grasscutter.net.proto.TowerSurrenderRspOuterClass.TowerSurrenderRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 14;
     private int retcode_;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -132,7 +132,7 @@ public final class TowerSurrenderRspOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
+        output.writeInt32(14, retcode_);
       }
       unknownFields.writeTo(output);
     }
@@ -145,7 +145,7 @@ public final class TowerSurrenderRspOuterClass {
       size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
+          .computeInt32Size(14, retcode_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -421,7 +421,7 @@ public final class TowerSurrenderRspOuterClass {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 14;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -429,7 +429,7 @@ public final class TowerSurrenderRspOuterClass {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 14;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -440,7 +440,7 @@ public final class TowerSurrenderRspOuterClass {
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -517,7 +517,7 @@ public final class TowerSurrenderRspOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027TowerSurrenderRsp.proto\"$\n\021TowerSurren" +
-      "derRsp\022\017\n\007retcode\030\010 \001(\005B8\n\031emu.grasscutt" +
+      "derRsp\022\017\n\007retcode\030\016 \001(\005B8\n\031emu.grasscutt" +
       "er.net.protoB\033TowerSurrenderRspOuterClas" +
       "sb\006proto3"
     };

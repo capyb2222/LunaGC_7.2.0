@@ -19,7 +19,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -37,13 +37,13 @@ public final class _TradeShowBattleSettleInfoOuterClass {
     int getScore();
 
     /**
-     * <code>uint32 difficulty_id = 12;</code>
+     * <code>uint32 difficulty_id = 11;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>bool is_new_record = 10;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -104,17 +104,17 @@ public final class _TradeShowBattleSettleInfoOuterClass {
               score_ = input.readUInt32();
               break;
             }
-            case 96: {
-
-              difficultyId_ = input.readUInt32();
-              break;
-            }
-            case 104: {
+            case 80: {
 
               isNewRecord_ = input.readBool();
               break;
             }
-            case 112: {
+            case 88: {
+
+              difficultyId_ = input.readUInt32();
+              break;
+            }
+            case 96: {
 
               levelId_ = input.readUInt32();
               break;
@@ -161,10 +161,10 @@ public final class _TradeShowBattleSettleInfoOuterClass {
               emu.grasscutter.net.proto._TradeShowBattleSettleInfoOuterClass._TradeShowBattleSettleInfo.class, emu.grasscutter.net.proto._TradeShowBattleSettleInfoOuterClass._TradeShowBattleSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 14;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_;
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class _TradeShowBattleSettleInfoOuterClass {
       return score_;
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 12;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 11;
     private int difficultyId_;
     /**
-     * <code>uint32 difficulty_id = 12;</code>
+     * <code>uint32 difficulty_id = 11;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -205,10 +205,10 @@ public final class _TradeShowBattleSettleInfoOuterClass {
       return difficultyId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 10;
     private boolean isNewRecord_;
     /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>bool is_new_record = 10;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -244,14 +244,14 @@ public final class _TradeShowBattleSettleInfoOuterClass {
       if (score_ != 0) {
         output.writeUInt32(8, score_);
       }
-      if (difficultyId_ != 0) {
-        output.writeUInt32(12, difficultyId_);
-      }
       if (isNewRecord_ != false) {
-        output.writeBool(13, isNewRecord_);
+        output.writeBool(10, isNewRecord_);
+      }
+      if (difficultyId_ != 0) {
+        output.writeUInt32(11, difficultyId_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(14, levelId_);
+        output.writeUInt32(12, levelId_);
       }
       if (nKMECOILMIO_ != 0) {
         output.writeUInt32(20000, nKMECOILMIO_);
@@ -272,17 +272,17 @@ public final class _TradeShowBattleSettleInfoOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, score_);
       }
-      if (difficultyId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, difficultyId_);
-      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isNewRecord_);
+          .computeBoolSize(10, isNewRecord_);
+      }
+      if (difficultyId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, difficultyId_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, levelId_);
+          .computeUInt32Size(12, levelId_);
       }
       if (nKMECOILMIO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -617,7 +617,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -625,7 +625,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 12;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -636,7 +636,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -710,7 +710,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 12;</code>
+       * <code>uint32 difficulty_id = 11;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -718,7 +718,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 12;</code>
+       * <code>uint32 difficulty_id = 11;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -729,7 +729,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 12;</code>
+       * <code>uint32 difficulty_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -741,7 +741,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 10;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -749,7 +749,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 10;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -760,7 +760,7 @@ public final class _TradeShowBattleSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -868,10 +868,10 @@ public final class _TradeShowBattleSettleInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n _TradeShowBattleSettleInfo.proto\"\231\001\n\032_" +
-      "TradeShowBattleSettleInfo\022\020\n\010level_id\030\016 " +
+      "TradeShowBattleSettleInfo\022\020\n\010level_id\030\014 " +
       "\001(\r\022\025\n\013GBHMBBOAMLK\030\241\234\001 \001(\r\022\r\n\005score\030\010 \001(" +
-      "\r\022\025\n\rdifficulty_id\030\014 \001(\r\022\025\n\ris_new_recor" +
-      "d\030\r \001(\010\022\025\n\013NKMECOILMIO\030\240\234\001 \001(\rBA\n\031emu.gr" +
+      "\r\022\025\n\rdifficulty_id\030\013 \001(\r\022\025\n\ris_new_recor" +
+      "d\030\n \001(\010\022\025\n\013NKMECOILMIO\030\240\234\001 \001(\rBA\n\031emu.gr" +
       "asscutter.net.protoB$_TradeShowBattleSet" +
       "tleInfoOuterClassb\006proto3"
     };

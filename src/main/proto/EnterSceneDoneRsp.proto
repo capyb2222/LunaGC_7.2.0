@@ -7,6 +7,6 @@ import "GFFKODENHJA.proto";
 
 message EnterSceneDoneRsp {
 	GFFKODENHJA PPKIKFGEINK = 20000;
-	uint32 enter_scene_token = 4;
-	int32 retcode = 6;
+	uint32 enter_scene_token = 7;
+	int32 retcode = 8;
 }

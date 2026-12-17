@@ -19,37 +19,37 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 IKLNEBCKENF = 3;</code>
+     * <code>uint32 IKLNEBCKENF = 2;</code>
      * @return The iKLNEBCKENF.
      */
     int getIKLNEBCKENF();
 
     /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 8;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ> 
         getSettleListList();
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ getSettleList(int index);
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     int getSettleListCount();
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> 
         getSettleListOrBuilderList();
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder getSettleListOrBuilder(
         int index);
@@ -79,17 +79,17 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         int index);
 
     /**
-     * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+     * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
      * @return A list containing the mIFCBDAIKNH.
      */
     java.util.List<java.lang.Integer> getMIFCBDAIKNHList();
     /**
-     * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+     * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
      * @return The count of mIFCBDAIKNH.
      */
     int getMIFCBDAIKNHCount();
     /**
-     * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+     * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
      * @param index The index of the element to return.
      * @return The mIFCBDAIKNH at the given index.
      */
@@ -156,12 +156,12 @@ public final class _CooperateChallengeSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
+            case 16: {
 
               iKLNEBCKENF_ = input.readUInt32();
               break;
             }
-            case 42: {
+            case 50: {
               if (!((mutable_bitField0_ & 0x00000001) != 0)) {
                 SettleList_ = new java.util.ArrayList<emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ>();
                 mutable_bitField0_ |= 0x00000001;
@@ -170,12 +170,12 @@ public final class _CooperateChallengeSettleInfoOuterClass {
                   input.readMessage(emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.parser(), extensionRegistry));
               break;
             }
-            case 48: {
+            case 64: {
 
               difficultyId_ = input.readUInt32();
               break;
             }
-            case 64: {
+            case 72: {
               if (!((mutable_bitField0_ & 0x00000004) != 0)) {
                 mIFCBDAIKNH_ = newIntList();
                 mutable_bitField0_ |= 0x00000004;
@@ -183,7 +183,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
               mIFCBDAIKNH_.addInt(input.readUInt32());
               break;
             }
-            case 66: {
+            case 74: {
               int length = input.readRawVarint32();
               int limit = input.pushLimit(length);
               if (!((mutable_bitField0_ & 0x00000004) != 0) && input.getBytesUntilLimit() > 0) {
@@ -2974,10 +2974,10 @@ public final class _CooperateChallengeSettleInfoOuterClass {
 
     }
 
-    public static final int IKLNEBCKENF_FIELD_NUMBER = 3;
+    public static final int IKLNEBCKENF_FIELD_NUMBER = 2;
     private int iKLNEBCKENF_;
     /**
-     * <code>uint32 IKLNEBCKENF = 3;</code>
+     * <code>uint32 IKLNEBCKENF = 2;</code>
      * @return The iKLNEBCKENF.
      */
     @java.lang.Override
@@ -2985,10 +2985,10 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       return iKLNEBCKENF_;
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 6;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 8;
     private int difficultyId_;
     /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 8;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -2996,17 +2996,17 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       return difficultyId_;
     }
 
-    public static final int _SETTLE_LIST_FIELD_NUMBER = 5;
+    public static final int _SETTLE_LIST_FIELD_NUMBER = 6;
     private java.util.List<emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ> SettleList_;
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ> getSettleListList() {
       return SettleList_;
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> 
@@ -3014,21 +3014,21 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       return SettleList_;
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     @java.lang.Override
     public int getSettleListCount() {
       return SettleList_.size();
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ getSettleList(int index) {
       return SettleList_.get(index);
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder getSettleListOrBuilder(
@@ -3076,10 +3076,10 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       return gMNBBBOLHDH_.get(index);
     }
 
-    public static final int MIFCBDAIKNH_FIELD_NUMBER = 8;
+    public static final int MIFCBDAIKNH_FIELD_NUMBER = 9;
     private com.google.protobuf.Internal.IntList mIFCBDAIKNH_;
     /**
-     * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+     * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
      * @return A list containing the mIFCBDAIKNH.
      */
     @java.lang.Override
@@ -3088,14 +3088,14 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       return mIFCBDAIKNH_;
     }
     /**
-     * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+     * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
      * @return The count of mIFCBDAIKNH.
      */
     public int getMIFCBDAIKNHCount() {
       return mIFCBDAIKNH_.size();
     }
     /**
-     * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+     * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
      * @param index The index of the element to return.
      * @return The mIFCBDAIKNH at the given index.
      */
@@ -3139,16 +3139,16 @@ public final class _CooperateChallengeSettleInfoOuterClass {
                         throws java.io.IOException {
       getSerializedSize();
       if (iKLNEBCKENF_ != 0) {
-        output.writeUInt32(3, iKLNEBCKENF_);
+        output.writeUInt32(2, iKLNEBCKENF_);
       }
       for (int i = 0; i < SettleList_.size(); i++) {
-        output.writeMessage(5, SettleList_.get(i));
+        output.writeMessage(6, SettleList_.get(i));
       }
       if (difficultyId_ != 0) {
-        output.writeUInt32(6, difficultyId_);
+        output.writeUInt32(8, difficultyId_);
       }
       if (getMIFCBDAIKNHList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(mIFCBDAIKNHMemoizedSerializedSize);
       }
       for (int i = 0; i < mIFCBDAIKNH_.size(); i++) {
@@ -3171,15 +3171,15 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       size = 0;
       if (iKLNEBCKENF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, iKLNEBCKENF_);
+          .computeUInt32Size(2, iKLNEBCKENF_);
       }
       for (int i = 0; i < SettleList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, SettleList_.get(i));
+          .computeMessageSize(6, SettleList_.get(i));
       }
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, difficultyId_);
+          .computeUInt32Size(8, difficultyId_);
       }
       {
         int dataSize = 0;
@@ -3617,7 +3617,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
 
       private int iKLNEBCKENF_ ;
       /**
-       * <code>uint32 IKLNEBCKENF = 3;</code>
+       * <code>uint32 IKLNEBCKENF = 2;</code>
        * @return The iKLNEBCKENF.
        */
       @java.lang.Override
@@ -3625,7 +3625,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return iKLNEBCKENF_;
       }
       /**
-       * <code>uint32 IKLNEBCKENF = 3;</code>
+       * <code>uint32 IKLNEBCKENF = 2;</code>
        * @param value The iKLNEBCKENF to set.
        * @return This builder for chaining.
        */
@@ -3636,7 +3636,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 IKLNEBCKENF = 3;</code>
+       * <code>uint32 IKLNEBCKENF = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIKLNEBCKENF() {
@@ -3648,7 +3648,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -3656,7 +3656,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -3667,7 +3667,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -3690,7 +3690,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
           emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ, emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder, emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> SettleListBuilder_;
 
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ> getSettleListList() {
         if (SettleListBuilder_ == null) {
@@ -3700,7 +3700,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public int getSettleListCount() {
         if (SettleListBuilder_ == null) {
@@ -3710,7 +3710,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ getSettleList(int index) {
         if (SettleListBuilder_ == null) {
@@ -3720,7 +3720,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder setSettleList(
           int index, emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ value) {
@@ -3737,7 +3737,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder setSettleList(
           int index, emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder builderForValue) {
@@ -3751,7 +3751,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder addSettleList(emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ value) {
         if (SettleListBuilder_ == null) {
@@ -3767,7 +3767,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder addSettleList(
           int index, emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ value) {
@@ -3784,7 +3784,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder addSettleList(
           emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder builderForValue) {
@@ -3798,7 +3798,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder addSettleList(
           int index, emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder builderForValue) {
@@ -3812,7 +3812,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder addAllSettleList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ> values) {
@@ -3827,7 +3827,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder clearSettleList() {
         if (SettleListBuilder_ == null) {
@@ -3840,7 +3840,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public Builder removeSettleList(int index) {
         if (SettleListBuilder_ == null) {
@@ -3853,14 +3853,14 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder getSettleListBuilder(
           int index) {
         return getSettleListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder getSettleListOrBuilder(
           int index) {
@@ -3870,7 +3870,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> 
            getSettleListOrBuilderList() {
@@ -3881,14 +3881,14 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder addSettleListBuilder() {
         return getSettleListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.getDefaultInstance());
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder addSettleListBuilder(
           int index) {
@@ -3896,7 +3896,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
             index, emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.getDefaultInstance());
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto._CooperateChallengeSettleInfoOuterClass._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder> 
            getSettleListBuilderList() {
@@ -4165,7 +4165,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
          }
       }
       /**
-       * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+       * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
        * @return A list containing the mIFCBDAIKNH.
        */
       public java.util.List<java.lang.Integer>
@@ -4174,14 +4174,14 @@ public final class _CooperateChallengeSettleInfoOuterClass {
                  java.util.Collections.unmodifiableList(mIFCBDAIKNH_) : mIFCBDAIKNH_;
       }
       /**
-       * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+       * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
        * @return The count of mIFCBDAIKNH.
        */
       public int getMIFCBDAIKNHCount() {
         return mIFCBDAIKNH_.size();
       }
       /**
-       * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+       * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
        * @param index The index of the element to return.
        * @return The mIFCBDAIKNH at the given index.
        */
@@ -4189,7 +4189,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return mIFCBDAIKNH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+       * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
        * @param index The index to set the value at.
        * @param value The mIFCBDAIKNH to set.
        * @return This builder for chaining.
@@ -4202,7 +4202,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+       * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
        * @param value The mIFCBDAIKNH to add.
        * @return This builder for chaining.
        */
@@ -4213,7 +4213,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+       * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
        * @param values The mIFCBDAIKNH to add.
        * @return This builder for chaining.
        */
@@ -4226,7 +4226,7 @@ public final class _CooperateChallengeSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>repeated uint32 MIFCBDAIKNH = 8;</code>
+       * <code>repeated uint32 MIFCBDAIKNH = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMIFCBDAIKNH() {
@@ -4369,11 +4369,11 @@ public final class _CooperateChallengeSettleInfoOuterClass {
       "\n#_CooperateChallengeSettleInfo.proto\032\033E" +
       "xhibitionDisplayInfo.proto\032\024ProfilePictu" +
       "re.proto\"\342\005\n\035_CooperateChallengeSettleIn" +
-      "fo\022\023\n\013IKLNEBCKENF\030\003 \001(\r\022\025\n\rdifficulty_id" +
-      "\030\006 \001(\r\022@\n\014_settle_list\030\005 \003(\0132*._Cooperat" +
+      "fo\022\023\n\013IKLNEBCKENF\030\002 \001(\r\022\025\n\rdifficulty_id" +
+      "\030\010 \001(\r\022@\n\014_settle_list\030\006 \003(\0132*._Cooperat" +
       "eChallengeSettleInfo.JOPDICINNLJ\022A\n\013GMNB" +
       "BBOLHDH\030\240\234\001 \003(\0132*._CooperateChallengeSet" +
-      "tleInfo.FGCJMIDEKMB\022\023\n\013MIFCBDAIKNH\030\010 \003(\r" +
+      "tleInfo.FGCJMIDEKMB\022\023\n\013MIFCBDAIKNH\030\t \003(\r" +
       "\022A\n\013EBGPHJCLGKC\030\242\234\001 \001(\0162*._CooperateChal" +
       "lengeSettleInfo.EACPNCPOKGE\032I\n\013FGCJMIDEK" +
       "MB\022\020\n\010uid_list\030\013 \003(\r\022\023\n\013FAFDNMIEMEL\030\r \001(" +

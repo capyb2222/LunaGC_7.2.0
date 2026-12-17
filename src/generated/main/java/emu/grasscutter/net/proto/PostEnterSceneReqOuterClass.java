@@ -19,13 +19,13 @@ public final class PostEnterSceneReqOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>double total_tick_time = 1;</code>
+     * <code>double total_tick_time = 6;</code>
      * @return The totalTickTime.
      */
     double getTotalTickTime();
 
     /**
-     * <code>uint32 enter_scene_token = 6;</code>
+     * <code>uint32 enter_scene_token = 1;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
@@ -75,14 +75,14 @@ public final class PostEnterSceneReqOuterClass {
             case 0:
               done = true;
               break;
-            case 9: {
-
-              totalTickTime_ = input.readDouble();
-              break;
-            }
-            case 48: {
+            case 8: {
 
               enterSceneToken_ = input.readUInt32();
+              break;
+            }
+            case 49: {
+
+              totalTickTime_ = input.readDouble();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class PostEnterSceneReqOuterClass {
               emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq.class, emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq.Builder.class);
     }
 
-    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 1;
+    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 6;
     private double totalTickTime_;
     /**
-     * <code>double total_tick_time = 1;</code>
+     * <code>double total_tick_time = 6;</code>
      * @return The totalTickTime.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class PostEnterSceneReqOuterClass {
       return totalTickTime_;
     }
 
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 6;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 1;
     private int enterSceneToken_;
     /**
-     * <code>uint32 enter_scene_token = 6;</code>
+     * <code>uint32 enter_scene_token = 1;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class PostEnterSceneReqOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (totalTickTime_ != 0D) {
-        output.writeDouble(1, totalTickTime_);
-      }
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(6, enterSceneToken_);
+        output.writeUInt32(1, enterSceneToken_);
+      }
+      if (totalTickTime_ != 0D) {
+        output.writeDouble(6, totalTickTime_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class PostEnterSceneReqOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (totalTickTime_ != 0D) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(1, totalTickTime_);
-      }
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, enterSceneToken_);
+          .computeUInt32Size(1, enterSceneToken_);
+      }
+      if (totalTickTime_ != 0D) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(6, totalTickTime_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -462,7 +462,7 @@ public final class PostEnterSceneReqOuterClass {
 
       private double totalTickTime_ ;
       /**
-       * <code>double total_tick_time = 1;</code>
+       * <code>double total_tick_time = 6;</code>
        * @return The totalTickTime.
        */
       @java.lang.Override
@@ -470,7 +470,7 @@ public final class PostEnterSceneReqOuterClass {
         return totalTickTime_;
       }
       /**
-       * <code>double total_tick_time = 1;</code>
+       * <code>double total_tick_time = 6;</code>
        * @param value The totalTickTime to set.
        * @return This builder for chaining.
        */
@@ -481,7 +481,7 @@ public final class PostEnterSceneReqOuterClass {
         return this;
       }
       /**
-       * <code>double total_tick_time = 1;</code>
+       * <code>double total_tick_time = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalTickTime() {
@@ -493,7 +493,7 @@ public final class PostEnterSceneReqOuterClass {
 
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 6;</code>
+       * <code>uint32 enter_scene_token = 1;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -501,7 +501,7 @@ public final class PostEnterSceneReqOuterClass {
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 6;</code>
+       * <code>uint32 enter_scene_token = 1;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class PostEnterSceneReqOuterClass {
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 6;</code>
+       * <code>uint32 enter_scene_token = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterSceneToken() {
@@ -589,8 +589,8 @@ public final class PostEnterSceneReqOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\027PostEnterSceneReq.proto\"G\n\021PostEnterSc" +
-      "eneReq\022\027\n\017total_tick_time\030\001 \001(\001\022\031\n\021enter" +
-      "_scene_token\030\006 \001(\rB8\n\031emu.grasscutter.ne" +
+      "eneReq\022\027\n\017total_tick_time\030\006 \001(\001\022\031\n\021enter" +
+      "_scene_token\030\001 \001(\rB8\n\031emu.grasscutter.ne" +
       "t.protoB\033PostEnterSceneReqOuterClassb\006pr" +
       "oto3"
     };

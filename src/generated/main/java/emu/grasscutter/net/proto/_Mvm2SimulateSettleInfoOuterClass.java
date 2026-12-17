@@ -19,7 +19,7 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 use_time = 3;</code>
+     * <code>uint32 use_time = 13;</code>
      * @return The useTime.
      */
     int getUseTime();
@@ -75,14 +75,14 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
             case 0:
               done = true;
               break;
-            case 24: {
-
-              useTime_ = input.readUInt32();
-              break;
-            }
             case 72: {
 
               progress_ = input.readUInt32();
+              break;
+            }
+            case 104: {
+
+              useTime_ = input.readUInt32();
               break;
             }
             default: {
@@ -117,10 +117,10 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
               emu.grasscutter.net.proto._Mvm2SimulateSettleInfoOuterClass._Mvm2SimulateSettleInfo.class, emu.grasscutter.net.proto._Mvm2SimulateSettleInfoOuterClass._Mvm2SimulateSettleInfo.Builder.class);
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 3;
+    public static final int USE_TIME_FIELD_NUMBER = 13;
     private int useTime_;
     /**
-     * <code>uint32 use_time = 3;</code>
+     * <code>uint32 use_time = 13;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -153,11 +153,11 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (useTime_ != 0) {
-        output.writeUInt32(3, useTime_);
-      }
       if (progress_ != 0) {
         output.writeUInt32(9, progress_);
+      }
+      if (useTime_ != 0) {
+        output.writeUInt32(13, useTime_);
       }
       unknownFields.writeTo(output);
     }
@@ -168,13 +168,13 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (useTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, useTime_);
-      }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, progress_);
+      }
+      if (useTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, useTime_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -460,7 +460,7 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 3;</code>
+       * <code>uint32 use_time = 13;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 3;</code>
+       * <code>uint32 use_time = 13;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
         return this;
       }
       /**
-       * <code>uint32 use_time = 3;</code>
+       * <code>uint32 use_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -587,7 +587,7 @@ public final class _Mvm2SimulateSettleInfoOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\035_Mvm2SimulateSettleInfo.proto\"=\n\027_Mvm2" +
-      "SimulateSettleInfo\022\020\n\010use_time\030\003 \001(\r\022\020\n\010" +
+      "SimulateSettleInfo\022\020\n\010use_time\030\r \001(\r\022\020\n\010" +
       "progress\030\t \001(\rB>\n\031emu.grasscutter.net.pr" +
       "otoB!_Mvm2SimulateSettleInfoOuterClassb\006" +
       "proto3"

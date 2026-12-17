@@ -19,19 +19,19 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 key_hash = 11;</code>
+     * <code>uint32 key_hash = 14;</code>
      * @return The keyHash.
      */
     int getKeyHash();
 
     /**
-     * <code>float value = 8;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     float getValue();
 
     /**
-     * <code>uint32 entity_id = 12;</code>
+     * <code>uint32 entity_id = 9;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -81,19 +81,19 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
             case 0:
               done = true;
               break;
-            case 69: {
+            case 21: {
 
               value_ = input.readFloat();
               break;
             }
-            case 88: {
-
-              keyHash_ = input.readUInt32();
-              break;
-            }
-            case 96: {
+            case 72: {
 
               entityId_ = input.readUInt32();
+              break;
+            }
+            case 112: {
+
+              keyHash_ = input.readUInt32();
               break;
             }
             default: {
@@ -128,10 +128,10 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
               emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify.class, emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify.Builder.class);
     }
 
-    public static final int KEY_HASH_FIELD_NUMBER = 11;
+    public static final int KEY_HASH_FIELD_NUMBER = 14;
     private int keyHash_;
     /**
-     * <code>uint32 key_hash = 11;</code>
+     * <code>uint32 key_hash = 14;</code>
      * @return The keyHash.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
       return keyHash_;
     }
 
-    public static final int VALUE_FIELD_NUMBER = 8;
+    public static final int VALUE_FIELD_NUMBER = 2;
     private float value_;
     /**
-     * <code>float value = 8;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
       return value_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 12;
+    public static final int ENTITY_ID_FIELD_NUMBER = 9;
     private int entityId_;
     /**
-     * <code>uint32 entity_id = 12;</code>
+     * <code>uint32 entity_id = 9;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -176,13 +176,13 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (value_ != 0F) {
-        output.writeFloat(8, value_);
-      }
-      if (keyHash_ != 0) {
-        output.writeUInt32(11, keyHash_);
+        output.writeFloat(2, value_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(12, entityId_);
+        output.writeUInt32(9, entityId_);
+      }
+      if (keyHash_ != 0) {
+        output.writeUInt32(14, keyHash_);
       }
       unknownFields.writeTo(output);
     }
@@ -195,15 +195,15 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
       size = 0;
       if (value_ != 0F) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(8, value_);
-      }
-      if (keyHash_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, keyHash_);
+          .computeFloatSize(2, value_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, entityId_);
+          .computeUInt32Size(9, entityId_);
+      }
+      if (keyHash_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, keyHash_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -501,7 +501,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
 
       private int keyHash_ ;
       /**
-       * <code>uint32 key_hash = 11;</code>
+       * <code>uint32 key_hash = 14;</code>
        * @return The keyHash.
        */
       @java.lang.Override
@@ -509,7 +509,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
         return keyHash_;
       }
       /**
-       * <code>uint32 key_hash = 11;</code>
+       * <code>uint32 key_hash = 14;</code>
        * @param value The keyHash to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 key_hash = 11;</code>
+       * <code>uint32 key_hash = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearKeyHash() {
@@ -532,7 +532,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
 
       private float value_ ;
       /**
-       * <code>float value = 8;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
         return value_;
       }
       /**
-       * <code>float value = 8;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>float value = 8;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -563,7 +563,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 12;</code>
+       * <code>uint32 entity_id = 9;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -571,7 +571,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 12;</code>
+       * <code>uint32 entity_id = 9;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -582,7 +582,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
         return this;
       }
       /**
-       * <code>uint32 entity_id = 12;</code>
+       * <code>uint32 entity_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -660,7 +660,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass {
     java.lang.String[] descriptorData = {
       "\n#ServerGlobalValueChangeNotify.proto\"S\n" +
       "\035ServerGlobalValueChangeNotify\022\020\n\010key_ha" +
-      "sh\030\013 \001(\r\022\r\n\005value\030\010 \001(\002\022\021\n\tentity_id\030\014 \001" +
+      "sh\030\016 \001(\r\022\r\n\005value\030\002 \001(\002\022\021\n\tentity_id\030\t \001" +
       "(\rBD\n\031emu.grasscutter.net.protoB\'ServerG" +
       "lobalValueChangeNotifyOuterClassb\006proto3"
     };
