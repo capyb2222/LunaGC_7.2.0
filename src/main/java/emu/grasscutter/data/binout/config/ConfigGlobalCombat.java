@@ -1,5 +1,6 @@
 package emu.grasscutter.data.binout.config;
 
+import com.google.gson.annotations.SerializedName;
 import java.util.List;
 import lombok.Data;
 
@@ -10,6 +11,7 @@ public class ConfigGlobalCombat {
     @Data
     public class DefaultAbilities {
         private String monterEliteAbilityName;
+        @SerializedName(value = "nonHumanoidMoveAbilities", alternate = {"FHCCKOCDFMD"})
         private List<String> nonHumanoidMoveAbilities;
         private List<String> levelDefaultAbilities;
         private List<String> levelElementAbilities;
@@ -17,6 +19,7 @@ public class ConfigGlobalCombat {
         private List<String> levelSBuffAbilities;
         private List<String> defaultMPLevelAbilities;
         private List<String> defaultAvatarAbilities;
+        @SerializedName(value = "defaultTeamAbilities", alternate = {"CGKPKAIPEOO"})
         private List<String> defaultTeamAbilities;
     }
 }

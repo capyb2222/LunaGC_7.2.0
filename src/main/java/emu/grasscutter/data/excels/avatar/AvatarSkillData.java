@@ -24,10 +24,10 @@ public class AvatarSkillData extends GameResource {
     private String abilityName;
     @SerializedName(
             value = "specialEnergyMin",
-            alternate = {"LNEGGCDIDCP"})
+            alternate = {"LNEGGCDIDCP", "HBKDMPNJFEH"})
     public float specialEnergyMin;
     @SerializedName(
             value = "specialEnergyMax",
-            alternate = {"GHCNBMAPHML"})
+            alternate = {"GHCNBMAPHML", "EEHGNIFKBCO"})
     public float specialEnergyMax;
 }

@@ -5,7 +5,7 @@ import emu.grasscutter.data.*;
 
 @ResourceType(name = "AvatarFlycloakExcelConfigData.json")
 public class AvatarFlycloakData extends GameResource {
-    @SerializedName(value = "flycloakId", alternate = {"BBDGOAOMCMB", "HLCCFHCOHJJ", "CHLEAJIDLOP", "NDJMCKNDLHJ"})
+    @SerializedName(value = "flycloakId", alternate = {"BBDGOAOMCMB", "HLCCFHCOHJJ", "CHLEAJIDLOP", "NDJMCKNDLHJ", "ALAFEDJAHDJ"})
     private int flycloakId;
     private long nameTextMapHash;
 

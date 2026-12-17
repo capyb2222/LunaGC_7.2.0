@@ -10,10 +10,10 @@ import lombok.Getter;
 @ResourceType(name = "AvatarExtraLevelExcelConfigData.json")
 @Getter
 public class AvatarExtraLevelData extends GameResource {
-    @SerializedName(value = "requireLevel", alternate = {"DEJBOJMHHJB"})
+    @SerializedName(value = "requireLevel", alternate = {"DEJBOJMHHJB", "ODPCLLCCIEH"})
     private int requireLevel;
 
-    @SerializedName(value = "maxLevel", alternate = {"BBPEGJLEEEC"})
+    @SerializedName(value = "maxLevel", alternate = {"BBPEGJLEEEC", "DIGLKNKBFGE"})
     private int maxLevel;
 
     private ItemParamData[] costItems;
