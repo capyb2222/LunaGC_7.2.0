@@ -1,9 +1,9 @@
-# LunaGC-7.2.0 WIP
+# LunaGC-7.3.0 WIP
 
 ## Note from the maintainer
-Base 6.7 from girluh's [LunaGC](https://github.com/girluh/LunaGC). Early update, though it is pretty stable.
+Base 6.7 from girluh's [LunaGC](https://github.com/girluh/LunaGC). Early update, unstable.
 
-![Mitya](image/mitya.png)
+![Anastasya](image/anas.png)
 
 ## Updated version of Grasscutters, with some new features implemented.
 If you need help, please create an issue in this repository and I will try my best to help.
@@ -23,7 +23,7 @@ Contribute if you want/can...
 - Get [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 - Get [MongoDB Community Server](https://www.mongodb.com/try/download/community)
 - Get [NodeJS](https://nodejs.org/dist/v20.15.0/node-v20.15.0-x64.msi) (For handbook generation)
-- Get game version REL7.2.0
+- Get game version REL7.3.0
 - Make sure to install java and set the environment variables.
 - Build the server (refer to "Compile the actual server" in this guide.)
 - Download the [Resources](https://github.com/capyb2222/LunaGC-Resources), make a new folder called `resources` in the downloaded LunaGC folder and then extract the resources in that new folder.
@@ -43,7 +43,7 @@ Contribute if you want/can...
 - Clone the repository (install [Git](https://git-scm.com) first )
 
   ```
-  git clone --recurse-submodules https://github.com/capyb2222/LunaGC_7.2.0.git
+  git clone --recurse-submodules https://github.com/capyb2222/LunaGC_7.3.0.git
   ```
 
 - Now you can continue with the steps below.
@@ -82,7 +82,7 @@ Contribute if you want/can...
 
 ## Gacha
 
-All banners from 1.0 to 7.2 are supported. To change the banners, use the `/banner` command (use `/banner list` to list all the supported banner versions).
+All banners from 1.0 to 7.3 are supported. To change the banners, use the `/banner` command (use `/banner list` to list all the supported banner versions).
 
 ## Artifact shop
 
