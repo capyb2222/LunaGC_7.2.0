@@ -35,6 +35,8 @@ public class AbilityMixinData implements Serializable {
         DoActionOnGlobalValueChangeMixin,
         CurLocalAvatarMixin,
         NyxCostMixin,
+        NyxValueMonitorMixin,
+        SpecialEnergyMonitorMixin,
         ModifyDamageMixin,
         AvatarChangeSkillMixin,
         @SerializedName(value = "KHOENFHDFJE", alternate = {"AttachModifierToPhlogistonMixin"})
