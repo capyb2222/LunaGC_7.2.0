@@ -80,6 +80,8 @@ public class ArtifactShop {
     }
 
     private void catalog(List<ItemData> pieces) {
+        var released = releasedFiveStarSets();
+
         var fiveStars =
                 GameData.getItemDataMap().values().stream()
                         .filter(data -> data.getItemType() == ItemType.ITEM_RELIQUARY)
@@ -93,6 +95,7 @@ public class ArtifactShop {
 
         Map<Long, ItemData> threeSubstats = new HashMap<>();
         for (ItemData data : fiveStars) {
+            if (!released.contains(data.getSetId())) continue;
             if (data.getAppendPropDepotId() != affixDepot) continue;
             if (!Objects.equals(data.getMainPropDepotId(), mainDepot.get(data.getEquipType()))) continue;
             var set = GameData.getReliquarySetDataMap().get(data.getSetId());
@@ -111,6 +114,14 @@ public class ArtifactShop {
             var three = threeSubstats.get(key);
             if (three != null) this.threeSubstatVariants.put(piece.getId(), three);
         }
+    }
+
+    private static IntSet releasedFiveStarSets() {
+        var sets = new IntOpenHashSet();
+        for (var codex : GameData.getCodexReliquaryArrayList()) {
+            if (codex.getLevel() == 5) sets.add(codex.getSuitId());
+        }
+        return sets;
     }
 
     private static int mostCommon(List<Integer> values) {
