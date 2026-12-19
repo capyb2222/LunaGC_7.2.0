@@ -28,10 +28,14 @@ public class CombineData extends GameResource {
     @Override
     public void onLoad() {
         super.onLoad();
-        randomItems =
-                randomItems.stream().filter(item -> item.getId() > 0).collect(Collectors.toList());
-        materialItems =
-                materialItems.stream().filter(item -> item.getId() > 0).collect(Collectors.toList());
+        randomItems = keepRealItems(randomItems);
+        materialItems = keepRealItems(materialItems);
+    }
+
+    private static List<ItemParamData> keepRealItems(List<ItemParamData> items) {
+        return items == null
+                ? List.of()
+                : items.stream().filter(item -> item.getId() > 0).collect(Collectors.toList());
     }
 
     public int getCombineId() {
