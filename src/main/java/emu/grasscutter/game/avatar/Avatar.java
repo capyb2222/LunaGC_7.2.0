@@ -349,20 +349,46 @@ public class Avatar {
     public void addFightProperty(FightProperty prop, float value) {
         this.getFightProperties().put(prop.getId(), getFightProperty(prop) + value);
     }
-    public void addSpecialEnergy(float energy){
-       float curSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
-       float maxSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY);
-       curSpecialEnergy = Math.max(0, Math.min(maxSpecialEnergy, curSpecialEnergy + energy));
-       setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, curSpecialEnergy);
-       getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
+
+    public AvatarSkillData getBurstSkillData() {
+        var depot = this.getSkillDepot();
+        return depot == null ? null : depot.getEnergySkillData();
     }
 
-    public void clearSpecialEnergy(){
-       float curSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
-       float maxSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY);
-       curSpecialEnergy = 0;
-       setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, curSpecialEnergy);
-       getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
+    public float getMaxSpecialEnergy() {
+        var burstSkill = this.getBurstSkillData();
+        return burstSkill == null ? 0f : burstSkill.getSpecialEnergyMax();
+    }
+
+    public void addSpecialEnergy(float energy) {
+        if (!Float.isFinite(energy) || energy == 0f) return;
+
+        float max = this.getMaxSpecialEnergy();
+        if (max <= 0f) return;
+
+        float current = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
+        float updated = Math.max(0f, Math.min(max, current + energy));
+        if (updated == current) return;
+
+        setSpecialEnergy(updated);
+    }
+
+    public void clearSpecialEnergy() {
+        setSpecialEnergy(0);
+    }
+
+    private void setSpecialEnergy(float value) {
+        setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, value);
+        getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
+
+        var entity = getAsEntity();
+        if (entity == null || entity.getScene() == null) return;
+
+        entity
+                .getScene()
+                .broadcastPacket(
+                        new PacketEntityFightPropUpdateNotify(
+                                entity, FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY));
     }
 
     public float getFightProperty(FightProperty prop) {
@@ -532,12 +558,13 @@ public class Avatar {
         this.setFightProperty(FightProperty.FIGHT_PROP_CHARGE_EFFICIENCY, 1f);
         this.setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, specialEnergy);
         this.setFightProperty(FightProperty.FIGHT_PROP_CUR_NATLAN_HP, nyxValue);
-        float maxSpecialEnergy = 0f;
-        if (this.getSkillDepot() != null && this.getSkillDepot().getEnergySkillData() != null) {
-            maxSpecialEnergy = this.getSkillDepot().getEnergySkillData().getSpecialEnergyMin();
-        }
-        this.setFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY, maxSpecialEnergy);
-        this.setFightProperty(FightProperty.FIGHT_PROP_START_SPECIAL_ENERGY, maxSpecialEnergy / 2f);
+        var burstSkill = this.getBurstSkillData();
+        this.setFightProperty(
+                FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY,
+                burstSkill == null ? 0f : burstSkill.getSpecialEnergyMax());
+        this.setFightProperty(
+                FightProperty.FIGHT_PROP_START_SPECIAL_ENERGY,
+                burstSkill == null ? 0f : burstSkill.getSpecialEnergyMin());
 
         if (promoteData != null) {
             for (FightPropData fightPropData : promoteData.getAddProps()) {

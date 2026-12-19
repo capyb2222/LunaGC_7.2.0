@@ -22,12 +22,14 @@ public class AvatarSkillData extends GameResource {
     private long nameTextMapHash;
     private long descTextMapHash;
     private String abilityName;
-    @SerializedName(
-            value = "specialEnergyMin",
-            alternate = {"LNEGGCDIDCP", "HBKDMPNJFEH"})
-    public float specialEnergyMin;
+
     @SerializedName(
             value = "specialEnergyMax",
-            alternate = {"GHCNBMAPHML", "EEHGNIFKBCO"})
+            alternate = {"LNEGGCDIDCP", "HBKDMPNJFEH"})
     public float specialEnergyMax;
+
+    @SerializedName(
+            value = "specialEnergyMin",
+            alternate = {"GHCNBMAPHML", "EEHGNIFKBCO"})
+    public float specialEnergyMin;
 }

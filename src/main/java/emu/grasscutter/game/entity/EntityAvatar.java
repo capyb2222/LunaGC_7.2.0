@@ -186,7 +186,7 @@ public class EntityAvatar extends GameEntity {
     }
         public FightProperty GetEnergyProp(Avatar avatar) {
         val energySkill = avatar.getSkillDepot().getEnergySkillData();
-        if (energySkill != null && energySkill.getSpecialEnergyMin() > 0) {
+        if (energySkill != null && energySkill.getSpecialEnergyMax() > 0) {
             return FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY;
         }
         return avatar.getSkillDepot().getElementType().getCurEnergyProp();

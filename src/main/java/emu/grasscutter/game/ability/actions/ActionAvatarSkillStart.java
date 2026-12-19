@@ -51,7 +51,7 @@ public class ActionAvatarSkillStart extends AbilityActionHandler {
 
             if (energySkill != null
                     && energySkill.getId() == action.skillID
-                    && energySkill.getSpecialEnergyMin() > 0) {
+                    && energySkill.getSpecialEnergyMax() > 0) {
                 if (GAME_OPTIONS.energyUsage) {
                     avatar.clearSpecialEnergy();
                 } else {
