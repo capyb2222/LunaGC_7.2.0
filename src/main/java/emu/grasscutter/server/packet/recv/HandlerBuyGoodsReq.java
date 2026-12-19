@@ -38,6 +38,11 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         player.save();
     }
 
+    private static void addCurrencyCost(List<ItemParamData> costs, int itemId, int count) {
+        if (count <= 0) return;
+        costs.add(new ItemParamData(itemId, count));
+    }
+
     public static Retcode buy(GameSession session, int shopType, int goodsId, int buyCount) {
         List<ShopInfo> configShop = session.getServer().getShopSystem().getShopData().get(shopType);
         if (configShop == null || buyCount <= 0) return Retcode.RET_SVR_ERROR;
@@ -80,9 +85,9 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         }
 
         List<ItemParamData> costs = new ArrayList<ItemParamData>(sg.getCostItemList());
-        costs.add(new ItemParamData(202, sg.getScoin()));
-        costs.add(new ItemParamData(201, sg.getHcoin()));
-        costs.add(new ItemParamData(203, sg.getMcoin()));
+        addCurrencyCost(costs, 202, sg.getScoin());
+        addCurrencyCost(costs, 201, sg.getHcoin());
+        addCurrencyCost(costs, 203, sg.getMcoin());
         if (!player.getInventory().payItems(costs, buyCount)) {
             return Retcode.RET_SHOP_CONTENT_NOT_MATCH;
         }
