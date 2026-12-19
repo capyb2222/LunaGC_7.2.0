@@ -11,10 +11,11 @@ public final class ActionReviveSpecialEnergy extends AbilityActionHandler {
     @Override
     public boolean execute(
             Ability ability, AbilityModifierAction action, ByteString abilityData, GameEntity target) {
-        var resolved = this.getTarget(ability, target, action.target);
+        var resolved = this.resolveGaugeOwner(ability, target, action.target);
         if (resolved == null) return false;
 
-        float amount = action.ratio.get(ability);
+        float amount = action.ratio.get(propertiesFor(ability), 0f);
+        if (amount == 0f) return true;
 
         if (resolved instanceof EntityAvatar entityAvatar) {
             entityAvatar.getAvatar().addSpecialEnergy(amount);
@@ -23,5 +24,12 @@ public final class ActionReviveSpecialEnergy extends AbilityActionHandler {
 
         resolved.addSpecialEnergy(amount);
         return true;
+    }
+
+    private GameEntity resolveGaugeOwner(Ability ability, GameEntity target, String configuredTarget) {
+        if (configuredTarget != null) return this.getTarget(ability, target, configuredTarget);
+
+        var caster = ability.getCasterEntity();
+        return caster != null ? caster : this.getTarget(ability, target, null);
     }
 }
