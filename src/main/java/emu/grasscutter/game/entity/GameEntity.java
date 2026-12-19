@@ -209,7 +209,7 @@ public abstract class GameEntity {
             if (prop == null || entry.getValue() == null) continue;
 
             float delta = ability != null ? entry.getValue().get(ability) : entry.getValue().get();
-            if (delta == 0f) continue;
+            if (delta == 0f || !Float.isFinite(delta)) continue;
 
             this.setFightProperty(prop, this.getFightProperty(prop) + delta);
             applied.put(prop, applied.getOrDefault(prop, 0f) + delta);

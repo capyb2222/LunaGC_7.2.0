@@ -605,6 +605,8 @@ public final class AbilityManager extends BasePlayerManager {
             return;
         }
 
+        if (!Float.isFinite(valueChange.getFloatValue())) return;
+
         ability.getAbilitySpecials().put(valueChange.getKey().getStr(), valueChange.getFloatValue());
         Grasscutter.getLogger()
             .trace(
