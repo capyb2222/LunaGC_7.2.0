@@ -5,12 +5,15 @@ import emu.grasscutter.Grasscutter.ServerDebugMode;
 import emu.grasscutter.utils.FileUtils;
 import io.javalin.Javalin;
 import io.javalin.http.ContentType;
+import io.javalin.http.Context;
 import io.javalin.json.JavalinGson;
 import org.eclipse.jetty.server.Server;
 import org.eclipse.jetty.server.ServerConnector;
 import org.eclipse.jetty.util.ssl.SslContextFactory;
 
 import java.io.*;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.Arrays;
 
 import static emu.grasscutter.config.Configuration.*;
@@ -164,10 +167,35 @@ public final class HttpServer {
         @Override
         public void applyRoutes(Javalin javalin) {
             javalin.error(404, ctx -> {
+                keepClientUpload(ctx);
+                Grasscutter.getLogger()
+                    .warn("[Dispatch] No route for {} {} - answering with an empty OK",
+                        ctx.method(), ctx.path());
                 ctx.status(200);
                 ctx.contentType(ContentType.APPLICATION_JSON);
                 ctx.result("{\"retcode\":0,\"message\":\"OK\",\"data\":{}}");
             });
         }
+
+        private static void keepClientUpload(Context ctx) {
+            var body = ctx.bodyAsBytes();
+            if (body.length == 0) {
+                return;
+            }
+
+            try {
+                var dir = Path.of("local", "client-uploads");
+                Files.createDirectories(dir);
+                var name = "%d-%s.bin".formatted(
+                    System.currentTimeMillis(), ctx.path().replaceAll("[^A-Za-z0-9]+", "_"));
+                var file = dir.resolve(name);
+                Files.write(file, body);
+                Grasscutter.getLogger()
+                    .warn("[Dispatch] kept {} bytes of {} in {}", body.length, ctx.path(), file);
+            } catch (Exception e) {
+                Grasscutter.getLogger().warn("[Dispatch] could not keep the upload: {}", e.toString());
+            }
+        }
+
     }
 }
