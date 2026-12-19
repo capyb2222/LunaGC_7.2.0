@@ -10,7 +10,6 @@ import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.data.excels.ProudSkillData;
 import emu.grasscutter.data.excels.avatar.*;
-import emu.grasscutter.data.excels.reliquary.*;
 import emu.grasscutter.data.excels.weapon.WeaponPromoteData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.inventory.*;
@@ -256,55 +255,6 @@ public final class GiveCommand implements CommandHandler {
         return items;
     }
 
-    private static int getArtifactMainProp(ItemData itemData, FightProperty prop)
-            throws IllegalArgumentException {
-        if (prop != FightProperty.FIGHT_PROP_NONE)
-            for (ReliquaryMainPropData data :
-                    GameDepot.getRelicMainPropList(itemData.getMainPropDepotId()))
-                if (data.getWeight() > 0 && data.getFightProp() == prop) return data.getId();
-        throw new IllegalArgumentException();
-    }
-
-    private static List<Integer> getArtifactAffixes(ItemData itemData, FightProperty prop)
-            throws IllegalArgumentException {
-        if (prop == FightProperty.FIGHT_PROP_NONE) {
-            throw new IllegalArgumentException();
-        }
-        List<Integer> affixes = new ArrayList<>();
-        for (ReliquaryAffixData data : GameDepot.getRelicAffixList(itemData.getAppendPropDepotId())) {
-            if (data.getWeight() > 0 && data.getFightProp() == prop) {
-                affixes.add(data.getId());
-            }
-        }
-        return affixes;
-    }
-
-    private static int getAppendPropId(String substatText, ItemData itemData)
-            throws IllegalArgumentException {
-        try {
-            return Integer.parseInt(substatText);
-        } catch (NumberFormatException ignored) {
-            String[] substatArgs = substatText.split("_");
-            String substatType = substatArgs[0];
-
-            int substatTier = 4;
-            if (substatArgs.length > 1) {
-                substatTier = Integer.parseInt(substatArgs[1]);
-            }
-
-            List<Integer> substats =
-                    getArtifactAffixes(itemData, FightProperty.getPropByShortName(substatType));
-
-            if (substats.isEmpty()) {
-                throw new IllegalArgumentException();
-            }
-
-            substatTier -= 1;
-            substatTier = Math.min(Math.max(0, substatTier), substats.size() - 1);
-            return substats.get(substatTier);
-        }
-    }
-
     private static void parseRelicArgs(GiveItemParameters param, List<String> args)
             throws IllegalArgumentException {
         String mainPropIdString = args.remove(0);
@@ -313,7 +263,7 @@ public final class GiveCommand implements CommandHandler {
             param.mainPropId = Integer.parseInt(mainPropIdString);
         } catch (NumberFormatException ignored) {
             param.mainPropId =
-                    getArtifactMainProp(param.data, FightProperty.getPropByShortName(mainPropIdString));
+                    ArtifactProps.mainPropId(param.data, FightProperty.getPropByShortName(mainPropIdString));
         }
 
         param.appendPropIdList = new ArrayList<>();
@@ -325,7 +275,7 @@ public final class GiveCommand implements CommandHandler {
                 n = Math.min(Integer.parseInt(arr[1]), 200);
             }
 
-            int appendPropId = getAppendPropId(prop, param.data);
+            int appendPropId = ArtifactProps.appendPropId(prop, param.data);
 
             for (int i = 0; i < n; i++) {
                 param.appendPropIdList.add(appendPropId);
