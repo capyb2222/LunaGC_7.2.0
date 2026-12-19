@@ -17,10 +17,10 @@ message ShopGoods {
 	uint32 ELPGDNACFOA = 20001;
 	uint32 next_refresh_time = 15;
 	uint32 end_time = 11;
-	uint32 mcoin = 7;
+	uint32 GIMOOAIHLDD = 7;
 	uint32 hcoin = 8;
 	uint32 OCFMGIPGLDK = 20003;
-	uint32 scoin = 6;
+	uint32 MNJJAFKHNII = 6;
 	uint32 begin_time = 13;
 	uint32 HBFOJABHIND = 20005;
 	uint32 discount_begin_time = 1611;

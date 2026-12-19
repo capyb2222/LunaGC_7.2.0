@@ -117,10 +117,10 @@ public final class ShopGoodsOuterClass {
     int getEndTime();
 
     /**
-     * <code>uint32 mcoin = 7;</code>
-     * @return The mcoin.
+     * <code>uint32 GIMOOAIHLDD = 7;</code>
+     * @return The gIMOOAIHLDD.
      */
-    int getMcoin();
+    int getGIMOOAIHLDD();
 
     /**
      * <code>uint32 hcoin = 8;</code>
@@ -135,10 +135,10 @@ public final class ShopGoodsOuterClass {
     int getOCFMGIPGLDK();
 
     /**
-     * <code>uint32 scoin = 6;</code>
-     * @return The scoin.
+     * <code>uint32 MNJJAFKHNII = 6;</code>
+     * @return The mNJJAFKHNII.
      */
-    int getScoin();
+    int getMNJJAFKHNII();
 
     /**
      * <code>uint32 begin_time = 13;</code>
@@ -341,12 +341,12 @@ public final class ShopGoodsOuterClass {
             }
             case 48: {
 
-              scoin_ = input.readUInt32();
+              mNJJAFKHNII_ = input.readUInt32();
               break;
             }
             case 56: {
 
-              mcoin_ = input.readUInt32();
+              gIMOOAIHLDD_ = input.readUInt32();
               break;
             }
             case 64: {
@@ -737,15 +737,15 @@ public final class ShopGoodsOuterClass {
       return endTime_;
     }
 
-    public static final int MCOIN_FIELD_NUMBER = 7;
-    private int mcoin_;
+    public static final int GIMOOAIHLDD_FIELD_NUMBER = 7;
+    private int gIMOOAIHLDD_;
     /**
-     * <code>uint32 mcoin = 7;</code>
-     * @return The mcoin.
+     * <code>uint32 GIMOOAIHLDD = 7;</code>
+     * @return The gIMOOAIHLDD.
      */
     @java.lang.Override
-    public int getMcoin() {
-      return mcoin_;
+    public int getGIMOOAIHLDD() {
+      return gIMOOAIHLDD_;
     }
 
     public static final int HCOIN_FIELD_NUMBER = 8;
@@ -770,15 +770,15 @@ public final class ShopGoodsOuterClass {
       return oCFMGIPGLDK_;
     }
 
-    public static final int SCOIN_FIELD_NUMBER = 6;
-    private int scoin_;
+    public static final int MNJJAFKHNII_FIELD_NUMBER = 6;
+    private int mNJJAFKHNII_;
     /**
-     * <code>uint32 scoin = 6;</code>
-     * @return The scoin.
+     * <code>uint32 MNJJAFKHNII = 6;</code>
+     * @return The mNJJAFKHNII.
      */
     @java.lang.Override
-    public int getScoin() {
-      return scoin_;
+    public int getMNJJAFKHNII() {
+      return mNJJAFKHNII_;
     }
 
     public static final int BEGIN_TIME_FIELD_NUMBER = 13;
@@ -1025,11 +1025,11 @@ public final class ShopGoodsOuterClass {
       if (maxLevel_ != 0) {
         output.writeUInt32(5, maxLevel_);
       }
-      if (scoin_ != 0) {
-        output.writeUInt32(6, scoin_);
+      if (mNJJAFKHNII_ != 0) {
+        output.writeUInt32(6, mNJJAFKHNII_);
       }
-      if (mcoin_ != 0) {
-        output.writeUInt32(7, mcoin_);
+      if (gIMOOAIHLDD_ != 0) {
+        output.writeUInt32(7, gIMOOAIHLDD_);
       }
       if (hcoin_ != 0) {
         output.writeUInt32(8, hcoin_);
@@ -1134,13 +1134,13 @@ public final class ShopGoodsOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, maxLevel_);
       }
-      if (scoin_ != 0) {
+      if (mNJJAFKHNII_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, scoin_);
+          .computeUInt32Size(6, mNJJAFKHNII_);
       }
-      if (mcoin_ != 0) {
+      if (gIMOOAIHLDD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, mcoin_);
+          .computeUInt32Size(7, gIMOOAIHLDD_);
       }
       if (hcoin_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1298,14 +1298,14 @@ public final class ShopGoodsOuterClass {
           != other.getNextRefreshTime()) return false;
       if (getEndTime()
           != other.getEndTime()) return false;
-      if (getMcoin()
-          != other.getMcoin()) return false;
+      if (getGIMOOAIHLDD()
+          != other.getGIMOOAIHLDD()) return false;
       if (getHcoin()
           != other.getHcoin()) return false;
       if (getOCFMGIPGLDK()
           != other.getOCFMGIPGLDK()) return false;
-      if (getScoin()
-          != other.getScoin()) return false;
+      if (getMNJJAFKHNII()
+          != other.getMNJJAFKHNII()) return false;
       if (getBeginTime()
           != other.getBeginTime()) return false;
       if (getHBFOJABHIND()
@@ -1371,14 +1371,14 @@ public final class ShopGoodsOuterClass {
       hash = (53 * hash) + getNextRefreshTime();
       hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getEndTime();
-      hash = (37 * hash) + MCOIN_FIELD_NUMBER;
-      hash = (53 * hash) + getMcoin();
+      hash = (37 * hash) + GIMOOAIHLDD_FIELD_NUMBER;
+      hash = (53 * hash) + getGIMOOAIHLDD();
       hash = (37 * hash) + HCOIN_FIELD_NUMBER;
       hash = (53 * hash) + getHcoin();
       hash = (37 * hash) + OCFMGIPGLDK_FIELD_NUMBER;
       hash = (53 * hash) + getOCFMGIPGLDK();
-      hash = (37 * hash) + SCOIN_FIELD_NUMBER;
-      hash = (53 * hash) + getScoin();
+      hash = (37 * hash) + MNJJAFKHNII_FIELD_NUMBER;
+      hash = (53 * hash) + getMNJJAFKHNII();
       hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getBeginTime();
       hash = (37 * hash) + HBFOJABHIND_FIELD_NUMBER;
@@ -1578,13 +1578,13 @@ public final class ShopGoodsOuterClass {
 
         endTime_ = 0;
 
-        mcoin_ = 0;
+        gIMOOAIHLDD_ = 0;
 
         hcoin_ = 0;
 
         oCFMGIPGLDK_ = 0;
 
-        scoin_ = 0;
+        mNJJAFKHNII_ = 0;
 
         beginTime_ = 0;
 
@@ -1671,10 +1671,10 @@ public final class ShopGoodsOuterClass {
         result.eLPGDNACFOA_ = eLPGDNACFOA_;
         result.nextRefreshTime_ = nextRefreshTime_;
         result.endTime_ = endTime_;
-        result.mcoin_ = mcoin_;
+        result.gIMOOAIHLDD_ = gIMOOAIHLDD_;
         result.hcoin_ = hcoin_;
         result.oCFMGIPGLDK_ = oCFMGIPGLDK_;
-        result.scoin_ = scoin_;
+        result.mNJJAFKHNII_ = mNJJAFKHNII_;
         result.beginTime_ = beginTime_;
         result.hBFOJABHIND_ = hBFOJABHIND_;
         result.discountBeginTime_ = discountBeginTime_;
@@ -1813,8 +1813,8 @@ public final class ShopGoodsOuterClass {
         if (other.getEndTime() != 0) {
           setEndTime(other.getEndTime());
         }
-        if (other.getMcoin() != 0) {
-          setMcoin(other.getMcoin());
+        if (other.getGIMOOAIHLDD() != 0) {
+          setGIMOOAIHLDD(other.getGIMOOAIHLDD());
         }
         if (other.getHcoin() != 0) {
           setHcoin(other.getHcoin());
@@ -1822,8 +1822,8 @@ public final class ShopGoodsOuterClass {
         if (other.getOCFMGIPGLDK() != 0) {
           setOCFMGIPGLDK(other.getOCFMGIPGLDK());
         }
-        if (other.getScoin() != 0) {
-          setScoin(other.getScoin());
+        if (other.getMNJJAFKHNII() != 0) {
+          setMNJJAFKHNII(other.getMNJJAFKHNII());
         }
         if (other.getBeginTime() != 0) {
           setBeginTime(other.getBeginTime());
@@ -2589,33 +2589,33 @@ public final class ShopGoodsOuterClass {
         return this;
       }
 
-      private int mcoin_ ;
+      private int gIMOOAIHLDD_ ;
       /**
-       * <code>uint32 mcoin = 7;</code>
-       * @return The mcoin.
+       * <code>uint32 GIMOOAIHLDD = 7;</code>
+       * @return The gIMOOAIHLDD.
        */
       @java.lang.Override
-      public int getMcoin() {
-        return mcoin_;
+      public int getGIMOOAIHLDD() {
+        return gIMOOAIHLDD_;
       }
       /**
-       * <code>uint32 mcoin = 7;</code>
-       * @param value The mcoin to set.
+       * <code>uint32 GIMOOAIHLDD = 7;</code>
+       * @param value The gIMOOAIHLDD to set.
        * @return This builder for chaining.
        */
-      public Builder setMcoin(int value) {
+      public Builder setGIMOOAIHLDD(int value) {
         
-        mcoin_ = value;
+        gIMOOAIHLDD_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 mcoin = 7;</code>
+       * <code>uint32 GIMOOAIHLDD = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMcoin() {
+      public Builder clearGIMOOAIHLDD() {
         
-        mcoin_ = 0;
+        gIMOOAIHLDD_ = 0;
         onChanged();
         return this;
       }
@@ -2682,33 +2682,33 @@ public final class ShopGoodsOuterClass {
         return this;
       }
 
-      private int scoin_ ;
+      private int mNJJAFKHNII_ ;
       /**
-       * <code>uint32 scoin = 6;</code>
-       * @return The scoin.
+       * <code>uint32 MNJJAFKHNII = 6;</code>
+       * @return The mNJJAFKHNII.
        */
       @java.lang.Override
-      public int getScoin() {
-        return scoin_;
+      public int getMNJJAFKHNII() {
+        return mNJJAFKHNII_;
       }
       /**
-       * <code>uint32 scoin = 6;</code>
-       * @param value The scoin to set.
+       * <code>uint32 MNJJAFKHNII = 6;</code>
+       * @param value The mNJJAFKHNII to set.
        * @return This builder for chaining.
        */
-      public Builder setScoin(int value) {
+      public Builder setMNJJAFKHNII(int value) {
         
-        scoin_ = value;
+        mNJJAFKHNII_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 scoin = 6;</code>
+       * <code>uint32 MNJJAFKHNII = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScoin() {
+      public Builder clearMNJJAFKHNII() {
         
-        scoin_ = 0;
+        mNJJAFKHNII_ = 0;
         onChanged();
         return this;
       }
@@ -3519,25 +3519,25 @@ public final class ShopGoodsOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\017ShopGoods.proto\032\021AOGBDADBNNH.proto\032\017It" +
-      "emParam.proto\"\222\005\n\tShopGoods\022\022\n\nbought_nu" +
+      "emParam.proto\"\236\005\n\tShopGoods\022\022\n\nbought_nu" +
       "m\030\n \001(\r\022\025\n\013MEODDILKAAD\030\240\234\001 \003(\r\022\036\n\ngoods_" +
       "item\030\t \001(\0132\n.ItemParam\022\"\n\016cost_item_list" +
       "\030\001 \003(\0132\n.ItemParam\022\020\n\010goods_id\030\003 \001(\r\022\021\n\t" +
       "min_level\030\002 \001(\r\022\021\n\tmax_level\030\005 \001(\r\022\025\n\013EL" +
       "PGDNACFOA\030\241\234\001 \001(\r\022\031\n\021next_refresh_time\030\017" +
-      " \001(\r\022\020\n\010end_time\030\013 \001(\r\022\r\n\005mcoin\030\007 \001(\r\022\r\n" +
-      "\005hcoin\030\010 \001(\r\022\025\n\013OCFMGIPGLDK\030\243\234\001 \001(\r\022\r\n\005s" +
-      "coin\030\006 \001(\r\022\022\n\nbegin_time\030\r \001(\r\022\025\n\013HBFOJA" +
-      "BHIND\030\245\234\001 \001(\r\022\034\n\023discount_begin_time\030\313\014 " +
-      "\001(\r\022\025\n\013AJCBLGEDLFK\030\246\234\001 \001(\r\022\024\n\014single_lim" +
-      "it\030\016 \001(\r\022\025\n\013NGPHJJIEDEH\030\250\234\001 \001(\010\022\025\n\013MMMFL" +
-      "NHEDNI\030\251\234\001 \003(\r\022\025\n\013LDCJFLOPNMP\030\252\234\001 \001(\r\022\025\n" +
-      "\013AIALJDFIEAI\030\253\234\001 \003(\r\022\025\n\013EKBHAAKJINF\030\254\234\001 " +
-      "\001(\r\022#\n\013KAGKMENGAFH\030\255\234\001 \003(\0132\014.AOGBDADBNNH" +
-      "\022\025\n\013MBMIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021discount_end_" +
-      "time\030\244\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257\234\001 \001(\rB0\n\031em" +
-      "u.grasscutter.net.protoB\023ShopGoodsOuterC" +
-      "lassb\006proto3"
+      " \001(\r\022\020\n\010end_time\030\013 \001(\r\022\023\n\013GIMOOAIHLDD\030\007 " +
+      "\001(\r\022\r\n\005hcoin\030\010 \001(\r\022\025\n\013OCFMGIPGLDK\030\243\234\001 \001(" +
+      "\r\022\023\n\013MNJJAFKHNII\030\006 \001(\r\022\022\n\nbegin_time\030\r \001" +
+      "(\r\022\025\n\013HBFOJABHIND\030\245\234\001 \001(\r\022\034\n\023discount_be" +
+      "gin_time\030\313\014 \001(\r\022\025\n\013AJCBLGEDLFK\030\246\234\001 \001(\r\022\024" +
+      "\n\014single_limit\030\016 \001(\r\022\025\n\013NGPHJJIEDEH\030\250\234\001 " +
+      "\001(\010\022\025\n\013MMMFLNHEDNI\030\251\234\001 \003(\r\022\025\n\013LDCJFLOPNM" +
+      "P\030\252\234\001 \001(\r\022\025\n\013AIALJDFIEAI\030\253\234\001 \003(\r\022\025\n\013EKBH" +
+      "AAKJINF\030\254\234\001 \001(\r\022#\n\013KAGKMENGAFH\030\255\234\001 \003(\0132\014" +
+      ".AOGBDADBNNH\022\025\n\013MBMIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021d" +
+      "iscount_end_time\030\244\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257" +
+      "\234\001 \001(\rB0\n\031emu.grasscutter.net.protoB\023Sho" +
+      "pGoodsOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3550,7 +3550,7 @@ public final class ShopGoodsOuterClass {
     internal_static_ShopGoods_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_ShopGoods_descriptor,
-        new java.lang.String[] { "BoughtNum", "MEODDILKAAD", "GoodsItem", "CostItemList", "GoodsId", "MinLevel", "MaxLevel", "ELPGDNACFOA", "NextRefreshTime", "EndTime", "Mcoin", "Hcoin", "OCFMGIPGLDK", "Scoin", "BeginTime", "HBFOJABHIND", "DiscountBeginTime", "AJCBLGEDLFK", "SingleLimit", "NGPHJJIEDEH", "MMMFLNHEDNI", "LDCJFLOPNMP", "AIALJDFIEAI", "EKBHAAKJINF", "KAGKMENGAFH", "MBMIKDBJNAN", "DiscountEndTime", "DCMBDJMCGGP", });
+        new java.lang.String[] { "BoughtNum", "MEODDILKAAD", "GoodsItem", "CostItemList", "GoodsId", "MinLevel", "MaxLevel", "ELPGDNACFOA", "NextRefreshTime", "EndTime", "GIMOOAIHLDD", "Hcoin", "OCFMGIPGLDK", "MNJJAFKHNII", "BeginTime", "HBFOJABHIND", "DiscountBeginTime", "AJCBLGEDLFK", "SingleLimit", "NGPHJJIEDEH", "MMMFLNHEDNI", "LDCJFLOPNMP", "AIALJDFIEAI", "EKBHAAKJINF", "KAGKMENGAFH", "MBMIKDBJNAN", "DiscountEndTime", "DCMBDJMCGGP", });
     emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }
