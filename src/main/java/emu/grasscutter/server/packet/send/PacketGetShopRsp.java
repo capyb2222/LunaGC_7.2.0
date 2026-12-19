@@ -41,13 +41,10 @@ public class PacketGetShopRsp extends BasePacket {
                                                 .setItemId(info.getGoodsItem().getId())
                                                 .setCount(info.getGoodsItem().getCount())
                                                 .build())
-                                .setScoin(info.getScoin())
-                                .setHcoin(info.getHcoin())
                                 .setBeginTime(info.getBeginTime())
                                 .setEndTime(info.getEndTime())
                                 .setMinLevel(info.getMinLevel())
-                                .setMaxLevel(info.getMaxLevel())
-                                .setMcoin(info.getMcoin());
+                                .setMaxLevel(info.getMaxLevel());
 
                 if (info.getCostItemList() != null) {
                     goods.addAllCostItemList(
